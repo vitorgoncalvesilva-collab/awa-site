@@ -474,15 +474,11 @@
         <div class="container">
           <div class="footer-grid">
             <div>
-              <img src="${cfg.assets.juncao}" alt="ÀWA — Símbolo e Tipografia" style="height:68px;width:auto;margin-bottom:16px;" />
-              <p style="color:var(--fg-muted);font-size:0.9rem;max-width:32ch;line-height:1.6;">
-                Àwa significa <strong>nós</strong>. Cinema autoral tecido a muitas mãos — da concepção do quadro ao corte final.
-              </p>
+              <img src="${cfg.assets.juncao}" alt="ÀWA — Símbolo e Tipografia" style="height:68px;width:auto;" />
             </div>
             <div>
               <div class="footer-heading">Setores</div>
               <div class="footer-links">
-                <a href="index.html">Início & Notícias</a>
                 <a href="portfolio.html">Galeria</a>
                 <a href="clientes.html">Clientes & Projetos</a>
                 <a href="contato.html">Contato Direto</a>
