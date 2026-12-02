@@ -619,7 +619,7 @@ function renderGuideTakes() {
       const badgeLabel = grp ? grp.label : isPending ? "AGRUPAR" : isSelected ? "✓" : `#${take.index || ""}`;
 
       return `
-        <article class="guide-take-card ${isVert ? "is-vertical" : ""} ${isSelected ? "is-selected" : ""} ${grp ? "is-grouped" : ""} ${isPending ? "is-group-pending" : ""}" data-take-id="${escapeHtml(take.id)}">
+        <article class="guide-take-card ${isVert ? "is-vertical" : ""} ${isSelected ? "is-selected" : ""} ${grp ? "is-grouped" : ""} ${isPending ? "is-group-pending" : ""}" data-take-id="${escapeHtml(take.id)}" data-video-src="${escapeHtml(take.video || "")}">
           <div class="guide-take-media">
             <img src="${escapeHtml(take.image)}" alt="${escapeHtml(take.title)}" loading="lazy" />
             <div class="guide-take-badge-top">
@@ -635,7 +635,45 @@ function renderGuideTakes() {
     })
     .join("");
 
+  const startTakeHoverPreview = (card) => {
+    const src = card.dataset.videoSrc;
+    const mediaEl = card.querySelector(".guide-take-media");
+    const btn = card.querySelector("[data-preview-video]");
+    if (!src || !mediaEl || mediaEl.querySelector("video")) return;
+    const vid = document.createElement("video");
+    vid.src = src;
+    vid.preload = "auto";
+    vid.autoplay = true;
+    vid.loop = true;
+    vid.muted = true;
+    vid.defaultMuted = true;
+    vid.playsInline = true;
+    vid.setAttribute("muted", "");
+    vid.setAttribute("playsinline", "");
+    mediaEl.appendChild(vid);
+    const p = vid.play();
+    if (p && typeof p.catch === "function") p.catch(() => {});
+    if (btn) btn.textContent = "■";
+  };
+
+  const stopTakeHoverPreview = (card) => {
+    const mediaEl = card.querySelector(".guide-take-media");
+    const btn = card.querySelector("[data-preview-video]");
+    const vid = mediaEl && mediaEl.querySelector("video");
+    if (vid) {
+      try {
+        vid.pause();
+        vid.removeAttribute("src");
+        vid.load();
+      } catch (_) {}
+      vid.remove();
+    }
+    if (btn) btn.textContent = "▶";
+  };
+
   gridEl.querySelectorAll("[data-take-id]").forEach((card) => {
+    card.addEventListener("mouseenter", () => startTakeHoverPreview(card));
+    card.addEventListener("mouseleave", () => stopTakeHoverPreview(card));
     card.addEventListener("click", (e) => {
       if (e.target.closest("[data-preview-video]")) return;
       const tid = card.dataset.takeId;
@@ -658,22 +696,13 @@ function renderGuideTakes() {
   gridEl.querySelectorAll("[data-preview-video]").forEach((btn) => {
     btn.addEventListener("click", (e) => {
       e.stopPropagation();
-      const mediaEl = btn.closest(".guide-take-media");
-      if (!mediaEl) return;
-      const existing = mediaEl.querySelector("video");
-      if (existing) {
-        existing.remove();
-        btn.textContent = "▶";
-        return;
+      const card = btn.closest("[data-take-id]");
+      if (!card) return;
+      if (card.querySelector(".guide-take-media video")) {
+        stopTakeHoverPreview(card);
+      } else {
+        startTakeHoverPreview(card);
       }
-      const vid = document.createElement("video");
-      vid.src = btn.dataset.previewVideo;
-      vid.autoplay = true;
-      vid.loop = true;
-      vid.muted = true;
-      vid.playsInline = true;
-      mediaEl.insertBefore(vid, mediaEl.firstChild);
-      btn.textContent = "■";
     });
   });
 }
