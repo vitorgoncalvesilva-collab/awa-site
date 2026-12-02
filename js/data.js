@@ -2752,6 +2752,7 @@ window.AWA_PROJECTS = [
   {
     "id": "vizzela-cream-contour",
     "title": "Vizzela — Cream Contour",
+    "hidden": true,
     "category": "Publicidade",
     "year": "2026",
     "client": "Vizzela / VZL",
