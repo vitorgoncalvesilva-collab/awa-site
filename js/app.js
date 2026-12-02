@@ -599,6 +599,9 @@
           </nav>
 
           <div style="display:flex;align-items:center;gap:12px;">
+            <a href="admin.html" class="nav-link nav-cta-desktop">
+              Admin
+            </a>
             <a href="contato.html" class="nav-cta nav-cta-desktop ${currentPage === "contato" ? "active" : ""}">
               Contato
             </a>
@@ -623,6 +626,7 @@
           )
           .join("")}
         <a href="contato.html" class="nav-link ${currentPage === "contato" ? "active" : ""}">Contato</a>
+        <a href="admin.html" class="nav-link">Admin</a>
       `;
     }
 
