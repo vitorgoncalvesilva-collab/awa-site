@@ -2554,6 +2554,7 @@ window.AWA_PROJECTS = [
   {
     "id": "vizzela-base-satin",
     "title": "Vizzela — Base Satin",
+    "hidden": true,
     "category": "Publicidade",
     "year": "2025",
     "client": "Vizzela / VZL",
