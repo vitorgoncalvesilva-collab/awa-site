@@ -369,18 +369,21 @@ def record_ai_usage(usage_record: dict[str, Any] | None) -> None:
 def backup_draft_to_drive(service: Any, slug: str, draft_json_path: Path) -> None:
     if not DRIVE_ASSETS_ID:
         return
-    media = MediaFileUpload(str(draft_json_path), mimetype="application/json")
-    service.files().create(
-        body={"name": f"{slug}_draft.json", "parents": [DRIVE_ASSETS_ID]},
-        media_body=media,
-        fields="id",
-        supportsAllDrives=True,
-    ).execute()
+    try:
+        media = MediaFileUpload(str(draft_json_path), mimetype="application/json")
+        service.files().create(
+            body={"name": f"{slug}_draft.json", "parents": [DRIVE_ASSETS_ID]},
+            media_body=media,
+            fields="id",
+            supportsAllDrives=True,
+        ).execute()
+    except Exception as exc:
+        print(f"[warn] Drive backup skipped ({exc})")
 
 
 def send_gmail_notification(new_drafts: list[dict[str, Any]]) -> None:
     gmail_user = os.environ.get("GMAIL_USER", "").strip()
-    gmail_pass = os.environ.get("GMAIL_APP_PASSWORD", "").strip()
+    gmail_pass = os.environ.get("GMAIL_APP_PASSWORD", "").replace(" ", "").strip()
     gmail_to = os.environ.get("GMAIL_TO", gmail_user).strip()
     if not gmail_user or not gmail_pass or not new_drafts:
         return
@@ -405,9 +408,13 @@ def send_gmail_notification(new_drafts: list[dict[str, Any]]) -> None:
     )
     msg.set_content("\n".join(lines))
 
-    with smtplib.SMTP_SSL("smtp.gmail.com", 465, timeout=20) as smtp:
-        smtp.login(gmail_user, gmail_pass)
-        smtp.send_message(msg)
+    try:
+        with smtplib.SMTP_SSL("smtp.gmail.com", 465, timeout=20) as smtp:
+            smtp.login(gmail_user, gmail_pass)
+            smtp.send_message(msg)
+        print(f"[mail] notification sent to {gmail_to}")
+    except Exception as exc:
+        print(f"[warn] Gmail notification failed ({exc})")
 
 
 def process_project_folder(service: Any, folder: dict[str, Any]) -> dict[str, Any] | None:
@@ -448,8 +455,12 @@ def process_project_folder(service: Any, folder: dict[str, Any]) -> dict[str, An
             elif ext == ".pdf" or ext in IMAGE_EXTS:
                 media_for_ai.append(f)
 
-        ai_meta, usage_rec = call_gemini_for_metadata(folder_name, text_blobs, media_for_ai, aspect_label)
-        record_ai_usage(usage_rec)
+        try:
+            ai_meta, usage_rec = call_gemini_for_metadata(folder_name, text_blobs, media_for_ai, aspect_label)
+            record_ai_usage(usage_rec)
+        except Exception as exc:
+            print(f"[warn] Gemini metadata extraction failed ({exc})")
+            ai_meta = {}
 
         takes_dir = DRAFTS_DIR / slug / "takes"
         if takes_dir.exists():
