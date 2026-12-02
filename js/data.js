@@ -50,7 +50,7 @@ window.AWA_NEWS = [
     "excerpt": "Cobertura documental e de bastidores da temporada 2026 do Instrumental Sesc Brasil (39 episódios, com 37 já publicados na playlist oficial do YouTube).",
     "fullText": "Temporada 2026 do Instrumental Sesc Brasil gravada no Teatro Anchieta (Sesc Consolação), reunindo 39 episódios do ciclo de música instrumental brasileira. Produção Sesc / Recheio, Direção de Conteúdo de Vitor Gonc, Coordenação de Bianca Lombardi Ellwanger, Coordenação de Comunicação de Gabriela Zacarias Rassy, Cinegrafista / Videomaker Davi Gomes Massari e Vitor Gonc, Logger/Ass. de Edição Betânia Dutra de Oliveira e Gestão de Redes Sociais (YouTube) de Gabriel Sartore. Captado com Blackmagic Pocket 4k, Olympus Em1 mkii (Lumix GX80 nos episódios 01–03), GoPro Hero 5 e iPhone 12/13, com lentes Lumix 25mm f1.7, Olympus Zuiko 12-50mm f3.5, Tamron 70-210mm f2.8 e Rokinon 7mm f3.5. Todos os 162 takes e sequências curados já estão indexados no Shotdeck com acesso direto ao episódio correspondente no YouTube.",
     "image": "assets/shots/isb_2026_curated/j001_0002_0007_0008_0010_etc6.jpg",
-    "projectId": "instrumental-sesc-brasil-2026"
+    "projectId": "isb-2026-ep01"
   },
   {
     "id": "news-rio-dos-horizontes",
@@ -202,23 +202,1733 @@ window.AWA_PROJECTS = [
   ]
 },
   {
-    "id": "instrumental-sesc-brasil-2026",
-    "title": "Instrumental Sesc Brasil — Temporada 2026",
+    "id": "isb-2026-ep01",
+    "title": "ISB2026 - Jazzmin's Big Band",
     "category": "Show Ao Vivo",
     "year": "2026",
     "client": "Sesc / Recheio",
-    "duration": "39 Episódios · 162 Takes & Sequências",
+    "duration": "2 Takes & Sequências",
     "format": "16:9 Full HD / 4K · Cor",
     "aspectRatio": "16:9 (1920×1080)",
-    "camera": "Blackmagic Pocket 4k (BMPCC 4K), Olympus Em1 mkii, Lumix GX80 (Ep. 01–03), GoPro Hero 5, iPhone 12, iPhone 13",
+    "camera": "Blackmagic Pocket 4k (BMPCC 4K), Lumix GX80, GoPro Hero 5, iPhone 12, iPhone 13",
     "lenses": "Lumix 25mm f1.7, Olympus Zuiko 12-50mm f3.5, Tamron 70-210mm f2.8, Rokinon 7mm f3.5",
-    "status": "Temporada 2026 · 39 Episódios (37 no YouTube)",
-    "youtubeUrl": "https://www.youtube.com/playlist?list=PLQ4AY72KRyKk",
-    "logline": "Série documental e registros de palco e bastidores dos 39 episódios da temporada 2026 do Instrumental Sesc Brasil no Teatro Anchieta (Sesc Consolação).",
-    "synopsis": "Cobertura completa da temporada 2026 do Instrumental Sesc Brasil, incluindo o ciclo de abertura em homenagem ao centenário de Moacir Santos e 39 encontros musicais no Teatro Anchieta do Sesc Consolação. Cada take e sequência curada no Shotdeck desta temporada aponta diretamente para o respectivo episódio publicado na playlist oficial do YouTube (com os episódios 12 — Alana Ananias e 39 — Thamiris Cunha aguardando publicação).",
-    "directorNote": "Linguagem ágil de bastidor e palco multicâmera combinando Blackmagic Pocket 4k e Olympus Em1 mkii (e Lumix GX80 nos três primeiros episódios), além de GoPro Hero 5 e iPhone 12/13, alternando ópticas fixas claras (Lumix 25mm f1.7), zoom padrão (Zuiko 12-50mm f3.5), teleobjetiva luminosa (Tamron 70-210mm f2.8) e olho-de-peixe Rokinon 7mm f3.5.",
+    "status": "Episódio 01 · Publicado no YouTube",
+    "youtubeUrl": "https://www.youtube.com/watch?v=eg5TKNRPgMY",
+    "logline": "Episódio 01 da temporada 2026 do Instrumental Sesc Brasil com Jazzmin's Big Band, gravado no Teatro Anchieta (Sesc Consolação).",
+    "synopsis": "Registro de palco e bastidores de Jazzmin's Big Band no episódio 01 da temporada 2026 do Instrumental Sesc Brasil no Teatro Anchieta (Sesc Consolação). Integrantes: Lis de Carvalho, Gê Côrtes, Priscila Brigante, Gabi Gonzalez, Marta Ozzetti, Gaia Wilmer, Sintia Piccin, Mayara Almeida, Taís Cavalcanti, Laís Francischinelli, Fabricia Medeiros, Nicolly Silva, Manuela Garcia, Cindy Borgani, Gabrielle Faustino, Tayane Sepulveda, Carol Oliveira.",
+    "directorNote": "Captação ágil de palco e bastidores com Blackmagic Pocket 4k e Lumix GX80, além de GoPro Hero 5 e iPhone 12/13, alternando ópticas Lumix 25mm f1.7, Zuiko 12-50mm f3.5, Tamron 70-210mm f2.8 e Rokinon 7mm f3.5.",
     "coverImage": "assets/shots/isb_2026_curated/j001_0002_0007_0008_0010_etc6.jpg",
     "coverVideo": "assets/videos/isb_2026_curated/j001_0002_0007_0008_0010_etc6.mp4",
+    "credits": [
+      {
+        "role": "Dir. Conteúdo",
+        "name": "Vitor Gonc"
+      },
+      {
+        "role": "Coordenação",
+        "name": "Bianca Lombardi Ellwanger"
+      },
+      {
+        "role": "Coordenadora de Comunicação",
+        "name": "Gabriela Zacarias Rassy"
+      },
+      {
+        "role": "Cinegrafista / Videomaker",
+        "name": "Davi Gomes Massari e Vitor Gonc"
+      },
+      {
+        "role": "Logger / Ass. de Edição",
+        "name": "Betânia Dutra de Oliveira"
+      },
+      {
+        "role": "Gestor Redes Sociais (YouTube)",
+        "name": "Gabriel Sartore"
+      }
+    ]
+  },
+  {
+    "id": "isb-2026-ep02",
+    "title": "ISB2026 - Alexandre Vianna Trio",
+    "category": "Show Ao Vivo",
+    "year": "2026",
+    "client": "Sesc / Recheio",
+    "duration": "3 Takes & Sequências",
+    "format": "16:9 Full HD / 4K · Cor",
+    "aspectRatio": "16:9 (1920×1080)",
+    "camera": "Blackmagic Pocket 4k (BMPCC 4K), Lumix GX80, GoPro Hero 5, iPhone 12, iPhone 13",
+    "lenses": "Lumix 25mm f1.7, Olympus Zuiko 12-50mm f3.5, Tamron 70-210mm f2.8, Rokinon 7mm f3.5",
+    "status": "Episódio 02 · Publicado no YouTube",
+    "youtubeUrl": "https://www.youtube.com/watch?v=gRMzicORovQ",
+    "logline": "Episódio 02 da temporada 2026 do Instrumental Sesc Brasil com Alexandre Vianna Trio, gravado no Teatro Anchieta (Sesc Consolação).",
+    "synopsis": "Registro de palco e bastidores de Alexandre Vianna Trio no episódio 02 da temporada 2026 do Instrumental Sesc Brasil no Teatro Anchieta (Sesc Consolação). Integrantes: Alexandre Vianna, Rafael Lourenço, João Benjamin, Thomas Souza, Guiza Ribeiro.",
+    "directorNote": "Captação ágil de palco e bastidores com Blackmagic Pocket 4k e Lumix GX80, além de GoPro Hero 5 e iPhone 12/13, alternando ópticas Lumix 25mm f1.7, Zuiko 12-50mm f3.5, Tamron 70-210mm f2.8 e Rokinon 7mm f3.5.",
+    "coverImage": "assets/shots/isb_2026_curated/j003_0016_0021.jpg",
+    "coverVideo": "assets/videos/isb_2026_curated/j003_0016_0021.mp4",
+    "credits": [
+      {
+        "role": "Dir. Conteúdo",
+        "name": "Vitor Gonc"
+      },
+      {
+        "role": "Coordenação",
+        "name": "Bianca Lombardi Ellwanger"
+      },
+      {
+        "role": "Coordenadora de Comunicação",
+        "name": "Gabriela Zacarias Rassy"
+      },
+      {
+        "role": "Cinegrafista / Videomaker",
+        "name": "Davi Gomes Massari e Vitor Gonc"
+      },
+      {
+        "role": "Logger / Ass. de Edição",
+        "name": "Betânia Dutra de Oliveira"
+      },
+      {
+        "role": "Gestor Redes Sociais (YouTube)",
+        "name": "Gabriel Sartore"
+      }
+    ]
+  },
+  {
+    "id": "isb-2026-ep03",
+    "title": "ISB2026 - Mestre Negro",
+    "category": "Show Ao Vivo",
+    "year": "2026",
+    "client": "Sesc / Recheio",
+    "duration": "1 Take",
+    "format": "16:9 Full HD / 4K · Cor",
+    "aspectRatio": "16:9 (1920×1080)",
+    "camera": "Blackmagic Pocket 4k (BMPCC 4K), Lumix GX80, GoPro Hero 5, iPhone 12, iPhone 13",
+    "lenses": "Lumix 25mm f1.7, Olympus Zuiko 12-50mm f3.5, Tamron 70-210mm f2.8, Rokinon 7mm f3.5",
+    "status": "Episódio 03 · Publicado no YouTube",
+    "youtubeUrl": "https://www.youtube.com/watch?v=IEuOJTauwQU",
+    "logline": "Episódio 03 da temporada 2026 do Instrumental Sesc Brasil com Mestre Negro, gravado no Teatro Anchieta (Sesc Consolação).",
+    "synopsis": "Registro de palco e bastidores de Mestre Negro no episódio 03 da temporada 2026 do Instrumental Sesc Brasil no Teatro Anchieta (Sesc Consolação). Integrantes: Paulo Braga, Josué dos Santos, Daniel D'Alcântara, Feldeman Oliveira, Gustavo Fonseca, Vinícius Teixeira.",
+    "directorNote": "Captação ágil de palco e bastidores com Blackmagic Pocket 4k e Lumix GX80, além de GoPro Hero 5 e iPhone 12/13, alternando ópticas Lumix 25mm f1.7, Zuiko 12-50mm f3.5, Tamron 70-210mm f2.8 e Rokinon 7mm f3.5.",
+    "coverImage": "assets/shots/isb_2026_curated/j006_0040_0086_0145_0201_etc5.jpg",
+    "coverVideo": "assets/videos/isb_2026_curated/j006_0040_0086_0145_0201_etc5.mp4",
+    "credits": [
+      {
+        "role": "Dir. Conteúdo",
+        "name": "Vitor Gonc"
+      },
+      {
+        "role": "Coordenação",
+        "name": "Bianca Lombardi Ellwanger"
+      },
+      {
+        "role": "Coordenadora de Comunicação",
+        "name": "Gabriela Zacarias Rassy"
+      },
+      {
+        "role": "Cinegrafista / Videomaker",
+        "name": "Davi Gomes Massari e Vitor Gonc"
+      },
+      {
+        "role": "Logger / Ass. de Edição",
+        "name": "Betânia Dutra de Oliveira"
+      },
+      {
+        "role": "Gestor Redes Sociais (YouTube)",
+        "name": "Gabriel Sartore"
+      }
+    ]
+  },
+  {
+    "id": "isb-2026-ep04",
+    "title": "ISB2026 - Andrea Ernest Dias Quarteto",
+    "category": "Show Ao Vivo",
+    "year": "2026",
+    "client": "Sesc / Recheio",
+    "duration": "4 Takes & Sequências",
+    "format": "16:9 Full HD / 4K · Cor",
+    "aspectRatio": "16:9 (1920×1080)",
+    "camera": "Blackmagic Pocket 4k (BMPCC 4K), Olympus Em1 mkii, GoPro Hero 5, iPhone 12, iPhone 13",
+    "lenses": "Lumix 25mm f1.7, Olympus Zuiko 12-50mm f3.5, Tamron 70-210mm f2.8, Rokinon 7mm f3.5",
+    "status": "Episódio 04 · Publicado no YouTube",
+    "youtubeUrl": "https://www.youtube.com/watch?v=r_VoMBeOq9E",
+    "logline": "Episódio 04 da temporada 2026 do Instrumental Sesc Brasil com Andrea Ernest Dias Quarteto, gravado no Teatro Anchieta (Sesc Consolação).",
+    "synopsis": "Registro de palco e bastidores de Andrea Ernest Dias Quarteto no episódio 04 da temporada 2026 do Instrumental Sesc Brasil no Teatro Anchieta (Sesc Consolação). Integrantes: Andrea Ernest Dias, Pedro Carneiro Silva, Miguel Dias, Felipe Larrosa Moura.",
+    "directorNote": "Captação ágil de palco e bastidores com Blackmagic Pocket 4k e Olympus Em1 mkii, além de GoPro Hero 5 e iPhone 12/13, alternando ópticas Lumix 25mm f1.7, Zuiko 12-50mm f3.5, Tamron 70-210mm f2.8 e Rokinon 7mm f3.5.",
+    "coverImage": "assets/shots/isb_2026_curated/j006_0040_0086_0145_0201_etc5.jpg",
+    "coverVideo": "assets/videos/isb_2026_curated/j006_0040_0086_0145_0201_etc5.mp4",
+    "credits": [
+      {
+        "role": "Dir. Conteúdo",
+        "name": "Vitor Gonc"
+      },
+      {
+        "role": "Coordenação",
+        "name": "Bianca Lombardi Ellwanger"
+      },
+      {
+        "role": "Coordenadora de Comunicação",
+        "name": "Gabriela Zacarias Rassy"
+      },
+      {
+        "role": "Cinegrafista / Videomaker",
+        "name": "Davi Gomes Massari e Vitor Gonc"
+      },
+      {
+        "role": "Logger / Ass. de Edição",
+        "name": "Betânia Dutra de Oliveira"
+      },
+      {
+        "role": "Gestor Redes Sociais (YouTube)",
+        "name": "Gabriel Sartore"
+      }
+    ]
+  },
+  {
+    "id": "isb-2026-ep05",
+    "title": "ISB2026 - Allan Abbadia",
+    "category": "Show Ao Vivo",
+    "year": "2026",
+    "client": "Sesc / Recheio",
+    "duration": "4 Takes & Sequências",
+    "format": "16:9 Full HD / 4K · Cor",
+    "aspectRatio": "16:9 (1920×1080)",
+    "camera": "Blackmagic Pocket 4k (BMPCC 4K), Olympus Em1 mkii, GoPro Hero 5, iPhone 12, iPhone 13",
+    "lenses": "Lumix 25mm f1.7, Olympus Zuiko 12-50mm f3.5, Tamron 70-210mm f2.8, Rokinon 7mm f3.5",
+    "status": "Episódio 05 · Publicado no YouTube",
+    "youtubeUrl": "https://www.youtube.com/watch?v=ju5XrLDEbFU",
+    "logline": "Episódio 05 da temporada 2026 do Instrumental Sesc Brasil com Allan Abbadia, gravado no Teatro Anchieta (Sesc Consolação).",
+    "synopsis": "Registro de palco e bastidores de Allan Abbadia no episódio 05 da temporada 2026 do Instrumental Sesc Brasil no Teatro Anchieta (Sesc Consolação). Integrantes: Allan Abbadia, Fábio Leandro, Silas Prado, Vanessa Ferreira, Daniel de Paula, Allyson Bruno, Juventino Dias, Mauricio Pazz, Thayná Oliveira.",
+    "directorNote": "Captação ágil de palco e bastidores com Blackmagic Pocket 4k e Olympus Em1 mkii, além de GoPro Hero 5 e iPhone 12/13, alternando ópticas Lumix 25mm f1.7, Zuiko 12-50mm f3.5, Tamron 70-210mm f2.8 e Rokinon 7mm f3.5.",
+    "coverImage": "assets/shots/isb_2026_curated/j006_0040_0086_0145_0201_etc5.jpg",
+    "coverVideo": "assets/videos/isb_2026_curated/j006_0040_0086_0145_0201_etc5.mp4",
+    "credits": [
+      {
+        "role": "Dir. Conteúdo",
+        "name": "Vitor Gonc"
+      },
+      {
+        "role": "Coordenação",
+        "name": "Bianca Lombardi Ellwanger"
+      },
+      {
+        "role": "Coordenadora de Comunicação",
+        "name": "Gabriela Zacarias Rassy"
+      },
+      {
+        "role": "Cinegrafista / Videomaker",
+        "name": "Davi Gomes Massari e Vitor Gonc"
+      },
+      {
+        "role": "Logger / Ass. de Edição",
+        "name": "Betânia Dutra de Oliveira"
+      },
+      {
+        "role": "Gestor Redes Sociais (YouTube)",
+        "name": "Gabriel Sartore"
+      }
+    ]
+  },
+  {
+    "id": "isb-2026-ep06",
+    "title": "ISB2026 - Vanille Goovaerts & Ricardo Herz",
+    "category": "Show Ao Vivo",
+    "year": "2026",
+    "client": "Sesc / Recheio",
+    "duration": "5 Takes & Sequências",
+    "format": "16:9 Full HD / 4K · Cor",
+    "aspectRatio": "16:9 (1920×1080)",
+    "camera": "Blackmagic Pocket 4k (BMPCC 4K), Olympus Em1 mkii, GoPro Hero 5, iPhone 12, iPhone 13",
+    "lenses": "Lumix 25mm f1.7, Olympus Zuiko 12-50mm f3.5, Tamron 70-210mm f2.8, Rokinon 7mm f3.5",
+    "status": "Episódio 06 · Publicado no YouTube",
+    "youtubeUrl": "https://www.youtube.com/watch?v=Eqzrg9PjZiE",
+    "logline": "Episódio 06 da temporada 2026 do Instrumental Sesc Brasil com Vanille Goovaerts & Ricardo Herz, gravado no Teatro Anchieta (Sesc Consolação).",
+    "synopsis": "Registro de palco e bastidores de Vanille Goovaerts & Ricardo Herz no episódio 06 da temporada 2026 do Instrumental Sesc Brasil no Teatro Anchieta (Sesc Consolação). Integrantes: Vanille Goovaerts, Ricardo Herz.",
+    "directorNote": "Captação ágil de palco e bastidores com Blackmagic Pocket 4k e Olympus Em1 mkii, além de GoPro Hero 5 e iPhone 12/13, alternando ópticas Lumix 25mm f1.7, Zuiko 12-50mm f3.5, Tamron 70-210mm f2.8 e Rokinon 7mm f3.5.",
+    "coverImage": "assets/shots/isb_2026_curated/j006_0040_0086_0145_0201_etc5.jpg",
+    "coverVideo": "assets/videos/isb_2026_curated/j006_0040_0086_0145_0201_etc5.mp4",
+    "credits": [
+      {
+        "role": "Dir. Conteúdo",
+        "name": "Vitor Gonc"
+      },
+      {
+        "role": "Coordenação",
+        "name": "Bianca Lombardi Ellwanger"
+      },
+      {
+        "role": "Coordenadora de Comunicação",
+        "name": "Gabriela Zacarias Rassy"
+      },
+      {
+        "role": "Cinegrafista / Videomaker",
+        "name": "Davi Gomes Massari e Vitor Gonc"
+      },
+      {
+        "role": "Logger / Ass. de Edição",
+        "name": "Betânia Dutra de Oliveira"
+      },
+      {
+        "role": "Gestor Redes Sociais (YouTube)",
+        "name": "Gabriel Sartore"
+      }
+    ]
+  },
+  {
+    "id": "isb-2026-ep07",
+    "title": "ISB2026 - Esdras Nogueira Quinteto",
+    "category": "Show Ao Vivo",
+    "year": "2026",
+    "client": "Sesc / Recheio",
+    "duration": "3 Takes & Sequências",
+    "format": "16:9 Full HD / 4K · Cor",
+    "aspectRatio": "16:9 (1920×1080)",
+    "camera": "Blackmagic Pocket 4k (BMPCC 4K), Olympus Em1 mkii, GoPro Hero 5, iPhone 12, iPhone 13",
+    "lenses": "Lumix 25mm f1.7, Olympus Zuiko 12-50mm f3.5, Tamron 70-210mm f2.8, Rokinon 7mm f3.5",
+    "status": "Episódio 07 · Publicado no YouTube",
+    "youtubeUrl": "https://www.youtube.com/watch?v=eNvPkKP9U0U",
+    "logline": "Episódio 07 da temporada 2026 do Instrumental Sesc Brasil com Esdras Nogueira Quinteto, gravado no Teatro Anchieta (Sesc Consolação).",
+    "synopsis": "Registro de palco e bastidores de Esdras Nogueira Quinteto no episódio 07 da temporada 2026 do Instrumental Sesc Brasil no Teatro Anchieta (Sesc Consolação). Integrantes: Esdras Nogueira, Marcus Moraes, Vavá Afiouni, Thiago Cunha, Thanise Silva.",
+    "directorNote": "Captação ágil de palco e bastidores com Blackmagic Pocket 4k e Olympus Em1 mkii, além de GoPro Hero 5 e iPhone 12/13, alternando ópticas Lumix 25mm f1.7, Zuiko 12-50mm f3.5, Tamron 70-210mm f2.8 e Rokinon 7mm f3.5.",
+    "coverImage": "assets/shots/isb_2026_curated/j014_0274_0273_0272_0271.jpg",
+    "coverVideo": "assets/videos/isb_2026_curated/j014_0274_0273_0272_0271.mp4",
+    "credits": [
+      {
+        "role": "Dir. Conteúdo",
+        "name": "Vitor Gonc"
+      },
+      {
+        "role": "Coordenação",
+        "name": "Bianca Lombardi Ellwanger"
+      },
+      {
+        "role": "Coordenadora de Comunicação",
+        "name": "Gabriela Zacarias Rassy"
+      },
+      {
+        "role": "Cinegrafista / Videomaker",
+        "name": "Davi Gomes Massari e Vitor Gonc"
+      },
+      {
+        "role": "Logger / Ass. de Edição",
+        "name": "Betânia Dutra de Oliveira"
+      },
+      {
+        "role": "Gestor Redes Sociais (YouTube)",
+        "name": "Gabriel Sartore"
+      }
+    ]
+  },
+  {
+    "id": "isb-2026-ep08",
+    "title": "ISB2026 - Peu Abrantes Trio",
+    "category": "Show Ao Vivo",
+    "year": "2026",
+    "client": "Sesc / Recheio",
+    "duration": "2 Takes & Sequências",
+    "format": "16:9 Full HD / 4K · Cor",
+    "aspectRatio": "16:9 (1920×1080)",
+    "camera": "Blackmagic Pocket 4k (BMPCC 4K), Olympus Em1 mkii, GoPro Hero 5, iPhone 12, iPhone 13",
+    "lenses": "Lumix 25mm f1.7, Olympus Zuiko 12-50mm f3.5, Tamron 70-210mm f2.8, Rokinon 7mm f3.5",
+    "status": "Episódio 08 · Publicado no YouTube",
+    "youtubeUrl": "https://www.youtube.com/watch?v=qYEqyuyiI0k",
+    "logline": "Episódio 08 da temporada 2026 do Instrumental Sesc Brasil com Peu Abrantes Trio, gravado no Teatro Anchieta (Sesc Consolação).",
+    "synopsis": "Registro de palco e bastidores de Peu Abrantes Trio no episódio 08 da temporada 2026 do Instrumental Sesc Brasil no Teatro Anchieta (Sesc Consolação). Integrantes: Peu Abrantes, Cléber Almeida, Eloá Gonçalves.",
+    "directorNote": "Captação ágil de palco e bastidores com Blackmagic Pocket 4k e Olympus Em1 mkii, além de GoPro Hero 5 e iPhone 12/13, alternando ópticas Lumix 25mm f1.7, Zuiko 12-50mm f3.5, Tamron 70-210mm f2.8 e Rokinon 7mm f3.5.",
+    "coverImage": "assets/shots/isb_2026_curated/j016_0334_0333_0338.jpg",
+    "coverVideo": "assets/videos/isb_2026_curated/j016_0334_0333_0338.mp4",
+    "credits": [
+      {
+        "role": "Dir. Conteúdo",
+        "name": "Vitor Gonc"
+      },
+      {
+        "role": "Coordenação",
+        "name": "Bianca Lombardi Ellwanger"
+      },
+      {
+        "role": "Coordenadora de Comunicação",
+        "name": "Gabriela Zacarias Rassy"
+      },
+      {
+        "role": "Cinegrafista / Videomaker",
+        "name": "Davi Gomes Massari e Vitor Gonc"
+      },
+      {
+        "role": "Logger / Ass. de Edição",
+        "name": "Betânia Dutra de Oliveira"
+      },
+      {
+        "role": "Gestor Redes Sociais (YouTube)",
+        "name": "Gabriel Sartore"
+      }
+    ]
+  },
+  {
+    "id": "isb-2026-ep09",
+    "title": "ISB2026 - Ariane Rodrigues",
+    "category": "Show Ao Vivo",
+    "year": "2026",
+    "client": "Sesc / Recheio",
+    "duration": "3 Takes & Sequências",
+    "format": "16:9 Full HD / 4K · Cor",
+    "aspectRatio": "16:9 (1920×1080)",
+    "camera": "Blackmagic Pocket 4k (BMPCC 4K), Olympus Em1 mkii, GoPro Hero 5, iPhone 12, iPhone 13",
+    "lenses": "Lumix 25mm f1.7, Olympus Zuiko 12-50mm f3.5, Tamron 70-210mm f2.8, Rokinon 7mm f3.5",
+    "status": "Episódio 09 · Publicado no YouTube",
+    "youtubeUrl": "https://www.youtube.com/watch?v=phaDTVwxp4E",
+    "logline": "Episódio 09 da temporada 2026 do Instrumental Sesc Brasil com Ariane Rodrigues, gravado no Teatro Anchieta (Sesc Consolação).",
+    "synopsis": "Registro de palco e bastidores de Ariane Rodrigues no episódio 09 da temporada 2026 do Instrumental Sesc Brasil no Teatro Anchieta (Sesc Consolação). Integrantes: Ariane Rodrigues, Fábio Leal, Ricardo Zoyo, Everton Barba, Maiara Moraes, Marina Bastos, Ari Colares.",
+    "directorNote": "Captação ágil de palco e bastidores com Blackmagic Pocket 4k e Olympus Em1 mkii, além de GoPro Hero 5 e iPhone 12/13, alternando ópticas Lumix 25mm f1.7, Zuiko 12-50mm f3.5, Tamron 70-210mm f2.8 e Rokinon 7mm f3.5.",
+    "coverImage": "assets/shots/isb_2026_curated/j018_0344_0343_0349.jpg",
+    "coverVideo": "assets/videos/isb_2026_curated/j018_0344_0343_0349.mp4",
+    "credits": [
+      {
+        "role": "Dir. Conteúdo",
+        "name": "Vitor Gonc"
+      },
+      {
+        "role": "Coordenação",
+        "name": "Bianca Lombardi Ellwanger"
+      },
+      {
+        "role": "Coordenadora de Comunicação",
+        "name": "Gabriela Zacarias Rassy"
+      },
+      {
+        "role": "Cinegrafista / Videomaker",
+        "name": "Davi Gomes Massari e Vitor Gonc"
+      },
+      {
+        "role": "Logger / Ass. de Edição",
+        "name": "Betânia Dutra de Oliveira"
+      },
+      {
+        "role": "Gestor Redes Sociais (YouTube)",
+        "name": "Gabriel Sartore"
+      }
+    ]
+  },
+  {
+    "id": "isb-2026-ep10",
+    "title": "ISB2026 - Duo Mica e Caito Marcondes",
+    "category": "Show Ao Vivo",
+    "year": "2026",
+    "client": "Sesc / Recheio",
+    "duration": "4 Takes & Sequências",
+    "format": "16:9 Full HD / 4K · Cor",
+    "aspectRatio": "16:9 (1920×1080)",
+    "camera": "Blackmagic Pocket 4k (BMPCC 4K), Olympus Em1 mkii, GoPro Hero 5, iPhone 12, iPhone 13",
+    "lenses": "Lumix 25mm f1.7, Olympus Zuiko 12-50mm f3.5, Tamron 70-210mm f2.8, Rokinon 7mm f3.5",
+    "status": "Episódio 10 · Publicado no YouTube",
+    "youtubeUrl": "https://www.youtube.com/watch?v=tJEv7FW_wVE",
+    "logline": "Episódio 10 da temporada 2026 do Instrumental Sesc Brasil com Duo Mica e Caito Marcondes, gravado no Teatro Anchieta (Sesc Consolação).",
+    "synopsis": "Registro de palco e bastidores de Duo Mica e Caito Marcondes no episódio 10 da temporada 2026 do Instrumental Sesc Brasil no Teatro Anchieta (Sesc Consolação). Integrantes: Mica Marcondes, Caito Marcondes, Sidiel Vieira, Alexandre Ribeiro.",
+    "directorNote": "Captação ágil de palco e bastidores com Blackmagic Pocket 4k e Olympus Em1 mkii, além de GoPro Hero 5 e iPhone 12/13, alternando ópticas Lumix 25mm f1.7, Zuiko 12-50mm f3.5, Tamron 70-210mm f2.8 e Rokinon 7mm f3.5.",
+    "coverImage": "assets/shots/isb_2026_curated/j021_0393_0400_0408.jpg",
+    "coverVideo": "assets/videos/isb_2026_curated/j021_0393_0400_0408.mp4",
+    "credits": [
+      {
+        "role": "Dir. Conteúdo",
+        "name": "Vitor Gonc"
+      },
+      {
+        "role": "Coordenação",
+        "name": "Bianca Lombardi Ellwanger"
+      },
+      {
+        "role": "Coordenadora de Comunicação",
+        "name": "Gabriela Zacarias Rassy"
+      },
+      {
+        "role": "Cinegrafista / Videomaker",
+        "name": "Davi Gomes Massari e Vitor Gonc"
+      },
+      {
+        "role": "Logger / Ass. de Edição",
+        "name": "Betânia Dutra de Oliveira"
+      },
+      {
+        "role": "Gestor Redes Sociais (YouTube)",
+        "name": "Gabriel Sartore"
+      }
+    ]
+  },
+  {
+    "id": "isb-2026-ep11",
+    "title": "ISB2026 - Grupo Batuque Negro",
+    "category": "Show Ao Vivo",
+    "year": "2026",
+    "client": "Sesc / Recheio",
+    "duration": "2 Takes & Sequências",
+    "format": "16:9 Full HD / 4K · Cor",
+    "aspectRatio": "16:9 (1920×1080)",
+    "camera": "Blackmagic Pocket 4k (BMPCC 4K), Olympus Em1 mkii, GoPro Hero 5, iPhone 12, iPhone 13",
+    "lenses": "Lumix 25mm f1.7, Olympus Zuiko 12-50mm f3.5, Tamron 70-210mm f2.8, Rokinon 7mm f3.5",
+    "status": "Episódio 11 · Publicado no YouTube",
+    "youtubeUrl": "https://www.youtube.com/watch?v=jCdMgi9JIeM",
+    "logline": "Episódio 11 da temporada 2026 do Instrumental Sesc Brasil com Grupo Batuque Negro, gravado no Teatro Anchieta (Sesc Consolação).",
+    "synopsis": "Registro de palco e bastidores de Grupo Batuque Negro no episódio 11 da temporada 2026 do Instrumental Sesc Brasil no Teatro Anchieta (Sesc Consolação). Integrantes: Caio Vinicius, Gabriel Deodato, Luiz Henrique, Everton Reis, André Kurchal, Angela Coltri, Márcio Marinho.",
+    "directorNote": "Captação ágil de palco e bastidores com Blackmagic Pocket 4k e Olympus Em1 mkii, além de GoPro Hero 5 e iPhone 12/13, alternando ópticas Lumix 25mm f1.7, Zuiko 12-50mm f3.5, Tamron 70-210mm f2.8 e Rokinon 7mm f3.5.",
+    "coverImage": "assets/shots/isb_2026_curated/j029_0429_0428.jpg",
+    "coverVideo": "assets/videos/isb_2026_curated/j029_0429_0428.mp4",
+    "credits": [
+      {
+        "role": "Dir. Conteúdo",
+        "name": "Vitor Gonc"
+      },
+      {
+        "role": "Coordenação",
+        "name": "Bianca Lombardi Ellwanger"
+      },
+      {
+        "role": "Coordenadora de Comunicação",
+        "name": "Gabriela Zacarias Rassy"
+      },
+      {
+        "role": "Cinegrafista / Videomaker",
+        "name": "Davi Gomes Massari e Vitor Gonc"
+      },
+      {
+        "role": "Logger / Ass. de Edição",
+        "name": "Betânia Dutra de Oliveira"
+      },
+      {
+        "role": "Gestor Redes Sociais (YouTube)",
+        "name": "Gabriel Sartore"
+      }
+    ]
+  },
+  {
+    "id": "isb-2026-ep12",
+    "title": "ISB2026 - Alana Ananias",
+    "category": "Show Ao Vivo",
+    "year": "2026",
+    "client": "Sesc / Recheio",
+    "duration": "7 Takes & Sequências",
+    "format": "16:9 Full HD / 4K · Cor",
+    "aspectRatio": "16:9 (1920×1080)",
+    "camera": "Blackmagic Pocket 4k (BMPCC 4K), Olympus Em1 mkii, GoPro Hero 5, iPhone 12, iPhone 13",
+    "lenses": "Lumix 25mm f1.7, Olympus Zuiko 12-50mm f3.5, Tamron 70-210mm f2.8, Rokinon 7mm f3.5",
+    "status": "Episódio 12 · Aguardando publicação no YouTube",
+    "youtubeUrl": "",
+    "logline": "Episódio 12 da temporada 2026 do Instrumental Sesc Brasil com Alana Ananias, gravado no Teatro Anchieta (Sesc Consolação).",
+    "synopsis": "Registro de palco e bastidores de Alana Ananias no episódio 12 da temporada 2026 do Instrumental Sesc Brasil no Teatro Anchieta (Sesc Consolação). Integrantes: Alana Ananias, Lello Bezerra, DJ Miya B, Juçara Marçal, Kiko Dinucci, Thiago França, Guizado.",
+    "directorNote": "Captação ágil de palco e bastidores com Blackmagic Pocket 4k e Olympus Em1 mkii, além de GoPro Hero 5 e iPhone 12/13, alternando ópticas Lumix 25mm f1.7, Zuiko 12-50mm f3.5, Tamron 70-210mm f2.8 e Rokinon 7mm f3.5.",
+    "coverImage": "assets/shots/isb_2026_curated/j031_0477_0463.jpg",
+    "coverVideo": "assets/videos/isb_2026_curated/j031_0477_0463.mp4",
+    "credits": [
+      {
+        "role": "Dir. Conteúdo",
+        "name": "Vitor Gonc"
+      },
+      {
+        "role": "Coordenação",
+        "name": "Bianca Lombardi Ellwanger"
+      },
+      {
+        "role": "Coordenadora de Comunicação",
+        "name": "Gabriela Zacarias Rassy"
+      },
+      {
+        "role": "Cinegrafista / Videomaker",
+        "name": "Davi Gomes Massari e Vitor Gonc"
+      },
+      {
+        "role": "Logger / Ass. de Edição",
+        "name": "Betânia Dutra de Oliveira"
+      },
+      {
+        "role": "Gestor Redes Sociais (YouTube)",
+        "name": "Gabriel Sartore"
+      }
+    ]
+  },
+  {
+    "id": "isb-2026-ep13",
+    "title": "ISB2026 - Fábio Leandro",
+    "category": "Show Ao Vivo",
+    "year": "2026",
+    "client": "Sesc / Recheio",
+    "duration": "3 Takes & Sequências",
+    "format": "16:9 Full HD / 4K · Cor",
+    "aspectRatio": "16:9 (1920×1080)",
+    "camera": "Blackmagic Pocket 4k (BMPCC 4K), Olympus Em1 mkii, GoPro Hero 5, iPhone 12, iPhone 13",
+    "lenses": "Lumix 25mm f1.7, Olympus Zuiko 12-50mm f3.5, Tamron 70-210mm f2.8, Rokinon 7mm f3.5",
+    "status": "Episódio 13 · Publicado no YouTube",
+    "youtubeUrl": "https://www.youtube.com/watch?v=ex1yKsSydVo",
+    "logline": "Episódio 13 da temporada 2026 do Instrumental Sesc Brasil com Fábio Leandro, gravado no Teatro Anchieta (Sesc Consolação).",
+    "synopsis": "Registro de palco e bastidores de Fábio Leandro no episódio 13 da temporada 2026 do Instrumental Sesc Brasil no Teatro Anchieta (Sesc Consolação). Integrantes: Fábio Leandro.",
+    "directorNote": "Captação ágil de palco e bastidores com Blackmagic Pocket 4k e Olympus Em1 mkii, além de GoPro Hero 5 e iPhone 12/13, alternando ópticas Lumix 25mm f1.7, Zuiko 12-50mm f3.5, Tamron 70-210mm f2.8 e Rokinon 7mm f3.5.",
+    "coverImage": "assets/shots/isb_2026_curated/j038_0494_0500.jpg",
+    "coverVideo": "assets/videos/isb_2026_curated/j038_0494_0500.mp4",
+    "credits": [
+      {
+        "role": "Dir. Conteúdo",
+        "name": "Vitor Gonc"
+      },
+      {
+        "role": "Coordenação",
+        "name": "Bianca Lombardi Ellwanger"
+      },
+      {
+        "role": "Coordenadora de Comunicação",
+        "name": "Gabriela Zacarias Rassy"
+      },
+      {
+        "role": "Cinegrafista / Videomaker",
+        "name": "Davi Gomes Massari e Vitor Gonc"
+      },
+      {
+        "role": "Logger / Ass. de Edição",
+        "name": "Betânia Dutra de Oliveira"
+      },
+      {
+        "role": "Gestor Redes Sociais (YouTube)",
+        "name": "Gabriel Sartore"
+      }
+    ]
+  },
+  {
+    "id": "isb-2026-ep14",
+    "title": "ISB2026 - Forró das Minas",
+    "category": "Show Ao Vivo",
+    "year": "2026",
+    "client": "Sesc / Recheio",
+    "duration": "6 Takes & Sequências",
+    "format": "16:9 Full HD / 4K · Cor",
+    "aspectRatio": "16:9 (1920×1080)",
+    "camera": "Blackmagic Pocket 4k (BMPCC 4K), Olympus Em1 mkii, GoPro Hero 5, iPhone 12, iPhone 13",
+    "lenses": "Lumix 25mm f1.7, Olympus Zuiko 12-50mm f3.5, Tamron 70-210mm f2.8, Rokinon 7mm f3.5",
+    "status": "Episódio 14 · Publicado no YouTube",
+    "youtubeUrl": "https://www.youtube.com/watch?v=efLR0NHvgHU",
+    "logline": "Episódio 14 da temporada 2026 do Instrumental Sesc Brasil com Forró das Minas, gravado no Teatro Anchieta (Sesc Consolação).",
+    "synopsis": "Registro de palco e bastidores de Forró das Minas no episódio 14 da temporada 2026 do Instrumental Sesc Brasil no Teatro Anchieta (Sesc Consolação). Integrantes: Rafa Ella, Luísa Carvalho, Marina Beraldo, Ariane Rodrigues, Naiara Perez, Paola Gibram, Luana Caroline, Geraldine Ruiz, Bianca Maffei, Laura Santos.",
+    "directorNote": "Captação ágil de palco e bastidores com Blackmagic Pocket 4k e Olympus Em1 mkii, além de GoPro Hero 5 e iPhone 12/13, alternando ópticas Lumix 25mm f1.7, Zuiko 12-50mm f3.5, Tamron 70-210mm f2.8 e Rokinon 7mm f3.5.",
+    "coverImage": "assets/shots/isb_2026_curated/j006_0040_0086_0145_0201_etc5.jpg",
+    "coverVideo": "assets/videos/isb_2026_curated/j006_0040_0086_0145_0201_etc5.mp4",
+    "credits": [
+      {
+        "role": "Dir. Conteúdo",
+        "name": "Vitor Gonc"
+      },
+      {
+        "role": "Coordenação",
+        "name": "Bianca Lombardi Ellwanger"
+      },
+      {
+        "role": "Coordenadora de Comunicação",
+        "name": "Gabriela Zacarias Rassy"
+      },
+      {
+        "role": "Cinegrafista / Videomaker",
+        "name": "Davi Gomes Massari e Vitor Gonc"
+      },
+      {
+        "role": "Logger / Ass. de Edição",
+        "name": "Betânia Dutra de Oliveira"
+      },
+      {
+        "role": "Gestor Redes Sociais (YouTube)",
+        "name": "Gabriel Sartore"
+      }
+    ]
+  },
+  {
+    "id": "isb-2026-ep15",
+    "title": "ISB2026 - Trio Solar",
+    "category": "Show Ao Vivo",
+    "year": "2026",
+    "client": "Sesc / Recheio",
+    "duration": "5 Takes & Sequências",
+    "format": "16:9 Full HD / 4K · Cor",
+    "aspectRatio": "16:9 (1920×1080)",
+    "camera": "Blackmagic Pocket 4k (BMPCC 4K), Olympus Em1 mkii, GoPro Hero 5, iPhone 12, iPhone 13",
+    "lenses": "Lumix 25mm f1.7, Olympus Zuiko 12-50mm f3.5, Tamron 70-210mm f2.8, Rokinon 7mm f3.5",
+    "status": "Episódio 15 · Publicado no YouTube",
+    "youtubeUrl": "https://www.youtube.com/watch?v=N3-kvOWZ7xI",
+    "logline": "Episódio 15 da temporada 2026 do Instrumental Sesc Brasil com Trio Solar, gravado no Teatro Anchieta (Sesc Consolação).",
+    "synopsis": "Registro de palco e bastidores de Trio Solar no episódio 15 da temporada 2026 do Instrumental Sesc Brasil no Teatro Anchieta (Sesc Consolação). Integrantes: Débora Gurgel, Vanessa Ferreira, Vera Figueiredo.",
+    "directorNote": "Captação ágil de palco e bastidores com Blackmagic Pocket 4k e Olympus Em1 mkii, além de GoPro Hero 5 e iPhone 12/13, alternando ópticas Lumix 25mm f1.7, Zuiko 12-50mm f3.5, Tamron 70-210mm f2.8 e Rokinon 7mm f3.5.",
+    "coverImage": "assets/shots/isb_2026_curated/j046_0583_0582.jpg",
+    "coverVideo": "assets/videos/isb_2026_curated/j046_0583_0582.mp4",
+    "credits": [
+      {
+        "role": "Dir. Conteúdo",
+        "name": "Vitor Gonc"
+      },
+      {
+        "role": "Coordenação",
+        "name": "Bianca Lombardi Ellwanger"
+      },
+      {
+        "role": "Coordenadora de Comunicação",
+        "name": "Gabriela Zacarias Rassy"
+      },
+      {
+        "role": "Cinegrafista / Videomaker",
+        "name": "Davi Gomes Massari e Vitor Gonc"
+      },
+      {
+        "role": "Logger / Ass. de Edição",
+        "name": "Betânia Dutra de Oliveira"
+      },
+      {
+        "role": "Gestor Redes Sociais (YouTube)",
+        "name": "Gabriel Sartore"
+      }
+    ]
+  },
+  {
+    "id": "isb-2026-ep16",
+    "title": "ISB2026 - Bruno Migotto e o Instituto",
+    "category": "Show Ao Vivo",
+    "year": "2026",
+    "client": "Sesc / Recheio",
+    "duration": "4 Takes & Sequências",
+    "format": "16:9 Full HD / 4K · Cor",
+    "aspectRatio": "16:9 (1920×1080)",
+    "camera": "Blackmagic Pocket 4k (BMPCC 4K), Olympus Em1 mkii, GoPro Hero 5, iPhone 12, iPhone 13",
+    "lenses": "Lumix 25mm f1.7, Olympus Zuiko 12-50mm f3.5, Tamron 70-210mm f2.8, Rokinon 7mm f3.5",
+    "status": "Episódio 16 · Publicado no YouTube",
+    "youtubeUrl": "https://www.youtube.com/watch?v=yfYThYgraAA",
+    "logline": "Episódio 16 da temporada 2026 do Instrumental Sesc Brasil com Bruno Migotto e o Instituto, gravado no Teatro Anchieta (Sesc Consolação).",
+    "synopsis": "Registro de palco e bastidores de Bruno Migotto e o Instituto no episódio 16 da temporada 2026 do Instrumental Sesc Brasil no Teatro Anchieta (Sesc Consolação). Integrantes: Bruno Migotto, Gustavo Portes, Henrique Kehde, Italo Trento, Marina Marchi, Rodrigo Ursaia, Victor Barreto.",
+    "directorNote": "Captação ágil de palco e bastidores com Blackmagic Pocket 4k e Olympus Em1 mkii, além de GoPro Hero 5 e iPhone 12/13, alternando ópticas Lumix 25mm f1.7, Zuiko 12-50mm f3.5, Tamron 70-210mm f2.8 e Rokinon 7mm f3.5.",
+    "coverImage": "assets/shots/isb_2026_curated/j051_0636_0637.jpg",
+    "coverVideo": "assets/videos/isb_2026_curated/j051_0636_0637.mp4",
+    "credits": [
+      {
+        "role": "Dir. Conteúdo",
+        "name": "Vitor Gonc"
+      },
+      {
+        "role": "Coordenação",
+        "name": "Bianca Lombardi Ellwanger"
+      },
+      {
+        "role": "Coordenadora de Comunicação",
+        "name": "Gabriela Zacarias Rassy"
+      },
+      {
+        "role": "Cinegrafista / Videomaker",
+        "name": "Davi Gomes Massari e Vitor Gonc"
+      },
+      {
+        "role": "Logger / Ass. de Edição",
+        "name": "Betânia Dutra de Oliveira"
+      },
+      {
+        "role": "Gestor Redes Sociais (YouTube)",
+        "name": "Gabriel Sartore"
+      }
+    ]
+  },
+  {
+    "id": "isb-2026-ep17",
+    "title": "ISB2026 - Claudia Castelo Branco",
+    "category": "Show Ao Vivo",
+    "year": "2026",
+    "client": "Sesc / Recheio",
+    "duration": "2 Takes & Sequências",
+    "format": "16:9 Full HD / 4K · Cor",
+    "aspectRatio": "16:9 (1920×1080)",
+    "camera": "Blackmagic Pocket 4k (BMPCC 4K), Olympus Em1 mkii, GoPro Hero 5, iPhone 12, iPhone 13",
+    "lenses": "Lumix 25mm f1.7, Olympus Zuiko 12-50mm f3.5, Tamron 70-210mm f2.8, Rokinon 7mm f3.5",
+    "status": "Episódio 17 · Publicado no YouTube",
+    "youtubeUrl": "https://www.youtube.com/watch?v=gGG4kWg2N3U",
+    "logline": "Episódio 17 da temporada 2026 do Instrumental Sesc Brasil com Claudia Castelo Branco, gravado no Teatro Anchieta (Sesc Consolação).",
+    "synopsis": "Registro de palco e bastidores de Claudia Castelo Branco no episódio 17 da temporada 2026 do Instrumental Sesc Brasil no Teatro Anchieta (Sesc Consolação). Integrantes: Claudia Castelo Branco, João Faria, Diego Zangado.",
+    "directorNote": "Captação ágil de palco e bastidores com Blackmagic Pocket 4k e Olympus Em1 mkii, além de GoPro Hero 5 e iPhone 12/13, alternando ópticas Lumix 25mm f1.7, Zuiko 12-50mm f3.5, Tamron 70-210mm f2.8 e Rokinon 7mm f3.5.",
+    "coverImage": "assets/shots/isb_2026_curated/j055_0685_0686.jpg",
+    "coverVideo": "assets/videos/isb_2026_curated/j055_0685_0686.mp4",
+    "credits": [
+      {
+        "role": "Dir. Conteúdo",
+        "name": "Vitor Gonc"
+      },
+      {
+        "role": "Coordenação",
+        "name": "Bianca Lombardi Ellwanger"
+      },
+      {
+        "role": "Coordenadora de Comunicação",
+        "name": "Gabriela Zacarias Rassy"
+      },
+      {
+        "role": "Cinegrafista / Videomaker",
+        "name": "Davi Gomes Massari e Vitor Gonc"
+      },
+      {
+        "role": "Logger / Ass. de Edição",
+        "name": "Betânia Dutra de Oliveira"
+      },
+      {
+        "role": "Gestor Redes Sociais (YouTube)",
+        "name": "Gabriel Sartore"
+      }
+    ]
+  },
+  {
+    "id": "isb-2026-ep18",
+    "title": "ISB2026 - Evandro Gracelli & BrAzulcaJá",
+    "category": "Show Ao Vivo",
+    "year": "2026",
+    "client": "Sesc / Recheio",
+    "duration": "3 Takes & Sequências",
+    "format": "16:9 Full HD / 4K · Cor",
+    "aspectRatio": "16:9 (1920×1080)",
+    "camera": "Blackmagic Pocket 4k (BMPCC 4K), Olympus Em1 mkii, GoPro Hero 5, iPhone 12, iPhone 13",
+    "lenses": "Lumix 25mm f1.7, Olympus Zuiko 12-50mm f3.5, Tamron 70-210mm f2.8, Rokinon 7mm f3.5",
+    "status": "Episódio 18 · Publicado no YouTube",
+    "youtubeUrl": "https://www.youtube.com/watch?v=6h05Zrq0BKg",
+    "logline": "Episódio 18 da temporada 2026 do Instrumental Sesc Brasil com Evandro Gracelli & BrAzulcaJá, gravado no Teatro Anchieta (Sesc Consolação).",
+    "synopsis": "Registro de palco e bastidores de Evandro Gracelli & BrAzulcaJá no episódio 18 da temporada 2026 do Instrumental Sesc Brasil no Teatro Anchieta (Sesc Consolação). Integrantes: Evandro Gracelli, Tiago Costa, Ronaldo Saggiorato, Flávio Corilow, Emilio Martins, Leandro Barsalini.",
+    "directorNote": "Captação ágil de palco e bastidores com Blackmagic Pocket 4k e Olympus Em1 mkii, além de GoPro Hero 5 e iPhone 12/13, alternando ópticas Lumix 25mm f1.7, Zuiko 12-50mm f3.5, Tamron 70-210mm f2.8 e Rokinon 7mm f3.5.",
+    "coverImage": "assets/shots/isb_2026_curated/j057_0697_0699.jpg",
+    "coverVideo": "assets/videos/isb_2026_curated/j057_0697_0699.mp4",
+    "credits": [
+      {
+        "role": "Dir. Conteúdo",
+        "name": "Vitor Gonc"
+      },
+      {
+        "role": "Coordenação",
+        "name": "Bianca Lombardi Ellwanger"
+      },
+      {
+        "role": "Coordenadora de Comunicação",
+        "name": "Gabriela Zacarias Rassy"
+      },
+      {
+        "role": "Cinegrafista / Videomaker",
+        "name": "Davi Gomes Massari e Vitor Gonc"
+      },
+      {
+        "role": "Logger / Ass. de Edição",
+        "name": "Betânia Dutra de Oliveira"
+      },
+      {
+        "role": "Gestor Redes Sociais (YouTube)",
+        "name": "Gabriel Sartore"
+      }
+    ]
+  },
+  {
+    "id": "isb-2026-ep19",
+    "title": "ISB2026 - Fábio Peron e Lucas Rocha",
+    "category": "Show Ao Vivo",
+    "year": "2026",
+    "client": "Sesc / Recheio",
+    "duration": "4 Takes & Sequências",
+    "format": "16:9 Full HD / 4K · Cor",
+    "aspectRatio": "16:9 (1920×1080)",
+    "camera": "Blackmagic Pocket 4k (BMPCC 4K), Olympus Em1 mkii, GoPro Hero 5, iPhone 12, iPhone 13",
+    "lenses": "Lumix 25mm f1.7, Olympus Zuiko 12-50mm f3.5, Tamron 70-210mm f2.8, Rokinon 7mm f3.5",
+    "status": "Episódio 19 · Publicado no YouTube",
+    "youtubeUrl": "https://www.youtube.com/watch?v=CAVkWksbpR0",
+    "logline": "Episódio 19 da temporada 2026 do Instrumental Sesc Brasil com Fábio Peron e Lucas Rocha, gravado no Teatro Anchieta (Sesc Consolação).",
+    "synopsis": "Registro de palco e bastidores de Fábio Peron e Lucas Rocha no episódio 19 da temporada 2026 do Instrumental Sesc Brasil no Teatro Anchieta (Sesc Consolação). Integrantes: Fábio Peron, Lucas Rocha.",
+    "directorNote": "Captação ágil de palco e bastidores com Blackmagic Pocket 4k e Olympus Em1 mkii, além de GoPro Hero 5 e iPhone 12/13, alternando ópticas Lumix 25mm f1.7, Zuiko 12-50mm f3.5, Tamron 70-210mm f2.8 e Rokinon 7mm f3.5.",
+    "coverImage": "assets/shots/isb_2026_curated/j060_0732_0736.jpg",
+    "coverVideo": "assets/videos/isb_2026_curated/j060_0732_0736.mp4",
+    "credits": [
+      {
+        "role": "Dir. Conteúdo",
+        "name": "Vitor Gonc"
+      },
+      {
+        "role": "Coordenação",
+        "name": "Bianca Lombardi Ellwanger"
+      },
+      {
+        "role": "Coordenadora de Comunicação",
+        "name": "Gabriela Zacarias Rassy"
+      },
+      {
+        "role": "Cinegrafista / Videomaker",
+        "name": "Davi Gomes Massari e Vitor Gonc"
+      },
+      {
+        "role": "Logger / Ass. de Edição",
+        "name": "Betânia Dutra de Oliveira"
+      },
+      {
+        "role": "Gestor Redes Sociais (YouTube)",
+        "name": "Gabriel Sartore"
+      }
+    ]
+  },
+  {
+    "id": "isb-2026-ep20",
+    "title": "ISB2026 - Raízes do Choro Nordestino",
+    "category": "Show Ao Vivo",
+    "year": "2026",
+    "client": "Sesc / Recheio",
+    "duration": "6 Takes & Sequências",
+    "format": "16:9 Full HD / 4K · Cor",
+    "aspectRatio": "16:9 (1920×1080)",
+    "camera": "Blackmagic Pocket 4k (BMPCC 4K), Olympus Em1 mkii, GoPro Hero 5, iPhone 12, iPhone 13",
+    "lenses": "Lumix 25mm f1.7, Olympus Zuiko 12-50mm f3.5, Tamron 70-210mm f2.8, Rokinon 7mm f3.5",
+    "status": "Episódio 20 · Publicado no YouTube",
+    "youtubeUrl": "https://www.youtube.com/watch?v=zgeTvrMKo_U",
+    "logline": "Episódio 20 da temporada 2026 do Instrumental Sesc Brasil com Raízes do Choro Nordestino, gravado no Teatro Anchieta (Sesc Consolação).",
+    "synopsis": "Registro de palco e bastidores de Raízes do Choro Nordestino no episódio 20 da temporada 2026 do Instrumental Sesc Brasil no Teatro Anchieta (Sesc Consolação). Integrantes: Alexandre Rodrigues, Filpo Ribeiro, Laís de Assis, Luizinho Calixto, Zé Pitoco, Alisson Lima, Igor Nikolai, Ney Souza.",
+    "directorNote": "Captação ágil de palco e bastidores com Blackmagic Pocket 4k e Olympus Em1 mkii, além de GoPro Hero 5 e iPhone 12/13, alternando ópticas Lumix 25mm f1.7, Zuiko 12-50mm f3.5, Tamron 70-210mm f2.8 e Rokinon 7mm f3.5.",
+    "coverImage": "assets/shots/isb_2026_curated/t01_ep20_006.jpg",
+    "coverVideo": "assets/videos/isb_2026_curated/t01_ep20_006.mp4",
+    "credits": [
+      {
+        "role": "Dir. Conteúdo",
+        "name": "Vitor Gonc"
+      },
+      {
+        "role": "Coordenação",
+        "name": "Bianca Lombardi Ellwanger"
+      },
+      {
+        "role": "Coordenadora de Comunicação",
+        "name": "Gabriela Zacarias Rassy"
+      },
+      {
+        "role": "Cinegrafista / Videomaker",
+        "name": "Davi Gomes Massari e Vitor Gonc"
+      },
+      {
+        "role": "Logger / Ass. de Edição",
+        "name": "Betânia Dutra de Oliveira"
+      },
+      {
+        "role": "Gestor Redes Sociais (YouTube)",
+        "name": "Gabriel Sartore"
+      }
+    ]
+  },
+  {
+    "id": "isb-2026-ep21",
+    "title": "ISB2026 - Conde Favela Sexteto",
+    "category": "Show Ao Vivo",
+    "year": "2026",
+    "client": "Sesc / Recheio",
+    "duration": "5 Takes & Sequências",
+    "format": "16:9 Full HD / 4K · Cor",
+    "aspectRatio": "16:9 (1920×1080)",
+    "camera": "Blackmagic Pocket 4k (BMPCC 4K), Olympus Em1 mkii, GoPro Hero 5, iPhone 12, iPhone 13",
+    "lenses": "Lumix 25mm f1.7, Olympus Zuiko 12-50mm f3.5, Tamron 70-210mm f2.8, Rokinon 7mm f3.5",
+    "status": "Episódio 21 · Publicado no YouTube",
+    "youtubeUrl": "https://www.youtube.com/watch?v=qgp2rt-rIwI",
+    "logline": "Episódio 21 da temporada 2026 do Instrumental Sesc Brasil com Conde Favela Sexteto, gravado no Teatro Anchieta (Sesc Consolação).",
+    "synopsis": "Registro de palco e bastidores de Conde Favela Sexteto no episódio 21 da temporada 2026 do Instrumental Sesc Brasil no Teatro Anchieta (Sesc Consolação). Integrantes: Alex Dias, Mabu Reis, Luiz Eduardo Galvão, Edson Ikê, Harley Buru, Rafael Cab.",
+    "directorNote": "Captação ágil de palco e bastidores com Blackmagic Pocket 4k e Olympus Em1 mkii, além de GoPro Hero 5 e iPhone 12/13, alternando ópticas Lumix 25mm f1.7, Zuiko 12-50mm f3.5, Tamron 70-210mm f2.8 e Rokinon 7mm f3.5.",
+    "coverImage": "assets/shots/isb_2026_curated/j068_0796_0804.jpg",
+    "coverVideo": "assets/videos/isb_2026_curated/j068_0796_0804.mp4",
+    "credits": [
+      {
+        "role": "Dir. Conteúdo",
+        "name": "Vitor Gonc"
+      },
+      {
+        "role": "Coordenação",
+        "name": "Bianca Lombardi Ellwanger"
+      },
+      {
+        "role": "Coordenadora de Comunicação",
+        "name": "Gabriela Zacarias Rassy"
+      },
+      {
+        "role": "Cinegrafista / Videomaker",
+        "name": "Davi Gomes Massari e Vitor Gonc"
+      },
+      {
+        "role": "Logger / Ass. de Edição",
+        "name": "Betânia Dutra de Oliveira"
+      },
+      {
+        "role": "Gestor Redes Sociais (YouTube)",
+        "name": "Gabriel Sartore"
+      }
+    ]
+  },
+  {
+    "id": "isb-2026-ep22",
+    "title": "ISB2026 - Portunhol Selvagem",
+    "category": "Show Ao Vivo",
+    "year": "2026",
+    "client": "Sesc / Recheio",
+    "duration": "3 Takes & Sequências",
+    "format": "16:9 Full HD / 4K · Cor",
+    "aspectRatio": "16:9 (1920×1080)",
+    "camera": "Blackmagic Pocket 4k (BMPCC 4K), Olympus Em1 mkii, GoPro Hero 5, iPhone 12, iPhone 13",
+    "lenses": "Lumix 25mm f1.7, Olympus Zuiko 12-50mm f3.5, Tamron 70-210mm f2.8, Rokinon 7mm f3.5",
+    "status": "Episódio 22 · Publicado no YouTube",
+    "youtubeUrl": "https://www.youtube.com/watch?v=WwH6-kBcQac",
+    "logline": "Episódio 22 da temporada 2026 do Instrumental Sesc Brasil com Portunhol Selvagem, gravado no Teatro Anchieta (Sesc Consolação).",
+    "synopsis": "Registro de palco e bastidores de Portunhol Selvagem no episódio 22 da temporada 2026 do Instrumental Sesc Brasil no Teatro Anchieta (Sesc Consolação). Integrantes: Benjamin Taubkin, Aline Gonçalves, Chieko Donker Duyvis, Jorge Glem, Juan Falú, Juanjo Corbalán, Lara Barreto, Nacho Seijas, Noa Stroeter, Urián Sarmiento Obando.",
+    "directorNote": "Captação ágil de palco e bastidores com Blackmagic Pocket 4k e Olympus Em1 mkii, além de GoPro Hero 5 e iPhone 12/13, alternando ópticas Lumix 25mm f1.7, Zuiko 12-50mm f3.5, Tamron 70-210mm f2.8 e Rokinon 7mm f3.5.",
+    "coverImage": "assets/shots/isb_2026_curated/j073_0838_0837.jpg",
+    "coverVideo": "assets/videos/isb_2026_curated/j073_0838_0837.mp4",
+    "credits": [
+      {
+        "role": "Dir. Conteúdo",
+        "name": "Vitor Gonc"
+      },
+      {
+        "role": "Coordenação",
+        "name": "Bianca Lombardi Ellwanger"
+      },
+      {
+        "role": "Coordenadora de Comunicação",
+        "name": "Gabriela Zacarias Rassy"
+      },
+      {
+        "role": "Cinegrafista / Videomaker",
+        "name": "Davi Gomes Massari e Vitor Gonc"
+      },
+      {
+        "role": "Logger / Ass. de Edição",
+        "name": "Betânia Dutra de Oliveira"
+      },
+      {
+        "role": "Gestor Redes Sociais (YouTube)",
+        "name": "Gabriel Sartore"
+      }
+    ]
+  },
+  {
+    "id": "isb-2026-ep23",
+    "title": "ISB2026 - Teco Cardoso Quarteto",
+    "category": "Show Ao Vivo",
+    "year": "2026",
+    "client": "Sesc / Recheio",
+    "duration": "3 Takes & Sequências",
+    "format": "16:9 Full HD / 4K · Cor",
+    "aspectRatio": "16:9 (1920×1080)",
+    "camera": "Blackmagic Pocket 4k (BMPCC 4K), Olympus Em1 mkii, GoPro Hero 5, iPhone 12, iPhone 13",
+    "lenses": "Lumix 25mm f1.7, Olympus Zuiko 12-50mm f3.5, Tamron 70-210mm f2.8, Rokinon 7mm f3.5",
+    "status": "Episódio 23 · Publicado no YouTube",
+    "youtubeUrl": "https://www.youtube.com/watch?v=BjCTy_k34HY",
+    "logline": "Episódio 23 da temporada 2026 do Instrumental Sesc Brasil com Teco Cardoso Quarteto, gravado no Teatro Anchieta (Sesc Consolação).",
+    "synopsis": "Registro de palco e bastidores de Teco Cardoso Quarteto no episódio 23 da temporada 2026 do Instrumental Sesc Brasil no Teatro Anchieta (Sesc Consolação). Integrantes: Teco Cardoso, Tiago Costa, Bruno Migotto, Ricardo Mosca.",
+    "directorNote": "Captação ágil de palco e bastidores com Blackmagic Pocket 4k e Olympus Em1 mkii, além de GoPro Hero 5 e iPhone 12/13, alternando ópticas Lumix 25mm f1.7, Zuiko 12-50mm f3.5, Tamron 70-210mm f2.8 e Rokinon 7mm f3.5.",
+    "coverImage": "assets/shots/isb_2026_curated/t03_ep23_005.jpg",
+    "coverVideo": "assets/videos/isb_2026_curated/t03_ep23_005.mp4",
+    "credits": [
+      {
+        "role": "Dir. Conteúdo",
+        "name": "Vitor Gonc"
+      },
+      {
+        "role": "Coordenação",
+        "name": "Bianca Lombardi Ellwanger"
+      },
+      {
+        "role": "Coordenadora de Comunicação",
+        "name": "Gabriela Zacarias Rassy"
+      },
+      {
+        "role": "Cinegrafista / Videomaker",
+        "name": "Davi Gomes Massari e Vitor Gonc"
+      },
+      {
+        "role": "Logger / Ass. de Edição",
+        "name": "Betânia Dutra de Oliveira"
+      },
+      {
+        "role": "Gestor Redes Sociais (YouTube)",
+        "name": "Gabriel Sartore"
+      }
+    ]
+  },
+  {
+    "id": "isb-2026-ep24",
+    "title": "ISB2026 - Daniel D'Alcântara Quarteto",
+    "category": "Show Ao Vivo",
+    "year": "2026",
+    "client": "Sesc / Recheio",
+    "duration": "2 Takes & Sequências",
+    "format": "16:9 Full HD / 4K · Cor",
+    "aspectRatio": "16:9 (1920×1080)",
+    "camera": "Blackmagic Pocket 4k (BMPCC 4K), Olympus Em1 mkii, GoPro Hero 5, iPhone 12, iPhone 13",
+    "lenses": "Lumix 25mm f1.7, Olympus Zuiko 12-50mm f3.5, Tamron 70-210mm f2.8, Rokinon 7mm f3.5",
+    "status": "Episódio 24 · Publicado no YouTube",
+    "youtubeUrl": "https://www.youtube.com/watch?v=u69w3-9j1vo",
+    "logline": "Episódio 24 da temporada 2026 do Instrumental Sesc Brasil com Daniel D'Alcântara Quarteto, gravado no Teatro Anchieta (Sesc Consolação).",
+    "synopsis": "Registro de palco e bastidores de Daniel D'Alcântara Quarteto no episódio 24 da temporada 2026 do Instrumental Sesc Brasil no Teatro Anchieta (Sesc Consolação). Integrantes: Daniel D'Alcântara, Felipe Silveira, Thiago Alves, Paulinho Vicente.",
+    "directorNote": "Captação ágil de palco e bastidores com Blackmagic Pocket 4k e Olympus Em1 mkii, além de GoPro Hero 5 e iPhone 12/13, alternando ópticas Lumix 25mm f1.7, Zuiko 12-50mm f3.5, Tamron 70-210mm f2.8 e Rokinon 7mm f3.5.",
+    "coverImage": "assets/shots/isb_2026_curated/j078_0874_0875.jpg",
+    "coverVideo": "assets/videos/isb_2026_curated/j078_0874_0875.mp4",
+    "credits": [
+      {
+        "role": "Dir. Conteúdo",
+        "name": "Vitor Gonc"
+      },
+      {
+        "role": "Coordenação",
+        "name": "Bianca Lombardi Ellwanger"
+      },
+      {
+        "role": "Coordenadora de Comunicação",
+        "name": "Gabriela Zacarias Rassy"
+      },
+      {
+        "role": "Cinegrafista / Videomaker",
+        "name": "Davi Gomes Massari e Vitor Gonc"
+      },
+      {
+        "role": "Logger / Ass. de Edição",
+        "name": "Betânia Dutra de Oliveira"
+      },
+      {
+        "role": "Gestor Redes Sociais (YouTube)",
+        "name": "Gabriel Sartore"
+      }
+    ]
+  },
+  {
+    "id": "isb-2026-ep25",
+    "title": "ISB2026 - Maria Clara Valle Trio",
+    "category": "Show Ao Vivo",
+    "year": "2026",
+    "client": "Sesc / Recheio",
+    "duration": "4 Takes & Sequências",
+    "format": "16:9 Full HD / 4K · Cor",
+    "aspectRatio": "16:9 (1920×1080)",
+    "camera": "Blackmagic Pocket 4k (BMPCC 4K), Olympus Em1 mkii, GoPro Hero 5, iPhone 12, iPhone 13",
+    "lenses": "Lumix 25mm f1.7, Olympus Zuiko 12-50mm f3.5, Tamron 70-210mm f2.8, Rokinon 7mm f3.5",
+    "status": "Episódio 25 · Publicado no YouTube",
+    "youtubeUrl": "https://www.youtube.com/watch?v=2H71VLgE0OQ",
+    "logline": "Episódio 25 da temporada 2026 do Instrumental Sesc Brasil com Maria Clara Valle Trio, gravado no Teatro Anchieta (Sesc Consolação).",
+    "synopsis": "Registro de palco e bastidores de Maria Clara Valle Trio no episódio 25 da temporada 2026 do Instrumental Sesc Brasil no Teatro Anchieta (Sesc Consolação). Integrantes: Maria Clara Valle, Luciano Câmara, Júlia Rodrigues, Érica Navarro, Aline Falcão.",
+    "directorNote": "Captação ágil de palco e bastidores com Blackmagic Pocket 4k e Olympus Em1 mkii, além de GoPro Hero 5 e iPhone 12/13, alternando ópticas Lumix 25mm f1.7, Zuiko 12-50mm f3.5, Tamron 70-210mm f2.8 e Rokinon 7mm f3.5.",
+    "coverImage": "assets/shots/isb_2026_curated/j080_0910_0906_0920.jpg",
+    "coverVideo": "assets/videos/isb_2026_curated/j080_0910_0906_0920.mp4",
+    "credits": [
+      {
+        "role": "Dir. Conteúdo",
+        "name": "Vitor Gonc"
+      },
+      {
+        "role": "Coordenação",
+        "name": "Bianca Lombardi Ellwanger"
+      },
+      {
+        "role": "Coordenadora de Comunicação",
+        "name": "Gabriela Zacarias Rassy"
+      },
+      {
+        "role": "Cinegrafista / Videomaker",
+        "name": "Davi Gomes Massari e Vitor Gonc"
+      },
+      {
+        "role": "Logger / Ass. de Edição",
+        "name": "Betânia Dutra de Oliveira"
+      },
+      {
+        "role": "Gestor Redes Sociais (YouTube)",
+        "name": "Gabriel Sartore"
+      }
+    ]
+  },
+  {
+    "id": "isb-2026-ep26",
+    "title": "ISB2026 - Cristina Azuma e Marcia Taborda",
+    "category": "Show Ao Vivo",
+    "year": "2026",
+    "client": "Sesc / Recheio",
+    "duration": "5 Takes & Sequências",
+    "format": "16:9 Full HD / 4K · Cor",
+    "aspectRatio": "16:9 (1920×1080)",
+    "camera": "Blackmagic Pocket 4k (BMPCC 4K), Olympus Em1 mkii, GoPro Hero 5, iPhone 12, iPhone 13",
+    "lenses": "Lumix 25mm f1.7, Olympus Zuiko 12-50mm f3.5, Tamron 70-210mm f2.8, Rokinon 7mm f3.5",
+    "status": "Episódio 26 · Publicado no YouTube",
+    "youtubeUrl": "https://www.youtube.com/watch?v=KaRsQxQnEoA",
+    "logline": "Episódio 26 da temporada 2026 do Instrumental Sesc Brasil com Cristina Azuma e Marcia Taborda, gravado no Teatro Anchieta (Sesc Consolação).",
+    "synopsis": "Registro de palco e bastidores de Cristina Azuma e Marcia Taborda no episódio 26 da temporada 2026 do Instrumental Sesc Brasil no Teatro Anchieta (Sesc Consolação). Integrantes: Cristina Azuma, Marcia Taborda.",
+    "directorNote": "Captação ágil de palco e bastidores com Blackmagic Pocket 4k e Olympus Em1 mkii, além de GoPro Hero 5 e iPhone 12/13, alternando ópticas Lumix 25mm f1.7, Zuiko 12-50mm f3.5, Tamron 70-210mm f2.8 e Rokinon 7mm f3.5.",
+    "coverImage": "assets/shots/isb_2026_curated/t04_ep26_002.jpg",
+    "coverVideo": "assets/videos/isb_2026_curated/t04_ep26_002.mp4",
+    "credits": [
+      {
+        "role": "Dir. Conteúdo",
+        "name": "Vitor Gonc"
+      },
+      {
+        "role": "Coordenação",
+        "name": "Bianca Lombardi Ellwanger"
+      },
+      {
+        "role": "Coordenadora de Comunicação",
+        "name": "Gabriela Zacarias Rassy"
+      },
+      {
+        "role": "Cinegrafista / Videomaker",
+        "name": "Davi Gomes Massari e Vitor Gonc"
+      },
+      {
+        "role": "Logger / Ass. de Edição",
+        "name": "Betânia Dutra de Oliveira"
+      },
+      {
+        "role": "Gestor Redes Sociais (YouTube)",
+        "name": "Gabriel Sartore"
+      }
+    ]
+  },
+  {
+    "id": "isb-2026-ep27",
+    "title": "ISB2026 - Roberto Sion",
+    "category": "Show Ao Vivo",
+    "year": "2026",
+    "client": "Sesc / Recheio",
+    "duration": "6 Takes & Sequências",
+    "format": "16:9 Full HD / 4K · Cor",
+    "aspectRatio": "16:9 (1920×1080)",
+    "camera": "Blackmagic Pocket 4k (BMPCC 4K), Olympus Em1 mkii, GoPro Hero 5, iPhone 12, iPhone 13",
+    "lenses": "Lumix 25mm f1.7, Olympus Zuiko 12-50mm f3.5, Tamron 70-210mm f2.8, Rokinon 7mm f3.5",
+    "status": "Episódio 27 · Publicado no YouTube",
+    "youtubeUrl": "https://www.youtube.com/watch?v=JCaUhfX0VBQ",
+    "logline": "Episódio 27 da temporada 2026 do Instrumental Sesc Brasil com Roberto Sion, gravado no Teatro Anchieta (Sesc Consolação).",
+    "synopsis": "Registro de palco e bastidores de Roberto Sion no episódio 27 da temporada 2026 do Instrumental Sesc Brasil no Teatro Anchieta (Sesc Consolação). Integrantes: Roberto Sion, Vitor Cabral, Eduardo Hopper, Itamar Collaço, Katia Spassova Costa, Gheorghe Voicu, David Marques da Silva, Rodrigo Silveira.",
+    "directorNote": "Captação ágil de palco e bastidores com Blackmagic Pocket 4k e Olympus Em1 mkii, além de GoPro Hero 5 e iPhone 12/13, alternando ópticas Lumix 25mm f1.7, Zuiko 12-50mm f3.5, Tamron 70-210mm f2.8 e Rokinon 7mm f3.5.",
+    "coverImage": "assets/shots/isb_2026_curated/j088_0945_0956.jpg",
+    "coverVideo": "assets/videos/isb_2026_curated/j088_0945_0956.mp4",
+    "credits": [
+      {
+        "role": "Dir. Conteúdo",
+        "name": "Vitor Gonc"
+      },
+      {
+        "role": "Coordenação",
+        "name": "Bianca Lombardi Ellwanger"
+      },
+      {
+        "role": "Coordenadora de Comunicação",
+        "name": "Gabriela Zacarias Rassy"
+      },
+      {
+        "role": "Cinegrafista / Videomaker",
+        "name": "Davi Gomes Massari e Vitor Gonc"
+      },
+      {
+        "role": "Logger / Ass. de Edição",
+        "name": "Betânia Dutra de Oliveira"
+      },
+      {
+        "role": "Gestor Redes Sociais (YouTube)",
+        "name": "Gabriel Sartore"
+      }
+    ]
+  },
+  {
+    "id": "isb-2026-ep28",
+    "title": "ISB2026 - Javiera Hunfan e Regional Jacarandá",
+    "category": "Show Ao Vivo",
+    "year": "2026",
+    "client": "Sesc / Recheio",
+    "duration": "5 Takes & Sequências",
+    "format": "16:9 Full HD / 4K · Cor",
+    "aspectRatio": "16:9 (1920×1080)",
+    "camera": "Blackmagic Pocket 4k (BMPCC 4K), Olympus Em1 mkii, GoPro Hero 5, iPhone 12, iPhone 13",
+    "lenses": "Lumix 25mm f1.7, Olympus Zuiko 12-50mm f3.5, Tamron 70-210mm f2.8, Rokinon 7mm f3.5",
+    "status": "Episódio 28 · Publicado no YouTube",
+    "youtubeUrl": "https://www.youtube.com/watch?v=xBrSltyPkxo",
+    "logline": "Episódio 28 da temporada 2026 do Instrumental Sesc Brasil com Javiera Hunfan e Regional Jacarandá, gravado no Teatro Anchieta (Sesc Consolação).",
+    "synopsis": "Registro de palco e bastidores de Javiera Hunfan e Regional Jacarandá no episódio 28 da temporada 2026 do Instrumental Sesc Brasil no Teatro Anchieta (Sesc Consolação). Integrantes: Javiera Hunfan, Leonardo Miranda, Kevin Augusto, Laércio Miranda, Lucas Arantes, Roberto Amaral, Rafael Toledo, Paulinho Leme, Vítor Casagrande, Arthur Rita, Luis Rodrigues.",
+    "directorNote": "Captação ágil de palco e bastidores com Blackmagic Pocket 4k e Olympus Em1 mkii, além de GoPro Hero 5 e iPhone 12/13, alternando ópticas Lumix 25mm f1.7, Zuiko 12-50mm f3.5, Tamron 70-210mm f2.8 e Rokinon 7mm f3.5.",
+    "coverImage": "assets/shots/isb_2026_curated/j094_0987_0991.jpg",
+    "coverVideo": "assets/videos/isb_2026_curated/j094_0987_0991.mp4",
+    "credits": [
+      {
+        "role": "Dir. Conteúdo",
+        "name": "Vitor Gonc"
+      },
+      {
+        "role": "Coordenação",
+        "name": "Bianca Lombardi Ellwanger"
+      },
+      {
+        "role": "Coordenadora de Comunicação",
+        "name": "Gabriela Zacarias Rassy"
+      },
+      {
+        "role": "Cinegrafista / Videomaker",
+        "name": "Davi Gomes Massari e Vitor Gonc"
+      },
+      {
+        "role": "Logger / Ass. de Edição",
+        "name": "Betânia Dutra de Oliveira"
+      },
+      {
+        "role": "Gestor Redes Sociais (YouTube)",
+        "name": "Gabriel Sartore"
+      }
+    ]
+  },
+  {
+    "id": "isb-2026-ep29",
+    "title": "ISB2026 - Fabio Timbira e Timbiraçu",
+    "category": "Show Ao Vivo",
+    "year": "2026",
+    "client": "Sesc / Recheio",
+    "duration": "5 Takes & Sequências",
+    "format": "16:9 Full HD / 4K · Cor",
+    "aspectRatio": "16:9 (1920×1080)",
+    "camera": "Blackmagic Pocket 4k (BMPCC 4K), Olympus Em1 mkii, GoPro Hero 5, iPhone 12, iPhone 13",
+    "lenses": "Lumix 25mm f1.7, Olympus Zuiko 12-50mm f3.5, Tamron 70-210mm f2.8, Rokinon 7mm f3.5",
+    "status": "Episódio 29 · Publicado no YouTube",
+    "youtubeUrl": "https://www.youtube.com/watch?v=TN4UpzeAzGE",
+    "logline": "Episódio 29 da temporada 2026 do Instrumental Sesc Brasil com Fabio Timbira e Timbiraçu, gravado no Teatro Anchieta (Sesc Consolação).",
+    "synopsis": "Registro de palco e bastidores de Fabio Timbira e Timbiraçu no episódio 29 da temporada 2026 do Instrumental Sesc Brasil no Teatro Anchieta (Sesc Consolação). Integrantes: Fabio Timbira, Gabriel Draetta, Luciana Romanholi, Samuka Cartes, Sintia Piccin, Gabrielle Faustino, Felipe Aires, Thomaz Souza, Victória dos Santos, Rômulo Nardes, Gustavo Fonseca.",
+    "directorNote": "Captação ágil de palco e bastidores com Blackmagic Pocket 4k e Olympus Em1 mkii, além de GoPro Hero 5 e iPhone 12/13, alternando ópticas Lumix 25mm f1.7, Zuiko 12-50mm f3.5, Tamron 70-210mm f2.8 e Rokinon 7mm f3.5.",
+    "coverImage": "assets/shots/isb_2026_curated/t05_ep29_003.jpg",
+    "coverVideo": "assets/videos/isb_2026_curated/t05_ep29_003.mp4",
+    "credits": [
+      {
+        "role": "Dir. Conteúdo",
+        "name": "Vitor Gonc"
+      },
+      {
+        "role": "Coordenação",
+        "name": "Bianca Lombardi Ellwanger"
+      },
+      {
+        "role": "Coordenadora de Comunicação",
+        "name": "Gabriela Zacarias Rassy"
+      },
+      {
+        "role": "Cinegrafista / Videomaker",
+        "name": "Davi Gomes Massari e Vitor Gonc"
+      },
+      {
+        "role": "Logger / Ass. de Edição",
+        "name": "Betânia Dutra de Oliveira"
+      },
+      {
+        "role": "Gestor Redes Sociais (YouTube)",
+        "name": "Gabriel Sartore"
+      }
+    ]
+  },
+  {
+    "id": "isb-2026-ep30",
+    "title": "ISB2026 - Murillo da Rós Trio",
+    "category": "Show Ao Vivo",
+    "year": "2026",
+    "client": "Sesc / Recheio",
+    "duration": "2 Takes & Sequências",
+    "format": "16:9 Full HD / 4K · Cor",
+    "aspectRatio": "16:9 (1920×1080)",
+    "camera": "Blackmagic Pocket 4k (BMPCC 4K), Olympus Em1 mkii, GoPro Hero 5, iPhone 12, iPhone 13",
+    "lenses": "Lumix 25mm f1.7, Olympus Zuiko 12-50mm f3.5, Tamron 70-210mm f2.8, Rokinon 7mm f3.5",
+    "status": "Episódio 30 · Publicado no YouTube",
+    "youtubeUrl": "https://www.youtube.com/watch?v=oCHDU2oEoXs",
+    "logline": "Episódio 30 da temporada 2026 do Instrumental Sesc Brasil com Murillo da Rós Trio, gravado no Teatro Anchieta (Sesc Consolação).",
+    "synopsis": "Registro de palco e bastidores de Murillo da Rós Trio no episódio 30 da temporada 2026 do Instrumental Sesc Brasil no Teatro Anchieta (Sesc Consolação). Integrantes: Murillo da Rós, Glauco Solter, Luciano Madalozzo, Marcelo Cigano.",
+    "directorNote": "Captação ágil de palco e bastidores com Blackmagic Pocket 4k e Olympus Em1 mkii, além de GoPro Hero 5 e iPhone 12/13, alternando ópticas Lumix 25mm f1.7, Zuiko 12-50mm f3.5, Tamron 70-210mm f2.8 e Rokinon 7mm f3.5.",
+    "coverImage": "assets/shots/isb_2026_curated/j102_1072_1069.jpg",
+    "coverVideo": "assets/videos/isb_2026_curated/j102_1072_1069.mp4",
+    "credits": [
+      {
+        "role": "Dir. Conteúdo",
+        "name": "Vitor Gonc"
+      },
+      {
+        "role": "Coordenação",
+        "name": "Bianca Lombardi Ellwanger"
+      },
+      {
+        "role": "Coordenadora de Comunicação",
+        "name": "Gabriela Zacarias Rassy"
+      },
+      {
+        "role": "Cinegrafista / Videomaker",
+        "name": "Davi Gomes Massari e Vitor Gonc"
+      },
+      {
+        "role": "Logger / Ass. de Edição",
+        "name": "Betânia Dutra de Oliveira"
+      },
+      {
+        "role": "Gestor Redes Sociais (YouTube)",
+        "name": "Gabriel Sartore"
+      }
+    ]
+  },
+  {
+    "id": "isb-2026-ep31",
+    "title": "ISB2026 - Irmãos & Brothers",
+    "category": "Show Ao Vivo",
+    "year": "2026",
+    "client": "Sesc / Recheio",
+    "duration": "7 Takes & Sequências",
+    "format": "16:9 Full HD / 4K · Cor",
+    "aspectRatio": "16:9 (1920×1080)",
+    "camera": "Blackmagic Pocket 4k (BMPCC 4K), Olympus Em1 mkii, GoPro Hero 5, iPhone 12, iPhone 13",
+    "lenses": "Lumix 25mm f1.7, Olympus Zuiko 12-50mm f3.5, Tamron 70-210mm f2.8, Rokinon 7mm f3.5",
+    "status": "Episódio 31 · Publicado no YouTube",
+    "youtubeUrl": "https://www.youtube.com/watch?v=G0pRRK6KVHE",
+    "logline": "Episódio 31 da temporada 2026 do Instrumental Sesc Brasil com Irmãos & Brothers, gravado no Teatro Anchieta (Sesc Consolação).",
+    "synopsis": "Registro de palco e bastidores de Irmãos & Brothers no episódio 31 da temporada 2026 do Instrumental Sesc Brasil no Teatro Anchieta (Sesc Consolação). Integrantes: Sidiel Vieira, Sidmar Vieira, Leandro Cabral, Vitor Cabral.",
+    "directorNote": "Captação ágil de palco e bastidores com Blackmagic Pocket 4k e Olympus Em1 mkii, além de GoPro Hero 5 e iPhone 12/13, alternando ópticas Lumix 25mm f1.7, Zuiko 12-50mm f3.5, Tamron 70-210mm f2.8 e Rokinon 7mm f3.5.",
+    "coverImage": "assets/shots/isb_2026_curated/j104_1107_1099.jpg",
+    "coverVideo": "assets/videos/isb_2026_curated/j104_1107_1099.mp4",
+    "credits": [
+      {
+        "role": "Dir. Conteúdo",
+        "name": "Vitor Gonc"
+      },
+      {
+        "role": "Coordenação",
+        "name": "Bianca Lombardi Ellwanger"
+      },
+      {
+        "role": "Coordenadora de Comunicação",
+        "name": "Gabriela Zacarias Rassy"
+      },
+      {
+        "role": "Cinegrafista / Videomaker",
+        "name": "Davi Gomes Massari e Vitor Gonc"
+      },
+      {
+        "role": "Logger / Ass. de Edição",
+        "name": "Betânia Dutra de Oliveira"
+      },
+      {
+        "role": "Gestor Redes Sociais (YouTube)",
+        "name": "Gabriel Sartore"
+      }
+    ]
+  },
+  {
+    "id": "isb-2026-ep32",
+    "title": "ISB2026 - Otis Selimane",
+    "category": "Show Ao Vivo",
+    "year": "2026",
+    "client": "Sesc / Recheio",
+    "duration": "7 Takes & Sequências",
+    "format": "16:9 Full HD / 4K · Cor",
+    "aspectRatio": "16:9 (1920×1080)",
+    "camera": "Blackmagic Pocket 4k (BMPCC 4K), Olympus Em1 mkii, GoPro Hero 5, iPhone 12, iPhone 13",
+    "lenses": "Lumix 25mm f1.7, Olympus Zuiko 12-50mm f3.5, Tamron 70-210mm f2.8, Rokinon 7mm f3.5",
+    "status": "Episódio 32 · Publicado no YouTube",
+    "youtubeUrl": "https://www.youtube.com/watch?v=425JpJIardo",
+    "logline": "Episódio 32 da temporada 2026 do Instrumental Sesc Brasil com Otis Selimane, gravado no Teatro Anchieta (Sesc Consolação).",
+    "synopsis": "Registro de palco e bastidores de Otis Selimane no episódio 32 da temporada 2026 do Instrumental Sesc Brasil no Teatro Anchieta (Sesc Consolação). Integrantes: Otis Selimane, Fi Maróstica, Fábio Leal, Gabriel Peregrino, Rudson Daniel, Michael Pipoquinha.",
+    "directorNote": "Captação ágil de palco e bastidores com Blackmagic Pocket 4k e Olympus Em1 mkii, além de GoPro Hero 5 e iPhone 12/13, alternando ópticas Lumix 25mm f1.7, Zuiko 12-50mm f3.5, Tamron 70-210mm f2.8 e Rokinon 7mm f3.5.",
+    "coverImage": "assets/shots/isb_2026_curated/j111_1141_1142.jpg",
+    "coverVideo": "assets/videos/isb_2026_curated/j111_1141_1142.mp4",
+    "credits": [
+      {
+        "role": "Dir. Conteúdo",
+        "name": "Vitor Gonc"
+      },
+      {
+        "role": "Coordenação",
+        "name": "Bianca Lombardi Ellwanger"
+      },
+      {
+        "role": "Coordenadora de Comunicação",
+        "name": "Gabriela Zacarias Rassy"
+      },
+      {
+        "role": "Cinegrafista / Videomaker",
+        "name": "Davi Gomes Massari e Vitor Gonc"
+      },
+      {
+        "role": "Logger / Ass. de Edição",
+        "name": "Betânia Dutra de Oliveira"
+      },
+      {
+        "role": "Gestor Redes Sociais (YouTube)",
+        "name": "Gabriel Sartore"
+      }
+    ]
+  },
+  {
+    "id": "isb-2026-ep33",
+    "title": "ISB2026 - POIN — Pequena Orquestra Interativa",
+    "category": "Show Ao Vivo",
+    "year": "2026",
+    "client": "Sesc / Recheio",
+    "duration": "6 Takes & Sequências",
+    "format": "16:9 Full HD / 4K · Cor",
+    "aspectRatio": "16:9 (1920×1080)",
+    "camera": "Blackmagic Pocket 4k (BMPCC 4K), Olympus Em1 mkii, GoPro Hero 5, iPhone 12, iPhone 13",
+    "lenses": "Lumix 25mm f1.7, Olympus Zuiko 12-50mm f3.5, Tamron 70-210mm f2.8, Rokinon 7mm f3.5",
+    "status": "Episódio 33 · Publicado no YouTube",
+    "youtubeUrl": "https://www.youtube.com/watch?v=lpBv8_j4RdM",
+    "logline": "Episódio 33 da temporada 2026 do Instrumental Sesc Brasil com POIN — Pequena Orquestra Interativa, gravado no Teatro Anchieta (Sesc Consolação).",
+    "synopsis": "Registro de palco e bastidores de POIN — Pequena Orquestra Interativa no episódio 33 da temporada 2026 do Instrumental Sesc Brasil no Teatro Anchieta (Sesc Consolação). Integrantes: Gustavo Finkler, Renata Mattar, Renato Farias, Clara Dum, Caio Lopes, Talita del Collado, Renatinho do Violino.",
+    "directorNote": "Captação ágil de palco e bastidores com Blackmagic Pocket 4k e Olympus Em1 mkii, além de GoPro Hero 5 e iPhone 12/13, alternando ópticas Lumix 25mm f1.7, Zuiko 12-50mm f3.5, Tamron 70-210mm f2.8 e Rokinon 7mm f3.5.",
+    "coverImage": "assets/shots/isb_2026_curated/j118_1178_1179.jpg",
+    "coverVideo": "assets/videos/isb_2026_curated/j118_1178_1179.mp4",
+    "credits": [
+      {
+        "role": "Dir. Conteúdo",
+        "name": "Vitor Gonc"
+      },
+      {
+        "role": "Coordenação",
+        "name": "Bianca Lombardi Ellwanger"
+      },
+      {
+        "role": "Coordenadora de Comunicação",
+        "name": "Gabriela Zacarias Rassy"
+      },
+      {
+        "role": "Cinegrafista / Videomaker",
+        "name": "Davi Gomes Massari e Vitor Gonc"
+      },
+      {
+        "role": "Logger / Ass. de Edição",
+        "name": "Betânia Dutra de Oliveira"
+      },
+      {
+        "role": "Gestor Redes Sociais (YouTube)",
+        "name": "Gabriel Sartore"
+      }
+    ]
+  },
+  {
+    "id": "isb-2026-ep34",
+    "title": "ISB2026 - Os Barbapapas",
+    "category": "Show Ao Vivo",
+    "year": "2026",
+    "client": "Sesc / Recheio",
+    "duration": "9 Takes & Sequências",
+    "format": "16:9 Full HD / 4K · Cor",
+    "aspectRatio": "16:9 (1920×1080)",
+    "camera": "Blackmagic Pocket 4k (BMPCC 4K), Olympus Em1 mkii, GoPro Hero 5, iPhone 12, iPhone 13",
+    "lenses": "Lumix 25mm f1.7, Olympus Zuiko 12-50mm f3.5, Tamron 70-210mm f2.8, Rokinon 7mm f3.5",
+    "status": "Episódio 34 · Publicado no YouTube",
+    "youtubeUrl": "https://www.youtube.com/watch?v=qmpU_Kkyo1I",
+    "logline": "Episódio 34 da temporada 2026 do Instrumental Sesc Brasil com Os Barbapapas, gravado no Teatro Anchieta (Sesc Consolação).",
+    "synopsis": "Registro de palco e bastidores de Os Barbapapas no episódio 34 da temporada 2026 do Instrumental Sesc Brasil no Teatro Anchieta (Sesc Consolação). Integrantes: Bárbara Mucciollo, Fernando Lima, Tomás Gleiser, Christian Jimenez, Matheus Mendes.",
+    "directorNote": "Captação ágil de palco e bastidores com Blackmagic Pocket 4k e Olympus Em1 mkii, além de GoPro Hero 5 e iPhone 12/13, alternando ópticas Lumix 25mm f1.7, Zuiko 12-50mm f3.5, Tamron 70-210mm f2.8 e Rokinon 7mm f3.5.",
+    "coverImage": "assets/shots/isb_2026_curated/j124_1227_1221.jpg",
+    "coverVideo": "assets/videos/isb_2026_curated/j124_1227_1221.mp4",
+    "credits": [
+      {
+        "role": "Dir. Conteúdo",
+        "name": "Vitor Gonc"
+      },
+      {
+        "role": "Coordenação",
+        "name": "Bianca Lombardi Ellwanger"
+      },
+      {
+        "role": "Coordenadora de Comunicação",
+        "name": "Gabriela Zacarias Rassy"
+      },
+      {
+        "role": "Cinegrafista / Videomaker",
+        "name": "Davi Gomes Massari e Vitor Gonc"
+      },
+      {
+        "role": "Logger / Ass. de Edição",
+        "name": "Betânia Dutra de Oliveira"
+      },
+      {
+        "role": "Gestor Redes Sociais (YouTube)",
+        "name": "Gabriel Sartore"
+      }
+    ]
+  },
+  {
+    "id": "isb-2026-ep35",
+    "title": "ISB2026 - Cornucópia Desvairada",
+    "category": "Show Ao Vivo",
+    "year": "2026",
+    "client": "Sesc / Recheio",
+    "duration": "7 Takes & Sequências",
+    "format": "16:9 Full HD / 4K · Cor",
+    "aspectRatio": "16:9 (1920×1080)",
+    "camera": "Blackmagic Pocket 4k (BMPCC 4K), Olympus Em1 mkii, GoPro Hero 5, iPhone 12, iPhone 13",
+    "lenses": "Lumix 25mm f1.7, Olympus Zuiko 12-50mm f3.5, Tamron 70-210mm f2.8, Rokinon 7mm f3.5",
+    "status": "Episódio 35 · Publicado no YouTube",
+    "youtubeUrl": "https://www.youtube.com/watch?v=e9P-PUJcqtA",
+    "logline": "Episódio 35 da temporada 2026 do Instrumental Sesc Brasil com Cornucópia Desvairada, gravado no Teatro Anchieta (Sesc Consolação).",
+    "synopsis": "Registro de palco e bastidores de Cornucópia Desvairada no episódio 35 da temporada 2026 do Instrumental Sesc Brasil no Teatro Anchieta (Sesc Consolação). Integrantes: Allan Martino, Danilo Custô, Gabi Coelho, Gabrielle Almeida, Isabela Santos, Javier Zonda, Julia Paccola, Junior Breed, Mateus Humberto, Mateus Levy, Pâmela Escolastico, Pedro Igor de Almeida, Priscila Ribeiro, Si.Sa Medeiros, Tales de Deus, Tauane Brandão, Marcelo Moraes.",
+    "directorNote": "Captação ágil de palco e bastidores com Blackmagic Pocket 4k e Olympus Em1 mkii, além de GoPro Hero 5 e iPhone 12/13, alternando ópticas Lumix 25mm f1.7, Zuiko 12-50mm f3.5, Tamron 70-210mm f2.8 e Rokinon 7mm f3.5.",
+    "coverImage": "assets/shots/isb_2026_curated/t07_ep35_046.jpg",
+    "coverVideo": "assets/videos/isb_2026_curated/t07_ep35_046.mp4",
+    "credits": [
+      {
+        "role": "Dir. Conteúdo",
+        "name": "Vitor Gonc"
+      },
+      {
+        "role": "Coordenação",
+        "name": "Bianca Lombardi Ellwanger"
+      },
+      {
+        "role": "Coordenadora de Comunicação",
+        "name": "Gabriela Zacarias Rassy"
+      },
+      {
+        "role": "Cinegrafista / Videomaker",
+        "name": "Davi Gomes Massari e Vitor Gonc"
+      },
+      {
+        "role": "Logger / Ass. de Edição",
+        "name": "Betânia Dutra de Oliveira"
+      },
+      {
+        "role": "Gestor Redes Sociais (YouTube)",
+        "name": "Gabriel Sartore"
+      }
+    ]
+  },
+  {
+    "id": "isb-2026-ep36",
+    "title": "ISB2026 - Welington Moreira Pimpa e Batucada",
+    "category": "Show Ao Vivo",
+    "year": "2026",
+    "client": "Sesc / Recheio",
+    "duration": "6 Takes & Sequências",
+    "format": "16:9 Full HD / 4K · Cor",
+    "aspectRatio": "16:9 (1920×1080)",
+    "camera": "Blackmagic Pocket 4k (BMPCC 4K), Olympus Em1 mkii, GoPro Hero 5, iPhone 12, iPhone 13",
+    "lenses": "Lumix 25mm f1.7, Olympus Zuiko 12-50mm f3.5, Tamron 70-210mm f2.8, Rokinon 7mm f3.5",
+    "status": "Episódio 36 · Publicado no YouTube",
+    "youtubeUrl": "https://www.youtube.com/watch?v=L32ol50gbyI",
+    "logline": "Episódio 36 da temporada 2026 do Instrumental Sesc Brasil com Welington Moreira Pimpa e Batucada, gravado no Teatro Anchieta (Sesc Consolação).",
+    "synopsis": "Registro de palco e bastidores de Welington Moreira Pimpa e Batucada no episódio 36 da temporada 2026 do Instrumental Sesc Brasil no Teatro Anchieta (Sesc Consolação). Integrantes: Welington Moreira Pimpa, Allan Abbadia, Juninho Alves, Junior Breed, Vanessa Ferreira, Thiago França.",
+    "directorNote": "Captação ágil de palco e bastidores com Blackmagic Pocket 4k e Olympus Em1 mkii, além de GoPro Hero 5 e iPhone 12/13, alternando ópticas Lumix 25mm f1.7, Zuiko 12-50mm f3.5, Tamron 70-210mm f2.8 e Rokinon 7mm f3.5.",
+    "coverImage": "assets/shots/isb_2026_curated/j139_1327_1348.jpg",
+    "coverVideo": "assets/videos/isb_2026_curated/j139_1327_1348.mp4",
+    "credits": [
+      {
+        "role": "Dir. Conteúdo",
+        "name": "Vitor Gonc"
+      },
+      {
+        "role": "Coordenação",
+        "name": "Bianca Lombardi Ellwanger"
+      },
+      {
+        "role": "Coordenadora de Comunicação",
+        "name": "Gabriela Zacarias Rassy"
+      },
+      {
+        "role": "Cinegrafista / Videomaker",
+        "name": "Davi Gomes Massari e Vitor Gonc"
+      },
+      {
+        "role": "Logger / Ass. de Edição",
+        "name": "Betânia Dutra de Oliveira"
+      },
+      {
+        "role": "Gestor Redes Sociais (YouTube)",
+        "name": "Gabriel Sartore"
+      }
+    ]
+  },
+  {
+    "id": "isb-2026-ep37",
+    "title": "ISB2026 - Luan Sodré Quarteto",
+    "category": "Show Ao Vivo",
+    "year": "2026",
+    "client": "Sesc / Recheio",
+    "duration": "4 Takes & Sequências",
+    "format": "16:9 Full HD / 4K · Cor",
+    "aspectRatio": "16:9 (1920×1080)",
+    "camera": "Blackmagic Pocket 4k (BMPCC 4K), Olympus Em1 mkii, GoPro Hero 5, iPhone 12, iPhone 13",
+    "lenses": "Lumix 25mm f1.7, Olympus Zuiko 12-50mm f3.5, Tamron 70-210mm f2.8, Rokinon 7mm f3.5",
+    "status": "Episódio 37 · Publicado no YouTube",
+    "youtubeUrl": "https://www.youtube.com/watch?v=kqkpshugkgo",
+    "logline": "Episódio 37 da temporada 2026 do Instrumental Sesc Brasil com Luan Sodré Quarteto, gravado no Teatro Anchieta (Sesc Consolação).",
+    "synopsis": "Registro de palco e bastidores de Luan Sodré Quarteto no episódio 37 da temporada 2026 do Instrumental Sesc Brasil no Teatro Anchieta (Sesc Consolação). Integrantes: Luan Sodré, Alexandre Vieira, Marcos Santos, Marcelo Pinho.",
+    "directorNote": "Captação ágil de palco e bastidores com Blackmagic Pocket 4k e Olympus Em1 mkii, além de GoPro Hero 5 e iPhone 12/13, alternando ópticas Lumix 25mm f1.7, Zuiko 12-50mm f3.5, Tamron 70-210mm f2.8 e Rokinon 7mm f3.5.",
+    "coverImage": "assets/shots/isb_2026_curated/j145_1383_1379.jpg",
+    "coverVideo": "assets/videos/isb_2026_curated/j145_1383_1379.mp4",
+    "credits": [
+      {
+        "role": "Dir. Conteúdo",
+        "name": "Vitor Gonc"
+      },
+      {
+        "role": "Coordenação",
+        "name": "Bianca Lombardi Ellwanger"
+      },
+      {
+        "role": "Coordenadora de Comunicação",
+        "name": "Gabriela Zacarias Rassy"
+      },
+      {
+        "role": "Cinegrafista / Videomaker",
+        "name": "Davi Gomes Massari e Vitor Gonc"
+      },
+      {
+        "role": "Logger / Ass. de Edição",
+        "name": "Betânia Dutra de Oliveira"
+      },
+      {
+        "role": "Gestor Redes Sociais (YouTube)",
+        "name": "Gabriel Sartore"
+      }
+    ]
+  },
+  {
+    "id": "isb-2026-ep38",
+    "title": "ISB2026 - Neris Rodrigues",
+    "category": "Show Ao Vivo",
+    "year": "2026",
+    "client": "Sesc / Recheio",
+    "duration": "3 Takes & Sequências",
+    "format": "16:9 Full HD / 4K · Cor",
+    "aspectRatio": "16:9 (1920×1080)",
+    "camera": "Blackmagic Pocket 4k (BMPCC 4K), Olympus Em1 mkii, GoPro Hero 5, iPhone 12, iPhone 13",
+    "lenses": "Lumix 25mm f1.7, Olympus Zuiko 12-50mm f3.5, Tamron 70-210mm f2.8, Rokinon 7mm f3.5",
+    "status": "Episódio 38 · Publicado no YouTube",
+    "youtubeUrl": "https://www.youtube.com/watch?v=MYND5sz_GfM",
+    "logline": "Episódio 38 da temporada 2026 do Instrumental Sesc Brasil com Neris Rodrigues, gravado no Teatro Anchieta (Sesc Consolação).",
+    "synopsis": "Registro de palco e bastidores de Neris Rodrigues no episódio 38 da temporada 2026 do Instrumental Sesc Brasil no Teatro Anchieta (Sesc Consolação). Integrantes: Neris Rodrigues, Wilson Alves, Ary Eira, Filipe Galinho, Leonardo Correia, André Balbino.",
+    "directorNote": "Captação ágil de palco e bastidores com Blackmagic Pocket 4k e Olympus Em1 mkii, além de GoPro Hero 5 e iPhone 12/13, alternando ópticas Lumix 25mm f1.7, Zuiko 12-50mm f3.5, Tamron 70-210mm f2.8 e Rokinon 7mm f3.5.",
+    "coverImage": "assets/shots/isb_2026_curated/j149_1446_1441.jpg",
+    "coverVideo": "assets/videos/isb_2026_curated/j149_1446_1441.mp4",
+    "credits": [
+      {
+        "role": "Dir. Conteúdo",
+        "name": "Vitor Gonc"
+      },
+      {
+        "role": "Coordenação",
+        "name": "Bianca Lombardi Ellwanger"
+      },
+      {
+        "role": "Coordenadora de Comunicação",
+        "name": "Gabriela Zacarias Rassy"
+      },
+      {
+        "role": "Cinegrafista / Videomaker",
+        "name": "Davi Gomes Massari e Vitor Gonc"
+      },
+      {
+        "role": "Logger / Ass. de Edição",
+        "name": "Betânia Dutra de Oliveira"
+      },
+      {
+        "role": "Gestor Redes Sociais (YouTube)",
+        "name": "Gabriel Sartore"
+      }
+    ]
+  },
+  {
+    "id": "isb-2026-ep39",
+    "title": "ISB2026 - Thamiris Cunha",
+    "category": "Show Ao Vivo",
+    "year": "2026",
+    "client": "Sesc / Recheio",
+    "duration": "4 Takes & Sequências",
+    "format": "16:9 Full HD / 4K · Cor",
+    "aspectRatio": "16:9 (1920×1080)",
+    "camera": "Blackmagic Pocket 4k (BMPCC 4K), Olympus Em1 mkii, GoPro Hero 5, iPhone 12, iPhone 13",
+    "lenses": "Lumix 25mm f1.7, Olympus Zuiko 12-50mm f3.5, Tamron 70-210mm f2.8, Rokinon 7mm f3.5",
+    "status": "Episódio 39 · Aguardando publicação no YouTube",
+    "youtubeUrl": "",
+    "logline": "Episódio 39 da temporada 2026 do Instrumental Sesc Brasil com Thamiris Cunha, gravado no Teatro Anchieta (Sesc Consolação).",
+    "synopsis": "Registro de palco e bastidores de Thamiris Cunha no episódio 39 da temporada 2026 do Instrumental Sesc Brasil no Teatro Anchieta (Sesc Consolação). Integrantes: Thamiris Cunha, Felipe Jamaica, Evandro Canutto, Almin Bah, Lucas Godoy, João Camilo.",
+    "directorNote": "Captação ágil de palco e bastidores com Blackmagic Pocket 4k e Olympus Em1 mkii, além de GoPro Hero 5 e iPhone 12/13, alternando ópticas Lumix 25mm f1.7, Zuiko 12-50mm f3.5, Tamron 70-210mm f2.8 e Rokinon 7mm f3.5.",
+    "coverImage": "assets/shots/isb_2026_curated/j152_1453_1455.jpg",
+    "coverVideo": "assets/videos/isb_2026_curated/j152_1453_1455.mp4",
     "credits": [
       {
         "role": "Dir. Conteúdo",
@@ -1697,7 +3407,7 @@ window.AWA_PROJECTS = [
 window.AWA_SHOTS = [
   {
     "id": "isb-t01",
-    "projectId": "instrumental-sesc-brasil-2026",
+    "projectId": "isb-2026-ep20",
     "title": "ISB2026 - Raízes do Choro Nordestino",
     "timecode": "00:00:47:10",
     "category": "Show Ao Vivo",
@@ -1749,7 +3459,7 @@ window.AWA_SHOTS = [
   },
   {
     "id": "isb-t02",
-    "projectId": "instrumental-sesc-brasil-2026",
+    "projectId": "isb-2026-ep20",
     "title": "ISB2026 - Raízes do Choro Nordestino",
     "timecode": "00:01:42:16",
     "category": "Show Ao Vivo",
@@ -1800,7 +3510,7 @@ window.AWA_SHOTS = [
   },
   {
     "id": "isb-t03",
-    "projectId": "instrumental-sesc-brasil-2026",
+    "projectId": "isb-2026-ep23",
     "title": "ISB2026 - Teco Cardoso Quarteto",
     "timecode": "00:01:21:15",
     "category": "Show Ao Vivo",
@@ -1847,7 +3557,7 @@ window.AWA_SHOTS = [
   },
   {
     "id": "isb-t04",
-    "projectId": "instrumental-sesc-brasil-2026",
+    "projectId": "isb-2026-ep26",
     "title": "ISB2026 - Cristina Azuma e Marcia Taborda",
     "timecode": "00:01:10:12",
     "category": "Show Ao Vivo",
@@ -1892,7 +3602,7 @@ window.AWA_SHOTS = [
   },
   {
     "id": "isb-t05",
-    "projectId": "instrumental-sesc-brasil-2026",
+    "projectId": "isb-2026-ep29",
     "title": "ISB2026 - Fabio Timbira e Timbiraçu",
     "timecode": "00:03:30:07",
     "category": "Show Ao Vivo",
@@ -1947,7 +3657,7 @@ window.AWA_SHOTS = [
   },
   {
     "id": "isb-t06",
-    "projectId": "instrumental-sesc-brasil-2026",
+    "projectId": "isb-2026-ep29",
     "title": "ISB2026 - Fabio Timbira e Timbiraçu",
     "timecode": "00:01:47:03",
     "category": "Show Ao Vivo",
@@ -2002,7 +3712,7 @@ window.AWA_SHOTS = [
   },
   {
     "id": "isb-t07",
-    "projectId": "instrumental-sesc-brasil-2026",
+    "projectId": "isb-2026-ep35",
     "title": "ISB2026 - Cornucópia Desvairada",
     "timecode": "00:03:44:00",
     "category": "Show Ao Vivo",
@@ -2062,7 +3772,7 @@ window.AWA_SHOTS = [
   },
   {
     "id": "isb-j1",
-    "projectId": "instrumental-sesc-brasil-2026",
+    "projectId": "isb-2026-ep01",
     "title": "ISB2026 - Jazzmin's Big Band",
     "timecode": "00:00:51:20",
     "category": "Show Ao Vivo",
@@ -2125,7 +3835,7 @@ window.AWA_SHOTS = [
   },
   {
     "id": "isb-j2",
-    "projectId": "instrumental-sesc-brasil-2026",
+    "projectId": "isb-2026-ep01",
     "title": "ISB2026 - Jazzmin's Big Band",
     "timecode": "00:02:11:10",
     "category": "Show Ao Vivo",
@@ -2186,7 +3896,7 @@ window.AWA_SHOTS = [
   },
   {
     "id": "isb-j3",
-    "projectId": "instrumental-sesc-brasil-2026",
+    "projectId": "isb-2026-ep02",
     "title": "ISB2026 - Alexandre Vianna Trio",
     "timecode": "00:01:46:11",
     "category": "Show Ao Vivo",
@@ -2235,7 +3945,7 @@ window.AWA_SHOTS = [
   },
   {
     "id": "isb-j4",
-    "projectId": "instrumental-sesc-brasil-2026",
+    "projectId": "isb-2026-ep02",
     "title": "ISB2026 - Alexandre Vianna Trio",
     "timecode": "00:00:59:04",
     "category": "Show Ao Vivo",
@@ -2284,7 +3994,7 @@ window.AWA_SHOTS = [
   },
   {
     "id": "isb-j5",
-    "projectId": "instrumental-sesc-brasil-2026",
+    "projectId": "isb-2026-ep02",
     "title": "ISB2026 - Alexandre Vianna Trio",
     "timecode": "00:01:50:15",
     "category": "Show Ao Vivo",
@@ -2332,7 +4042,7 @@ window.AWA_SHOTS = [
   },
   {
     "id": "isb-j6",
-    "projectId": "instrumental-sesc-brasil-2026",
+    "projectId": "isb-2026-ep03",
     "title": "ISB2026 - Mestre Negro / Andrea Ernest Dias Quarteto / Allan Abbadia / Vanille Goovaerts & Ricardo Herz / Forró das Minas",
     "timecode": "00:00:40:14",
     "category": "Show Ao Vivo",
@@ -2411,7 +4121,7 @@ window.AWA_SHOTS = [
   },
   {
     "id": "isb-j7",
-    "projectId": "instrumental-sesc-brasil-2026",
+    "projectId": "isb-2026-ep04",
     "title": "ISB2026 - Andrea Ernest Dias Quarteto",
     "timecode": "00:02:50:07",
     "category": "Show Ao Vivo",
@@ -2459,7 +4169,7 @@ window.AWA_SHOTS = [
   },
   {
     "id": "isb-j8",
-    "projectId": "instrumental-sesc-brasil-2026",
+    "projectId": "isb-2026-ep04",
     "title": "ISB2026 - Andrea Ernest Dias Quarteto",
     "timecode": "00:02:31:05",
     "category": "Show Ao Vivo",
@@ -2507,7 +4217,7 @@ window.AWA_SHOTS = [
   },
   {
     "id": "isb-j9",
-    "projectId": "instrumental-sesc-brasil-2026",
+    "projectId": "isb-2026-ep04",
     "title": "ISB2026 - Andrea Ernest Dias Quarteto",
     "timecode": "00:03:53:11",
     "category": "Show Ao Vivo",
@@ -2555,7 +4265,7 @@ window.AWA_SHOTS = [
   },
   {
     "id": "isb-j10",
-    "projectId": "instrumental-sesc-brasil-2026",
+    "projectId": "isb-2026-ep05",
     "title": "ISB2026 - Allan Abbadia",
     "timecode": "00:03:28:00",
     "category": "Show Ao Vivo",
@@ -2608,7 +4318,7 @@ window.AWA_SHOTS = [
   },
   {
     "id": "isb-j11",
-    "projectId": "instrumental-sesc-brasil-2026",
+    "projectId": "isb-2026-ep05",
     "title": "ISB2026 - Allan Abbadia",
     "timecode": "00:03:15:18",
     "category": "Show Ao Vivo",
@@ -2660,7 +4370,7 @@ window.AWA_SHOTS = [
   },
   {
     "id": "isb-j12",
-    "projectId": "instrumental-sesc-brasil-2026",
+    "projectId": "isb-2026-ep06",
     "title": "ISB2026 - Vanille Goovaerts & Ricardo Herz",
     "timecode": "00:03:32:07",
     "category": "Show Ao Vivo",
@@ -2706,7 +4416,7 @@ window.AWA_SHOTS = [
   },
   {
     "id": "isb-j13",
-    "projectId": "instrumental-sesc-brasil-2026",
+    "projectId": "isb-2026-ep06",
     "title": "ISB2026 - Vanille Goovaerts & Ricardo Herz",
     "timecode": "00:04:09:10",
     "category": "Show Ao Vivo",
@@ -2752,7 +4462,7 @@ window.AWA_SHOTS = [
   },
   {
     "id": "isb-j14",
-    "projectId": "instrumental-sesc-brasil-2026",
+    "projectId": "isb-2026-ep07",
     "title": "ISB2026 - Esdras Nogueira Quinteto",
     "timecode": "00:01:26:20",
     "category": "Show Ao Vivo",
@@ -2800,7 +4510,7 @@ window.AWA_SHOTS = [
   },
   {
     "id": "isb-j15",
-    "projectId": "instrumental-sesc-brasil-2026",
+    "projectId": "isb-2026-ep07",
     "title": "ISB2026 - Esdras Nogueira Quinteto",
     "timecode": "00:02:50:21",
     "category": "Show Ao Vivo",
@@ -2849,7 +4559,7 @@ window.AWA_SHOTS = [
   },
   {
     "id": "isb-j16",
-    "projectId": "instrumental-sesc-brasil-2026",
+    "projectId": "isb-2026-ep08",
     "title": "ISB2026 - Peu Abrantes Trio",
     "timecode": "00:02:28:20",
     "category": "Show Ao Vivo",
@@ -2896,7 +4606,7 @@ window.AWA_SHOTS = [
   },
   {
     "id": "isb-j17",
-    "projectId": "instrumental-sesc-brasil-2026",
+    "projectId": "isb-2026-ep08",
     "title": "ISB2026 - Peu Abrantes Trio",
     "timecode": "00:02:49:12",
     "category": "Show Ao Vivo",
@@ -2943,7 +4653,7 @@ window.AWA_SHOTS = [
   },
   {
     "id": "isb-j18",
-    "projectId": "instrumental-sesc-brasil-2026",
+    "projectId": "isb-2026-ep09",
     "title": "ISB2026 - Ariane Rodrigues",
     "timecode": "00:02:54:10",
     "category": "Show Ao Vivo",
@@ -2993,7 +4703,7 @@ window.AWA_SHOTS = [
   },
   {
     "id": "isb-j19",
-    "projectId": "instrumental-sesc-brasil-2026",
+    "projectId": "isb-2026-ep09",
     "title": "ISB2026 - Ariane Rodrigues",
     "timecode": "00:01:47:22",
     "category": "Show Ao Vivo",
@@ -3044,7 +4754,7 @@ window.AWA_SHOTS = [
   },
   {
     "id": "isb-j20",
-    "projectId": "instrumental-sesc-brasil-2026",
+    "projectId": "isb-2026-ep09",
     "title": "ISB2026 - Ariane Rodrigues",
     "timecode": "00:02:23:12",
     "category": "Show Ao Vivo",
@@ -3093,7 +4803,7 @@ window.AWA_SHOTS = [
   },
   {
     "id": "isb-j21",
-    "projectId": "instrumental-sesc-brasil-2026",
+    "projectId": "isb-2026-ep10",
     "title": "ISB2026 - Duo Mica e Caito Marcondes",
     "timecode": "00:03:43:18",
     "category": "Show Ao Vivo",
@@ -3141,7 +4851,7 @@ window.AWA_SHOTS = [
   },
   {
     "id": "isb-j22",
-    "projectId": "instrumental-sesc-brasil-2026",
+    "projectId": "isb-2026-ep10",
     "title": "ISB2026 - Duo Mica e Caito Marcondes",
     "timecode": "00:02:42:10",
     "category": "Show Ao Vivo",
@@ -3189,7 +4899,7 @@ window.AWA_SHOTS = [
   },
   {
     "id": "isb-j23",
-    "projectId": "instrumental-sesc-brasil-2026",
+    "projectId": "isb-2026-ep07",
     "title": "ISB2026 - Esdras Nogueira Quinteto",
     "timecode": "00:02:55:17",
     "category": "Show Ao Vivo",
@@ -3237,7 +4947,7 @@ window.AWA_SHOTS = [
   },
   {
     "id": "isb-j24",
-    "projectId": "instrumental-sesc-brasil-2026",
+    "projectId": "isb-2026-ep06",
     "title": "ISB2026 - Vanille Goovaerts & Ricardo Herz",
     "timecode": "00:01:06:10",
     "category": "Show Ao Vivo",
@@ -3282,7 +4992,7 @@ window.AWA_SHOTS = [
   },
   {
     "id": "isb-j25",
-    "projectId": "instrumental-sesc-brasil-2026",
+    "projectId": "isb-2026-ep06",
     "title": "ISB2026 - Vanille Goovaerts & Ricardo Herz",
     "timecode": "00:03:36:03",
     "category": "Show Ao Vivo",
@@ -3327,7 +5037,7 @@ window.AWA_SHOTS = [
   },
   {
     "id": "isb-j26",
-    "projectId": "instrumental-sesc-brasil-2026",
+    "projectId": "isb-2026-ep05",
     "title": "ISB2026 - Allan Abbadia",
     "timecode": "00:00:52:18",
     "category": "Show Ao Vivo",
@@ -3377,7 +5087,7 @@ window.AWA_SHOTS = [
   },
   {
     "id": "isb-j27",
-    "projectId": "instrumental-sesc-brasil-2026",
+    "projectId": "isb-2026-ep10",
     "title": "ISB2026 - Duo Mica e Caito Marcondes",
     "timecode": "00:03:46:12",
     "category": "Show Ao Vivo",
@@ -3425,7 +5135,7 @@ window.AWA_SHOTS = [
   },
   {
     "id": "isb-j28",
-    "projectId": "instrumental-sesc-brasil-2026",
+    "projectId": "isb-2026-ep10",
     "title": "ISB2026 - Duo Mica e Caito Marcondes",
     "timecode": "00:03:11:21",
     "category": "Show Ao Vivo",
@@ -3472,7 +5182,7 @@ window.AWA_SHOTS = [
   },
   {
     "id": "isb-j29",
-    "projectId": "instrumental-sesc-brasil-2026",
+    "projectId": "isb-2026-ep11",
     "title": "ISB2026 - Grupo Batuque Negro",
     "timecode": "00:00:47:23",
     "category": "Show Ao Vivo",
@@ -3522,7 +5232,7 @@ window.AWA_SHOTS = [
   },
   {
     "id": "isb-j30",
-    "projectId": "instrumental-sesc-brasil-2026",
+    "projectId": "isb-2026-ep11",
     "title": "ISB2026 - Grupo Batuque Negro",
     "timecode": "00:02:20:07",
     "category": "Show Ao Vivo",
@@ -3573,7 +5283,7 @@ window.AWA_SHOTS = [
   },
   {
     "id": "isb-j31",
-    "projectId": "instrumental-sesc-brasil-2026",
+    "projectId": "isb-2026-ep12",
     "title": "ISB2026 - Alana Ananias",
     "timecode": "00:02:03:15",
     "category": "Show Ao Vivo",
@@ -3622,7 +5332,7 @@ window.AWA_SHOTS = [
   },
   {
     "id": "isb-j32",
-    "projectId": "instrumental-sesc-brasil-2026",
+    "projectId": "isb-2026-ep12",
     "title": "ISB2026 - Alana Ananias",
     "timecode": "00:01:17:19",
     "category": "Show Ao Vivo",
@@ -3672,7 +5382,7 @@ window.AWA_SHOTS = [
   },
   {
     "id": "isb-j33",
-    "projectId": "instrumental-sesc-brasil-2026",
+    "projectId": "isb-2026-ep12",
     "title": "ISB2026 - Alana Ananias",
     "timecode": "00:00:58:00",
     "category": "Show Ao Vivo",
@@ -3722,7 +5432,7 @@ window.AWA_SHOTS = [
   },
   {
     "id": "isb-j34",
-    "projectId": "instrumental-sesc-brasil-2026",
+    "projectId": "isb-2026-ep12",
     "title": "ISB2026 - Alana Ananias",
     "timecode": "00:01:31:09",
     "category": "Show Ao Vivo",
@@ -3773,7 +5483,7 @@ window.AWA_SHOTS = [
   },
   {
     "id": "isb-j35",
-    "projectId": "instrumental-sesc-brasil-2026",
+    "projectId": "isb-2026-ep12",
     "title": "ISB2026 - Alana Ananias",
     "timecode": "00:02:58:12",
     "category": "Show Ao Vivo",
@@ -3823,7 +5533,7 @@ window.AWA_SHOTS = [
   },
   {
     "id": "isb-j36",
-    "projectId": "instrumental-sesc-brasil-2026",
+    "projectId": "isb-2026-ep12",
     "title": "ISB2026 - Alana Ananias",
     "timecode": "00:02:20:14",
     "category": "Show Ao Vivo",
@@ -3873,7 +5583,7 @@ window.AWA_SHOTS = [
   },
   {
     "id": "isb-j37",
-    "projectId": "instrumental-sesc-brasil-2026",
+    "projectId": "isb-2026-ep12",
     "title": "ISB2026 - Alana Ananias",
     "timecode": "00:02:42:02",
     "category": "Show Ao Vivo",
@@ -3922,7 +5632,7 @@ window.AWA_SHOTS = [
   },
   {
     "id": "isb-j38",
-    "projectId": "instrumental-sesc-brasil-2026",
+    "projectId": "isb-2026-ep13",
     "title": "ISB2026 - Fábio Leandro",
     "timecode": "00:00:56:06",
     "category": "Show Ao Vivo",
@@ -3965,7 +5675,7 @@ window.AWA_SHOTS = [
   },
   {
     "id": "isb-j39",
-    "projectId": "instrumental-sesc-brasil-2026",
+    "projectId": "isb-2026-ep13",
     "title": "ISB2026 - Fábio Leandro",
     "timecode": "00:01:07:23",
     "category": "Show Ao Vivo",
@@ -4009,7 +5719,7 @@ window.AWA_SHOTS = [
   },
   {
     "id": "isb-j40",
-    "projectId": "instrumental-sesc-brasil-2026",
+    "projectId": "isb-2026-ep13",
     "title": "ISB2026 - Fábio Leandro",
     "timecode": "00:02:26:14",
     "category": "Show Ao Vivo",
@@ -4053,7 +5763,7 @@ window.AWA_SHOTS = [
   },
   {
     "id": "isb-j41",
-    "projectId": "instrumental-sesc-brasil-2026",
+    "projectId": "isb-2026-ep14",
     "title": "ISB2026 - Forró das Minas",
     "timecode": "00:01:08:22",
     "category": "Show Ao Vivo",
@@ -4106,7 +5816,7 @@ window.AWA_SHOTS = [
   },
   {
     "id": "isb-j42",
-    "projectId": "instrumental-sesc-brasil-2026",
+    "projectId": "isb-2026-ep14",
     "title": "ISB2026 - Forró das Minas",
     "timecode": "00:02:30:00",
     "category": "Show Ao Vivo",
@@ -4159,7 +5869,7 @@ window.AWA_SHOTS = [
   },
   {
     "id": "isb-j43",
-    "projectId": "instrumental-sesc-brasil-2026",
+    "projectId": "isb-2026-ep14",
     "title": "ISB2026 - Forró das Minas",
     "timecode": "00:02:15:00",
     "category": "Show Ao Vivo",
@@ -4212,7 +5922,7 @@ window.AWA_SHOTS = [
   },
   {
     "id": "isb-j44",
-    "projectId": "instrumental-sesc-brasil-2026",
+    "projectId": "isb-2026-ep14",
     "title": "ISB2026 - Forró das Minas",
     "timecode": "00:02:26:23",
     "category": "Show Ao Vivo",
@@ -4265,7 +5975,7 @@ window.AWA_SHOTS = [
   },
   {
     "id": "isb-j45",
-    "projectId": "instrumental-sesc-brasil-2026",
+    "projectId": "isb-2026-ep14",
     "title": "ISB2026 - Forró das Minas",
     "timecode": "00:03:11:00",
     "category": "Show Ao Vivo",
@@ -4318,7 +6028,7 @@ window.AWA_SHOTS = [
   },
   {
     "id": "isb-j46",
-    "projectId": "instrumental-sesc-brasil-2026",
+    "projectId": "isb-2026-ep15",
     "title": "ISB2026 - Trio Solar",
     "timecode": "00:01:05:23",
     "category": "Show Ao Vivo",
@@ -4365,7 +6075,7 @@ window.AWA_SHOTS = [
   },
   {
     "id": "isb-j47",
-    "projectId": "instrumental-sesc-brasil-2026",
+    "projectId": "isb-2026-ep15",
     "title": "ISB2026 - Trio Solar",
     "timecode": "00:01:49:17",
     "category": "Show Ao Vivo",
@@ -4410,7 +6120,7 @@ window.AWA_SHOTS = [
   },
   {
     "id": "isb-j48",
-    "projectId": "instrumental-sesc-brasil-2026",
+    "projectId": "isb-2026-ep15",
     "title": "ISB2026 - Trio Solar",
     "timecode": "00:01:45:15",
     "category": "Show Ao Vivo",
@@ -4456,7 +6166,7 @@ window.AWA_SHOTS = [
   },
   {
     "id": "isb-j49",
-    "projectId": "instrumental-sesc-brasil-2026",
+    "projectId": "isb-2026-ep15",
     "title": "ISB2026 - Trio Solar",
     "timecode": "00:03:09:00",
     "category": "Show Ao Vivo",
@@ -4502,7 +6212,7 @@ window.AWA_SHOTS = [
   },
   {
     "id": "isb-j50",
-    "projectId": "instrumental-sesc-brasil-2026",
+    "projectId": "isb-2026-ep15",
     "title": "ISB2026 - Trio Solar",
     "timecode": "00:02:36:13",
     "category": "Show Ao Vivo",
@@ -4548,7 +6258,7 @@ window.AWA_SHOTS = [
   },
   {
     "id": "isb-j51",
-    "projectId": "instrumental-sesc-brasil-2026",
+    "projectId": "isb-2026-ep16",
     "title": "ISB2026 - Bruno Migotto e o Instituto",
     "timecode": "00:01:08:19",
     "category": "Show Ao Vivo",
@@ -4600,7 +6310,7 @@ window.AWA_SHOTS = [
   },
   {
     "id": "isb-j52",
-    "projectId": "instrumental-sesc-brasil-2026",
+    "projectId": "isb-2026-ep16",
     "title": "ISB2026 - Bruno Migotto e o Instituto",
     "timecode": "00:01:57:15",
     "category": "Show Ao Vivo",
@@ -4651,7 +6361,7 @@ window.AWA_SHOTS = [
   },
   {
     "id": "isb-j53",
-    "projectId": "instrumental-sesc-brasil-2026",
+    "projectId": "isb-2026-ep16",
     "title": "ISB2026 - Bruno Migotto e o Instituto",
     "timecode": "00:02:17:15",
     "category": "Show Ao Vivo",
@@ -4702,7 +6412,7 @@ window.AWA_SHOTS = [
   },
   {
     "id": "isb-j54",
-    "projectId": "instrumental-sesc-brasil-2026",
+    "projectId": "isb-2026-ep16",
     "title": "ISB2026 - Bruno Migotto e o Instituto",
     "timecode": "00:02:25:07",
     "category": "Show Ao Vivo",
@@ -4753,7 +6463,7 @@ window.AWA_SHOTS = [
   },
   {
     "id": "isb-j55",
-    "projectId": "instrumental-sesc-brasil-2026",
+    "projectId": "isb-2026-ep17",
     "title": "ISB2026 - Claudia Castelo Branco",
     "timecode": "00:01:27:09",
     "category": "Show Ao Vivo",
@@ -4797,7 +6507,7 @@ window.AWA_SHOTS = [
   },
   {
     "id": "isb-j56",
-    "projectId": "instrumental-sesc-brasil-2026",
+    "projectId": "isb-2026-ep17",
     "title": "ISB2026 - Claudia Castelo Branco",
     "timecode": "00:01:18:09",
     "category": "Show Ao Vivo",
@@ -4842,7 +6552,7 @@ window.AWA_SHOTS = [
   },
   {
     "id": "isb-j57",
-    "projectId": "instrumental-sesc-brasil-2026",
+    "projectId": "isb-2026-ep18",
     "title": "ISB2026 - Evandro Gracelli & BrAzulcaJá",
     "timecode": "00:01:59:03",
     "category": "Show Ao Vivo",
@@ -4890,7 +6600,7 @@ window.AWA_SHOTS = [
   },
   {
     "id": "isb-j58",
-    "projectId": "instrumental-sesc-brasil-2026",
+    "projectId": "isb-2026-ep18",
     "title": "ISB2026 - Evandro Gracelli & BrAzulcaJá",
     "timecode": "00:01:17:20",
     "category": "Show Ao Vivo",
@@ -4939,7 +6649,7 @@ window.AWA_SHOTS = [
   },
   {
     "id": "isb-j59",
-    "projectId": "instrumental-sesc-brasil-2026",
+    "projectId": "isb-2026-ep18",
     "title": "ISB2026 - Evandro Gracelli & BrAzulcaJá",
     "timecode": "00:01:24:05",
     "category": "Show Ao Vivo",
@@ -4989,7 +6699,7 @@ window.AWA_SHOTS = [
   },
   {
     "id": "isb-j60",
-    "projectId": "instrumental-sesc-brasil-2026",
+    "projectId": "isb-2026-ep19",
     "title": "ISB2026 - Fábio Peron e Lucas Rocha",
     "timecode": "00:00:52:10",
     "category": "Show Ao Vivo",
@@ -5036,7 +6746,7 @@ window.AWA_SHOTS = [
   },
   {
     "id": "isb-j61",
-    "projectId": "instrumental-sesc-brasil-2026",
+    "projectId": "isb-2026-ep19",
     "title": "ISB2026 - Fábio Peron e Lucas Rocha",
     "timecode": "00:01:10:10",
     "category": "Show Ao Vivo",
@@ -5082,7 +6792,7 @@ window.AWA_SHOTS = [
   },
   {
     "id": "isb-j62",
-    "projectId": "instrumental-sesc-brasil-2026",
+    "projectId": "isb-2026-ep19",
     "title": "ISB2026 - Fábio Peron e Lucas Rocha",
     "timecode": "00:01:52:07",
     "category": "Show Ao Vivo",
@@ -5128,7 +6838,7 @@ window.AWA_SHOTS = [
   },
   {
     "id": "isb-j63",
-    "projectId": "instrumental-sesc-brasil-2026",
+    "projectId": "isb-2026-ep19",
     "title": "ISB2026 - Fábio Peron e Lucas Rocha",
     "timecode": "00:02:54:09",
     "category": "Show Ao Vivo",
@@ -5175,7 +6885,7 @@ window.AWA_SHOTS = [
   },
   {
     "id": "isb-j64",
-    "projectId": "instrumental-sesc-brasil-2026",
+    "projectId": "isb-2026-ep20",
     "title": "ISB2026 - Raízes do Choro Nordestino",
     "timecode": "00:02:19:03",
     "category": "Show Ao Vivo",
@@ -5226,7 +6936,7 @@ window.AWA_SHOTS = [
   },
   {
     "id": "isb-j65",
-    "projectId": "instrumental-sesc-brasil-2026",
+    "projectId": "isb-2026-ep20",
     "title": "ISB2026 - Raízes do Choro Nordestino",
     "timecode": "00:01:27:21",
     "category": "Show Ao Vivo",
@@ -5277,7 +6987,7 @@ window.AWA_SHOTS = [
   },
   {
     "id": "isb-j66",
-    "projectId": "instrumental-sesc-brasil-2026",
+    "projectId": "isb-2026-ep20",
     "title": "ISB2026 - Raízes do Choro Nordestino",
     "timecode": "00:01:26:02",
     "category": "Show Ao Vivo",
@@ -5330,7 +7040,7 @@ window.AWA_SHOTS = [
   },
   {
     "id": "isb-j67",
-    "projectId": "instrumental-sesc-brasil-2026",
+    "projectId": "isb-2026-ep20",
     "title": "ISB2026 - Raízes do Choro Nordestino",
     "timecode": "00:01:19:13",
     "category": "Show Ao Vivo",
@@ -5382,7 +7092,7 @@ window.AWA_SHOTS = [
   },
   {
     "id": "isb-j68",
-    "projectId": "instrumental-sesc-brasil-2026",
+    "projectId": "isb-2026-ep21",
     "title": "ISB2026 - Conde Favela Sexteto",
     "timecode": "00:00:52:02",
     "category": "Show Ao Vivo",
@@ -5431,7 +7141,7 @@ window.AWA_SHOTS = [
   },
   {
     "id": "isb-j69",
-    "projectId": "instrumental-sesc-brasil-2026",
+    "projectId": "isb-2026-ep21",
     "title": "ISB2026 - Conde Favela Sexteto",
     "timecode": "00:01:00:01",
     "category": "Show Ao Vivo",
@@ -5480,7 +7190,7 @@ window.AWA_SHOTS = [
   },
   {
     "id": "isb-j70",
-    "projectId": "instrumental-sesc-brasil-2026",
+    "projectId": "isb-2026-ep21",
     "title": "ISB2026 - Conde Favela Sexteto",
     "timecode": "00:02:27:12",
     "category": "Show Ao Vivo",
@@ -5528,7 +7238,7 @@ window.AWA_SHOTS = [
   },
   {
     "id": "isb-j71",
-    "projectId": "instrumental-sesc-brasil-2026",
+    "projectId": "isb-2026-ep21",
     "title": "ISB2026 - Conde Favela Sexteto",
     "timecode": "00:03:25:04",
     "category": "Show Ao Vivo",
@@ -5577,7 +7287,7 @@ window.AWA_SHOTS = [
   },
   {
     "id": "isb-j72",
-    "projectId": "instrumental-sesc-brasil-2026",
+    "projectId": "isb-2026-ep21",
     "title": "ISB2026 - Conde Favela Sexteto",
     "timecode": "00:02:11:23",
     "category": "Show Ao Vivo",
@@ -5626,7 +7336,7 @@ window.AWA_SHOTS = [
   },
   {
     "id": "isb-j73",
-    "projectId": "instrumental-sesc-brasil-2026",
+    "projectId": "isb-2026-ep22",
     "title": "ISB2026 - Portunhol Selvagem",
     "timecode": "00:01:26:23",
     "category": "Show Ao Vivo",
@@ -5678,7 +7388,7 @@ window.AWA_SHOTS = [
   },
   {
     "id": "isb-j74",
-    "projectId": "instrumental-sesc-brasil-2026",
+    "projectId": "isb-2026-ep22",
     "title": "ISB2026 - Portunhol Selvagem",
     "timecode": "00:01:18:10",
     "category": "Show Ao Vivo",
@@ -5730,7 +7440,7 @@ window.AWA_SHOTS = [
   },
   {
     "id": "isb-j75",
-    "projectId": "instrumental-sesc-brasil-2026",
+    "projectId": "isb-2026-ep22",
     "title": "ISB2026 - Portunhol Selvagem",
     "timecode": "00:01:14:09",
     "category": "Show Ao Vivo",
@@ -5784,7 +7494,7 @@ window.AWA_SHOTS = [
   },
   {
     "id": "isb-j76",
-    "projectId": "instrumental-sesc-brasil-2026",
+    "projectId": "isb-2026-ep23",
     "title": "ISB2026 - Teco Cardoso Quarteto",
     "timecode": "00:01:40:13",
     "category": "Show Ao Vivo",
@@ -5831,7 +7541,7 @@ window.AWA_SHOTS = [
   },
   {
     "id": "isb-j77",
-    "projectId": "instrumental-sesc-brasil-2026",
+    "projectId": "isb-2026-ep23",
     "title": "ISB2026 - Teco Cardoso Quarteto",
     "timecode": "00:02:11:19",
     "category": "Show Ao Vivo",
@@ -5879,7 +7589,7 @@ window.AWA_SHOTS = [
   },
   {
     "id": "isb-j78",
-    "projectId": "instrumental-sesc-brasil-2026",
+    "projectId": "isb-2026-ep24",
     "title": "ISB2026 - Daniel D'Alcântara Quarteto",
     "timecode": "00:00:10:23",
     "category": "Show Ao Vivo",
@@ -5926,7 +7636,7 @@ window.AWA_SHOTS = [
   },
   {
     "id": "isb-j79",
-    "projectId": "instrumental-sesc-brasil-2026",
+    "projectId": "isb-2026-ep24",
     "title": "ISB2026 - Daniel D'Alcântara Quarteto",
     "timecode": "00:00:18:12",
     "category": "Show Ao Vivo",
@@ -5974,7 +7684,7 @@ window.AWA_SHOTS = [
   },
   {
     "id": "isb-j80",
-    "projectId": "instrumental-sesc-brasil-2026",
+    "projectId": "isb-2026-ep25",
     "title": "ISB2026 - Maria Clara Valle Trio",
     "timecode": "00:02:24:07",
     "category": "Show Ao Vivo",
@@ -6022,7 +7732,7 @@ window.AWA_SHOTS = [
   },
   {
     "id": "isb-j81",
-    "projectId": "instrumental-sesc-brasil-2026",
+    "projectId": "isb-2026-ep25",
     "title": "ISB2026 - Maria Clara Valle Trio",
     "timecode": "00:02:37:10",
     "category": "Show Ao Vivo",
@@ -6069,7 +7779,7 @@ window.AWA_SHOTS = [
   },
   {
     "id": "isb-j82",
-    "projectId": "instrumental-sesc-brasil-2026",
+    "projectId": "isb-2026-ep25",
     "title": "ISB2026 - Maria Clara Valle Trio",
     "timecode": "00:01:29:19",
     "category": "Show Ao Vivo",
@@ -6118,7 +7828,7 @@ window.AWA_SHOTS = [
   },
   {
     "id": "isb-j83",
-    "projectId": "instrumental-sesc-brasil-2026",
+    "projectId": "isb-2026-ep25",
     "title": "ISB2026 - Maria Clara Valle Trio",
     "timecode": "00:01:50:11",
     "category": "Show Ao Vivo",
@@ -6167,7 +7877,7 @@ window.AWA_SHOTS = [
   },
   {
     "id": "isb-j84",
-    "projectId": "instrumental-sesc-brasil-2026",
+    "projectId": "isb-2026-ep26",
     "title": "ISB2026 - Cristina Azuma e Marcia Taborda",
     "timecode": "00:01:25:20",
     "category": "Show Ao Vivo",
@@ -6212,7 +7922,7 @@ window.AWA_SHOTS = [
   },
   {
     "id": "isb-j85",
-    "projectId": "instrumental-sesc-brasil-2026",
+    "projectId": "isb-2026-ep26",
     "title": "ISB2026 - Cristina Azuma e Marcia Taborda",
     "timecode": "00:00:54:01",
     "category": "Show Ao Vivo",
@@ -6257,7 +7967,7 @@ window.AWA_SHOTS = [
   },
   {
     "id": "isb-j86",
-    "projectId": "instrumental-sesc-brasil-2026",
+    "projectId": "isb-2026-ep26",
     "title": "ISB2026 - Cristina Azuma e Marcia Taborda",
     "timecode": "00:01:49:02",
     "category": "Show Ao Vivo",
@@ -6301,7 +8011,7 @@ window.AWA_SHOTS = [
   },
   {
     "id": "isb-j87",
-    "projectId": "instrumental-sesc-brasil-2026",
+    "projectId": "isb-2026-ep26",
     "title": "ISB2026 - Cristina Azuma e Marcia Taborda",
     "timecode": "00:02:03:08",
     "category": "Show Ao Vivo",
@@ -6348,7 +8058,7 @@ window.AWA_SHOTS = [
   },
   {
     "id": "isb-j88",
-    "projectId": "instrumental-sesc-brasil-2026",
+    "projectId": "isb-2026-ep27",
     "title": "ISB2026 - Roberto Sion",
     "timecode": "00:02:12:09",
     "category": "Show Ao Vivo",
@@ -6398,7 +8108,7 @@ window.AWA_SHOTS = [
   },
   {
     "id": "isb-j89",
-    "projectId": "instrumental-sesc-brasil-2026",
+    "projectId": "isb-2026-ep27",
     "title": "ISB2026 - Roberto Sion",
     "timecode": "00:00:49:19",
     "category": "Show Ao Vivo",
@@ -6449,7 +8159,7 @@ window.AWA_SHOTS = [
   },
   {
     "id": "isb-j90",
-    "projectId": "instrumental-sesc-brasil-2026",
+    "projectId": "isb-2026-ep27",
     "title": "ISB2026 - Roberto Sion",
     "timecode": "00:01:41:23",
     "category": "Show Ao Vivo",
@@ -6500,7 +8210,7 @@ window.AWA_SHOTS = [
   },
   {
     "id": "isb-j91",
-    "projectId": "instrumental-sesc-brasil-2026",
+    "projectId": "isb-2026-ep27",
     "title": "ISB2026 - Roberto Sion",
     "timecode": "00:01:22:20",
     "category": "Show Ao Vivo",
@@ -6550,7 +8260,7 @@ window.AWA_SHOTS = [
   },
   {
     "id": "isb-j92",
-    "projectId": "instrumental-sesc-brasil-2026",
+    "projectId": "isb-2026-ep27",
     "title": "ISB2026 - Roberto Sion",
     "timecode": "00:02:34:21",
     "category": "Show Ao Vivo",
@@ -6601,7 +8311,7 @@ window.AWA_SHOTS = [
   },
   {
     "id": "isb-j93",
-    "projectId": "instrumental-sesc-brasil-2026",
+    "projectId": "isb-2026-ep27",
     "title": "ISB2026 - Roberto Sion",
     "timecode": "00:02:49:09",
     "category": "Show Ao Vivo",
@@ -6651,7 +8361,7 @@ window.AWA_SHOTS = [
   },
   {
     "id": "isb-j94",
-    "projectId": "instrumental-sesc-brasil-2026",
+    "projectId": "isb-2026-ep28",
     "title": "ISB2026 - Javiera Hunfan e Regional Jacarandá",
     "timecode": "00:01:10:18",
     "category": "Show Ao Vivo",
@@ -6706,7 +8416,7 @@ window.AWA_SHOTS = [
   },
   {
     "id": "isb-j95",
-    "projectId": "instrumental-sesc-brasil-2026",
+    "projectId": "isb-2026-ep28",
     "title": "ISB2026 - Javiera Hunfan e Regional Jacarandá",
     "timecode": "00:01:32:03",
     "category": "Show Ao Vivo",
@@ -6761,7 +8471,7 @@ window.AWA_SHOTS = [
   },
   {
     "id": "isb-j96",
-    "projectId": "instrumental-sesc-brasil-2026",
+    "projectId": "isb-2026-ep28",
     "title": "ISB2026 - Javiera Hunfan e Regional Jacarandá",
     "timecode": "00:01:30:11",
     "category": "Show Ao Vivo",
@@ -6816,7 +8526,7 @@ window.AWA_SHOTS = [
   },
   {
     "id": "isb-j97",
-    "projectId": "instrumental-sesc-brasil-2026",
+    "projectId": "isb-2026-ep28",
     "title": "ISB2026 - Javiera Hunfan e Regional Jacarandá",
     "timecode": "00:01:54:10",
     "category": "Show Ao Vivo",
@@ -6872,7 +8582,7 @@ window.AWA_SHOTS = [
   },
   {
     "id": "isb-j98",
-    "projectId": "instrumental-sesc-brasil-2026",
+    "projectId": "isb-2026-ep28",
     "title": "ISB2026 - Javiera Hunfan e Regional Jacarandá",
     "timecode": "00:02:53:13",
     "category": "Show Ao Vivo",
@@ -6928,7 +8638,7 @@ window.AWA_SHOTS = [
   },
   {
     "id": "isb-j99",
-    "projectId": "instrumental-sesc-brasil-2026",
+    "projectId": "isb-2026-ep29",
     "title": "ISB2026 - Fabio Timbira e Timbiraçu",
     "timecode": "00:01:22:13",
     "category": "Show Ao Vivo",
@@ -6983,7 +8693,7 @@ window.AWA_SHOTS = [
   },
   {
     "id": "isb-j100",
-    "projectId": "instrumental-sesc-brasil-2026",
+    "projectId": "isb-2026-ep29",
     "title": "ISB2026 - Fabio Timbira e Timbiraçu",
     "timecode": "00:01:40:14",
     "category": "Show Ao Vivo",
@@ -7038,7 +8748,7 @@ window.AWA_SHOTS = [
   },
   {
     "id": "isb-j101",
-    "projectId": "instrumental-sesc-brasil-2026",
+    "projectId": "isb-2026-ep29",
     "title": "ISB2026 - Fabio Timbira e Timbiraçu",
     "timecode": "00:01:16:19",
     "category": "Show Ao Vivo",
@@ -7094,7 +8804,7 @@ window.AWA_SHOTS = [
   },
   {
     "id": "isb-j102",
-    "projectId": "instrumental-sesc-brasil-2026",
+    "projectId": "isb-2026-ep30",
     "title": "ISB2026 - Murillo da Rós Trio",
     "timecode": "00:01:18:22",
     "category": "Show Ao Vivo",
@@ -7142,7 +8852,7 @@ window.AWA_SHOTS = [
   },
   {
     "id": "isb-j103",
-    "projectId": "instrumental-sesc-brasil-2026",
+    "projectId": "isb-2026-ep30",
     "title": "ISB2026 - Murillo da Rós Trio",
     "timecode": "00:02:24:13",
     "category": "Show Ao Vivo",
@@ -7191,7 +8901,7 @@ window.AWA_SHOTS = [
   },
   {
     "id": "isb-j104",
-    "projectId": "instrumental-sesc-brasil-2026",
+    "projectId": "isb-2026-ep31",
     "title": "ISB2026 - Irmãos & Brothers",
     "timecode": "00:00:49:23",
     "category": "Show Ao Vivo",
@@ -7239,7 +8949,7 @@ window.AWA_SHOTS = [
   },
   {
     "id": "isb-j105",
-    "projectId": "instrumental-sesc-brasil-2026",
+    "projectId": "isb-2026-ep31",
     "title": "ISB2026 - Irmãos & Brothers",
     "timecode": "00:02:45:13",
     "category": "Show Ao Vivo",
@@ -7287,7 +8997,7 @@ window.AWA_SHOTS = [
   },
   {
     "id": "isb-j106",
-    "projectId": "instrumental-sesc-brasil-2026",
+    "projectId": "isb-2026-ep31",
     "title": "ISB2026 - Irmãos & Brothers",
     "timecode": "00:03:40:00",
     "category": "Show Ao Vivo",
@@ -7335,7 +9045,7 @@ window.AWA_SHOTS = [
   },
   {
     "id": "isb-j107",
-    "projectId": "instrumental-sesc-brasil-2026",
+    "projectId": "isb-2026-ep31",
     "title": "ISB2026 - Irmãos & Brothers",
     "timecode": "00:02:01:15",
     "category": "Show Ao Vivo",
@@ -7382,7 +9092,7 @@ window.AWA_SHOTS = [
   },
   {
     "id": "isb-j108",
-    "projectId": "instrumental-sesc-brasil-2026",
+    "projectId": "isb-2026-ep31",
     "title": "ISB2026 - Irmãos & Brothers",
     "timecode": "00:02:42:20",
     "category": "Show Ao Vivo",
@@ -7429,7 +9139,7 @@ window.AWA_SHOTS = [
   },
   {
     "id": "isb-j109",
-    "projectId": "instrumental-sesc-brasil-2026",
+    "projectId": "isb-2026-ep31",
     "title": "ISB2026 - Irmãos & Brothers",
     "timecode": "00:03:49:05",
     "category": "Show Ao Vivo",
@@ -7476,7 +9186,7 @@ window.AWA_SHOTS = [
   },
   {
     "id": "isb-j110",
-    "projectId": "instrumental-sesc-brasil-2026",
+    "projectId": "isb-2026-ep31",
     "title": "ISB2026 - Irmãos & Brothers",
     "timecode": "00:02:20:14",
     "category": "Show Ao Vivo",
@@ -7524,7 +9234,7 @@ window.AWA_SHOTS = [
   },
   {
     "id": "isb-j111",
-    "projectId": "instrumental-sesc-brasil-2026",
+    "projectId": "isb-2026-ep32",
     "title": "ISB2026 - Otis Selimane",
     "timecode": "00:01:04:09",
     "category": "Show Ao Vivo",
@@ -7572,7 +9282,7 @@ window.AWA_SHOTS = [
   },
   {
     "id": "isb-j112",
-    "projectId": "instrumental-sesc-brasil-2026",
+    "projectId": "isb-2026-ep32",
     "title": "ISB2026 - Otis Selimane",
     "timecode": "00:01:42:17",
     "category": "Show Ao Vivo",
@@ -7619,7 +9329,7 @@ window.AWA_SHOTS = [
   },
   {
     "id": "isb-j113",
-    "projectId": "instrumental-sesc-brasil-2026",
+    "projectId": "isb-2026-ep32",
     "title": "ISB2026 - Otis Selimane",
     "timecode": "00:03:28:01",
     "category": "Show Ao Vivo",
@@ -7667,7 +9377,7 @@ window.AWA_SHOTS = [
   },
   {
     "id": "isb-j114",
-    "projectId": "instrumental-sesc-brasil-2026",
+    "projectId": "isb-2026-ep32",
     "title": "ISB2026 - Otis Selimane",
     "timecode": "00:02:02:06",
     "category": "Show Ao Vivo",
@@ -7716,7 +9426,7 @@ window.AWA_SHOTS = [
   },
   {
     "id": "isb-j115",
-    "projectId": "instrumental-sesc-brasil-2026",
+    "projectId": "isb-2026-ep32",
     "title": "ISB2026 - Otis Selimane",
     "timecode": "00:02:16:17",
     "category": "Show Ao Vivo",
@@ -7764,7 +9474,7 @@ window.AWA_SHOTS = [
   },
   {
     "id": "isb-j116",
-    "projectId": "instrumental-sesc-brasil-2026",
+    "projectId": "isb-2026-ep32",
     "title": "ISB2026 - Otis Selimane",
     "timecode": "00:01:30:11",
     "category": "Show Ao Vivo",
@@ -7812,7 +9522,7 @@ window.AWA_SHOTS = [
   },
   {
     "id": "isb-j117",
-    "projectId": "instrumental-sesc-brasil-2026",
+    "projectId": "isb-2026-ep32",
     "title": "ISB2026 - Otis Selimane",
     "timecode": "00:03:25:09",
     "category": "Show Ao Vivo",
@@ -7861,7 +9571,7 @@ window.AWA_SHOTS = [
   },
   {
     "id": "isb-j118",
-    "projectId": "instrumental-sesc-brasil-2026",
+    "projectId": "isb-2026-ep33",
     "title": "ISB2026 - POIN — Pequena Orquestra Interativa",
     "timecode": "00:00:40:23",
     "category": "Show Ao Vivo",
@@ -7912,7 +9622,7 @@ window.AWA_SHOTS = [
   },
   {
     "id": "isb-j119",
-    "projectId": "instrumental-sesc-brasil-2026",
+    "projectId": "isb-2026-ep33",
     "title": "ISB2026 - POIN — Pequena Orquestra Interativa",
     "timecode": "00:02:51:21",
     "category": "Show Ao Vivo",
@@ -7963,7 +9673,7 @@ window.AWA_SHOTS = [
   },
   {
     "id": "isb-j120",
-    "projectId": "instrumental-sesc-brasil-2026",
+    "projectId": "isb-2026-ep33",
     "title": "ISB2026 - POIN — Pequena Orquestra Interativa",
     "timecode": "00:02:19:01",
     "category": "Show Ao Vivo",
@@ -8014,7 +9724,7 @@ window.AWA_SHOTS = [
   },
   {
     "id": "isb-j121",
-    "projectId": "instrumental-sesc-brasil-2026",
+    "projectId": "isb-2026-ep33",
     "title": "ISB2026 - POIN — Pequena Orquestra Interativa",
     "timecode": "00:02:25:18",
     "category": "Show Ao Vivo",
@@ -8065,7 +9775,7 @@ window.AWA_SHOTS = [
   },
   {
     "id": "isb-j122",
-    "projectId": "instrumental-sesc-brasil-2026",
+    "projectId": "isb-2026-ep33",
     "title": "ISB2026 - POIN — Pequena Orquestra Interativa",
     "timecode": "00:03:17:07",
     "category": "Show Ao Vivo",
@@ -8116,7 +9826,7 @@ window.AWA_SHOTS = [
   },
   {
     "id": "isb-j123",
-    "projectId": "instrumental-sesc-brasil-2026",
+    "projectId": "isb-2026-ep33",
     "title": "ISB2026 - POIN — Pequena Orquestra Interativa",
     "timecode": "00:03:29:09",
     "category": "Show Ao Vivo",
@@ -8166,7 +9876,7 @@ window.AWA_SHOTS = [
   },
   {
     "id": "isb-j124",
-    "projectId": "instrumental-sesc-brasil-2026",
+    "projectId": "isb-2026-ep34",
     "title": "ISB2026 - Os Barbapapas",
     "timecode": "00:00:51:18",
     "category": "Show Ao Vivo",
@@ -8214,7 +9924,7 @@ window.AWA_SHOTS = [
   },
   {
     "id": "isb-j125",
-    "projectId": "instrumental-sesc-brasil-2026",
+    "projectId": "isb-2026-ep34",
     "title": "ISB2026 - Os Barbapapas",
     "timecode": "00:00:36:12",
     "category": "Show Ao Vivo",
@@ -8263,7 +9973,7 @@ window.AWA_SHOTS = [
   },
   {
     "id": "isb-j126",
-    "projectId": "instrumental-sesc-brasil-2026",
+    "projectId": "isb-2026-ep34",
     "title": "ISB2026 - Os Barbapapas",
     "timecode": "00:02:30:06",
     "category": "Show Ao Vivo",
@@ -8311,7 +10021,7 @@ window.AWA_SHOTS = [
   },
   {
     "id": "isb-j127",
-    "projectId": "instrumental-sesc-brasil-2026",
+    "projectId": "isb-2026-ep34",
     "title": "ISB2026 - Os Barbapapas",
     "timecode": "00:01:49:16",
     "category": "Show Ao Vivo",
@@ -8359,7 +10069,7 @@ window.AWA_SHOTS = [
   },
   {
     "id": "isb-j128",
-    "projectId": "instrumental-sesc-brasil-2026",
+    "projectId": "isb-2026-ep34",
     "title": "ISB2026 - Os Barbapapas",
     "timecode": "00:01:18:05",
     "category": "Show Ao Vivo",
@@ -8407,7 +10117,7 @@ window.AWA_SHOTS = [
   },
   {
     "id": "isb-j129",
-    "projectId": "instrumental-sesc-brasil-2026",
+    "projectId": "isb-2026-ep34",
     "title": "ISB2026 - Os Barbapapas",
     "timecode": "00:01:30:13",
     "category": "Show Ao Vivo",
@@ -8456,7 +10166,7 @@ window.AWA_SHOTS = [
   },
   {
     "id": "isb-j130",
-    "projectId": "instrumental-sesc-brasil-2026",
+    "projectId": "isb-2026-ep34",
     "title": "ISB2026 - Os Barbapapas",
     "timecode": "00:01:57:22",
     "category": "Show Ao Vivo",
@@ -8504,7 +10214,7 @@ window.AWA_SHOTS = [
   },
   {
     "id": "isb-j131",
-    "projectId": "instrumental-sesc-brasil-2026",
+    "projectId": "isb-2026-ep34",
     "title": "ISB2026 - Os Barbapapas",
     "timecode": "00:02:52:17",
     "category": "Show Ao Vivo",
@@ -8552,7 +10262,7 @@ window.AWA_SHOTS = [
   },
   {
     "id": "isb-j132",
-    "projectId": "instrumental-sesc-brasil-2026",
+    "projectId": "isb-2026-ep34",
     "title": "ISB2026 - Os Barbapapas",
     "timecode": "00:03:40:00",
     "category": "Show Ao Vivo",
@@ -8600,7 +10310,7 @@ window.AWA_SHOTS = [
   },
   {
     "id": "isb-j133",
-    "projectId": "instrumental-sesc-brasil-2026",
+    "projectId": "isb-2026-ep35",
     "title": "ISB2026 - Cornucópia Desvairada",
     "timecode": "00:01:43:09",
     "category": "Show Ao Vivo",
@@ -8659,7 +10369,7 @@ window.AWA_SHOTS = [
   },
   {
     "id": "isb-j134",
-    "projectId": "instrumental-sesc-brasil-2026",
+    "projectId": "isb-2026-ep35",
     "title": "ISB2026 - Cornucópia Desvairada",
     "timecode": "00:02:37:12",
     "category": "Show Ao Vivo",
@@ -8718,7 +10428,7 @@ window.AWA_SHOTS = [
   },
   {
     "id": "isb-j135",
-    "projectId": "instrumental-sesc-brasil-2026",
+    "projectId": "isb-2026-ep35",
     "title": "ISB2026 - Cornucópia Desvairada",
     "timecode": "00:00:56:16",
     "category": "Show Ao Vivo",
@@ -8779,7 +10489,7 @@ window.AWA_SHOTS = [
   },
   {
     "id": "isb-j136",
-    "projectId": "instrumental-sesc-brasil-2026",
+    "projectId": "isb-2026-ep35",
     "title": "ISB2026 - Cornucópia Desvairada",
     "timecode": "00:01:52:21",
     "category": "Show Ao Vivo",
@@ -8840,7 +10550,7 @@ window.AWA_SHOTS = [
   },
   {
     "id": "isb-j137",
-    "projectId": "instrumental-sesc-brasil-2026",
+    "projectId": "isb-2026-ep35",
     "title": "ISB2026 - Cornucópia Desvairada",
     "timecode": "00:02:29:21",
     "category": "Show Ao Vivo",
@@ -8901,7 +10611,7 @@ window.AWA_SHOTS = [
   },
   {
     "id": "isb-j138",
-    "projectId": "instrumental-sesc-brasil-2026",
+    "projectId": "isb-2026-ep35",
     "title": "ISB2026 - Cornucópia Desvairada",
     "timecode": "00:03:07:17",
     "category": "Show Ao Vivo",
@@ -8961,7 +10671,7 @@ window.AWA_SHOTS = [
   },
   {
     "id": "isb-j139",
-    "projectId": "instrumental-sesc-brasil-2026",
+    "projectId": "isb-2026-ep36",
     "title": "ISB2026 - Welington Moreira Pimpa e Batucada",
     "timecode": "00:00:42:17",
     "category": "Show Ao Vivo",
@@ -9011,7 +10721,7 @@ window.AWA_SHOTS = [
   },
   {
     "id": "isb-j140",
-    "projectId": "instrumental-sesc-brasil-2026",
+    "projectId": "isb-2026-ep36",
     "title": "ISB2026 - Welington Moreira Pimpa e Batucada",
     "timecode": "00:03:20:12",
     "category": "Show Ao Vivo",
@@ -9059,7 +10769,7 @@ window.AWA_SHOTS = [
   },
   {
     "id": "isb-j141",
-    "projectId": "instrumental-sesc-brasil-2026",
+    "projectId": "isb-2026-ep36",
     "title": "ISB2026 - Welington Moreira Pimpa e Batucada",
     "timecode": "00:01:34:13",
     "category": "Show Ao Vivo",
@@ -9108,7 +10818,7 @@ window.AWA_SHOTS = [
   },
   {
     "id": "isb-j142",
-    "projectId": "instrumental-sesc-brasil-2026",
+    "projectId": "isb-2026-ep36",
     "title": "ISB2026 - Welington Moreira Pimpa e Batucada",
     "timecode": "00:02:08:07",
     "category": "Show Ao Vivo",
@@ -9158,7 +10868,7 @@ window.AWA_SHOTS = [
   },
   {
     "id": "isb-j143",
-    "projectId": "instrumental-sesc-brasil-2026",
+    "projectId": "isb-2026-ep36",
     "title": "ISB2026 - Welington Moreira Pimpa e Batucada",
     "timecode": "00:02:28:22",
     "category": "Show Ao Vivo",
@@ -9207,7 +10917,7 @@ window.AWA_SHOTS = [
   },
   {
     "id": "isb-j144",
-    "projectId": "instrumental-sesc-brasil-2026",
+    "projectId": "isb-2026-ep36",
     "title": "ISB2026 - Welington Moreira Pimpa e Batucada",
     "timecode": "00:03:55:23",
     "category": "Show Ao Vivo",
@@ -9256,7 +10966,7 @@ window.AWA_SHOTS = [
   },
   {
     "id": "isb-j145",
-    "projectId": "instrumental-sesc-brasil-2026",
+    "projectId": "isb-2026-ep37",
     "title": "ISB2026 - Luan Sodré Quarteto",
     "timecode": "00:01:56:16",
     "category": "Show Ao Vivo",
@@ -9303,7 +11013,7 @@ window.AWA_SHOTS = [
   },
   {
     "id": "isb-j146",
-    "projectId": "instrumental-sesc-brasil-2026",
+    "projectId": "isb-2026-ep37",
     "title": "ISB2026 - Luan Sodré Quarteto",
     "timecode": "00:01:53:08",
     "category": "Show Ao Vivo",
@@ -9351,7 +11061,7 @@ window.AWA_SHOTS = [
   },
   {
     "id": "isb-j147",
-    "projectId": "instrumental-sesc-brasil-2026",
+    "projectId": "isb-2026-ep37",
     "title": "ISB2026 - Luan Sodré Quarteto",
     "timecode": "00:03:18:13",
     "category": "Show Ao Vivo",
@@ -9398,7 +11108,7 @@ window.AWA_SHOTS = [
   },
   {
     "id": "isb-j148",
-    "projectId": "instrumental-sesc-brasil-2026",
+    "projectId": "isb-2026-ep37",
     "title": "ISB2026 - Luan Sodré Quarteto",
     "timecode": "00:01:12:17",
     "category": "Show Ao Vivo",
@@ -9445,7 +11155,7 @@ window.AWA_SHOTS = [
   },
   {
     "id": "isb-j149",
-    "projectId": "instrumental-sesc-brasil-2026",
+    "projectId": "isb-2026-ep38",
     "title": "ISB2026 - Neris Rodrigues",
     "timecode": "00:03:19:10",
     "category": "Show Ao Vivo",
@@ -9494,7 +11204,7 @@ window.AWA_SHOTS = [
   },
   {
     "id": "isb-j150",
-    "projectId": "instrumental-sesc-brasil-2026",
+    "projectId": "isb-2026-ep38",
     "title": "ISB2026 - Neris Rodrigues",
     "timecode": "00:03:24:15",
     "category": "Show Ao Vivo",
@@ -9542,7 +11252,7 @@ window.AWA_SHOTS = [
   },
   {
     "id": "isb-j151",
-    "projectId": "instrumental-sesc-brasil-2026",
+    "projectId": "isb-2026-ep38",
     "title": "ISB2026 - Neris Rodrigues",
     "timecode": "00:02:05:07",
     "category": "Show Ao Vivo",
@@ -9592,7 +11302,7 @@ window.AWA_SHOTS = [
   },
   {
     "id": "isb-j152",
-    "projectId": "instrumental-sesc-brasil-2026",
+    "projectId": "isb-2026-ep39",
     "title": "ISB2026 - Thamiris Cunha",
     "timecode": "00:00:51:14",
     "category": "Show Ao Vivo",
@@ -9639,7 +11349,7 @@ window.AWA_SHOTS = [
   },
   {
     "id": "isb-j153",
-    "projectId": "instrumental-sesc-brasil-2026",
+    "projectId": "isb-2026-ep39",
     "title": "ISB2026 - Thamiris Cunha",
     "timecode": "00:02:21:23",
     "category": "Show Ao Vivo",
@@ -9686,7 +11396,7 @@ window.AWA_SHOTS = [
   },
   {
     "id": "isb-j154",
-    "projectId": "instrumental-sesc-brasil-2026",
+    "projectId": "isb-2026-ep39",
     "title": "ISB2026 - Thamiris Cunha",
     "timecode": "00:02:43:17",
     "category": "Show Ao Vivo",
@@ -9734,7 +11444,7 @@ window.AWA_SHOTS = [
   },
   {
     "id": "isb-j155",
-    "projectId": "instrumental-sesc-brasil-2026",
+    "projectId": "isb-2026-ep39",
     "title": "ISB2026 - Thamiris Cunha",
     "timecode": "00:01:53:01",
     "category": "Show Ao Vivo",
@@ -25314,7 +27024,7 @@ window.AWA_CLIENTS = [
     "sector": "Música, Show Ao Vivo & Série Documental",
     "projectsCount": "39 episódios · 162 takes",
     "highlight": "Instrumental Sesc Brasil — Temporada 2026",
-    "projectId": "instrumental-sesc-brasil-2026"
+    "projectId": "isb-2026-ep01"
   },
   {
     "name": "Ciro Pirondi",
