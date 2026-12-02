@@ -3410,7 +3410,7 @@ window.AWA_PROJECTS = [
     "camera": "Blackmagic Pocket 4k, Olympus Em1 mkii",
     "lenses": "Olympus Zuiko 12-50mm f3.5, Lumix 25mm f1.7",
     "status": "Campanha Oficial · Pele & Face",
-    "youtubeUrl": "https://www.youtube.com/watch?v=JZ7FqQHq4rA",
+    "youtubeUrl": "",
     "logline": "Filme publicitário da campanha Cream Contour para Vizzela / VZL, com 7 takes e sequências decupadas no acervo ÀWA.",
     "synopsis": "Campanha audiovisual de beleza para Vizzela / VZL (Vizzela — Cream Contour), com direção de cena de Vitor Gonc e João Victor Toledo, operação de câmera de Vitor Gonc, beleza (MUA) de Lazaro Alves e Bruno Fatone, fotografia still de Andrea Matsumoto com assistência de Francini Baggio.",
     "directorNote": "Captação com Blackmagic Pocket 4k e Olympus Em1 mkii utilizando lentes Olympus Zuiko 12-50mm f3.5 e Lumix 25mm f1.7 em formato 9:16 (2160×3840).",
@@ -3445,7 +3445,9 @@ window.AWA_PROJECTS = [
         "role": "Edição, Color e Motion",
         "name": "João Victor Toledo"
       }
-    ]
+    ],
+    "liveUrl": "https://vitorgoncalvesilva-collab.github.io/awa-site/projeto.html?id=vizzela-cream-contour",
+    "makingOf": "https://www.youtube.com/watch?v=JZ7FqQHq4rA"
   },
   {
     "id": "vizzela-ela-e-batom-lapiseira",
