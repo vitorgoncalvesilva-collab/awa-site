@@ -272,7 +272,7 @@ window.AWA_PROJECTS = [
     "hidden": false,
     "youtubeUrl": "",
     "logline": "Série visual de 9 faixas de Georgia Castro ambientada em uma estação de rádio para o álbum \"coisas que eu só diria para ela(s)\"",
-    "synopsis": "oisas que eu só diria para ela(s) é o segundo álbum de estúdio da cantora e compositora Georgia Castro, lançado em 5 de novembro de 2026 pelo selo No Santo Som. O disco reúne 9 faixas (cerca de 30 minutos de duração) voltadas ao pop brasileiro / indie pop, com produção de Jotta e Matheus Stiirmer. Canal oficial: https://www.youtube.com/@GeorgiaCastro/videos",
+    "synopsis": "Coisas que eu só diria para ela(s) é o segundo álbum de estúdio da cantora e compositora Georgia Castro, lançado em 5 de novembro de 2026 pelo selo No Santo Som. O disco reúne 9 faixas (cerca de 30 minutos de duração) voltadas ao pop brasileiro / indie pop, com produção de Jotta e Matheus Stiirmer. Canal oficial: https://www.youtube.com/@GeorgiaCastro/videos",
     "directorNote": "",
     "coverImage": "assets/shots/georgia_radio/01_georgia_radio.jpg",
     "coverVideo": "assets/videos/georgia_radio/01_georgia_radio.mp4",
