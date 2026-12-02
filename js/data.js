@@ -251,6 +251,10 @@ window.AWA_PROJECTS = [
         "name": "Ana Tamires"
       },
       {
+        "role": "Produção Executiva",
+        "name": "Jade Frasiki"
+      },
+      {
         "role": "Produção Geral / Gestão Estratégica",
         "name": "Frasiki Creative Studio"
       }
@@ -270,7 +274,7 @@ window.AWA_PROJECTS = [
     "format": "Full HD / 4K · Cor",
     "status": "AGUARDANDO CURADORIA",
     "hidden": false,
-    "youtubeUrl": "",
+    "youtubeUrl": "https://youtube.com/playlist?list=OLAK5uy_lqIJBPphHKiG3Cw-97rzw6b68ptak0vlM",
     "logline": "Série visual de 9 faixas de Georgia Castro ambientada em uma estação de rádio para o álbum \"coisas que eu só diria para ela(s)\"",
     "synopsis": "Coisas que eu só diria para ela(s) é o segundo álbum de estúdio da cantora e compositora Georgia Castro, lançado em 5 de novembro de 2026 pelo selo No Santo Som. O disco reúne 9 faixas (cerca de 30 minutos de duração) voltadas ao pop brasileiro / indie pop, com produção de Jotta e Matheus Stiirmer. Canal oficial: https://www.youtube.com/@GeorgiaCastro/videos",
     "directorNote": "",
@@ -286,11 +290,16 @@ window.AWA_PROJECTS = [
         "name": "Vitor Gonc"
       },
       {
+        "role": "Produção Executiva",
+        "name": "Jade Frasiki"
+      },
+      {
         "role": "Produção",
         "name": "Frasiki Creative Studio"
       }
     ],
-    "duration": "10 Takes & Sequências"
+    "duration": "10 Takes & Sequências",
+    "liveUrl": "https://youtube.com/playlist?list=OLAK5uy_lqIJBPphHKiG3Cw-97rzw6b68ptak0vlM"
   },
   {
     "id": "formare-suzano",
