@@ -677,7 +677,7 @@ window.AWA_PROJECTS = [
       },
       {
         "role": "Cinegrafista / Videomaker",
-        "name": "Davi Gomes Massari e Vitor Gonc"
+        "name": "Lucas Ristow e Vitor Gonc"
       },
       {
         "role": "Logger / Ass. de Edição",
@@ -1321,7 +1321,7 @@ window.AWA_PROJECTS = [
       },
       {
         "role": "Cinegrafista / Videomaker",
-        "name": "Davi Gomes Massari e Vitor Gonc"
+        "name": "Lucas Ristow e Vitor Gonc"
       },
       {
         "role": "Logger / Ass. de Edição",
