@@ -3646,8 +3646,14 @@ window.AWA_PROJECTS = [
       {
         "role": "Color",
         "name": "Vitor Gonc"
+      },
+      {
+        "role": "Modelo",
+        "name": "Bruno Fatone"
       }
-    ]
+    ],
+    "hidden": false,
+    "liveUrl": "https://vitorgoncalvesilva-collab.github.io/awa-site/projeto.html?id=vizzela-linha-sense"
   },
   {
     "id": "vizzela-mascara-lapiseira-olive-green",
