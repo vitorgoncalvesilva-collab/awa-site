@@ -62,7 +62,22 @@ def extract_js_array(src: str, var_name: str) -> tuple[int, int, list[dict[str, 
     if end_idx == -1:
         raise RuntimeError(f"Could not find closing '];' for {var_name} in js/data.js")
     arr_end = end_idx + 2  # include ']'
-    parsed = json.loads(src[arr_start:arr_end])
+    raw_js = src[arr_start:arr_end]
+    try:
+        parsed = json.loads(raw_js)
+    except json.JSONDecodeError:
+        res = subprocess.run(
+            [
+                "node",
+                "-e",
+                "const fs=require('fs');const s=fs.readFileSync(0,'utf8');process.stdout.write(JSON.stringify(eval('('+s+')')));",
+            ],
+            input=raw_js,
+            text=True,
+            capture_output=True,
+            check=True,
+        )
+        parsed = json.loads(res.stdout)
     return arr_start, arr_end, parsed
 
 
@@ -89,7 +104,7 @@ def concat_videos(video_paths: list[Path], out_mp4: Path) -> None:
 
     try:
         for crf in ("26", "30", "34"):
-            subprocess.run(
+            proc = subprocess.run(
                 [
                     "ffmpeg",
                     "-y",
@@ -114,10 +129,21 @@ def concat_videos(video_paths: list[Path], out_mp4: Path) -> None:
                 ],
                 stdout=subprocess.DEVNULL,
                 stderr=subprocess.DEVNULL,
-                check=True,
             )
-            if out_mp4.stat().st_size <= 500_000:
-                break
+            if proc.returncode == 0 and out_mp4.exists() and out_mp4.stat().st_size <= 500_000:
+                return
+        if out_mp4.exists() and out_mp4.stat().st_size > 0:
+            return
+        # Fallback for clips with differing dimensions/FPS: normalize via filter_complex
+        cmd = ["ffmpeg", "-y"]
+        filters = []
+        for idx, vp in enumerate(video_paths):
+            cmd.extend(["-i", str(vp)])
+            filters.append(f"[{idx}:v]scale=854:480:force_original_aspect_ratio=decrease,pad=854:480:(ow-iw)/2:(oh-ih)/2,setsar=1,fps=24[v{idx}]")
+        concat_inputs = "".join(f"[v{i}]" for i in range(len(video_paths)))
+        filters.append(f"{concat_inputs}concat=n={len(video_paths)}:v=1:a=0[outv]")
+        cmd.extend(["-filter_complex", ";".join(filters), "-map", "[outv]", "-an", "-c:v", "libx264", "-preset", "veryfast", "-crf", "28", "-pix_fmt", "yuv420p", "-movflags", "+faststart", str(out_mp4)])
+        subprocess.run(cmd, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL, check=True)
     finally:
         list_path.unlink(missing_ok=True)
 
