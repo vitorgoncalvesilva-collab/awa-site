@@ -143,6 +143,18 @@ def extract_docx_text(path: Path) -> str:
         return ""
 
 
+def parse_fps(rate_str: str) -> float:
+    try:
+        if "/" in rate_str:
+            num, den = rate_str.split("/", 1)
+            val = float(num) / float(den)
+        else:
+            val = float(rate_str)
+        return val if 1.0 <= val <= 240.0 else 24.0
+    except Exception:
+        return 24.0
+
+
 def probe_video(video_path: Path) -> dict[str, Any]:
     cmd = [
         "ffprobe",
@@ -151,7 +163,7 @@ def probe_video(video_path: Path) -> dict[str, Any]:
         "-select_streams",
         "v:0",
         "-show_entries",
-        "stream=width,height,duration",
+        "stream=width,height,duration,r_frame_rate,avg_frame_rate",
         "-show_entries",
         "format=duration",
         "-of",
@@ -165,21 +177,22 @@ def probe_video(video_path: Path) -> dict[str, Any]:
     width = int(stream.get("width") or 1920)
     height = int(stream.get("height") or 1080)
     duration = float(stream.get("duration") or fmt.get("duration") or 0.0)
-    return {"width": width, "height": height, "duration": duration}
+    fps = parse_fps(stream.get("avg_frame_rate") or stream.get("r_frame_rate") or "24")
+    return {"width": width, "height": height, "duration": duration, "fps": fps}
 
 
 def detect_all_scenes(video_path: Path, duration: float) -> list[tuple[float, float]]:
     """Detects 100% of cuts with PySceneDetect without discarding any take."""
     video = open_video(str(video_path))
     scene_manager = SceneManager()
-    scene_manager.add_detector(AdaptiveDetector())
+    scene_manager.add_detector(AdaptiveDetector(adaptive_threshold=2.2, min_scene_len=8))
     scene_manager.detect_scenes(video)
     scenes = scene_manager.get_scene_list()
 
     if not scenes:
         video = open_video(str(video_path))
         scene_manager = SceneManager()
-        scene_manager.add_detector(ContentDetector(threshold=27.0))
+        scene_manager.add_detector(ContentDetector(threshold=22.0, min_scene_len=8))
         scene_manager.detect_scenes(video)
         scenes = scene_manager.get_scene_list()
 
@@ -196,19 +209,30 @@ def encode_take_preview(
     out_mp4: Path,
     out_jpg: Path,
     is_vertical: bool,
+    fps: float = 24.0,
 ) -> None:
-    clip_dur = max(0.4, end_s - start_s)
-    mid_s = start_s + min(clip_dur * 0.4, 1.5)
+    raw_dur = max(0.4, end_s - start_s)
+    frame_sec = 1.0 / max(fps, 12.0)
+    # Trim 2 frames from both boundaries so adjacent shot frames never bleed in
+    inset = min(2.0 * frame_sec, raw_dur * 0.14)
+    safe_start = start_s + inset
+    safe_end = max(safe_start + 0.35, end_s - inset)
+    clip_dur = safe_end - safe_start
+    mid_s = safe_start + min(clip_dur * 0.45, 1.5)
     scale_filter = "scale=480:-2" if is_vertical else "scale=-2:480"
 
+    jpg_pre = max(0.0, mid_s - 1.5)
+    jpg_fine = mid_s - jpg_pre
     subprocess.run(
         [
             "ffmpeg",
             "-y",
             "-ss",
-            f"{mid_s:.3f}",
+            f"{jpg_pre:.3f}",
             "-i",
             str(video_path),
+            "-ss",
+            f"{jpg_fine:.3f}",
             "-frames:v",
             "1",
             "-vf",
@@ -222,17 +246,22 @@ def encode_take_preview(
         check=True,
     )
 
+    # Hybrid accurate seek: fast jump before -i, frame-accurate decode after -i
+    pre_seek = max(0.0, safe_start - 2.5)
+    fine_seek = safe_start - pre_seek
     for crf in ("28", "32", "36"):
         subprocess.run(
             [
                 "ffmpeg",
                 "-y",
                 "-ss",
-                f"{start_s:.3f}",
-                "-t",
-                f"{clip_dur:.3f}",
+                f"{pre_seek:.3f}",
                 "-i",
                 str(video_path),
+                "-ss",
+                f"{fine_seek:.3f}",
+                "-t",
+                f"{clip_dur:.3f}",
                 "-an",
                 "-vf",
                 scale_filter,
@@ -474,7 +503,7 @@ def process_project_folder(service: Any, folder: dict[str, Any]) -> dict[str, An
             jpg_name = f"take_{idx:03d}.jpg"
             out_mp4 = takes_dir / mp4_name
             out_jpg = takes_dir / jpg_name
-            encode_take_preview(master_video, start_s, end_s, out_mp4, out_jpg, is_vertical)
+            encode_take_preview(master_video, start_s, end_s, out_mp4, out_jpg, is_vertical, fps=info["fps"])
             takes.append(
                 {
                     "id": f"{slug}-{idx:03d}",
