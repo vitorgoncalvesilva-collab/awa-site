@@ -7,19 +7,32 @@
       "driveFolder": "00_inbox_processar/formare_suzano",
       "driveFolderId": "1XH_bzX03gRGlR6li5iFk-VqaYF0zFXOB",
       "createdAt": "2026-12-02T14:36:25.937667+00:00",
-      "title": "formare_suzano",
+      "title": "Formare — Cia Suzano",
       "category": "Publicidade",
       "year": "2026",
-      "client": "",
+      "client": "Formare / Cia Suzano",
       "aspectRatio": "16:9 (1920×1080)",
-      "camera": "",
-      "lenses": "",
+      "camera": "Sony A7iii, Sony a7iv",
+      "lenses": "Sirui Nightwalker 16mm T1.2, Sirui Nightwalker 24mm T1.2, Sirui Nightwalker 35mm T1.2, Sirui Nightwalker 55mm T1.2, Sirui Nightwalker 75mm T1.2",
       "logline": "",
       "synopsis": "",
       "directorNote": "",
       "youtubeUrl": "",
       "makingOf": [],
-      "credits": [],
+      "credits": [
+        {
+          "role": "Direção",
+          "name": "Rodrigo Campos"
+        },
+        {
+          "role": "Direção de Fotografia",
+          "name": "Vitor Meloni"
+        },
+        {
+          "role": "Operação de Câmera",
+          "name": "Vitor Meloni, Vitor Gonc"
+        }
+      ],
       "takes": [
         {
           "id": "formare-suzano-001",

@@ -293,6 +293,48 @@ def format_tc(seconds: float) -> str:
     return f"{h:02d}:{m:02d}:{s:02d}:00"
 
 
+def parse_text_metadata_fallback(text_blobs: list[str]) -> dict[str, Any]:
+    """Extracts basic credits, cameras, and lenses from plain text if Gemini is unavailable."""
+    joined = "\n".join(text_blobs)
+    lines = [ln.strip().lstrip("\ufeff") for ln in joined.splitlines() if ln.strip() and not ln.strip().startswith("[")]
+    credits: list[dict[str, str]] = []
+    cameras: list[str] = []
+    lenses: list[str] = []
+    role_keywords = ("direção", "direcao", "fotografia", "operação", "operacao", "câmera", "camera", "produção", "producao", "edição", "edicao", "color", "som", "áudio", "audio", "assist", "foquista", "gaffer", "arte", "still")
+
+    i = 0
+    while i < len(lines):
+        ln = lines[i]
+        low = ln.lower()
+        if any(k in low for k in ("cameras", "câmeras")):
+            j = i + 1
+            while j < len(lines) and not any(k in lines[j].lower() for k in role_keywords) and "sirui" not in lines[j].lower() and "mm" not in lines[j].lower():
+                cameras.append(lines[j])
+                j += 1
+            i = j
+            continue
+        if "mm" in low or "lente" in low or "sirui" in low or "zeiss" in low or "sigma" in low:
+            if "lente" in low and ":" not in ln and i + 1 < len(lines):
+                i += 1
+                continue
+            lenses.append(ln)
+        elif ":" in ln and not ln.startswith("http"):
+            role, val = ln.split(":", 1)
+            if role.strip() and val.strip():
+                credits.append({"role": role.strip().title(), "name": val.strip()})
+        elif any(k in low for k in role_keywords) and i + 1 < len(lines):
+            credits.append({"role": ln.strip().title(), "name": lines[i + 1].strip()})
+            i += 2
+            continue
+        i += 1
+
+    return {
+        "camera": ", ".join(cameras),
+        "lenses": ", ".join(lenses),
+        "credits": credits,
+    }
+
+
 def call_gemini_for_metadata(
     project_name: str,
     text_blobs: list[str],
@@ -301,6 +343,7 @@ def call_gemini_for_metadata(
 ) -> tuple[dict[str, Any], dict[str, Any] | None]:
     api_key = os.environ.get("GEMINI_API_KEY", "").strip()
     if not api_key:
+        print("[warn] GEMINI_API_KEY secret is empty — using text fallback parser.")
         return {}, None
 
     parts: list[dict[str, Any]] = [
@@ -337,7 +380,8 @@ def call_gemini_for_metadata(
         },
         timeout=90,
     )
-    resp.raise_for_status()
+    if not resp.ok:
+        raise RuntimeError(f"Gemini HTTP {resp.status_code}: {resp.text[:300]}")
     payload = resp.json()
 
     usage_meta = payload.get("usageMetadata") or {}
@@ -490,6 +534,9 @@ def process_project_folder(service: Any, folder: dict[str, Any]) -> dict[str, An
         except Exception as exc:
             print(f"[warn] Gemini metadata extraction failed ({exc})")
             ai_meta = {}
+
+        if not ai_meta and text_blobs:
+            ai_meta = parse_text_metadata_fallback(text_blobs)
 
         takes_dir = DRAFTS_DIR / slug / "takes"
         if takes_dir.exists():

@@ -338,7 +338,21 @@ function loadSavedState(draft) {
 
 function openGuideForDraft(rawDraft) {
   const saved = loadSavedState(rawDraft);
-  const merged = saved ? { ...rawDraft, ...saved, takes: rawDraft.takes || saved.takes || [] } : { ...rawDraft };
+  const merged = { ...rawDraft };
+  if (saved) {
+    Object.keys(saved).forEach((k) => {
+      if (k === "takes") return;
+      const v = saved[k];
+      if (Array.isArray(v)) {
+        if (v.length > 0) merged[k] = v;
+      } else if (typeof v === "string") {
+        if (v.trim() !== "") merged[k] = v;
+      } else if (v !== undefined && v !== null) {
+        merged[k] = v;
+      }
+    });
+    merged.takes = rawDraft.takes || saved.takes || [];
+  }
 
   activeDraftState = {
     ...merged,
