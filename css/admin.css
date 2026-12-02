@@ -185,6 +185,7 @@
 
 .admin-topbar-user {
   display: flex;
+  flex-wrap: wrap;
   align-items: center;
   gap: 10px;
 }
@@ -750,4 +751,110 @@
 .admin-publish-status a {
   color: #ffffff;
   text-decoration: underline;
+}
+
+/* Mobile Optimization for Portal Admin & 2-Column Clickable Guide */
+@media (max-width: 768px) {
+  .admin-topbar {
+    position: static;
+  }
+
+  .admin-topbar-inner {
+    gap: 10px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+  }
+
+  .admin-tabs {
+    width: 100%;
+    gap: 4px;
+  }
+
+  .admin-tab {
+    font-size: 0.62rem;
+    letter-spacing: 0.08em;
+    padding: 6px 9px;
+  }
+
+  .admin-topbar-user {
+    width: 100%;
+    gap: 6px;
+  }
+
+  .admin-user-email {
+    display: none;
+  }
+
+  .admin-ai-pill {
+    font-size: 0.62rem;
+    padding: 4px 8px;
+  }
+
+  .admin-main {
+    padding-top: 18px;
+    padding-bottom: 48px;
+  }
+
+  .admin-panel-head {
+    gap: 12px;
+    margin-bottom: 18px;
+    padding-bottom: 14px;
+  }
+
+  .admin-guide-layout {
+    gap: 18px;
+  }
+
+  .guide-toolbar {
+    position: static;
+    padding: 10px;
+    margin-bottom: 12px;
+    gap: 8px;
+  }
+
+  .guide-toolbar-stats {
+    font-size: 0.66rem;
+    line-height: 1.4;
+  }
+
+  .guide-toolbar-actions {
+    gap: 6px;
+  }
+
+  .guide-takes-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 8px;
+  }
+
+  .guide-take-card {
+    border-width: 1.5px;
+  }
+
+  .guide-take-card.is-vertical .guide-take-media {
+    max-height: 180px;
+  }
+
+  .guide-take-meta {
+    padding: 6px 8px;
+  }
+
+  .guide-take-title {
+    font-size: 0.72rem;
+  }
+
+  .guide-take-tc {
+    font-size: 0.58rem;
+  }
+
+  .guide-preview-btn {
+    width: 24px;
+    height: 24px;
+    bottom: 5px;
+    right: 5px;
+    font-size: 0.62rem;
+  }
+
+  .admin-editor-card {
+    padding: 14px;
+  }
 }
