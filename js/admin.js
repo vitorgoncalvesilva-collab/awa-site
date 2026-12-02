@@ -525,7 +525,50 @@ function renderGuideWorkspace() {
   bindEditorActions();
 }
 
+function commitPendingGroup() {
+  if (!activeDraftState) return;
+  const rawIds = Array.from(activeDraftState.pendingGroupIds);
+  if (rawIds.length < 2) {
+    activeDraftState.pendingGroupIds.clear();
+    renderGuideTakes();
+    return;
+  }
+  // Keep takes in natural timeline order
+  const takeOrder = new Map(activeDraftState.takes.map((t, i) => [t.id, i]));
+  const ids = rawIds.sort((a, b) => (takeOrder.get(a) ?? 0) - (takeOrder.get(b) ?? 0));
+
+  activeDraftState.groups.forEach((g) => {
+    g.takeIds = g.takeIds.filter((tid) => !ids.includes(tid));
+  });
+  activeDraftState.groups = activeDraftState.groups.filter((g) => g.takeIds.length >= 2);
+  const num = String(activeDraftState.groups.length + 1).padStart(2, "0");
+  activeDraftState.groups.push({ id: `seq-${Date.now()}`, label: `SEQ ${num}`, takeIds: ids });
+  ids.forEach((tid) => activeDraftState.selectedSet.delete(tid));
+  activeDraftState.pendingGroupIds.clear();
+  activeDraftState.groupMode = false;
+  renderGuideTakes();
+  showToast(`Sequência ${num} criada com ${ids.length} takes.`);
+}
+
+let _cmdReleaseBound = false;
+function bindCmdGroupRelease() {
+  if (_cmdReleaseBound) return;
+  _cmdReleaseBound = true;
+  window.addEventListener("keyup", (e) => {
+    if (!activeDraftState || activeDraftState.groupMode) return;
+    if (e.key === "Meta" || e.key === "Control") {
+      if (activeDraftState.pendingGroupIds.size >= 2) {
+        commitPendingGroup();
+      } else if (activeDraftState.pendingGroupIds.size === 1) {
+        activeDraftState.pendingGroupIds.clear();
+        renderGuideTakes();
+      }
+    }
+  });
+}
+
 function bindGuideToolbar() {
+  bindCmdGroupRelease();
   const selectAllBtn = document.getElementById("guide-select-all");
   const clearAllBtn = document.getElementById("guide-clear-all");
   const groupModeBtn = document.getElementById("guide-toggle-group-mode");
@@ -553,22 +596,7 @@ function bindGuideToolbar() {
     });
   }
   if (commitGroupBtn) {
-    commitGroupBtn.addEventListener("click", () => {
-      const ids = Array.from(activeDraftState.pendingGroupIds);
-      if (ids.length < 2) return;
-      // Remove any take already in another group
-      activeDraftState.groups.forEach((g) => {
-        g.takeIds = g.takeIds.filter((tid) => !ids.includes(tid));
-      });
-      activeDraftState.groups = activeDraftState.groups.filter((g) => g.takeIds.length >= 2);
-      const num = String(activeDraftState.groups.length + 1).padStart(2, "0");
-      activeDraftState.groups.push({ id: `seq-${Date.now()}`, label: `SEQ ${num}`, takeIds: ids });
-      ids.forEach((tid) => activeDraftState.selectedSet.delete(tid));
-      activeDraftState.pendingGroupIds.clear();
-      activeDraftState.groupMode = false;
-      renderGuideWorkspace();
-      showToast(`Sequência ${num} criada com ${ids.length} takes.`);
-    });
+    commitGroupBtn.addEventListener("click", commitPendingGroup);
   }
 }
 
@@ -581,7 +609,7 @@ function renderGuideTakes() {
   const d = activeDraftState;
   const groupedCount = d.groups.reduce((acc, g) => acc + g.takeIds.length, 0);
   if (statsEl) {
-    statsEl.textContent = `${d.takes.length} takes · ${d.selectedSet.size} individuais · ${d.groups.length} sequências (${groupedCount} takes)`;
+    statsEl.innerHTML = `${d.takes.length} takes · ${d.selectedSet.size} individuais · ${d.groups.length} sequências (${groupedCount} takes) <span style="opacity:0.6;">· Segure ⌘/Ctrl + clique para agrupar</span>`;
   }
 
   if (groupsBar) {
@@ -677,10 +705,11 @@ function renderGuideTakes() {
     card.addEventListener("click", (e) => {
       if (e.target.closest("[data-preview-video]")) return;
       const tid = card.dataset.takeId;
-      if (d.groupMode) {
+      if (e.metaKey || e.ctrlKey || d.groupMode) {
         if (d.pendingGroupIds.has(tid)) d.pendingGroupIds.delete(tid);
         else d.pendingGroupIds.add(tid);
-        renderGuideWorkspace();
+        if (d.groupMode) renderGuideWorkspace();
+        else renderGuideTakes();
         return;
       }
       if (getGroupForTake(tid)) {
