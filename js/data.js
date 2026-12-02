@@ -282,12 +282,12 @@ window.AWA_PROJECTS = [
     "coverVideo": "assets/videos/georgia_radio/01_georgia_radio.mp4",
     "credits": [
       {
-        "role": "Artista",
-        "name": "Georgia Castro"
+        "role": "Direção",
+        "name": "Liz Lanini"
       },
       {
         "role": "Direção de Fotografia",
-        "name": "Vitor Gonc"
+        "name": "Jade Frasiki, Vitor Gonc"
       },
       {
         "role": "Produção Executiva",
@@ -296,6 +296,26 @@ window.AWA_PROJECTS = [
       {
         "role": "Produção",
         "name": "Frasiki Creative Studio"
+      },
+      {
+        "role": "Album Concept",
+        "name": "Sofia Santullo, Heloisa Lago, Liz Lanini, Miguel Rodrigues, Jade Frasiki"
+      },
+      {
+        "role": "Beauty",
+        "name": "Amanda Castro"
+      },
+      {
+        "role": "Cinegrafista",
+        "name": "Jade Frasiki, Vitor Gonc"
+      },
+      {
+        "role": "Styling",
+        "name": "Sofia Santullo"
+      },
+      {
+        "role": "Direção de Arte",
+        "name": "Leni Tranoulis"
       }
     ],
     "duration": "10 Takes & Sequências",
