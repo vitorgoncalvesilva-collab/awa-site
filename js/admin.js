@@ -19,6 +19,13 @@ const app = initializeApp(firebaseConfig);
 const auth = getAuth(app);
 
 const STORAGE_KEY_PREFIX = "awa_admin_draft_v1_";
+const AI_BUDGET_STORAGE_KEY = "awa_admin_ai_budget_usd";
+const DRIVE_FOLDERS = {
+  root: "1bFR5bJFodhvSFRxKiAz4YvOthmp-Oz71",
+  inbox: "1AiAVYhlr-PGMSvJSA9-Kgx36GgQPASFa",
+  done: "1tWlUIgzXVQlwZhU-jRLsM8WrZ60f9siW",
+  assets: "1nU7vVM1fh_k19jxIqJ7xzVlqtpaGV5PT"
+};
 
 const loginView = document.getElementById("admin-login-view");
 const appView = document.getElementById("admin-app-view");
@@ -127,12 +134,22 @@ function initAdminPanel() {
   bindTabs();
   loadDraftsQueue();
   renderPublishedProjects();
+  loadAiUsage();
 
   const reloadBtn = document.getElementById("btn-reload-drafts");
   if (reloadBtn) reloadBtn.addEventListener("click", loadDraftsQueue);
 
   const demoBtn = document.getElementById("btn-demo-guide");
   if (demoBtn) demoBtn.addEventListener("click", openDemoGuide);
+
+  const aiPill = document.getElementById("admin-ai-pill");
+  if (aiPill) {
+    aiPill.addEventListener("click", () => {
+      activateTab("pipeline");
+      const card = document.getElementById("ai-coin-counter-card");
+      if (card) setTimeout(() => card.scrollIntoView({ behavior: "smooth", block: "start" }), 60);
+    });
+  }
 
   const projSearch = document.getElementById("admin-proj-search");
   const projVis = document.getElementById("admin-proj-visibility");
@@ -193,7 +210,7 @@ function renderDraftsQueue() {
         <div>
           <div class="eyebrow" style="margin-bottom:6px;">Fila vazia</div>
           <p style="color:var(--fg-muted);font-size:0.9rem;max-width:62ch;">
-            Nenhum projeto novo em <code>00_to_dos</code> sincronizado ainda. Use <strong>Abrir Guide de Demonstração</strong> ou edite qualquer obra em <strong>Projetos Publicados</strong>.
+            Nenhum projeto novo em <code>00_inbox_processar</code> sincronizado ainda. Use <strong>Abrir Guide de Demonstração</strong> ou edite qualquer obra em <strong>Projetos Publicados</strong>.
           </p>
         </div>
       </div>`;
@@ -211,7 +228,7 @@ function renderDraftsQueue() {
             <span>${takesCount} takes</span>
           </div>
           <h3 style="font-family:var(--font-display);font-size:1.1rem;font-weight:500;">${escapeHtml(d.title || d.id)}</h3>
-          <p style="font-size:0.82rem;color:var(--fg-muted);">${escapeHtml(d.driveFolder || "00_to_dos")}</p>
+          <p style="font-size:0.82rem;color:var(--fg-muted);">${escapeHtml(d.driveFolder || "00_inbox_processar")}</p>
           <button type="button" class="btn btn-primary btn-sm" data-open-draft="${escapeHtml(d.id)}" style="margin-top:auto;">
             Abrir Guide
           </button>
@@ -880,4 +897,113 @@ function renderPublishedProjects() {
       openGuideForDraft(buildDraftFromProject(proj, projTakes));
     });
   });
+}
+
+// =========================================================================
+// CONTADOR DE MOEDAS & CRÉDITOS IA (admin/ai_usage.json)
+// =========================================================================
+async function loadAiUsage() {
+  let usage = {
+    usdToBrl: 5.8,
+    monthlyBudgetUsd: 10.0,
+    model: "gemini-2.5-flash",
+    totalRequests: 0,
+    totalInputTokens: 0,
+    totalOutputTokens: 0,
+    totalCostUsd: 0.0,
+    entries: []
+  };
+
+  try {
+    const res = await fetch(`admin/ai_usage.json?ts=${Date.now()}`);
+    if (res.ok) {
+      const data = await res.json();
+      usage = { ...usage, ...data };
+    }
+  } catch (_) {}
+
+  const storedBudget = Number(localStorage.getItem(AI_BUDGET_STORAGE_KEY));
+  if (Number.isFinite(storedBudget) && storedBudget >= 0 && localStorage.getItem(AI_BUDGET_STORAGE_KEY) !== null) {
+    usage.monthlyBudgetUsd = storedBudget;
+  }
+
+  renderAiUsage(usage);
+}
+
+function renderAiUsage(usage) {
+  const pillEl = document.getElementById("admin-ai-pill");
+  const statsEl = document.getElementById("ai-usage-stats");
+  const barEl = document.getElementById("ai-usage-bar");
+  const logEl = document.getElementById("ai-usage-log");
+  const budgetInput = document.getElementById("ai-budget-input");
+  const budgetSaveBtn = document.getElementById("ai-budget-save");
+
+  const spentUsd = Number(usage.totalCostUsd || 0);
+  const budgetUsd = Math.max(0, Number(usage.monthlyBudgetUsd || 0));
+  const rate = Number(usage.usdToBrl || 5.8);
+  const remainingUsd = Math.max(0, budgetUsd - spentUsd);
+  const pct = budgetUsd > 0 ? Math.min(100, Math.round((spentUsd / budgetUsd) * 100)) : 0;
+  const spentBrl = (spentUsd * rate).toFixed(2).replace(".", ",");
+  const remainingBrl = (remainingUsd * rate).toFixed(2).replace(".", ",");
+
+  if (pillEl) {
+    pillEl.textContent = `IA · $${spentUsd.toFixed(2)} / $${budgetUsd.toFixed(2)}`;
+  }
+
+  if (budgetInput) {
+    budgetInput.value = budgetUsd.toFixed(2);
+  }
+
+  if (budgetSaveBtn && budgetInput && !budgetSaveBtn.dataset.bound) {
+    budgetSaveBtn.dataset.bound = "1";
+    budgetSaveBtn.addEventListener("click", () => {
+      const next = Math.max(0, Number(budgetInput.value) || 0);
+      localStorage.setItem(AI_BUDGET_STORAGE_KEY, String(next));
+      renderAiUsage({ ...usage, monthlyBudgetUsd: next });
+      showToast(`Teto de moedas atualizado para $${next.toFixed(2)}.`);
+    });
+  }
+
+  if (statsEl) {
+    const totalTokens = Number(usage.totalInputTokens || 0) + Number(usage.totalOutputTokens || 0);
+    statsEl.innerHTML = `
+      <div class="admin-ai-stat">
+        <span class="admin-ai-stat-label">Saldo Restante</span>
+        <span class="admin-ai-stat-val">$${remainingUsd.toFixed(2)} <small style="font-size:0.72rem;color:var(--fg-muted);">(R$ ${remainingBrl})</small></span>
+      </div>
+      <div class="admin-ai-stat">
+        <span class="admin-ai-stat-label">Gasto Acumulado</span>
+        <span class="admin-ai-stat-val">$${spentUsd.toFixed(4)} <small style="font-size:0.72rem;color:var(--fg-muted);">(R$ ${spentBrl})</small></span>
+      </div>
+      <div class="admin-ai-stat">
+        <span class="admin-ai-stat-label">Chamadas Gemini</span>
+        <span class="admin-ai-stat-val">${Number(usage.totalRequests || 0)} <small style="font-size:0.72rem;color:var(--fg-muted);">(${escapeHtml(usage.model || "gemini")})</small></span>
+      </div>
+      <div class="admin-ai-stat">
+        <span class="admin-ai-stat-label">Tokens Totais</span>
+        <span class="admin-ai-stat-val">${totalTokens.toLocaleString("pt-BR")}</span>
+      </div>`;
+  }
+
+  if (barEl) {
+    barEl.style.width = `${pct}%`;
+  }
+
+  if (logEl) {
+    const entries = Array.isArray(usage.entries) ? usage.entries : [];
+    if (!entries.length) {
+      logEl.textContent = "Nenhuma chamada registrada ainda — o consumo de cada leitura de ficha técnica aparecerá aqui automaticamente.";
+    } else {
+      logEl.innerHTML = entries
+        .slice(0, 12)
+        .map(
+          (e) =>
+            `<div style="padding:6px 0;border-bottom:1px solid var(--border);display:flex;justify-content:space-between;gap:12px;">
+              <span>${escapeHtml(e.date || "")} · ${escapeHtml(e.project || e.label || "Projeto")}</span>
+              <span>${Number(e.tokens || 0).toLocaleString("pt-BR")} tok · $${Number(e.costUsd || 0).toFixed(4)}</span>
+            </div>`
+        )
+        .join("");
+    }
+  }
 }

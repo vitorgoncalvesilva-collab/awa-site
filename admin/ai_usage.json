@@ -1,0 +1,12 @@
+{
+  "updatedAt": null,
+  "currency": "USD",
+  "usdToBrl": 5.8,
+  "monthlyBudgetUsd": 10.0,
+  "model": "gemini-2.5-flash",
+  "totalRequests": 0,
+  "totalInputTokens": 0,
+  "totalOutputTokens": 0,
+  "totalCostUsd": 0.0,
+  "entries": []
+}

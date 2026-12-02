@@ -634,3 +634,96 @@
   opacity: 1;
   transform: translateY(0);
 }
+
+/* AI Coin Counter */
+.admin-ai-pill {
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  letter-spacing: 0.08em;
+  padding: 5px 10px;
+  border: 1px solid var(--border-strong);
+  background: var(--surface-2);
+  color: var(--fg-soft);
+  transition: border-color 0.2s ease, color 0.2s ease;
+}
+
+.admin-ai-pill:hover {
+  border-color: var(--fg);
+  color: var(--fg);
+}
+
+.admin-ai-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 14px;
+}
+
+.admin-ai-budget-wrap {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.admin-ai-budget-input {
+  width: 78px;
+  margin-left: 6px;
+  background: #000000;
+  border: 1px solid var(--border);
+  color: var(--fg);
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  padding: 5px 8px;
+}
+
+.admin-ai-stats {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  gap: 12px;
+  margin-top: 18px;
+}
+
+.admin-ai-stat {
+  border: 1px solid var(--border);
+  background: #000000;
+  padding: 12px 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.admin-ai-stat-label {
+  font-family: var(--font-mono);
+  font-size: 0.64rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--fg-muted);
+}
+
+.admin-ai-stat-val {
+  font-family: var(--font-display);
+  font-size: 1.2rem;
+  font-weight: 500;
+}
+
+.admin-ai-meter {
+  margin-top: 16px;
+  height: 6px;
+  background: var(--surface-2);
+  border: 1px solid var(--border);
+  overflow: hidden;
+}
+
+.admin-ai-bar {
+  height: 100%;
+  background: #ffffff;
+  transition: width 0.3s ease;
+}
+
+.admin-ai-log {
+  margin-top: 16px;
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  color: var(--fg-muted);
+}
