@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex, nofollow" />
+  <title>Portal Administrativo — ÀWA</title>
+  <link rel="icon" type="image/png" href="assets/brand/awa-simbolo.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@300;400;500;600&family=Space+Grotesk:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/awa.css?v=20261201d" />
+  <link rel="stylesheet" href="css/admin.css?v=20261201e" />
+</head>
+<body class="admin-body">
+  <!-- TELA DE LOGIN -->
+  <section class="admin-login-shell" id="admin-login-view">
+    <div class="admin-login-card">
+      <div class="admin-login-brand">
+        <img src="assets/brand/awa-juncao.png" alt="ÀWA" />
+        <span class="news-tag">PORTAL ADMIN</span>
+      </div>
+
+      <h1 class="admin-login-title">Acesso Restrito</h1>
+      <p class="admin-login-sub">Curadoria visual de takes, correção de ficha técnica, links e publicação no acervo ÀWA.</p>
+
+      <form id="admin-login-form" class="admin-login-form">
+        <label class="admin-field">
+          <span>E-mail de Administrador</span>
+          <input type="email" id="admin-email" autocomplete="username" required placeholder="seu@email.com" />
+        </label>
+
+        <label class="admin-field">
+          <span>Senha</span>
+          <input type="password" id="admin-password" autocomplete="current-password" required placeholder="••••••••" />
+        </label>
+
+        <div class="admin-login-error" id="admin-login-error" role="alert" hidden></div>
+
+        <button type="submit" class="btn btn-primary" id="admin-login-submit" style="width:100%;justify-content:center;">
+          Entrar no Portal
+        </button>
+      </form>
+
+      <div class="admin-login-foot">
+        <a href="index.html">← Voltar ao site</a>
+        <span class="mono">FIREBASE AUTH</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- PAINEL AUTENTICADO -->
+  <div class="admin-app-shell" id="admin-app-view" hidden>
+    <header class="admin-topbar">
+      <div class="container admin-topbar-inner">
+        <div class="admin-topbar-brand">
+          <img src="assets/brand/awa-simbolo.png" alt="ÀWA" style="height:26px;width:auto;" />
+          <img src="assets/brand/awa-tipografia.png" alt="ÀWA" style="height:18px;width:auto;" />
+          <span class="news-tag">ADMIN</span>
+        </div>
+
+        <nav class="admin-tabs" role="tablist" aria-label="Seções do Portal">
+          <button type="button" class="admin-tab active" data-admin-tab="drafts" role="tab">Guides do Drive</button>
+          <button type="button" class="admin-tab" data-admin-tab="projects" role="tab">Projetos Publicados</button>
+          <button type="button" class="admin-tab" data-admin-tab="pipeline" role="tab">Fluxo Drive & Automação</button>
+        </nav>
+
+        <div class="admin-topbar-user">
+          <span class="mono admin-user-email" id="admin-user-email"></span>
+          <a href="index.html" target="_blank" rel="noopener noreferrer" class="btn btn-ghost btn-sm">Ver Site ↗</a>
+          <button type="button" class="btn btn-ghost btn-sm" id="admin-logout-btn">Sair</button>
+        </div>
+      </div>
+    </header>
+
+    <main class="container admin-main">
+      <!-- ABA 1: GUIDES DO DRIVE -->
+      <section class="admin-panel" id="tab-panel-drafts">
+        <div class="admin-panel-head">
+          <div>
+            <div class="eyebrow" style="margin-bottom:8px;">Curadoria · Pasta 00_to_dos</div>
+            <h2 class="section-heading">Guides Aguardando Seleção</h2>
+          </div>
+          <div style="display:flex;flex-wrap:wrap;gap:10px;">
+            <button type="button" class="btn btn-ghost btn-sm" id="btn-reload-drafts">Atualizar Fila ↻</button>
+            <button type="button" class="btn btn-primary btn-sm" id="btn-demo-guide">Abrir Guide de Demonstração</button>
+          </div>
+        </div>
+
+        <div id="drafts-queue-grid" class="admin-drafts-grid"></div>
+        <div id="guide-workspace-root" class="guide-workspace-root"></div>
+      </section>
+
+      <!-- ABA 2: PROJETOS PUBLICADOS -->
+      <section class="admin-panel" id="tab-panel-projects" hidden>
+        <div class="admin-panel-head">
+          <div>
+            <div class="eyebrow" style="margin-bottom:8px;">Acervo Atual</div>
+            <h2 class="section-heading">Projetos Publicados (<span id="admin-projects-count">0</span>)</h2>
+          </div>
+          <div class="admin-projects-filters">
+            <input type="search" id="admin-proj-search" class="admin-search-input" placeholder="Buscar projeto, cliente ou ano..." />
+            <select id="admin-proj-visibility" class="facet-select">
+              <option value="all">Todos</option>
+              <option value="public">Somente Públicos</option>
+              <option value="hidden">Somente Ocultos</option>
+            </select>
+          </div>
+        </div>
+
+        <div id="admin-projects-list" class="admin-projects-list"></div>
+      </section>
+
+      <!-- ABA 3: FLUXO DRIVE & AUTOMAÇÃO -->
+      <section class="admin-panel" id="tab-panel-pipeline" hidden>
+        <div class="admin-panel-head">
+          <div>
+            <div class="eyebrow" style="margin-bottom:8px;">Arquitetura · 100% Online</div>
+            <h2 class="section-heading">Fluxo Google Drive → Guide → Publicação</h2>
+          </div>
+        </div>
+
+        <div class="admin-pipeline-grid">
+          <article class="admin-pipeline-card">
+            <div class="eyebrow" style="margin-bottom:10px;">01 · Estrutura no Google Drive</div>
+            <h3 class="admin-card-title">3 Pastas Oficiais</h3>
+            <div class="spec-table" style="margin-top:14px;">
+              <div class="spec-row"><span class="spec-label">00_to_dos</span><span class="spec-value">Suba aqui uma pasta por projeto com vídeo + ficha + making-of</span></div>
+              <div class="spec-row"><span class="spec-label">01_done</span><span class="spec-value">Destino automático após você publicar o projeto pelo Portal</span></div>
+              <div class="spec-row"><span class="spec-label">02_site_assets</span><span class="spec-value">Backup mestre dos takes selecionados, stills e JSONs</span></div>
+            </div>
+          </article>
+
+          <article class="admin-pipeline-card">
+            <div class="eyebrow" style="margin-bottom:10px;">02 · Arquivos dentro de cada projeto</div>
+            <h3 class="admin-card-title">O que colocar em 00_to_dos/&lt;projeto&gt;/</h3>
+            <ul class="admin-clean-list">
+              <li><strong>Vídeo master</strong> (`.mp4` ou `.mov`) — todos os cortes detectados por PySceneDetect + ffmpeg, sem descarte prévio.</li>
+              <li><strong>Ficha técnica</strong> (`.txt`, `.pdf`, foto/print `.jpg`/`.png` ou Google Doc) — lida automaticamente por IA para preencher os campos abaixo.</li>
+              <li><strong>Making-of (opcional)</strong> (`makingof.txt`) — cole links de YouTube, Shorts, playlist, Instagram Reels ou Drive.</li>
+              <li><strong>Links úteis (opcional)</strong> (`links.txt`) — URL do filme completo no YouTube ou link de publicação.</li>
+            </ul>
+          </article>
+
+          <article class="admin-pipeline-card">
+            <div class="eyebrow" style="margin-bottom:10px;">03 · Status das Fases</div>
+            <h3 class="admin-card-title">Roadmap do Portal</h3>
+            <div class="spec-table" style="margin-top:14px;">
+              <div class="spec-row"><span class="spec-label">Fase 1 (Ativa)</span><span class="spec-value">Login Firebase Auth, Guide Visual clicável, agrupamento em sequência e editor de ficha/links</span></div>
+              <div class="spec-row"><span class="spec-label">Fase 2 (Próxima)</span><span class="spec-value">Worker GitHub Actions lendo 00_to_dos no Drive + PySceneDetect + Gemini + aviso no Gmail</span></div>
+              <div class="spec-row"><span class="spec-label">Fase 3</span><span class="spec-value">Botão "Publicar no Site" direto do Portal movendo a pasta para 01_done</span></div>
+            </div>
+          </article>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <div class="admin-toast" id="admin-toast" role="status" aria-live="polite"></div>
+
+  <script src="js/data.js?v=20261201d"></script>
+  <script type="module" src="js/admin.js?v=20261201e"></script>
+</body>
+</html>

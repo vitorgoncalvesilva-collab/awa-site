@@ -1,0 +1,870 @@
+import { initializeApp } from "https://www.gstatic.com/firebasejs/11.0.2/firebase-app.js";
+import {
+  getAuth,
+  signInWithEmailAndPassword,
+  signOut,
+  onAuthStateChanged
+} from "https://www.gstatic.com/firebasejs/11.0.2/firebase-auth.js";
+
+const firebaseConfig = {
+  apiKey: "AIzaSyCiLKZ60vouMQ1nH-SWm4Xo9XsIPUjrFIY",
+  authDomain: "awa-site-5b7d3.firebaseapp.com",
+  projectId: "awa-site-5b7d3",
+  storageBucket: "awa-site-5b7d3.firebasestorage.app",
+  messagingSenderId: "332521039487",
+  appId: "1:332521039487:web:a5bddfbeadf3ca4533014a"
+};
+
+const app = initializeApp(firebaseConfig);
+const auth = getAuth(app);
+
+const STORAGE_KEY_PREFIX = "awa_admin_draft_v1_";
+
+const loginView = document.getElementById("admin-login-view");
+const appView = document.getElementById("admin-app-view");
+const loginForm = document.getElementById("admin-login-form");
+const emailInput = document.getElementById("admin-email");
+const passwordInput = document.getElementById("admin-password");
+const loginError = document.getElementById("admin-login-error");
+const loginSubmit = document.getElementById("admin-login-submit");
+const userEmailEl = document.getElementById("admin-user-email");
+const logoutBtn = document.getElementById("admin-logout-btn");
+const toastEl = document.getElementById("admin-toast");
+
+let panelInitialized = false;
+let toastTimer = null;
+let loadedDrafts = [];
+let activeDraftState = null;
+
+function showToast(msg) {
+  if (!toastEl) return;
+  toastEl.textContent = msg;
+  toastEl.classList.add("is-visible");
+  if (toastTimer) clearTimeout(toastTimer);
+  toastTimer = setTimeout(() => toastEl.classList.remove("is-visible"), 2600);
+}
+
+function escapeHtml(str) {
+  return String(str || "")
+    .replace(/&/g, "&amp;")
+    .replace(/</g, "&lt;")
+    .replace(/>/g, "&gt;")
+    .replace(/"/g, "&quot;");
+}
+
+function formatAuthError(err) {
+  const code = (err && err.code) || "";
+  if (code === "auth/invalid-credential" || code === "auth/wrong-password" || code === "auth/user-not-found") {
+    return "E-mail ou senha incorretos.";
+  }
+  if (code === "auth/too-many-requests") {
+    return "Muitas tentativas seguidas. Aguarde alguns instantes.";
+  }
+  if (code === "auth/network-request-failed") {
+    return "Erro de conexão. Verifique sua internet.";
+  }
+  return `Não foi possível entrar (${code || "erro inesperado"}).`;
+}
+
+if (loginForm) {
+  loginForm.addEventListener("submit", async (e) => {
+    e.preventDefault();
+    loginError.hidden = true;
+    loginSubmit.disabled = true;
+    loginSubmit.textContent = "Entrando...";
+    try {
+      await signInWithEmailAndPassword(auth, emailInput.value.trim(), passwordInput.value);
+      passwordInput.value = "";
+    } catch (err) {
+      loginError.textContent = formatAuthError(err);
+      loginError.hidden = false;
+    } finally {
+      loginSubmit.disabled = false;
+      loginSubmit.textContent = "Entrar no Portal";
+    }
+  });
+}
+
+if (logoutBtn) {
+  logoutBtn.addEventListener("click", async () => {
+    await signOut(auth);
+  });
+}
+
+onAuthStateChanged(auth, (user) => {
+  if (user) {
+    loginView.hidden = true;
+    appView.hidden = false;
+    userEmailEl.textContent = user.email || "";
+    if (!panelInitialized) {
+      panelInitialized = true;
+      initAdminPanel();
+    }
+  } else {
+    appView.hidden = true;
+    loginView.hidden = false;
+    userEmailEl.textContent = "";
+  }
+});
+
+// =========================================================================
+// PAINEL PRINCIPAL
+// =========================================================================
+function initAdminPanel() {
+  bindTabs();
+  loadDraftsQueue();
+  renderPublishedProjects();
+
+  const reloadBtn = document.getElementById("btn-reload-drafts");
+  if (reloadBtn) reloadBtn.addEventListener("click", loadDraftsQueue);
+
+  const demoBtn = document.getElementById("btn-demo-guide");
+  if (demoBtn) demoBtn.addEventListener("click", openDemoGuide);
+
+  const projSearch = document.getElementById("admin-proj-search");
+  const projVis = document.getElementById("admin-proj-visibility");
+  if (projSearch) projSearch.addEventListener("input", renderPublishedProjects);
+  if (projVis) projVis.addEventListener("change", renderPublishedProjects);
+}
+
+function bindTabs() {
+  const tabs = document.querySelectorAll("[data-admin-tab]");
+  const panels = {
+    drafts: document.getElementById("tab-panel-drafts"),
+    projects: document.getElementById("tab-panel-projects"),
+    pipeline: document.getElementById("tab-panel-pipeline")
+  };
+
+  tabs.forEach((btn) => {
+    btn.addEventListener("click", () => {
+      const target = btn.dataset.adminTab;
+      tabs.forEach((t) => t.classList.toggle("active", t === btn));
+      Object.entries(panels).forEach(([key, el]) => {
+        if (el) el.hidden = key !== target;
+      });
+    });
+  });
+}
+
+function activateTab(tabName) {
+  const btn = document.querySelector(`[data-admin-tab="${tabName}"]`);
+  if (btn) btn.click();
+}
+
+// =========================================================================
+// FILA DE RASCUNHOS DO DRIVE (admin/drafts/index.json)
+// =========================================================================
+async function loadDraftsQueue() {
+  const queueEl = document.getElementById("drafts-queue-grid");
+  if (!queueEl) return;
+
+  try {
+    const res = await fetch(`admin/drafts/index.json?ts=${Date.now()}`);
+    if (!res.ok) throw new Error(`HTTP ${res.status}`);
+    const payload = await res.json();
+    loadedDrafts = Array.isArray(payload.drafts) ? payload.drafts : [];
+  } catch (_) {
+    loadedDrafts = [];
+  }
+
+  renderDraftsQueue();
+}
+
+function renderDraftsQueue() {
+  const queueEl = document.getElementById("drafts-queue-grid");
+  if (!queueEl) return;
+
+  if (!loadedDrafts.length) {
+    queueEl.innerHTML = `
+      <div class="admin-empty-box">
+        <div>
+          <div class="eyebrow" style="margin-bottom:6px;">Fila vazia</div>
+          <p style="color:var(--fg-muted);font-size:0.9rem;max-width:62ch;">
+            Nenhum projeto novo em <code>00_to_dos</code> sincronizado ainda. Use <strong>Abrir Guide de Demonstração</strong> ou edite qualquer obra em <strong>Projetos Publicados</strong>.
+          </p>
+        </div>
+      </div>`;
+    return;
+  }
+
+  queueEl.innerHTML = loadedDrafts
+    .map((d) => {
+      const isCurrent = activeDraftState && activeDraftState.id === d.id;
+      const takesCount = Array.isArray(d.takes) ? d.takes.length : 0;
+      return `
+        <article class="admin-draft-card ${isCurrent ? "is-active" : ""}">
+          <div class="news-meta-row">
+            <span class="news-tag">${escapeHtml(d.status || "RASCUNHO")}</span>
+            <span>${takesCount} takes</span>
+          </div>
+          <h3 style="font-family:var(--font-display);font-size:1.1rem;font-weight:500;">${escapeHtml(d.title || d.id)}</h3>
+          <p style="font-size:0.82rem;color:var(--fg-muted);">${escapeHtml(d.driveFolder || "00_to_dos")}</p>
+          <button type="button" class="btn btn-primary btn-sm" data-open-draft="${escapeHtml(d.id)}" style="margin-top:auto;">
+            Abrir Guide
+          </button>
+        </article>`;
+    })
+    .join("");
+
+  queueEl.querySelectorAll("[data-open-draft]").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      const found = loadedDrafts.find((d) => d.id === btn.dataset.openDraft);
+      if (found) openGuideForDraft(found);
+    });
+  });
+}
+
+function openDemoGuide() {
+  const projects = window.AWA_PROJECTS || [];
+  const shots = window.AWA_SHOTS || [];
+  const sampleProj =
+    projects.find((p) => p.id === "irmas-de-sangue") ||
+    projects.find((p) => shots.some((s) => s.projectId === p.id)) ||
+    projects[0];
+
+  if (!sampleProj) {
+    showToast("Nenhum projeto disponível para demonstração.");
+    return;
+  }
+
+  const sampleTakes = shots
+    .filter((s) => s.projectId === sampleProj.id)
+    .slice(0, 12)
+    .map((s, idx) => ({
+      id: s.id,
+      index: idx + 1,
+      title: s.title,
+      timecode: s.timecode,
+      image: s.image,
+      video: s.video,
+      aspect: s.aspect || "16 / 9"
+    }));
+
+  openGuideForDraft(buildDraftFromProject(sampleProj, sampleTakes, { isDemo: true }));
+}
+
+function buildDraftFromProject(project, takes, { isDemo = false } = {}) {
+  const poolKeys = Object.keys(window.AWA_MAKING_OF_POOLS || {});
+  const makingOfList = [];
+  if (typeof project.makingOf === "string") {
+    makingOfList.push({ url: project.makingOf, orientation: "" });
+  } else if (Array.isArray(project.makingOf)) {
+    project.makingOf.forEach((m) => {
+      if (typeof m === "string") makingOfList.push({ url: m, orientation: "" });
+      else if (m && m.url) makingOfList.push({ url: m.url, orientation: m.orientation || "" });
+    });
+  } else if (project.makingOf && project.makingOf.url) {
+    makingOfList.push({ url: project.makingOf.url, orientation: project.makingOf.orientation || "" });
+  } else if (project.makingOf && Array.isArray(project.makingOf.items)) {
+    project.makingOf.items.forEach((m) => {
+      if (m && m.url) makingOfList.push({ url: m.url, orientation: m.orientation || "" });
+    });
+  }
+
+  return {
+    id: project.id,
+    sourceMode: isDemo ? "demo" : "published",
+    title: project.title || "",
+    category: project.category || "Publicidade",
+    year: project.year || String(new Date().getFullYear()),
+    client: project.client || "",
+    aspectRatio: project.aspectRatio || "16:9 (1920×1080)",
+    camera: project.camera || "",
+    lenses: project.lenses || "",
+    status: project.status || "",
+    hidden: Boolean(project.hidden),
+    logline: project.logline || "",
+    synopsis: project.synopsis || "",
+    directorNote: project.directorNote || "",
+    youtubeUrl: project.youtubeUrl || "",
+    liveUrl: project.liveUrl || `https://vitorgoncalvesilva-collab.github.io/awa-site/projeto.html?id=${project.id}`,
+    makingOfPool: project.makingOfPool && poolKeys.includes(project.makingOfPool) ? project.makingOfPool : "",
+    makingOfUrls: makingOfList.map((m) => m.url).join("\n"),
+    makingOfOrientation: (makingOfList[0] && makingOfList[0].orientation) || "auto",
+    credits: Array.isArray(project.credits) ? project.credits.map((c) => ({ ...c })) : [],
+    takes: takes || [],
+    selectedIds: [],
+    groups: []
+  };
+}
+
+// =========================================================================
+// GUIDE VISUAL CLICÁVEL + EDITOR DE FICHA TÉCNICA
+// =========================================================================
+function loadSavedState(draft) {
+  try {
+    const raw = localStorage.getItem(STORAGE_KEY_PREFIX + draft.id);
+    if (!raw) return null;
+    return JSON.parse(raw);
+  } catch (_) {
+    return null;
+  }
+}
+
+function openGuideForDraft(rawDraft) {
+  const saved = loadSavedState(rawDraft);
+  const merged = saved ? { ...rawDraft, ...saved, takes: rawDraft.takes || saved.takes || [] } : { ...rawDraft };
+
+  activeDraftState = {
+    ...merged,
+    selectedSet: new Set(Array.isArray(merged.selectedIds) ? merged.selectedIds : []),
+    groups: Array.isArray(merged.groups) ? merged.groups : [],
+    groupMode: false,
+    pendingGroupIds: new Set()
+  };
+
+  renderDraftsQueue();
+  renderGuideWorkspace();
+  activateTab("drafts");
+
+  const root = document.getElementById("guide-workspace-root");
+  if (root) {
+    setTimeout(() => root.scrollIntoView({ behavior: "smooth", block: "start" }), 100);
+  }
+}
+
+function getGroupForTake(takeId) {
+  if (!activeDraftState) return null;
+  return activeDraftState.groups.find((g) => g.takeIds.includes(takeId)) || null;
+}
+
+function renderGuideWorkspace() {
+  const root = document.getElementById("guide-workspace-root");
+  if (!root || !activeDraftState) return;
+
+  const d = activeDraftState;
+  const poolKeys = Object.keys(window.AWA_MAKING_OF_POOLS || {});
+  const categories = ["Publicidade", "Ficção", "Documentário", "Videoclipe", "Show Ao Vivo", "Bastidores"];
+
+  root.innerHTML = `
+    <div class="admin-guide-layout">
+      <!-- COLUNA ESQUERDA: GUIDE VISUAL DE TAKES -->
+      <div>
+        <div class="guide-toolbar">
+          <div class="guide-toolbar-stats" id="guide-stats-text"></div>
+          <div class="guide-toolbar-actions">
+            <button type="button" class="btn btn-ghost btn-sm" id="guide-select-all">Selecionar Todos</button>
+            <button type="button" class="btn btn-ghost btn-sm" id="guide-clear-all">Limpar</button>
+            <button type="button" class="btn ${d.groupMode ? "btn-primary" : "btn-ghost"} btn-sm" id="guide-toggle-group-mode">
+              ${d.groupMode ? `Agrupando (${d.pendingGroupIds.size})` : "Modo Agrupar Sequência"}
+            </button>
+            ${
+              d.groupMode && d.pendingGroupIds.size >= 2
+                ? `<button type="button" class="btn btn-primary btn-sm" id="guide-commit-group">Juntar ${d.pendingGroupIds.size} Takes ✓</button>`
+                : ""
+            }
+          </div>
+        </div>
+
+        <div class="guide-groups-bar" id="guide-groups-bar"></div>
+        <div class="guide-takes-grid" id="guide-takes-grid"></div>
+      </div>
+
+      <!-- COLUNA DIREITA: EDITOR DE FICHA TÉCNICA & LINKS -->
+      <aside class="admin-editor-card">
+        <div>
+          <div class="eyebrow" style="margin-bottom:6px;">Ficha Técnica & Links</div>
+          <h3 style="font-family:var(--font-display);font-size:1.25rem;font-weight:500;">${escapeHtml(d.title || d.id)}</h3>
+        </div>
+
+        <label class="admin-field">
+          <span>Título do Projeto</span>
+          <input type="text" id="ed-title" value="${escapeHtml(d.title)}" />
+        </label>
+
+        <div class="admin-editor-grid-2">
+          <label class="admin-field">
+            <span>Categoria</span>
+            <select id="ed-category">
+              ${categories
+                .map((c) => `<option value="${escapeHtml(c)}" ${d.category === c ? "selected" : ""}>${escapeHtml(c)}</option>`)
+                .join("")}
+            </select>
+          </label>
+          <label class="admin-field">
+            <span>Ano</span>
+            <input type="text" id="ed-year" value="${escapeHtml(d.year)}" />
+          </label>
+        </div>
+
+        <div class="admin-editor-grid-2">
+          <label class="admin-field">
+            <span>Cliente / Produção</span>
+            <input type="text" id="ed-client" value="${escapeHtml(d.client)}" />
+          </label>
+          <label class="admin-field">
+            <span>Aspect Ratio</span>
+            <input type="text" id="ed-aspect" value="${escapeHtml(d.aspectRatio)}" />
+          </label>
+        </div>
+
+        <label class="admin-field">
+          <span>Câmeras</span>
+          <input type="text" id="ed-camera" value="${escapeHtml(d.camera)}" />
+        </label>
+
+        <label class="admin-field">
+          <span>Lentes</span>
+          <input type="text" id="ed-lenses" value="${escapeHtml(d.lenses)}" />
+        </label>
+
+        <label class="admin-field">
+          <span>Status / Circulação</span>
+          <input type="text" id="ed-status" value="${escapeHtml(d.status)}" />
+        </label>
+
+        <label class="admin-checkbox-row">
+          <input type="checkbox" id="ed-hidden" ${d.hidden ? "checked" : ""} />
+          <span>Projeto oculto (revelado só ao buscar na Galeria)</span>
+        </label>
+
+        <label class="admin-field">
+          <span>Sinopse Curta (Logline)</span>
+          <textarea id="ed-logline" rows="2">${escapeHtml(d.logline)}</textarea>
+        </label>
+
+        <label class="admin-field">
+          <span>Sinopse Completa</span>
+          <textarea id="ed-synopsis" rows="3">${escapeHtml(d.synopsis)}</textarea>
+        </label>
+
+        <label class="admin-field">
+          <span>Nota de Direção & Óptica</span>
+          <textarea id="ed-director-note" rows="2">${escapeHtml(d.directorNote)}</textarea>
+        </label>
+
+        <div>
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;">
+            <span class="mono" style="font-size:0.68rem;letter-spacing:0.14em;text-transform:uppercase;color:var(--fg-muted);">Créditos de Set</span>
+            <button type="button" class="btn btn-ghost btn-sm" id="ed-add-credit">+ Adicionar</button>
+          </div>
+          <div class="admin-credits-list" id="ed-credits-list"></div>
+        </div>
+
+        <div style="padding-top:12px;border-top:1px solid var(--border);display:flex;flex-direction:column;gap:12px;">
+          <div class="eyebrow">Links Úteis & Making-of</div>
+
+          <label class="admin-field">
+            <span>Link do Filme (YouTube)</span>
+            <input type="url" id="ed-youtube" value="${escapeHtml(d.youtubeUrl)}" placeholder="https://www.youtube.com/watch?v=..." />
+          </label>
+
+          <label class="admin-field">
+            <span>Link do Projeto no Ar</span>
+            <input type="url" id="ed-live-url" value="${escapeHtml(d.liveUrl)}" placeholder="https://..." />
+          </label>
+
+          <div class="admin-editor-grid-2">
+            <label class="admin-field">
+              <span>Pool de Making-of</span>
+              <select id="ed-makingof-pool">
+                <option value="">Nenhum</option>
+                ${poolKeys
+                  .map((k) => `<option value="${escapeHtml(k)}" ${d.makingOfPool === k ? "selected" : ""}>${escapeHtml(k)}</option>`)
+                  .join("")}
+              </select>
+            </label>
+            <label class="admin-field">
+              <span>Formato Making-of</span>
+              <select id="ed-makingof-orient">
+                <option value="auto" ${d.makingOfOrientation === "auto" ? "selected" : ""}>Automático</option>
+                <option value="horizontal" ${d.makingOfOrientation === "horizontal" ? "selected" : ""}>Horizontal (16:9)</option>
+                <option value="vertical" ${d.makingOfOrientation === "vertical" ? "selected" : ""}>Vertical (9:16)</option>
+              </select>
+            </label>
+          </div>
+
+          <label class="admin-field">
+            <span>Links de Making-of (1 por linha: YouTube, Shorts, Instagram ou Drive)</span>
+            <textarea id="ed-makingof-urls" rows="3" placeholder="https://youtube.com/...">${escapeHtml(d.makingOfUrls)}</textarea>
+          </label>
+        </div>
+
+        <div class="admin-editor-actions">
+          <button type="button" class="btn btn-ghost btn-sm" id="ed-save-local">Salvar Rascunho</button>
+          <button type="button" class="btn btn-ghost btn-sm" id="ed-copy-json">Copiar JSON</button>
+          <button type="button" class="btn btn-primary btn-sm" id="ed-download-json">Baixar Pacote JSON</button>
+        </div>
+      </aside>
+    </div>
+  `;
+
+  bindGuideToolbar();
+  renderGuideTakes();
+  renderCreditsEditor();
+  bindEditorActions();
+}
+
+function bindGuideToolbar() {
+  const selectAllBtn = document.getElementById("guide-select-all");
+  const clearAllBtn = document.getElementById("guide-clear-all");
+  const groupModeBtn = document.getElementById("guide-toggle-group-mode");
+  const commitGroupBtn = document.getElementById("guide-commit-group");
+
+  if (selectAllBtn) {
+    selectAllBtn.addEventListener("click", () => {
+      activeDraftState.takes.forEach((t) => activeDraftState.selectedSet.add(t.id));
+      renderGuideTakes();
+    });
+  }
+  if (clearAllBtn) {
+    clearAllBtn.addEventListener("click", () => {
+      activeDraftState.selectedSet.clear();
+      activeDraftState.groups = [];
+      activeDraftState.pendingGroupIds.clear();
+      renderGuideTakes();
+    });
+  }
+  if (groupModeBtn) {
+    groupModeBtn.addEventListener("click", () => {
+      activeDraftState.groupMode = !activeDraftState.groupMode;
+      activeDraftState.pendingGroupIds.clear();
+      renderGuideWorkspace();
+    });
+  }
+  if (commitGroupBtn) {
+    commitGroupBtn.addEventListener("click", () => {
+      const ids = Array.from(activeDraftState.pendingGroupIds);
+      if (ids.length < 2) return;
+      // Remove any take already in another group
+      activeDraftState.groups.forEach((g) => {
+        g.takeIds = g.takeIds.filter((tid) => !ids.includes(tid));
+      });
+      activeDraftState.groups = activeDraftState.groups.filter((g) => g.takeIds.length >= 2);
+      const num = String(activeDraftState.groups.length + 1).padStart(2, "0");
+      activeDraftState.groups.push({ id: `seq-${Date.now()}`, label: `SEQ ${num}`, takeIds: ids });
+      ids.forEach((tid) => activeDraftState.selectedSet.delete(tid));
+      activeDraftState.pendingGroupIds.clear();
+      activeDraftState.groupMode = false;
+      renderGuideWorkspace();
+      showToast(`Sequência ${num} criada com ${ids.length} takes.`);
+    });
+  }
+}
+
+function renderGuideTakes() {
+  const gridEl = document.getElementById("guide-takes-grid");
+  const statsEl = document.getElementById("guide-stats-text");
+  const groupsBar = document.getElementById("guide-groups-bar");
+  if (!gridEl || !activeDraftState) return;
+
+  const d = activeDraftState;
+  const groupedCount = d.groups.reduce((acc, g) => acc + g.takeIds.length, 0);
+  if (statsEl) {
+    statsEl.textContent = `${d.takes.length} takes · ${d.selectedSet.size} individuais · ${d.groups.length} sequências (${groupedCount} takes)`;
+  }
+
+  if (groupsBar) {
+    groupsBar.innerHTML = d.groups
+      .map(
+        (g, idx) => `
+      <span class="guide-group-chip">
+        <span>${escapeHtml(g.label)} (${g.takeIds.length} takes)</span>
+        <button type="button" data-ungroup="${idx}" title="Desfazer sequência">×</button>
+      </span>`
+      )
+      .join("");
+
+    groupsBar.querySelectorAll("[data-ungroup]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const i = Number(btn.dataset.ungroup);
+        activeDraftState.groups.splice(i, 1);
+        renderGuideTakes();
+      });
+    });
+  }
+
+  if (!d.takes.length) {
+    gridEl.innerHTML = `<div class="admin-empty-box"><p style="color:var(--fg-muted);font-size:0.88rem;">Nenhum take carregado neste projeto ainda. Os campos da ficha técnica ao lado podem ser editados normalmente.</p></div>`;
+    return;
+  }
+
+  gridEl.innerHTML = d.takes
+    .map((take) => {
+      const grp = getGroupForTake(take.id);
+      const isSelected = d.selectedSet.has(take.id);
+      const isPending = d.pendingGroupIds.has(take.id);
+      const ratioParts = String(take.aspect || "16 / 9").match(/(\d+(?:\.\d+)?)\s*\/\s*(\d+(?:\.\d+)?)/);
+      const isVert = ratioParts && Number(ratioParts[1]) < Number(ratioParts[2]);
+      const badgeLabel = grp ? grp.label : isPending ? "AGRUPAR" : isSelected ? "✓" : `#${take.index || ""}`;
+
+      return `
+        <article class="guide-take-card ${isVert ? "is-vertical" : ""} ${isSelected ? "is-selected" : ""} ${grp ? "is-grouped" : ""} ${isPending ? "is-group-pending" : ""}" data-take-id="${escapeHtml(take.id)}">
+          <div class="guide-take-media">
+            <img src="${escapeHtml(take.image)}" alt="${escapeHtml(take.title)}" loading="lazy" />
+            <div class="guide-take-badge-top">
+              <span class="guide-pill guide-pill-check">${escapeHtml(badgeLabel)}</span>
+            </div>
+            ${take.video ? `<button type="button" class="guide-preview-btn" data-preview-video="${escapeHtml(take.video)}" title="Pré-visualizar vídeo">▶</button>` : ""}
+          </div>
+          <div class="guide-take-meta">
+            <div class="guide-take-title" title="${escapeHtml(take.title)}">${escapeHtml(take.title)}</div>
+            <div class="guide-take-tc">${escapeHtml(take.timecode || "")}</div>
+          </div>
+        </article>`;
+    })
+    .join("");
+
+  gridEl.querySelectorAll("[data-take-id]").forEach((card) => {
+    card.addEventListener("click", (e) => {
+      if (e.target.closest("[data-preview-video]")) return;
+      const tid = card.dataset.takeId;
+      if (d.groupMode) {
+        if (d.pendingGroupIds.has(tid)) d.pendingGroupIds.delete(tid);
+        else d.pendingGroupIds.add(tid);
+        renderGuideWorkspace();
+        return;
+      }
+      if (getGroupForTake(tid)) {
+        showToast("Este take já pertence a uma sequência. Clique no × acima para separar.");
+        return;
+      }
+      if (d.selectedSet.has(tid)) d.selectedSet.delete(tid);
+      else d.selectedSet.add(tid);
+      renderGuideTakes();
+    });
+  });
+
+  gridEl.querySelectorAll("[data-preview-video]").forEach((btn) => {
+    btn.addEventListener("click", (e) => {
+      e.stopPropagation();
+      const mediaEl = btn.closest(".guide-take-media");
+      if (!mediaEl) return;
+      const existing = mediaEl.querySelector("video");
+      if (existing) {
+        existing.remove();
+        btn.textContent = "▶";
+        return;
+      }
+      const vid = document.createElement("video");
+      vid.src = btn.dataset.previewVideo;
+      vid.autoplay = true;
+      vid.loop = true;
+      vid.muted = true;
+      vid.playsInline = true;
+      mediaEl.insertBefore(vid, mediaEl.firstChild);
+      btn.textContent = "■";
+    });
+  });
+}
+
+function renderCreditsEditor() {
+  const listEl = document.getElementById("ed-credits-list");
+  if (!listEl || !activeDraftState) return;
+
+  listEl.innerHTML = activeDraftState.credits
+    .map(
+      (c, idx) => `
+      <div class="admin-credit-row" data-credit-idx="${idx}">
+        <input type="text" class="ed-credit-role" value="${escapeHtml(c.role)}" placeholder="Função" />
+        <input type="text" class="ed-credit-name" value="${escapeHtml(c.name)}" placeholder="Nome(s)" />
+        <button type="button" class="admin-credit-remove" data-remove-credit="${idx}" title="Remover crédito">×</button>
+      </div>`
+    )
+    .join("");
+
+  listEl.querySelectorAll("[data-remove-credit]").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      syncFormToState();
+      activeDraftState.credits.splice(Number(btn.dataset.removeCredit), 1);
+      renderCreditsEditor();
+    });
+  });
+}
+
+function syncFormToState() {
+  if (!activeDraftState) return;
+  const val = (id) => {
+    const el = document.getElementById(id);
+    return el ? el.value.trim() : "";
+  };
+  activeDraftState.title = val("ed-title");
+  activeDraftState.category = val("ed-category");
+  activeDraftState.year = val("ed-year");
+  activeDraftState.client = val("ed-client");
+  activeDraftState.aspectRatio = val("ed-aspect");
+  activeDraftState.camera = val("ed-camera");
+  activeDraftState.lenses = val("ed-lenses");
+  activeDraftState.status = val("ed-status");
+  activeDraftState.hidden = Boolean(document.getElementById("ed-hidden")?.checked);
+  activeDraftState.logline = val("ed-logline");
+  activeDraftState.synopsis = val("ed-synopsis");
+  activeDraftState.directorNote = val("ed-director-note");
+  activeDraftState.youtubeUrl = val("ed-youtube");
+  activeDraftState.liveUrl = val("ed-live-url");
+  activeDraftState.makingOfPool = val("ed-makingof-pool");
+  activeDraftState.makingOfOrientation = val("ed-makingof-orient") || "auto";
+  activeDraftState.makingOfUrls = val("ed-makingof-urls");
+
+  const rows = document.querySelectorAll("#ed-credits-list .admin-credit-row");
+  if (rows.length) {
+    activeDraftState.credits = Array.from(rows)
+      .map((row) => ({
+        role: row.querySelector(".ed-credit-role")?.value.trim() || "",
+        name: row.querySelector(".ed-credit-name")?.value.trim() || ""
+      }))
+      .filter((c) => c.role || c.name);
+  }
+}
+
+function buildExportPayload() {
+  syncFormToState();
+  const d = activeDraftState;
+  const urls = d.makingOfUrls
+    .split(/\n+/)
+    .map((u) => u.trim())
+    .filter(Boolean);
+  const orient = d.makingOfOrientation !== "auto" ? d.makingOfOrientation : undefined;
+  const makingOf =
+    urls.length === 1
+      ? orient
+        ? { url: urls[0], orientation: orient }
+        : urls[0]
+      : urls.length > 1
+        ? urls.map((u) => (orient ? { url: u, orientation: orient } : u))
+        : undefined;
+
+  return {
+    id: d.id,
+    title: d.title,
+    category: d.category,
+    year: d.year,
+    client: d.client,
+    aspectRatio: d.aspectRatio,
+    camera: d.camera,
+    lenses: d.lenses,
+    status: d.status,
+    hidden: d.hidden,
+    logline: d.logline,
+    synopsis: d.synopsis,
+    directorNote: d.directorNote,
+    youtubeUrl: d.youtubeUrl,
+    liveUrl: d.liveUrl,
+    makingOfPool: d.makingOfPool || undefined,
+    makingOf,
+    credits: d.credits,
+    curation: {
+      selectedTakeIds: Array.from(d.selectedSet),
+      sequences: d.groups
+    }
+  };
+}
+
+function bindEditorActions() {
+  const addCreditBtn = document.getElementById("ed-add-credit");
+  const saveLocalBtn = document.getElementById("ed-save-local");
+  const copyJsonBtn = document.getElementById("ed-copy-json");
+  const dlJsonBtn = document.getElementById("ed-download-json");
+
+  if (addCreditBtn) {
+    addCreditBtn.addEventListener("click", () => {
+      syncFormToState();
+      activeDraftState.credits.push({ role: "", name: "" });
+      renderCreditsEditor();
+    });
+  }
+
+  if (saveLocalBtn) {
+    saveLocalBtn.addEventListener("click", () => {
+      syncFormToState();
+      const toStore = {
+        ...activeDraftState,
+        selectedIds: Array.from(activeDraftState.selectedSet),
+        selectedSet: undefined,
+        pendingGroupIds: undefined
+      };
+      localStorage.setItem(STORAGE_KEY_PREFIX + activeDraftState.id, JSON.stringify(toStore));
+      showToast("Rascunho salvo no navegador.");
+    });
+  }
+
+  if (copyJsonBtn) {
+    copyJsonBtn.addEventListener("click", async () => {
+      const json = JSON.stringify(buildExportPayload(), null, 2);
+      try {
+        await navigator.clipboard.writeText(json);
+        showToast("JSON copiado para a área de transferência.");
+      } catch (_) {
+        showToast("Use Baixar Pacote JSON.");
+      }
+    });
+  }
+
+  if (dlJsonBtn) {
+    dlJsonBtn.addEventListener("click", () => {
+      const payload = buildExportPayload();
+      const blob = new Blob([JSON.stringify(payload, null, 2)], { type: "application/json" });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement("a");
+      a.href = url;
+      a.download = `${payload.id || "projeto"}_curado.json`;
+      document.body.appendChild(a);
+      a.click();
+      a.remove();
+      URL.revokeObjectURL(url);
+      showToast("Pacote JSON baixado.");
+    });
+  }
+}
+
+// =========================================================================
+// PROJETOS PUBLICADOS (EDIÇÃO DE FICHA TÉCNICA & LINKS)
+// =========================================================================
+function renderPublishedProjects() {
+  const listEl = document.getElementById("admin-projects-list");
+  const countEl = document.getElementById("admin-projects-count");
+  if (!listEl) return;
+
+  const projects = window.AWA_PROJECTS || [];
+  const shots = window.AWA_SHOTS || [];
+  const q = (document.getElementById("admin-proj-search")?.value || "").trim().toLowerCase();
+  const vis = document.getElementById("admin-proj-visibility")?.value || "all";
+
+  const filtered = projects.filter((p) => {
+    if (vis === "public" && p.hidden) return false;
+    if (vis === "hidden" && !p.hidden) return false;
+    if (!q) return true;
+    return [p.title, p.client, p.year, p.category, p.id].join(" ").toLowerCase().includes(q);
+  });
+
+  if (countEl) countEl.textContent = String(filtered.length);
+
+  listEl.innerHTML = filtered
+    .map((p) => {
+      const takeCount = shots.filter((s) => s.projectId === p.id).length;
+      return `
+        <article class="admin-proj-item">
+          <div class="admin-proj-item-head">
+            <h3 class="admin-proj-item-title">${escapeHtml(p.title)}</h3>
+            <span class="news-tag">${p.hidden ? "OCULTO" : "PÚBLICO"}</span>
+          </div>
+          <div class="mono" style="font-size:0.7rem;color:var(--fg-muted);">
+            ${escapeHtml(p.year)} · ${escapeHtml(p.category)} · ${takeCount} takes
+          </div>
+          <div class="admin-proj-item-foot">
+            <a href="projeto.html?id=${encodeURIComponent(p.id)}" target="_blank" rel="noopener noreferrer" class="mono" style="font-size:0.72rem;text-decoration:underline;">Abrir página ↗</a>
+            <button type="button" class="btn btn-primary btn-sm" data-edit-project="${escapeHtml(p.id)}">Editar Ficha</button>
+          </div>
+        </article>`;
+    })
+    .join("");
+
+  listEl.querySelectorAll("[data-edit-project]").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      const proj = projects.find((p) => p.id === btn.dataset.editProject);
+      if (!proj) return;
+      const projTakes = shots
+        .filter((s) => s.projectId === proj.id)
+        .map((s, idx) => ({
+          id: s.id,
+          index: idx + 1,
+          title: s.title,
+          timecode: s.timecode,
+          image: s.image,
+          video: s.video,
+          aspect: s.aspect || "16 / 9"
+        }));
+      openGuideForDraft(buildDraftFromProject(proj, projTakes));
+    });
+  });
+}
