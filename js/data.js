@@ -2651,6 +2651,7 @@ window.AWA_PROJECTS = [
   {
     "id": "vizzela-bodysplash-pink-vanilla",
     "title": "Vizzela — BodySplash Pink Vanilla",
+    "hidden": true,
     "category": "Publicidade",
     "year": "2025",
     "client": "Vizzela / VZL",
