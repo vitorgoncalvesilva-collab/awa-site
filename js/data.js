@@ -2897,6 +2897,7 @@ window.AWA_PROJECTS = [
   {
     "id": "vizzela-lapiseiras-fix",
     "title": "Vizzela — Lapiseiras FIX",
+    "hidden": true,
     "category": "Publicidade",
     "year": "2026",
     "client": "Vizzela / VZL",
