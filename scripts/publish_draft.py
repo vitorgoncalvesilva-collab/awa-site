@@ -285,7 +285,7 @@ def main() -> int:
                     "aspect": first_take.get("aspect") or "16 / 9",
                     "popularity": 90,
                     "addedOrder": next_order,
-                    "youtubeUrl": payload.get("youtubeUrl") or "",
+                    "youtubeUrl": first_take.get("youtubeUrl") or payload.get("youtubeUrl") or "",
                     "notes": payload.get("logline") or f"Take selecionado de {payload.get('title', proj_id)}.",
                     "tags": base_tags,
                 }
