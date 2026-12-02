@@ -1,0 +1,4 @@
+google-api-python-client>=2.140.0
+google-auth>=2.34.0
+scenedetect[opencv-headless]>=0.6.4
+requests>=2.32.0

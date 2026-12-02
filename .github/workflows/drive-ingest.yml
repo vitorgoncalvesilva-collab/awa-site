@@ -1,0 +1,54 @@
+name: ÀWA Drive Ingest (00_inbox_processar)
+
+on:
+  schedule:
+    - cron: "0 */2 * * *"
+  workflow_dispatch:
+    inputs:
+      force_reprocess:
+        description: "Reprocessar pastas já indexadas"
+        required: false
+        default: "false"
+
+permissions:
+  contents: write
+
+jobs:
+  ingest:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install ffmpeg and Python dependencies
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y ffmpeg
+          pip install -r scripts/requirements-ingest.txt
+
+      - name: Run Drive Ingest Pipeline
+        env:
+          GOOGLE_DRIVE_SA_JSON: ${{ secrets.GOOGLE_DRIVE_SA_JSON }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GMAIL_USER: ${{ secrets.GMAIL_USER }}
+          GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
+          GMAIL_TO: ${{ secrets.GMAIL_TO }}
+          FORCE_REPROCESS: ${{ github.event.inputs.force_reprocess }}
+        run: python scripts/drive_ingest.py
+
+      - name: Commit new guides and AI usage
+        run: |
+          if [ -n "$(git status --porcelain admin/)" ]; then
+            git config user.name "awa-ingest-bot"
+            git config user.email "bot@awa.cinema"
+            git add admin/
+            git commit -m "chore(ingest): add generated guides and AI usage from Drive"
+            git push
+          else
+            echo "No new guides generated."
+          fi
