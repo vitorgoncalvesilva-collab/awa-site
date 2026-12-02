@@ -399,6 +399,171 @@
     return match ? match[1] : "";
   }
 
+  /**
+   * Resolves a project's makingOf / makingOfPool config into a normalized
+   * { title, playlistUrl, items: [{ url, title, orientation }] } descriptor.
+   */
+  function resolveMakingOfConfig(project) {
+    if (!project) return null;
+    const pool =
+      project.makingOfPool && window.AWA_MAKING_OF_POOLS
+        ? window.AWA_MAKING_OF_POOLS[project.makingOfPool]
+        : null;
+    const raw = project.makingOf;
+
+    const toItem = (entry) => {
+      if (!entry) return null;
+      if (typeof entry === "string") {
+        const u = entry.trim();
+        return u ? { url: u, title: "", orientation: "" } : null;
+      }
+      if (typeof entry === "object" && entry.url) {
+        return {
+          url: String(entry.url).trim(),
+          title: String(entry.title || "").trim(),
+          orientation: String(entry.orientation || "").toLowerCase()
+        };
+      }
+      return null;
+    };
+
+    let items = [];
+    let title = (pool && pool.title) || "Making-of";
+    let playlistUrl = (pool && pool.playlistUrl) || "";
+
+    if (pool && Array.isArray(pool.items)) {
+      items = items.concat(pool.items.map(toItem).filter(Boolean));
+    }
+
+    if (typeof raw === "string") {
+      const one = toItem(raw);
+      if (one) items.push(one);
+    } else if (Array.isArray(raw)) {
+      items = items.concat(raw.map(toItem).filter(Boolean));
+    } else if (raw && typeof raw === "object") {
+      if (raw.title) title = raw.title;
+      if (raw.playlistUrl) playlistUrl = raw.playlistUrl;
+      if (Array.isArray(raw.items)) {
+        items = items.concat(raw.items.map(toItem).filter(Boolean));
+      } else {
+        const one = toItem(raw);
+        if (one) items.push(one);
+      }
+    }
+
+    if (!items.length) return null;
+    if (!playlistUrl && items.length === 1) playlistUrl = items[0].url;
+    return { title, playlistUrl, items };
+  }
+
+  /**
+   * Builds an embed HTML descriptor for YouTube (video/Shorts/playlist),
+   * Instagram (Reel/Post), Google Drive (file/folder), or direct MP4/WebM.
+   */
+  function buildMakingOfEmbed(item) {
+    const rawUrl = String((item && item.url) || "").trim();
+    const orient = String((item && item.orientation) || "").toLowerCase();
+    const safeUrl = rawUrl.replace(/"/g, "&quot;");
+    const safeTitle = String((item && item.title) || "Making-of").replace(/"/g, "&quot;");
+
+    // 1. Direct MP4 / WebM / MOV
+    if (/\.(mp4|webm|mov)(\?.*)?$/i.test(rawUrl)) {
+      const isVertical = orient === "vertical";
+      return {
+        html: `<video src="${safeUrl}" autoplay loop muted playsinline webkit-playsinline controls></video>`,
+        isVertical,
+        isInstagram: false,
+        isDriveFolder: false,
+        sourceLabel: "Vídeo",
+        openUrl: rawUrl
+      };
+    }
+
+    // 2. YouTube video / Shorts
+    const ytId = extractYouTubeId(rawUrl);
+    if (ytId) {
+      const isVertical = orient === "vertical" || /\/shorts\//i.test(rawUrl);
+      const listMatch = rawUrl.match(/[?&]list=([a-zA-Z0-9_-]+)/);
+      const listParam = listMatch ? `&list=${listMatch[1]}` : "";
+      return {
+        html: `<iframe src="https://www.youtube-nocookie.com/embed/${ytId}?autoplay=1&mute=1&playsinline=1&rel=0&modestbranding=1${listParam}" title="${safeTitle}" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>`,
+        isVertical,
+        isInstagram: false,
+        isDriveFolder: false,
+        sourceLabel: isVertical ? "YouTube Shorts" : "YouTube",
+        openUrl: rawUrl
+      };
+    }
+
+    // 3. YouTube Playlist (without single video ID)
+    const ytListMatch = rawUrl.match(/youtube\.com.*[?&]list=([a-zA-Z0-9_-]+)/i);
+    if (ytListMatch) {
+      const isVertical = orient === "vertical";
+      return {
+        html: `<iframe src="https://www.youtube-nocookie.com/embed/videoseries?list=${ytListMatch[1]}&autoplay=1&mute=1&playsinline=1&rel=0&modestbranding=1" title="${safeTitle}" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>`,
+        isVertical,
+        isInstagram: false,
+        isDriveFolder: false,
+        sourceLabel: "Playlist YouTube",
+        openUrl: rawUrl
+      };
+    }
+
+    // 4. Instagram Reel / Post
+    const igMatch = rawUrl.match(/instagram\.com\/(reel|reels|p)\/([a-zA-Z0-9_-]+)/i);
+    if (igMatch) {
+      const kind = igMatch[1].toLowerCase() === "p" ? "p" : "reel";
+      const code = igMatch[2];
+      const isVertical = orient !== "horizontal";
+      return {
+        html: `<iframe src="https://www.instagram.com/${kind}/${code}/embed" title="${safeTitle}" allowtransparency="true" allowfullscreen></iframe>`,
+        isVertical,
+        isInstagram: true,
+        isDriveFolder: false,
+        sourceLabel: "Instagram",
+        openUrl: rawUrl
+      };
+    }
+
+    // 5. Google Drive folder
+    const driveFolderMatch = rawUrl.match(/drive\.google\.com\/drive\/(?:u\/\d+\/)?folders\/([a-zA-Z0-9_-]+)/i);
+    if (driveFolderMatch) {
+      return {
+        html: `<iframe src="https://drive.google.com/embeddedfolderview?id=${driveFolderMatch[1]}#grid" title="${safeTitle}" allowfullscreen></iframe>`,
+        isVertical: orient === "vertical",
+        isInstagram: false,
+        isDriveFolder: true,
+        sourceLabel: "Pasta Drive",
+        openUrl: rawUrl
+      };
+    }
+
+    // 6. Google Drive file
+    const driveFileMatch =
+      rawUrl.match(/drive\.google\.com\/file\/d\/([a-zA-Z0-9_-]+)/i) ||
+      rawUrl.match(/drive\.google\.com\/(?:open|uc)\?[^#]*id=([a-zA-Z0-9_-]+)/i);
+    if (driveFileMatch) {
+      const isVertical = orient === "vertical";
+      return {
+        html: `<iframe src="https://drive.google.com/file/d/${driveFileMatch[1]}/preview" title="${safeTitle}" allow="autoplay" allowfullscreen></iframe>`,
+        isVertical,
+        isInstagram: false,
+        isDriveFolder: false,
+        sourceLabel: "Google Drive",
+        openUrl: rawUrl
+      };
+    }
+
+    return {
+      html: `<iframe src="${safeUrl}" title="${safeTitle}" allow="autoplay; fullscreen" allowfullscreen></iframe>`,
+      isVertical: orient === "vertical",
+      isInstagram: false,
+      isDriveFolder: false,
+      sourceLabel: "Link",
+      openUrl: rawUrl
+    };
+  }
+
   // =========================================================================
   // 1. HEADER & FOOTER COMPARTILHADOS
   // =========================================================================
@@ -1663,6 +1828,7 @@
     const projectShots = window.AWA_SHOTS.filter((s) => s.projectId === project.id);
     const ytId = extractYouTubeId(project.youtubeId || project.youtubeUrl);
     const isVerticalProject = getProjectAspectInfo(project, projectShots).isVertical;
+    const makingOfConfig = resolveMakingOfConfig(project);
 
     container.innerHTML = `
       <section class="project-hero">
@@ -1773,7 +1939,39 @@
               .join("")}
           </div>
 
-          <div style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:16px;padding-top:32px;border-top:1px solid var(--border);">
+          ${
+            makingOfConfig
+              ? `<div class="project-makingof-block" id="project-makingof-block">
+                  <div class="section-header-bar">
+                    <div>
+                      <div class="eyebrow" style="margin-bottom:10px;">Bastidores & Making-of</div>
+                      <h2 class="section-heading">${makingOfConfig.title}</h2>
+                    </div>
+                    <div class="makingof-controls">
+                      ${
+                        makingOfConfig.items.length > 1
+                          ? `<button type="button" class="btn btn-ghost btn-sm" id="makingof-shuffle-btn">Outro making-of ↻</button>`
+                          : ""
+                      }
+                      ${
+                        makingOfConfig.playlistUrl
+                          ? `<a href="${makingOfConfig.playlistUrl}" target="_blank" rel="noopener noreferrer" class="btn btn-ghost btn-sm" id="makingof-open-link">${makingOfConfig.items.length > 1 ? "Playlist ↗" : "Abrir ↗"}</a>`
+                          : ""
+                      }
+                    </div>
+                  </div>
+                  <div class="makingof-stage">
+                    <div class="makingof-player-frame" id="makingof-player-slot"></div>
+                    <div class="makingof-caption-bar">
+                      <span id="makingof-caption-title"></span>
+                      <span id="makingof-caption-meta"></span>
+                    </div>
+                  </div>
+                </div>`
+              : ""
+          }
+
+          <div style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:16px;padding-top:32px;margin-top:44px;border-top:1px solid var(--border);">
             <a href="projeto.html?id=${encodeURIComponent(prevProject.id)}" class="btn btn-ghost">← Anterior</a>
             <a href="projeto.html?id=${encodeURIComponent(nextProject.id)}" class="btn btn-ghost">Próximo →</a>
           </div>
@@ -1788,6 +1986,43 @@
         project.coverImage,
         project.title
       );
+    }
+
+    if (makingOfConfig) {
+      const slotEl = document.getElementById("makingof-player-slot");
+      const titleEl = document.getElementById("makingof-caption-title");
+      const metaEl = document.getElementById("makingof-caption-meta");
+      const shuffleBtn = document.getElementById("makingof-shuffle-btn");
+      let queue = shuffleArray(makingOfConfig.items);
+      let cursor = 0;
+
+      const renderMakingOfAt = (idx) => {
+        const item = queue[idx];
+        const embed = buildMakingOfEmbed(item);
+        if (!slotEl || !embed) return;
+        slotEl.className = "makingof-player-frame";
+        if (embed.isVertical) slotEl.classList.add("is-vertical");
+        if (embed.isInstagram) slotEl.classList.add("is-instagram");
+        if (embed.isDriveFolder) slotEl.classList.add("is-drive-folder");
+        slotEl.innerHTML = embed.html;
+        if (titleEl) titleEl.textContent = item.title || makingOfConfig.title;
+        if (metaEl) {
+          const countText = queue.length > 1 ? ` · ${idx + 1} / ${queue.length}` : "";
+          metaEl.textContent = `${embed.sourceLabel}${countText}`;
+        }
+      };
+
+      renderMakingOfAt(0);
+      if (shuffleBtn) {
+        shuffleBtn.addEventListener("click", () => {
+          cursor += 1;
+          if (cursor >= queue.length) {
+            queue = shuffleArray(makingOfConfig.items);
+            cursor = 0;
+          }
+          renderMakingOfAt(cursor);
+        });
+      }
     }
 
     container.querySelectorAll("[data-shot-id]").forEach((card) => {

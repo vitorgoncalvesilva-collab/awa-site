@@ -21,6 +21,34 @@ window.AWA_CONFIG = {
   }
 };
 
+window.AWA_MAKING_OF_POOLS = {
+  "isb-2026": {
+    title: "Por dentro do Recheio — Making-of ISB 2026",
+    playlistUrl: "https://youtube.com/playlist?list=PLpFBLm1yuOy4OlnhpGgUzoNXYTGfBtIdB",
+    items: [
+      { url: "https://www.youtube.com/watch?v=BjfPLud5QlE", title: "Por dentro do Recheio ISB26 Ep.22 — Coordenação de Produção Emanuela Moura", orientation: "horizontal" },
+      { url: "https://www.youtube.com/watch?v=8Cv9Ow1AMbg", title: "Por dentro do Recheio ISB26 Ep.21 — Direção de Conteúdo Vitor Gonçalves", orientation: "horizontal" },
+      { url: "https://www.youtube.com/watch?v=_X2C9xo1Fhw", title: "Por dentro do Recheio ISB26 Ep.20 — AC Davi Massari", orientation: "horizontal" },
+      { url: "https://www.youtube.com/watch?v=6bdohVAf3Ew", title: "Por dentro do Recheio ISB26 Ep.19 — Produção Lus Conti", orientation: "horizontal" },
+      { url: "https://www.youtube.com/watch?v=xRuFlvC9dxI", title: "Por dentro do Recheio ISB26 Ep.18 — Op. de Câmera Jéssica Braga", orientation: "horizontal" },
+      { url: "https://www.youtube.com/watch?v=hoKtAPxoqs4", title: "Por dentro do Recheio ISB26 Ep.16 — Social Media Gabriel Sartore", orientation: "horizontal" },
+      { url: "https://www.youtube.com/watch?v=EHR7weqVY-w", title: "Por dentro do Recheio ISB26 Ep.15 — Logger Betânia Dutra", orientation: "horizontal" },
+      { url: "https://www.youtube.com/watch?v=KT9xaglk7zM", title: "Por dentro do Recheio ISB26 Ep.13 — Op. de Câmera Júnior Augusto", orientation: "horizontal" },
+      { url: "https://www.youtube.com/watch?v=UexdiQOfJIE", title: "Por dentro do Recheio ISB26 Ep.12 — Ass. Técnica Aline Stravini", orientation: "horizontal" },
+      { url: "https://www.youtube.com/watch?v=6sZ84rjpAXI", title: "Por dentro do Recheio ISB26 Ep.11 — Coord. de Comunicação Gabriela Rassy", orientation: "horizontal" },
+      { url: "https://www.youtube.com/watch?v=nwrmRVY-AH0", title: "Por dentro do Recheio ISB26 Ep.10 — Catering Gabriela Zydan (Béia)", orientation: "horizontal" },
+      { url: "https://www.youtube.com/watch?v=W491NsdhEVI", title: "Por dentro do Recheio ISB26 Ep.09 — Fotógrafa Rebeca Figueiredo", orientation: "horizontal" },
+      { url: "https://www.youtube.com/watch?v=rHnzsODcwiA", title: "Por dentro do Recheio ISB26 Ep.08 — Cinegrafista Roberta Mendes", orientation: "horizontal" },
+      { url: "https://www.youtube.com/watch?v=zzWj5FBDbhI", title: "Por dentro do Recheio ISB26 Ep.07 — Iluminadora Dani Meirelles", orientation: "horizontal" },
+      { url: "https://www.youtube.com/watch?v=temdbmouWYU", title: "Por dentro do Recheio ISB26 Ep.06 — Streaming Felipe Alcantara", orientation: "horizontal" },
+      { url: "https://www.youtube.com/watch?v=t7dZwLRIdqo", title: "Por dentro do Recheio ISB26 Ep.05 — Direção Técnica Pedro L Filizzola", orientation: "horizontal" },
+      { url: "https://www.youtube.com/watch?v=QG21rJXwtCg", title: "Por dentro do Recheio ISB26 Ep.03 — Diretora Dani Cucchiarelli", orientation: "horizontal" },
+      { url: "https://www.youtube.com/watch?v=O9aJ4djKerU", title: "Por dentro do Recheio ISB26 Ep.02 — AD Camila Proença", orientation: "horizontal" },
+      { url: "https://www.youtube.com/watch?v=tzW9cFA_p1o", title: "Por dentro do Recheio Ep.01 ISB26", orientation: "horizontal" }
+    ]
+  }
+};
+
 window.AWA_NEWS = [
 {
   "id": "news-irmas-de-sangue",
@@ -203,6 +231,7 @@ window.AWA_PROJECTS = [
 },
   {
     "id": "isb-2026-ep01",
+    "makingOfPool": "isb-2026",
     "title": "ISB2026 - Jazzmin's Big Band",
     "category": "Show Ao Vivo",
     "year": "2026",
@@ -248,6 +277,7 @@ window.AWA_PROJECTS = [
   },
   {
     "id": "isb-2026-ep02",
+    "makingOfPool": "isb-2026",
     "title": "ISB2026 - Alexandre Vianna Trio",
     "category": "Show Ao Vivo",
     "year": "2026",
@@ -293,6 +323,7 @@ window.AWA_PROJECTS = [
   },
   {
     "id": "isb-2026-ep03",
+    "makingOfPool": "isb-2026",
     "title": "ISB2026 - Mestre Negro",
     "category": "Show Ao Vivo",
     "year": "2026",
@@ -338,6 +369,7 @@ window.AWA_PROJECTS = [
   },
   {
     "id": "isb-2026-ep04",
+    "makingOfPool": "isb-2026",
     "title": "ISB2026 - Andrea Ernest Dias Quarteto",
     "category": "Show Ao Vivo",
     "year": "2026",
@@ -383,6 +415,7 @@ window.AWA_PROJECTS = [
   },
   {
     "id": "isb-2026-ep05",
+    "makingOfPool": "isb-2026",
     "title": "ISB2026 - Allan Abbadia",
     "category": "Show Ao Vivo",
     "year": "2026",
@@ -428,6 +461,7 @@ window.AWA_PROJECTS = [
   },
   {
     "id": "isb-2026-ep06",
+    "makingOfPool": "isb-2026",
     "title": "ISB2026 - Vanille Goovaerts & Ricardo Herz",
     "category": "Show Ao Vivo",
     "year": "2026",
@@ -473,6 +507,7 @@ window.AWA_PROJECTS = [
   },
   {
     "id": "isb-2026-ep07",
+    "makingOfPool": "isb-2026",
     "title": "ISB2026 - Esdras Nogueira Quinteto",
     "category": "Show Ao Vivo",
     "year": "2026",
@@ -518,6 +553,7 @@ window.AWA_PROJECTS = [
   },
   {
     "id": "isb-2026-ep08",
+    "makingOfPool": "isb-2026",
     "title": "ISB2026 - Peu Abrantes Trio",
     "category": "Show Ao Vivo",
     "year": "2026",
@@ -563,6 +599,7 @@ window.AWA_PROJECTS = [
   },
   {
     "id": "isb-2026-ep09",
+    "makingOfPool": "isb-2026",
     "title": "ISB2026 - Ariane Rodrigues",
     "category": "Show Ao Vivo",
     "year": "2026",
@@ -608,6 +645,7 @@ window.AWA_PROJECTS = [
   },
   {
     "id": "isb-2026-ep10",
+    "makingOfPool": "isb-2026",
     "title": "ISB2026 - Duo Mica e Caito Marcondes",
     "category": "Show Ao Vivo",
     "year": "2026",
@@ -653,6 +691,7 @@ window.AWA_PROJECTS = [
   },
   {
     "id": "isb-2026-ep11",
+    "makingOfPool": "isb-2026",
     "title": "ISB2026 - Grupo Batuque Negro",
     "category": "Show Ao Vivo",
     "year": "2026",
@@ -698,6 +737,7 @@ window.AWA_PROJECTS = [
   },
   {
     "id": "isb-2026-ep12",
+    "makingOfPool": "isb-2026",
     "title": "ISB2026 - Alana Ananias",
     "category": "Show Ao Vivo",
     "year": "2026",
@@ -743,6 +783,7 @@ window.AWA_PROJECTS = [
   },
   {
     "id": "isb-2026-ep13",
+    "makingOfPool": "isb-2026",
     "title": "ISB2026 - Fábio Leandro",
     "category": "Show Ao Vivo",
     "year": "2026",
@@ -788,6 +829,7 @@ window.AWA_PROJECTS = [
   },
   {
     "id": "isb-2026-ep14",
+    "makingOfPool": "isb-2026",
     "title": "ISB2026 - Forró das Minas",
     "category": "Show Ao Vivo",
     "year": "2026",
@@ -833,6 +875,7 @@ window.AWA_PROJECTS = [
   },
   {
     "id": "isb-2026-ep15",
+    "makingOfPool": "isb-2026",
     "title": "ISB2026 - Trio Solar",
     "category": "Show Ao Vivo",
     "year": "2026",
@@ -878,6 +921,7 @@ window.AWA_PROJECTS = [
   },
   {
     "id": "isb-2026-ep16",
+    "makingOfPool": "isb-2026",
     "title": "ISB2026 - Bruno Migotto e o Instituto",
     "category": "Show Ao Vivo",
     "year": "2026",
@@ -923,6 +967,7 @@ window.AWA_PROJECTS = [
   },
   {
     "id": "isb-2026-ep17",
+    "makingOfPool": "isb-2026",
     "title": "ISB2026 - Claudia Castelo Branco",
     "category": "Show Ao Vivo",
     "year": "2026",
@@ -968,6 +1013,7 @@ window.AWA_PROJECTS = [
   },
   {
     "id": "isb-2026-ep18",
+    "makingOfPool": "isb-2026",
     "title": "ISB2026 - Evandro Gracelli & BrAzulcaJá",
     "category": "Show Ao Vivo",
     "year": "2026",
@@ -1013,6 +1059,7 @@ window.AWA_PROJECTS = [
   },
   {
     "id": "isb-2026-ep19",
+    "makingOfPool": "isb-2026",
     "title": "ISB2026 - Fábio Peron e Lucas Rocha",
     "category": "Show Ao Vivo",
     "year": "2026",
@@ -1058,6 +1105,7 @@ window.AWA_PROJECTS = [
   },
   {
     "id": "isb-2026-ep20",
+    "makingOfPool": "isb-2026",
     "title": "ISB2026 - Raízes do Choro Nordestino",
     "category": "Show Ao Vivo",
     "year": "2026",
@@ -1103,6 +1151,7 @@ window.AWA_PROJECTS = [
   },
   {
     "id": "isb-2026-ep21",
+    "makingOfPool": "isb-2026",
     "title": "ISB2026 - Conde Favela Sexteto",
     "category": "Show Ao Vivo",
     "year": "2026",
@@ -1148,6 +1197,7 @@ window.AWA_PROJECTS = [
   },
   {
     "id": "isb-2026-ep22",
+    "makingOfPool": "isb-2026",
     "title": "ISB2026 - Portunhol Selvagem",
     "category": "Show Ao Vivo",
     "year": "2026",
@@ -1193,6 +1243,7 @@ window.AWA_PROJECTS = [
   },
   {
     "id": "isb-2026-ep23",
+    "makingOfPool": "isb-2026",
     "title": "ISB2026 - Teco Cardoso Quarteto",
     "category": "Show Ao Vivo",
     "year": "2026",
@@ -1238,6 +1289,7 @@ window.AWA_PROJECTS = [
   },
   {
     "id": "isb-2026-ep24",
+    "makingOfPool": "isb-2026",
     "title": "ISB2026 - Daniel D'Alcântara Quarteto",
     "category": "Show Ao Vivo",
     "year": "2026",
@@ -1283,6 +1335,7 @@ window.AWA_PROJECTS = [
   },
   {
     "id": "isb-2026-ep25",
+    "makingOfPool": "isb-2026",
     "title": "ISB2026 - Maria Clara Valle Trio",
     "category": "Show Ao Vivo",
     "year": "2026",
@@ -1328,6 +1381,7 @@ window.AWA_PROJECTS = [
   },
   {
     "id": "isb-2026-ep26",
+    "makingOfPool": "isb-2026",
     "title": "ISB2026 - Cristina Azuma e Marcia Taborda",
     "category": "Show Ao Vivo",
     "year": "2026",
@@ -1373,6 +1427,7 @@ window.AWA_PROJECTS = [
   },
   {
     "id": "isb-2026-ep27",
+    "makingOfPool": "isb-2026",
     "title": "ISB2026 - Roberto Sion",
     "category": "Show Ao Vivo",
     "year": "2026",
@@ -1418,6 +1473,7 @@ window.AWA_PROJECTS = [
   },
   {
     "id": "isb-2026-ep28",
+    "makingOfPool": "isb-2026",
     "title": "ISB2026 - Javiera Hunfan e Regional Jacarandá",
     "category": "Show Ao Vivo",
     "year": "2026",
@@ -1463,6 +1519,7 @@ window.AWA_PROJECTS = [
   },
   {
     "id": "isb-2026-ep29",
+    "makingOfPool": "isb-2026",
     "title": "ISB2026 - Fabio Timbira e Timbiraçu",
     "category": "Show Ao Vivo",
     "year": "2026",
@@ -1508,6 +1565,7 @@ window.AWA_PROJECTS = [
   },
   {
     "id": "isb-2026-ep30",
+    "makingOfPool": "isb-2026",
     "title": "ISB2026 - Murillo da Rós Trio",
     "category": "Show Ao Vivo",
     "year": "2026",
@@ -1553,6 +1611,7 @@ window.AWA_PROJECTS = [
   },
   {
     "id": "isb-2026-ep31",
+    "makingOfPool": "isb-2026",
     "title": "ISB2026 - Irmãos & Brothers",
     "category": "Show Ao Vivo",
     "year": "2026",
@@ -1598,6 +1657,7 @@ window.AWA_PROJECTS = [
   },
   {
     "id": "isb-2026-ep32",
+    "makingOfPool": "isb-2026",
     "title": "ISB2026 - Otis Selimane",
     "category": "Show Ao Vivo",
     "year": "2026",
@@ -1643,6 +1703,7 @@ window.AWA_PROJECTS = [
   },
   {
     "id": "isb-2026-ep33",
+    "makingOfPool": "isb-2026",
     "title": "ISB2026 - POIN — Pequena Orquestra Interativa",
     "category": "Show Ao Vivo",
     "year": "2026",
@@ -1688,6 +1749,7 @@ window.AWA_PROJECTS = [
   },
   {
     "id": "isb-2026-ep34",
+    "makingOfPool": "isb-2026",
     "title": "ISB2026 - Os Barbapapas",
     "category": "Show Ao Vivo",
     "year": "2026",
@@ -1733,6 +1795,7 @@ window.AWA_PROJECTS = [
   },
   {
     "id": "isb-2026-ep35",
+    "makingOfPool": "isb-2026",
     "title": "ISB2026 - Cornucópia Desvairada",
     "category": "Show Ao Vivo",
     "year": "2026",
@@ -1778,6 +1841,7 @@ window.AWA_PROJECTS = [
   },
   {
     "id": "isb-2026-ep36",
+    "makingOfPool": "isb-2026",
     "title": "ISB2026 - Welington Moreira Pimpa e Batucada",
     "category": "Show Ao Vivo",
     "year": "2026",
@@ -1823,6 +1887,7 @@ window.AWA_PROJECTS = [
   },
   {
     "id": "isb-2026-ep37",
+    "makingOfPool": "isb-2026",
     "title": "ISB2026 - Luan Sodré Quarteto",
     "category": "Show Ao Vivo",
     "year": "2026",
@@ -1868,6 +1933,7 @@ window.AWA_PROJECTS = [
   },
   {
     "id": "isb-2026-ep38",
+    "makingOfPool": "isb-2026",
     "title": "ISB2026 - Neris Rodrigues",
     "category": "Show Ao Vivo",
     "year": "2026",
@@ -1913,6 +1979,7 @@ window.AWA_PROJECTS = [
   },
   {
     "id": "isb-2026-ep39",
+    "makingOfPool": "isb-2026",
     "title": "ISB2026 - Thamiris Cunha",
     "category": "Show Ao Vivo",
     "year": "2026",
