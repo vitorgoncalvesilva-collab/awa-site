@@ -205,7 +205,7 @@ window.AWA_NEWS = [
 window.AWA_PROJECTS = [
   {
     "id": "formare-suzano",
-    "title": "formare_suzano",
+    "title": "e-Formare / Cia Suzano",
     "category": "Publicidade",
     "year": "2026",
     "client": "Formare / Cia Suzano",
@@ -30356,7 +30356,7 @@ window.AWA_SHOTS = [
   {
     "id": "formare-suzano-01",
     "projectId": "formare-suzano",
-    "title": "formare_suzano · SEQ 02 (2 takes)",
+    "title": "e-Formare / Cia Suzano · SEQ 02 (2 takes)",
     "timecode": "00:00:11:00",
     "category": "Publicidade",
     "enquadramento": "Plano Médio",
@@ -30371,7 +30371,7 @@ window.AWA_SHOTS = [
     "popularity": 90,
     "addedOrder": 1501,
     "youtubeUrl": "",
-    "notes": "Take selecionado de formare_suzano.",
+    "notes": "Take selecionado de e-Formare / Cia Suzano.",
     "tags": [
       "publicidade",
       "formare_suzano",
@@ -30384,7 +30384,7 @@ window.AWA_SHOTS = [
   {
     "id": "formare-suzano-02",
     "projectId": "formare-suzano",
-    "title": "formare_suzano · SEQ 03 (2 takes)",
+    "title": "e-Formare / Cia Suzano · SEQ 03 (2 takes)",
     "timecode": "00:00:17:00",
     "category": "Publicidade",
     "enquadramento": "Plano Médio",
@@ -30399,7 +30399,7 @@ window.AWA_SHOTS = [
     "popularity": 90,
     "addedOrder": 1502,
     "youtubeUrl": "",
-    "notes": "Take selecionado de formare_suzano.",
+    "notes": "Take selecionado de e-Formare / Cia Suzano.",
     "tags": [
       "publicidade",
       "formare_suzano",
@@ -30412,7 +30412,7 @@ window.AWA_SHOTS = [
   {
     "id": "formare-suzano-03",
     "projectId": "formare-suzano",
-    "title": "formare_suzano · SEQ 04 (3 takes)",
+    "title": "e-Formare / Cia Suzano · SEQ 04 (3 takes)",
     "timecode": "00:00:20:00",
     "category": "Publicidade",
     "enquadramento": "Plano Médio",
@@ -30427,7 +30427,7 @@ window.AWA_SHOTS = [
     "popularity": 90,
     "addedOrder": 1503,
     "youtubeUrl": "",
-    "notes": "Take selecionado de formare_suzano.",
+    "notes": "Take selecionado de e-Formare / Cia Suzano.",
     "tags": [
       "publicidade",
       "formare_suzano",
@@ -30440,7 +30440,7 @@ window.AWA_SHOTS = [
   {
     "id": "formare-suzano-04",
     "projectId": "formare-suzano",
-    "title": "formare_suzano · SEQ 05 (3 takes)",
+    "title": "e-Formare / Cia Suzano · SEQ 05 (3 takes)",
     "timecode": "00:00:24:00",
     "category": "Publicidade",
     "enquadramento": "Plano Médio",
@@ -30455,7 +30455,7 @@ window.AWA_SHOTS = [
     "popularity": 90,
     "addedOrder": 1504,
     "youtubeUrl": "",
-    "notes": "Take selecionado de formare_suzano.",
+    "notes": "Take selecionado de e-Formare / Cia Suzano.",
     "tags": [
       "publicidade",
       "formare_suzano",
@@ -30468,7 +30468,7 @@ window.AWA_SHOTS = [
   {
     "id": "formare-suzano-05",
     "projectId": "formare-suzano",
-    "title": "formare_suzano · SEQ 06 (3 takes)",
+    "title": "e-Formare / Cia Suzano · SEQ 06 (3 takes)",
     "timecode": "00:00:30:00",
     "category": "Publicidade",
     "enquadramento": "Plano Médio",
@@ -30483,7 +30483,7 @@ window.AWA_SHOTS = [
     "popularity": 90,
     "addedOrder": 1505,
     "youtubeUrl": "",
-    "notes": "Take selecionado de formare_suzano.",
+    "notes": "Take selecionado de e-Formare / Cia Suzano.",
     "tags": [
       "publicidade",
       "formare_suzano",
@@ -30496,7 +30496,7 @@ window.AWA_SHOTS = [
   {
     "id": "formare-suzano-06",
     "projectId": "formare-suzano",
-    "title": "formare_suzano · SEQ 07 (2 takes)",
+    "title": "e-Formare / Cia Suzano · SEQ 07 (2 takes)",
     "timecode": "00:00:38:00",
     "category": "Publicidade",
     "enquadramento": "Plano Médio",
@@ -30511,7 +30511,7 @@ window.AWA_SHOTS = [
     "popularity": 90,
     "addedOrder": 1506,
     "youtubeUrl": "",
-    "notes": "Take selecionado de formare_suzano.",
+    "notes": "Take selecionado de e-Formare / Cia Suzano.",
     "tags": [
       "publicidade",
       "formare_suzano",
@@ -30524,7 +30524,7 @@ window.AWA_SHOTS = [
   {
     "id": "formare-suzano-07",
     "projectId": "formare-suzano",
-    "title": "formare_suzano · SEQ 08 (2 takes)",
+    "title": "e-Formare / Cia Suzano · SEQ 08 (2 takes)",
     "timecode": "00:00:41:00",
     "category": "Publicidade",
     "enquadramento": "Plano Médio",
@@ -30539,7 +30539,7 @@ window.AWA_SHOTS = [
     "popularity": 90,
     "addedOrder": 1507,
     "youtubeUrl": "",
-    "notes": "Take selecionado de formare_suzano.",
+    "notes": "Take selecionado de e-Formare / Cia Suzano.",
     "tags": [
       "publicidade",
       "formare_suzano",
@@ -30552,7 +30552,7 @@ window.AWA_SHOTS = [
   {
     "id": "formare-suzano-08",
     "projectId": "formare-suzano",
-    "title": "formare_suzano · SEQ 09 (3 takes)",
+    "title": "e-Formare / Cia Suzano · SEQ 09 (3 takes)",
     "timecode": "00:00:57:00",
     "category": "Publicidade",
     "enquadramento": "Plano Médio",
@@ -30567,7 +30567,7 @@ window.AWA_SHOTS = [
     "popularity": 90,
     "addedOrder": 1508,
     "youtubeUrl": "",
-    "notes": "Take selecionado de formare_suzano.",
+    "notes": "Take selecionado de e-Formare / Cia Suzano.",
     "tags": [
       "publicidade",
       "formare_suzano",
@@ -30580,7 +30580,7 @@ window.AWA_SHOTS = [
   {
     "id": "formare-suzano-09",
     "projectId": "formare-suzano",
-    "title": "formare_suzano · SEQ 09 (4 takes)",
+    "title": "e-Formare / Cia Suzano · SEQ 09 (4 takes)",
     "timecode": "00:01:06:00",
     "category": "Publicidade",
     "enquadramento": "Plano Médio",
@@ -30595,7 +30595,7 @@ window.AWA_SHOTS = [
     "popularity": 90,
     "addedOrder": 1509,
     "youtubeUrl": "",
-    "notes": "Take selecionado de formare_suzano.",
+    "notes": "Take selecionado de e-Formare / Cia Suzano.",
     "tags": [
       "publicidade",
       "formare_suzano",
@@ -30608,7 +30608,7 @@ window.AWA_SHOTS = [
   {
     "id": "formare-suzano-10",
     "projectId": "formare-suzano",
-    "title": "formare_suzano · SEQ 10 (2 takes)",
+    "title": "e-Formare / Cia Suzano · SEQ 10 (2 takes)",
     "timecode": "00:01:15:00",
     "category": "Publicidade",
     "enquadramento": "Plano Médio",
@@ -30623,7 +30623,7 @@ window.AWA_SHOTS = [
     "popularity": 90,
     "addedOrder": 1510,
     "youtubeUrl": "",
-    "notes": "Take selecionado de formare_suzano.",
+    "notes": "Take selecionado de e-Formare / Cia Suzano.",
     "tags": [
       "publicidade",
       "formare_suzano",
@@ -30636,7 +30636,7 @@ window.AWA_SHOTS = [
   {
     "id": "formare-suzano-11",
     "projectId": "formare-suzano",
-    "title": "formare_suzano · SEQ 11 (3 takes)",
+    "title": "e-Formare / Cia Suzano · SEQ 11 (3 takes)",
     "timecode": "00:01:37:00",
     "category": "Publicidade",
     "enquadramento": "Plano Médio",
@@ -30651,7 +30651,7 @@ window.AWA_SHOTS = [
     "popularity": 90,
     "addedOrder": 1511,
     "youtubeUrl": "",
-    "notes": "Take selecionado de formare_suzano.",
+    "notes": "Take selecionado de e-Formare / Cia Suzano.",
     "tags": [
       "publicidade",
       "formare_suzano",
@@ -30664,7 +30664,7 @@ window.AWA_SHOTS = [
   {
     "id": "formare-suzano-12",
     "projectId": "formare-suzano",
-    "title": "formare_suzano · SEQ 12 (2 takes)",
+    "title": "e-Formare / Cia Suzano · SEQ 12 (2 takes)",
     "timecode": "00:01:54:00",
     "category": "Publicidade",
     "enquadramento": "Plano Médio",
@@ -30679,7 +30679,7 @@ window.AWA_SHOTS = [
     "popularity": 90,
     "addedOrder": 1512,
     "youtubeUrl": "",
-    "notes": "Take selecionado de formare_suzano.",
+    "notes": "Take selecionado de e-Formare / Cia Suzano.",
     "tags": [
       "publicidade",
       "formare_suzano",
@@ -30692,7 +30692,7 @@ window.AWA_SHOTS = [
   {
     "id": "formare-suzano-13",
     "projectId": "formare-suzano",
-    "title": "formare_suzano · SEQ 13 (2 takes)",
+    "title": "e-Formare / Cia Suzano · SEQ 13 (2 takes)",
     "timecode": "00:02:26:00",
     "category": "Publicidade",
     "enquadramento": "Plano Médio",
@@ -30707,7 +30707,7 @@ window.AWA_SHOTS = [
     "popularity": 90,
     "addedOrder": 1513,
     "youtubeUrl": "",
-    "notes": "Take selecionado de formare_suzano.",
+    "notes": "Take selecionado de e-Formare / Cia Suzano.",
     "tags": [
       "publicidade",
       "formare_suzano",
@@ -30720,7 +30720,7 @@ window.AWA_SHOTS = [
   {
     "id": "formare-suzano-14",
     "projectId": "formare-suzano",
-    "title": "formare_suzano · SEQ 14 (2 takes)",
+    "title": "e-Formare / Cia Suzano · SEQ 14 (2 takes)",
     "timecode": "00:02:29:00",
     "category": "Publicidade",
     "enquadramento": "Plano Médio",
@@ -30735,7 +30735,7 @@ window.AWA_SHOTS = [
     "popularity": 90,
     "addedOrder": 1514,
     "youtubeUrl": "",
-    "notes": "Take selecionado de formare_suzano.",
+    "notes": "Take selecionado de e-Formare / Cia Suzano.",
     "tags": [
       "publicidade",
       "formare_suzano",
@@ -30748,7 +30748,7 @@ window.AWA_SHOTS = [
   {
     "id": "formare-suzano-15",
     "projectId": "formare-suzano",
-    "title": "formare_suzano · Take 15",
+    "title": "e-Formare / Cia Suzano · Take 15",
     "timecode": "00:01:42:00",
     "category": "Publicidade",
     "enquadramento": "Plano Médio",
@@ -30763,7 +30763,7 @@ window.AWA_SHOTS = [
     "popularity": 90,
     "addedOrder": 1515,
     "youtubeUrl": "",
-    "notes": "Take selecionado de formare_suzano.",
+    "notes": "Take selecionado de e-Formare / Cia Suzano.",
     "tags": [
       "publicidade",
       "formare_suzano",
