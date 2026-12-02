@@ -20,6 +20,9 @@ const auth = getAuth(app);
 
 const STORAGE_KEY_PREFIX = "awa_admin_draft_v1_";
 const AI_BUDGET_STORAGE_KEY = "awa_admin_ai_budget_usd";
+const GH_TOKEN_STORAGE_KEY = "awa_admin_gh_token";
+const GH_REPO = "vitorgoncalvesilva-collab/awa-site";
+const PUBLISH_WORKFLOW_FILE = "publish-draft.yml";
 const DRIVE_FOLDERS = {
   root: "1bFR5bJFodhvSFRxKiAz4YvOthmp-Oz71",
   inbox: "1AiAVYhlr-PGMSvJSA9-Kgx36GgQPASFa",
@@ -141,6 +144,8 @@ function initAdminPanel() {
 
   const demoBtn = document.getElementById("btn-demo-guide");
   if (demoBtn) demoBtn.addEventListener("click", openDemoGuide);
+
+  initGitHubTokenButton();
 
   const aiPill = document.getElementById("admin-ai-pill");
   if (aiPill) {
@@ -513,8 +518,10 @@ function renderGuideWorkspace() {
         <div class="admin-editor-actions">
           <button type="button" class="btn btn-ghost btn-sm" id="ed-save-local">Salvar Rascunho</button>
           <button type="button" class="btn btn-ghost btn-sm" id="ed-copy-json">Copiar JSON</button>
-          <button type="button" class="btn btn-primary btn-sm" id="ed-download-json">Baixar Pacote JSON</button>
+          <button type="button" class="btn btn-ghost btn-sm" id="ed-download-json">Baixar JSON</button>
+          <button type="button" class="btn btn-primary btn-sm" id="ed-publish-site">Publicar no Site ↑</button>
         </div>
+        <div class="admin-publish-status" id="ed-publish-status" hidden></div>
       </aside>
     </div>
   `;
@@ -846,6 +853,7 @@ function bindEditorActions() {
   const saveLocalBtn = document.getElementById("ed-save-local");
   const copyJsonBtn = document.getElementById("ed-copy-json");
   const dlJsonBtn = document.getElementById("ed-download-json");
+  const publishBtn = document.getElementById("ed-publish-site");
 
   if (addCreditBtn) {
     addCreditBtn.addEventListener("click", () => {
@@ -895,6 +903,176 @@ function bindEditorActions() {
       URL.revokeObjectURL(url);
       showToast("Pacote JSON baixado.");
     });
+  }
+
+  if (publishBtn) {
+    publishBtn.addEventListener("click", publishCurrentDraftToGitHub);
+  }
+}
+
+function getStoredGhToken() {
+  return (localStorage.getItem(GH_TOKEN_STORAGE_KEY) || "").trim();
+}
+
+function updateGitHubTokenButtonLabel() {
+  const btn = document.getElementById("admin-gh-token-btn");
+  if (!btn) return;
+  const hasToken = Boolean(getStoredGhToken());
+  btn.textContent = hasToken ? "GitHub ✓" : "Configurar GitHub";
+}
+
+function promptForGitHubToken() {
+  const current = getStoredGhToken();
+  const entered = window.prompt(
+    "Cole seu Token do GitHub (com permissão workflow / Actions: Read & write) para publicar direto do Portal.\n\nEle fica salvo apenas no seu navegador:",
+    current
+  );
+  if (entered === null) return current;
+  const cleaned = entered.trim();
+  if (cleaned) {
+    localStorage.setItem(GH_TOKEN_STORAGE_KEY, cleaned);
+    showToast("Token do GitHub salvo neste navegador.");
+  } else {
+    localStorage.removeItem(GH_TOKEN_STORAGE_KEY);
+    showToast("Token do GitHub removido.");
+  }
+  updateGitHubTokenButtonLabel();
+  return cleaned;
+}
+
+function initGitHubTokenButton() {
+  updateGitHubTokenButtonLabel();
+  const btn = document.getElementById("admin-gh-token-btn");
+  if (btn) {
+    btn.addEventListener("click", promptForGitHubToken);
+  }
+}
+
+async function publishCurrentDraftToGitHub() {
+  if (!activeDraftState) return;
+  const payload = buildExportPayload();
+  const isLoadedDraft = loadedDrafts.some((d) => d.id === payload.id);
+
+  if (isLoadedDraft) {
+    const totalSelected =
+      (payload.curation.selectedTakeIds || []).length + (payload.curation.sequences || []).length;
+    if (totalSelected === 0) {
+      showToast("Selecione pelo menos 1 take ou sequência antes de publicar.");
+      return;
+    }
+  }
+
+  let token = getStoredGhToken();
+  if (!token) {
+    token = promptForGitHubToken();
+    if (!token) return;
+  }
+
+  const publishBtn = document.getElementById("ed-publish-site");
+  const statusEl = document.getElementById("ed-publish-status");
+  if (publishBtn) {
+    publishBtn.disabled = true;
+    publishBtn.textContent = "Publicando...";
+  }
+  if (statusEl) {
+    statusEl.hidden = false;
+    statusEl.textContent = "Disparando publicação automática no GitHub Actions...";
+  }
+
+  try {
+    const dispatchedAt = Date.now();
+    const res = await fetch(
+      `https://api.github.com/repos/${GH_REPO}/actions/workflows/${PUBLISH_WORKFLOW_FILE}/dispatches`,
+      {
+        method: "POST",
+        headers: {
+          Accept: "application/vnd.github+json",
+          Authorization: `Bearer ${token}`,
+          "Content-Type": "application/json"
+        },
+        body: JSON.stringify({
+          ref: "main",
+          inputs: { payload_json: JSON.stringify(payload) }
+        })
+      }
+    );
+
+    if (!res.ok) {
+      const errText = await res.text();
+      if (res.status === 401 || res.status === 403) {
+        throw new Error("Token do GitHub inválido ou sem permissão de Actions/workflow.");
+      }
+      throw new Error(`Erro GitHub (${res.status}): ${errText.slice(0, 140)}`);
+    }
+
+    if (statusEl) {
+      statusEl.innerHTML =
+        `Workflow iniciado! Gerando takes/sequências e atualizando o site... ` +
+        `<a href="https://github.com/${GH_REPO}/actions/workflows/${PUBLISH_WORKFLOW_FILE}" target="_blank" rel="noopener noreferrer">Acompanhar ↗</a>`;
+    }
+    showToast("Publicação iniciada no GitHub Actions!");
+    pollPublishRun(payload.id, dispatchedAt, token, statusEl, publishBtn);
+  } catch (err) {
+    if (statusEl) {
+      statusEl.hidden = false;
+      statusEl.textContent = err.message || "Falha ao disparar publicação.";
+    }
+    showToast("Falha ao disparar publicação.");
+    if (publishBtn) {
+      publishBtn.disabled = false;
+      publishBtn.textContent = "Publicar no Site ↑";
+    }
+  }
+}
+
+async function pollPublishRun(projectId, dispatchedAt, token, statusEl, publishBtn) {
+  for (let attempt = 0; attempt < 36; attempt++) {
+    await new Promise((r) => setTimeout(r, 5000));
+    try {
+      const res = await fetch(
+        `https://api.github.com/repos/${GH_REPO}/actions/workflows/${PUBLISH_WORKFLOW_FILE}/runs?per_page=3`,
+        {
+          headers: {
+            Accept: "application/vnd.github+json",
+            Authorization: `Bearer ${token}`
+          }
+        }
+      );
+      if (!res.ok) continue;
+      const data = await res.json();
+      const run = (data.workflow_runs || []).find(
+        (r) => new Date(r.created_at).getTime() >= dispatchedAt - 15000
+      );
+      if (!run) continue;
+
+      if (run.status === "completed") {
+        if (run.conclusion === "success") {
+          localStorage.removeItem(STORAGE_KEY_PREFIX + projectId);
+          if (statusEl) {
+            statusEl.innerHTML =
+              `Publicado com sucesso! O GitHub Pages entra no ar em ~1 minuto: ` +
+              `<a href="projeto.html?id=${encodeURIComponent(projectId)}" target="_blank" rel="noopener noreferrer">Abrir página do projeto ↗</a>`;
+          }
+          showToast("Projeto publicado!");
+        } else {
+          if (statusEl) {
+            statusEl.innerHTML =
+              `Publicação terminou com status "${escapeHtml(run.conclusion)}". ` +
+              `<a href="${escapeHtml(run.html_url)}" target="_blank" rel="noopener noreferrer">Ver log no GitHub ↗</a>`;
+          }
+        }
+        if (publishBtn) {
+          publishBtn.disabled = false;
+          publishBtn.textContent = "Publicar no Site ↑";
+        }
+        return;
+      }
+    } catch (_) {}
+  }
+
+  if (publishBtn) {
+    publishBtn.disabled = false;
+    publishBtn.textContent = "Publicar no Site ↑";
   }
 }
 

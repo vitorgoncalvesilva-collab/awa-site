@@ -736,3 +736,18 @@
   font-size: 0.72rem;
   color: var(--fg-muted);
 }
+
+.admin-publish-status {
+  border: 1px solid var(--border-strong);
+  background: #000000;
+  padding: 10px 12px;
+  font-family: var(--font-mono);
+  font-size: 0.74rem;
+  line-height: 1.5;
+  color: var(--fg-soft);
+}
+
+.admin-publish-status a {
+  color: #ffffff;
+  text-decoration: underline;
+}

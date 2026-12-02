@@ -1,0 +1,47 @@
+name: ÀWA Publish Draft
+
+on:
+  workflow_dispatch:
+    inputs:
+      payload_json:
+        description: "JSON curado do Portal Admin"
+        required: true
+        type: string
+
+permissions:
+  contents: write
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install ffmpeg and Google Drive client
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y ffmpeg
+          pip install google-api-python-client google-auth
+
+      - name: Publish curated project to site
+        env:
+          PAYLOAD_JSON: ${{ github.event.inputs.payload_json }}
+          GOOGLE_DRIVE_SA_JSON: ${{ secrets.GOOGLE_DRIVE_SA_JSON }}
+          GMAIL_USER: ${{ secrets.GMAIL_USER }}
+          GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
+          GMAIL_TO: ${{ secrets.GMAIL_TO }}
+        run: python scripts/publish_draft.py
+
+      - name: Commit and push published project
+        run: |
+          git config user.name "awa-publish-bot"
+          git config user.email "bot@awa.cinema"
+          git add js/data.js assets/ admin/drafts/
+          git commit -m "feat(publish): publish curated project from Admin Portal"
+          git push
