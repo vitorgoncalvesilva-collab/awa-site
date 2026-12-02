@@ -3088,8 +3088,14 @@ window.AWA_PROJECTS = [
       {
         "role": "Color",
         "name": "Vitor Gonc"
+      },
+      {
+        "role": "Modelos",
+        "name": "Anna Flávia Macedo, Nicole Ferraz"
       }
-    ]
+    ],
+    "hidden": false,
+    "liveUrl": "https://vitorgoncalvesilva-collab.github.io/awa-site/projeto.html?id=vizzela-bb-cream"
   },
   {
     "id": "vizzela-beauty-blush-cinnamon",
