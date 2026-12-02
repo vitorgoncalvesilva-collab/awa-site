@@ -2619,29 +2619,45 @@ main {
   border: 0;
 }
 
-/* Making-of Section on projeto.html */
+/* Making-of Section on projeto.html (compact alongside credits) */
 .project-makingof-block {
-  margin-top: 56px;
-  padding-top: 44px;
+  margin-top: 4px;
+  padding-top: 24px;
   border-top: 1px solid var(--border);
 }
 
-.makingof-controls {
+.makingof-compact-head {
   display: flex;
-  flex-wrap: wrap;
   align-items: center;
-  gap: 10px;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+.makingof-shuffle-btn {
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  color: var(--fg-muted);
+  border: 1px solid var(--border);
+  padding: 3px 9px;
+  line-height: 1.2;
+  transition: color 0.2s ease, border-color 0.2s ease;
+}
+
+.makingof-shuffle-btn:hover {
+  color: var(--fg);
+  border-color: var(--border-strong);
 }
 
 .makingof-stage {
   display: flex;
   flex-direction: column;
-  gap: 12px;
+  gap: 8px;
 }
 
 .makingof-player-frame {
   position: relative;
-  width: min(100%, 960px);
+  width: 100%;
   aspect-ratio: 16 / 9;
   background: #000000;
   border: 1px solid var(--border-strong);
@@ -2650,22 +2666,22 @@ main {
 
 .makingof-player-frame.is-vertical {
   aspect-ratio: 9 / 16;
-  width: min(100%, 360px);
-  max-height: 76vh;
-  margin: 0 auto;
+  width: min(100%, 260px);
+  max-height: 58vh;
+  margin: 0;
 }
 
 .makingof-player-frame.is-instagram {
   aspect-ratio: auto;
-  width: min(100%, 400px);
-  min-height: 540px;
+  width: min(100%, 340px);
+  min-height: 440px;
   background: #0a0a0a;
-  margin: 0 auto;
+  margin: 0;
 }
 
 .makingof-player-frame.is-drive-folder {
-  aspect-ratio: 16 / 10;
-  min-height: 420px;
+  aspect-ratio: 4 / 3;
+  min-height: 280px;
 }
 
 .makingof-player-frame iframe,
@@ -2678,15 +2694,9 @@ main {
   object-fit: cover;
 }
 
-.makingof-caption-bar {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  justify-content: space-between;
-  gap: 12px;
-  max-width: 960px;
+.makingof-caption-title {
   font-family: var(--font-mono);
   font-size: 0.72rem;
-  letter-spacing: 0.08em;
+  line-height: 1.45;
   color: var(--fg-muted);
 }

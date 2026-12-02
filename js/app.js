@@ -1888,17 +1888,37 @@
             </div>
           </div>
 
-          <div>
-            <div class="eyebrow" style="margin-bottom:16px;">Especificações Técnicas</div>
-            <div class="spec-table">
-              <div class="spec-row"><span class="spec-label">Cliente / Produção</span><span class="spec-value">${project.client}</span></div>
-              <div class="spec-row"><span class="spec-label">Ano</span><span class="spec-value">${project.year}</span></div>
-              <div class="spec-row"><span class="spec-label">Duração</span><span class="spec-value">${project.duration}</span></div>
-              <div class="spec-row"><span class="spec-label">Aspect Ratio</span><span class="spec-value">${project.aspectRatio}</span></div>
-              <div class="spec-row"><span class="spec-label">Câmera</span><span class="spec-value">${project.camera}</span></div>
-              <div class="spec-row"><span class="spec-label">Lentes</span><span class="spec-value">${project.lenses}</span></div>
-              <div class="spec-row"><span class="spec-label">Finalização</span><span class="spec-value">${project.format}</span></div>
+          <div style="display:flex;flex-direction:column;gap:28px;">
+            <div>
+              <div class="eyebrow" style="margin-bottom:16px;">Especificações Técnicas</div>
+              <div class="spec-table">
+                <div class="spec-row"><span class="spec-label">Cliente / Produção</span><span class="spec-value">${project.client}</span></div>
+                <div class="spec-row"><span class="spec-label">Ano</span><span class="spec-value">${project.year}</span></div>
+                <div class="spec-row"><span class="spec-label">Duração</span><span class="spec-value">${project.duration}</span></div>
+                <div class="spec-row"><span class="spec-label">Aspect Ratio</span><span class="spec-value">${project.aspectRatio}</span></div>
+                <div class="spec-row"><span class="spec-label">Câmera</span><span class="spec-value">${project.camera}</span></div>
+                <div class="spec-row"><span class="spec-label">Lentes</span><span class="spec-value">${project.lenses}</span></div>
+                <div class="spec-row"><span class="spec-label">Finalização</span><span class="spec-value">${project.format}</span></div>
+              </div>
             </div>
+            ${
+              makingOfConfig
+                ? `<div class="project-makingof-block" id="project-makingof-block">
+                    <div class="makingof-compact-head">
+                      <div class="eyebrow">Making-of</div>
+                      ${
+                        makingOfConfig.items.length > 1
+                          ? `<button type="button" class="makingof-shuffle-btn" id="makingof-shuffle-btn" title="Outro making-of aleatório" aria-label="Outro making-of aleatório">↻</button>`
+                          : ""
+                      }
+                    </div>
+                    <div class="makingof-stage">
+                      <div class="makingof-player-frame" id="makingof-player-slot"></div>
+                      <p class="makingof-caption-title" id="makingof-caption-title"></p>
+                    </div>
+                  </div>`
+                : ""
+            }
           </div>
         </div>
       </section>
@@ -1939,39 +1959,7 @@
               .join("")}
           </div>
 
-          ${
-            makingOfConfig
-              ? `<div class="project-makingof-block" id="project-makingof-block">
-                  <div class="section-header-bar">
-                    <div>
-                      <div class="eyebrow" style="margin-bottom:10px;">Bastidores & Making-of</div>
-                      <h2 class="section-heading">${makingOfConfig.title}</h2>
-                    </div>
-                    <div class="makingof-controls">
-                      ${
-                        makingOfConfig.items.length > 1
-                          ? `<button type="button" class="btn btn-ghost btn-sm" id="makingof-shuffle-btn">Outro making-of ↻</button>`
-                          : ""
-                      }
-                      ${
-                        makingOfConfig.playlistUrl
-                          ? `<a href="${makingOfConfig.playlistUrl}" target="_blank" rel="noopener noreferrer" class="btn btn-ghost btn-sm" id="makingof-open-link">${makingOfConfig.items.length > 1 ? "Playlist ↗" : "Abrir ↗"}</a>`
-                          : ""
-                      }
-                    </div>
-                  </div>
-                  <div class="makingof-stage">
-                    <div class="makingof-player-frame" id="makingof-player-slot"></div>
-                    <div class="makingof-caption-bar">
-                      <span id="makingof-caption-title"></span>
-                      <span id="makingof-caption-meta"></span>
-                    </div>
-                  </div>
-                </div>`
-              : ""
-          }
-
-          <div style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:16px;padding-top:32px;margin-top:44px;border-top:1px solid var(--border);">
+          <div style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:16px;padding-top:32px;border-top:1px solid var(--border);">
             <a href="projeto.html?id=${encodeURIComponent(prevProject.id)}" class="btn btn-ghost">← Anterior</a>
             <a href="projeto.html?id=${encodeURIComponent(nextProject.id)}" class="btn btn-ghost">Próximo →</a>
           </div>
@@ -1991,7 +1979,6 @@
     if (makingOfConfig) {
       const slotEl = document.getElementById("makingof-player-slot");
       const titleEl = document.getElementById("makingof-caption-title");
-      const metaEl = document.getElementById("makingof-caption-meta");
       const shuffleBtn = document.getElementById("makingof-shuffle-btn");
       let queue = shuffleArray(makingOfConfig.items);
       let cursor = 0;
@@ -2006,10 +1993,6 @@
         if (embed.isDriveFolder) slotEl.classList.add("is-drive-folder");
         slotEl.innerHTML = embed.html;
         if (titleEl) titleEl.textContent = item.title || makingOfConfig.title;
-        if (metaEl) {
-          const countText = queue.length > 1 ? ` · ${idx + 1} / ${queue.length}` : "";
-          metaEl.textContent = `${embed.sourceLabel}${countText}`;
-        }
       };
 
       renderMakingOfAt(0);
