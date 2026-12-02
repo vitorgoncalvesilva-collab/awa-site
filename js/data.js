@@ -332,7 +332,7 @@ window.AWA_PROJECTS = [
     "lenses": "Sirui Nightwalker 16mm T1.2, Sirui Nightwalker 24mm T1.2, Sirui Nightwalker 35mm T1.2, Sirui Nightwalker 55mm T1.2, Sirui Nightwalker 75mm T1.2",
     "format": "Full HD / 4K · Cor",
     "status": "AGUARDANDO CURADORIA",
-    "hidden": false,
+    "hidden": true,
     "youtubeUrl": "",
     "logline": "",
     "synopsis": "",
@@ -353,7 +353,8 @@ window.AWA_PROJECTS = [
         "name": "Vitor Meloni, Vitor Gonc"
       }
     ],
-    "duration": "15 Takes & Sequências"
+    "duration": "15 Takes & Sequências",
+    "liveUrl": "https://vitorgoncalvesilva-collab.github.io/awa-site/projeto.html?id=formare-suzano"
   },
   {
     "id": "baka-dia-de-paz",
