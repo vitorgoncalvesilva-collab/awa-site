@@ -3908,8 +3908,13 @@ window.AWA_PROJECTS = [
       {
         "role": "Color",
         "name": "Vitor Gonc"
+      },
+      {
+        "role": "Modelos",
+        "name": "Jessica Yumi, Nicole Ferraz"
       }
-    ]
+    ],
+    "liveUrl": "https://vitorgoncalvesilva-collab.github.io/awa-site/projeto.html?id=vizzela-stick-iluminador-fashion-film"
   },
   {
     "id": "vizzela-stick-iluminador-video-full",
