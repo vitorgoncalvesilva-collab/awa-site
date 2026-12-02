@@ -3001,6 +3001,7 @@ window.AWA_PROJECTS = [
   {
     "id": "vizzela-mascara-lapiseira-olive-green",
     "title": "Vizzela — Máscara e Lapiseira Olive Green",
+    "hidden": true,
     "category": "Publicidade",
     "year": "2026",
     "client": "Vizzela / VZL",
@@ -3099,6 +3100,7 @@ window.AWA_PROJECTS = [
   {
     "id": "vizzela-po-compacto-fix-hd",
     "title": "Vizzela — Pó Compacto FIX HD",
+    "hidden": true,
     "category": "Publicidade",
     "year": "2026",
     "client": "Vizzela / VZL",
