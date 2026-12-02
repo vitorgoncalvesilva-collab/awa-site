@@ -3198,6 +3198,7 @@ window.AWA_PROJECTS = [
   {
     "id": "vizzela-stick-iluminador-fashion-film",
     "title": "Vizzela — Stick Iluminador (Fashion Film)",
+    "hidden": true,
     "category": "Publicidade",
     "year": "2025",
     "client": "Vizzela / VZL",
@@ -3251,6 +3252,7 @@ window.AWA_PROJECTS = [
   {
     "id": "vizzela-stick-iluminador-video-full",
     "title": "Vizzela — Stick Iluminador (Video Full)",
+    "hidden": true,
     "category": "Publicidade",
     "year": "2025",
     "client": "Vizzela / VZL",
