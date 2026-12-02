@@ -54,8 +54,19 @@ function escapeHtml(str) {
 
 function formatAuthError(err) {
   const code = (err && err.code) || "";
-  if (code === "auth/invalid-credential" || code === "auth/wrong-password" || code === "auth/user-not-found") {
-    return "E-mail ou senha incorretos.";
+  if (
+    code === "auth/invalid-credential" ||
+    code === "auth/wrong-password" ||
+    code === "auth/user-not-found" ||
+    code === "auth/invalid-email"
+  ) {
+    return "E-mail ou senha incorretos. Verifique e tente novamente.";
+  }
+  if (code === "auth/operation-not-allowed") {
+    return "Ative o método E-mail/senha no Firebase Console.";
+  }
+  if (code === "auth/unauthorized-domain") {
+    return "Domínio não autorizado no Firebase Auth.";
   }
   if (code === "auth/too-many-requests") {
     return "Muitas tentativas seguidas. Aguarde alguns instantes.";
@@ -76,8 +87,10 @@ if (loginForm) {
       await signInWithEmailAndPassword(auth, emailInput.value.trim(), passwordInput.value);
       passwordInput.value = "";
     } catch (err) {
+      console.error("[ÀWA Admin Auth]", err);
       loginError.textContent = formatAuthError(err);
       loginError.hidden = false;
+      passwordInput.focus();
     } finally {
       loginSubmit.disabled = false;
       loginSubmit.textContent = "Entrar no Portal";

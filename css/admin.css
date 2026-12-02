@@ -2,6 +2,10 @@
    ÀWA — Portal Administrativo (Estética Monocromática de Cinema)
    ========================================================================== */
 
+[hidden] {
+  display: none !important;
+}
+
 .admin-body {
   min-height: 100vh;
   background: var(--bg);
@@ -101,10 +105,12 @@
 }
 
 .admin-login-error {
-  border: 1px solid rgba(255, 110, 110, 0.55);
-  background: rgba(255, 80, 80, 0.08);
-  color: #ffb8b8;
-  font-size: 0.82rem;
+  border: 1px solid #ff6b6b;
+  background: rgba(255, 70, 70, 0.14);
+  color: #ffd2d2;
+  font-size: 0.84rem;
+  font-weight: 500;
+  line-height: 1.45;
   padding: 10px 12px;
 }
 
