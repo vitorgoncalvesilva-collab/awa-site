@@ -8,7 +8,8 @@ on:
       force_reprocess:
         description: "Reprocessar pastas já indexadas"
         required: false
-        default: "false"
+        type: boolean
+        default: false
 
 permissions:
   contents: write

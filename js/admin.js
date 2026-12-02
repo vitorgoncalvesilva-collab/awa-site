@@ -637,6 +637,7 @@ function renderGuideTakes() {
     return;
   }
 
+  const cacheBust = d.createdAt ? `?v=${encodeURIComponent(d.createdAt)}` : "";
   gridEl.innerHTML = d.takes
     .map((take) => {
       const grp = getGroupForTake(take.id);
@@ -645,15 +646,17 @@ function renderGuideTakes() {
       const ratioParts = String(take.aspect || "16 / 9").match(/(\d+(?:\.\d+)?)\s*\/\s*(\d+(?:\.\d+)?)/);
       const isVert = ratioParts && Number(ratioParts[1]) < Number(ratioParts[2]);
       const badgeLabel = grp ? grp.label : isPending ? "AGRUPAR" : isSelected ? "✓" : `#${take.index || ""}`;
+      const imgUrl = take.image ? `${take.image}${cacheBust}` : "";
+      const vidUrl = take.video ? `${take.video}${cacheBust}` : "";
 
       return `
-        <article class="guide-take-card ${isVert ? "is-vertical" : ""} ${isSelected ? "is-selected" : ""} ${grp ? "is-grouped" : ""} ${isPending ? "is-group-pending" : ""}" data-take-id="${escapeHtml(take.id)}" data-video-src="${escapeHtml(take.video || "")}">
+        <article class="guide-take-card ${isVert ? "is-vertical" : ""} ${isSelected ? "is-selected" : ""} ${grp ? "is-grouped" : ""} ${isPending ? "is-group-pending" : ""}" data-take-id="${escapeHtml(take.id)}" data-video-src="${escapeHtml(vidUrl)}">
           <div class="guide-take-media">
-            <img src="${escapeHtml(take.image)}" alt="${escapeHtml(take.title)}" loading="lazy" />
+            <img src="${escapeHtml(imgUrl)}" alt="${escapeHtml(take.title)}" loading="lazy" />
             <div class="guide-take-badge-top">
               <span class="guide-pill guide-pill-check">${escapeHtml(badgeLabel)}</span>
             </div>
-            ${take.video ? `<button type="button" class="guide-preview-btn" data-preview-video="${escapeHtml(take.video)}" title="Pré-visualizar vídeo">▶</button>` : ""}
+            ${vidUrl ? `<button type="button" class="guide-preview-btn" data-preview-video="${escapeHtml(vidUrl)}" title="Pré-visualizar vídeo">▶</button>` : ""}
           </div>
           <div class="guide-take-meta">
             <div class="guide-take-title" title="${escapeHtml(take.title)}">${escapeHtml(take.title)}</div>
