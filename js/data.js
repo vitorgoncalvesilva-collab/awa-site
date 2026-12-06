@@ -240,7 +240,7 @@ window.AWA_PROJECTS = [
   {
     "id": "oriente-layback",
     "title": "Oriente ao vivo no Mirante Layback",
-    "category": "Videoclipe",
+    "category": "Show Ao Vivo",
     "year": "2026",
     "client": "Mirante Layback",
     "aspectRatio": "16:9 (1920×1080)",
