@@ -428,7 +428,7 @@ window.AWA_PROJECTS = [
     "id": "barco-ilhas",
     "title": "Barco Ilhas",
     "category": "Publicidade",
-    "year": "2026",
+    "year": "2021",
     "client": "",
     "aspectRatio": "16:9 (1920×1080)",
     "camera": "Sony a6500",
