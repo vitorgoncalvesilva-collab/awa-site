@@ -1,0 +1,77 @@
+{
+  "id": "caetano-rios",
+  "status": "AGUARDANDO CURADORIA",
+  "driveFolder": "00_inbox_processar/caetano rios ",
+  "driveFolderId": "1YosF3PswWuejc3FENjKz_5T7XSGdOkQZ",
+  "createdAt": "2026-12-06T20:13:56.749663+00:00",
+  "title": "Caetano Rios",
+  "category": "Documentário",
+  "year": "2026",
+  "client": "",
+  "aspectRatio": "16:9 (3840×2160)",
+  "camera": "",
+  "lenses": "",
+  "logline": "",
+  "synopsis": "",
+  "directorNote": "",
+  "youtubeUrl": "",
+  "makingOf": [],
+  "credits": [],
+  "takes": [
+    {
+      "id": "caetano-rios-001",
+      "index": 1,
+      "title": "Take 001",
+      "timecode": "00:00:00:00",
+      "startSeconds": 0.0,
+      "endSeconds": 1.251,
+      "image": "admin/drafts/caetano-rios/takes/take_001.jpg",
+      "video": "admin/drafts/caetano-rios/takes/take_001.mp4",
+      "aspect": "3840 / 2160"
+    },
+    {
+      "id": "caetano-rios-002",
+      "index": 2,
+      "title": "Take 002",
+      "timecode": "00:00:01:00",
+      "startSeconds": 1.251,
+      "endSeconds": 4.213,
+      "image": "admin/drafts/caetano-rios/takes/take_002.jpg",
+      "video": "admin/drafts/caetano-rios/takes/take_002.mp4",
+      "aspect": "3840 / 2160"
+    },
+    {
+      "id": "caetano-rios-003",
+      "index": 3,
+      "title": "Take 003",
+      "timecode": "00:00:04:00",
+      "startSeconds": 4.213,
+      "endSeconds": 5.13,
+      "image": "admin/drafts/caetano-rios/takes/take_003.jpg",
+      "video": "admin/drafts/caetano-rios/takes/take_003.mp4",
+      "aspect": "3840 / 2160"
+    },
+    {
+      "id": "caetano-rios-004",
+      "index": 4,
+      "title": "Take 004",
+      "timecode": "00:00:05:00",
+      "startSeconds": 5.13,
+      "endSeconds": 219.511,
+      "image": "admin/drafts/caetano-rios/takes/take_004.jpg",
+      "video": "admin/drafts/caetano-rios/takes/take_004.mp4",
+      "aspect": "3840 / 2160"
+    },
+    {
+      "id": "caetano-rios-005",
+      "index": 5,
+      "title": "Take 005",
+      "timecode": "00:03:39:00",
+      "startSeconds": 219.511,
+      "endSeconds": 222.722,
+      "image": "admin/drafts/caetano-rios/takes/take_005.jpg",
+      "video": "admin/drafts/caetano-rios/takes/take_005.mp4",
+      "aspect": "3840 / 2160"
+    }
+  ]
+}
