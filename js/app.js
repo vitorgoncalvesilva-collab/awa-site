@@ -1826,15 +1826,17 @@
     const projIdx = window.AWA_PROJECTS.findIndex((p) => p.id === id);
     const project = projIdx >= 0 ? window.AWA_PROJECTS[projIdx] : getPublicProjects()[0] || window.AWA_PROJECTS[0];
     const publicProjects = getPublicProjects();
-    const pubIdx = publicProjects.findIndex((p) => p.id === project.id);
     const navPool = publicProjects.length ? publicProjects : window.AWA_PROJECTS;
-    const prevProject = pubIdx >= 0 ? navPool[(pubIdx - 1 + navPool.length) % navPool.length] : navPool[navPool.length - 1];
-    const nextProject = pubIdx >= 0 ? navPool[(pubIdx + 1) % navPool.length] : navPool[0];
+    const otherProjects = navPool.filter((p) => p.id !== project.id);
+    const randomProject = otherProjects.length
+      ? otherProjects[Math.floor(Math.random() * otherProjects.length)]
+      : project;
 
     document.title = `${project.title} — ÀWA`;
 
     const projectShots = window.AWA_SHOTS.filter((s) => s.projectId === project.id);
     const ytId = extractYouTubeId(project.youtubeId || project.youtubeUrl);
+    const officialVideoUrl = project.youtubeUrl || (ytId ? `https://www.youtube.com/watch?v=${ytId}` : "");
     const isVerticalProject = getProjectAspectInfo(project, projectShots).isVertical;
     const makingOfConfig = resolveMakingOfConfig(project);
 
@@ -1842,24 +1844,20 @@
       <section class="project-hero">
         <div class="container project-hero-split ${isVerticalProject ? "is-vertical-split" : ""}">
           <div class="project-hero-player" id="filme-completo">
-            ${
-              ytId
-                ? `<div class="youtube-player-wrap ${isVerticalProject ? "is-vertical" : ""}">
-                    <iframe
-                      src="https://www.youtube-nocookie.com/embed/${ytId}?autoplay=1&mute=1&playsinline=1&rel=0&modestbranding=1"
-                      title="${project.title}"
-                      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-                      allowfullscreen
-                    ></iframe>
-                  </div>`
-                : `<div class="youtube-player-wrap ${isVerticalProject ? "is-vertical" : ""}" id="project-hero-reel"></div>`
-            }
+            <div class="youtube-player-wrap ${isVerticalProject ? "is-vertical" : ""}" id="project-hero-reel"></div>
           </div>
 
           <div class="project-hero-copy">
             <div class="eyebrow" style="margin-bottom:14px;">${project.category} · ${project.year} · ${project.status}</div>
             <h1 class="project-title-xl">${project.title}</h1>
             <p class="project-hero-logline">${project.logline}</p>
+            ${
+              officialVideoUrl
+                ? `<div style="margin-top:20px;">
+                    <a href="${officialVideoUrl}" target="_blank" rel="noopener noreferrer" class="btn btn-ghost btn-sm">Assistir vídeo oficial ↗</a>
+                  </div>`
+                : ""
+            }
           </div>
         </div>
       </section>
@@ -1934,31 +1932,25 @@
       <section style="padding:56px 0 80px;border-bottom:1px solid var(--border);">
         <div class="container">
           <div class="section-header-bar">
-            <div>
-              <div class="eyebrow" style="margin-bottom:10px;">Shotdeck da Obra</div>
-              <h2 class="section-heading">Takes Indexados deste Projeto (${projectShots.length})</h2>
-            </div>
+            <div class="eyebrow">Shotdeck da Obra</div>
             <a href="portfolio.html?q=${encodeURIComponent(project.title)}" class="btn btn-ghost btn-sm">Galeria</a>
           </div>
 
           <div class="eyecandy-masonry" id="project-shots-grid" style="margin-bottom:48px;"></div>
 
-          <div style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:16px;padding-top:32px;border-top:1px solid var(--border);">
-            <a href="projeto.html?id=${encodeURIComponent(prevProject.id)}" class="btn btn-ghost">← Anterior</a>
-            <a href="projeto.html?id=${encodeURIComponent(nextProject.id)}" class="btn btn-ghost">Próximo →</a>
+          <div style="display:flex;justify-content:center;padding-top:32px;border-top:1px solid var(--border);">
+            <a href="projeto.html?id=${encodeURIComponent(randomProject.id)}" class="btn btn-ghost btn-sm">Descubra mais</a>
           </div>
         </div>
       </section>
     `;
 
-    if (!ytId) {
-      mountProjectTakeReel(
-        document.getElementById("project-hero-reel"),
-        project.id,
-        project.coverImage,
-        project.title
-      );
-    }
+    mountProjectTakeReel(
+      document.getElementById("project-hero-reel"),
+      project.id,
+      project.coverImage,
+      project.title
+    );
 
     if (makingOfConfig) {
       const slotEl = document.getElementById("makingof-player-slot");
