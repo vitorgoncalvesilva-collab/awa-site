@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>ÀWA — Guia Visual · TATUEI NA MINHA COSTELA TODA O OLHO ACTIVISION/BOXE CLANDESTINO (CLIPE OFICIAL) (54 Takes)</title>
+  <title>ÀWA — Guia Visual · OldTuzin — TATUEI NA MINHA COSTELA TODA O OLHO ACTIVISION/BOXE CLANDESTINO (54 Takes)</title>
   <style>
     :root { --bg: #050505; --card: #111; --border: #242424; --fg: #f4f4f4; --dim: #8f8f8f; --accent: #ffffff; --green: #4ade80; --pink: #ff4081; }
     * { box-sizing: border-box; }
@@ -12,695 +12,747 @@
     h1 { margin: 0 0 4px; font-size: 1.35rem; letter-spacing: -0.02em; }
     p.lead { margin: 0; color: var(--dim); font-size: 0.85rem; }
     p.lead a { color: var(--pink); text-decoration: none; }
-    p.lead a:hover { text-decoration: underline; }
-    .credits { max-width: 2200px; margin: 0 auto 18px; background: #0c0c0c; border: 1px solid #1e1e1e; border-radius: 8px; padding: 12px 14px; font-size: 0.78rem; line-height: 1.5; color: #cfcfcf; }
+    .credits { max-width: 2200px; margin: 0 auto 18px; background: #0c0c0c; border: 1px solid #1e1e1e; border-radius: 8px; padding: 12px 14px; font-size: 0.78rem; line-height: 1.55; color: #cfcfcf; }
     .credits summary { cursor: pointer; font-weight: 600; color: #fff; user-select: none; }
-    .credits-body { margin-top: 10px; color: #b5b5b5; }
-    .toolbar { max-width: 2200px; margin: 0 auto 18px; display: flex; flex-wrap: wrap; gap: 10px; align-items: center; justify-content: space-between; position: sticky; top: 0; z-index: 20; background: rgba(5,5,5,0.95); backdrop-filter: blur(8px); padding: 10px 0; border-bottom: 1px solid #181818; }
+    .credits-grid { margin-top: 10px; display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 6px 18px; color: #b5b5b5; }
     .search-input { background: #111; color: var(--fg); border: 1px solid var(--border); border-radius: 6px; padding: 7px 12px; font-size: 0.82rem; width: 260px; outline: none; }
-    .search-input:focus { border-color: #666; }
-    .btn { background: var(--accent); color: #000; border: 0; padding: 8px 14px; border-radius: 6px; font-weight: 600; cursor: pointer; font-size: 0.8rem; }
-    .btn.ghost { background: transparent; color: var(--fg); border: 1px solid var(--border); }
-    main { max-width: 2200px; margin: 0 auto; }
-    .grid-horizontal { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 12px; }
+    .grid-horizontal { max-width: 2200px; margin: 0 auto; display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 12px; }
     .card { display: block; background: var(--card); border: 2px solid var(--border); border-radius: 7px; overflow: hidden; cursor: pointer; user-select: none; transition: border-color 0.14s, background 0.14s; }
     .card:hover { border-color: #4a4a4a; }
     .card.hidden { display: none !important; }
     .card.is-picked { border-color: var(--green); background: #0c1910; }
-    .media-wrap { position: relative; background: #000; overflow: hidden; aspect-ratio: 16 / 9; }
-    .media-wrap img { width: 100%; height: 100%; object-fit: cover; display: block; pointer-events: none; }
+    .media-wrap { position: relative; background: #000; overflow: hidden; }
+    .media-wrap img, .media-wrap video { width: 100%; height: 100%; object-fit: cover; display: block; pointer-events: none; }
+    .media-wrap video { position: absolute; inset: 0; opacity: 0; transition: opacity 0.16s; }
+    .card:hover .media-wrap video { opacity: 1; }
     .num-badge { position: absolute; top: 6px; left: 6px; background: rgba(0,0,0,0.86); color: #fff; border: 1px solid rgba(255,255,255,0.24); font-family: ui-monospace, SFMono-Regular, monospace; font-size: 0.7rem; font-weight: 700; padding: 2px 6px; border-radius: 4px; }
     .dur-badge { position: absolute; bottom: 6px; right: 6px; background: rgba(0,0,0,0.82); color: #bbb; font-family: ui-monospace, monospace; font-size: 0.64rem; padding: 2px 5px; border-radius: 4px; border: 1px solid rgba(255,255,255,0.1); }
     .state-badge { display: none; position: absolute; bottom: 6px; left: 6px; font-family: ui-monospace, SFMono-Regular, monospace; font-size: 0.64rem; font-weight: 800; padding: 2px 7px; border-radius: 4px; background: var(--green); color: #052e16; }
     .card.is-picked .state-badge { display: inline-block; }
     .meta { padding: 8px 9px 10px; }
-    .title { font-size: 0.78rem; font-weight: 600; line-height: 1.25; }
+    .title { font-size: 0.78rem; font-weight: 600; }
     .num-inline { font-family: ui-monospace, SFMono-Regular, monospace; color: var(--green); margin-right: 3px; }
     .sub { margin-top: 4px; font-size: 0.65rem; color: var(--dim); font-family: ui-monospace, SFMono-Regular, monospace; }
     .dock { position: fixed; bottom: 16px; left: 50%; transform: translateX(-50%); background: rgba(15,15,15,0.96); border: 1px solid #333; backdrop-filter: blur(10px); padding: 10px 16px; border-radius: 10px; display: flex; align-items: center; gap: 12px; z-index: 40; box-shadow: 0 10px 30px rgba(0,0,0,0.6); }
     .dock-count { font-family: ui-monospace, SFMono-Regular, monospace; font-size: 0.82rem; color: var(--green); font-weight: 700; }
+    .btn { background: var(--accent); color: #000; border: 0; padding: 8px 14px; border-radius: 6px; font-weight: 600; cursor: pointer; font-size: 0.8rem; }
+    .btn.ghost { background: transparent; color: var(--fg); border: 1px solid var(--border); }
   </style>
 </head>
 <body>
   <header>
     <div>
-      <h1>ÀWA — Guia Visual · TATUEI NA MINHA COSTELA TODA O OLHO ACTIVISION/BOXE CLANDESTINO (CLIPE OFICIAL)</h1>
-      <p class="lead">OldTuzin · 54 takes · 241.1s · <a href="https://www.youtube.com/watch?v=T_4ve7gRSic" target="_blank" rel="noopener">Assistir no YouTube ↗</a></p>
+      <h1>ÀWA — Guia Visual · OldTuzin — TATUEI NA MINHA COSTELA TODA O OLHO ACTIVISION/BOXE CLANDESTINO</h1>
+      <p class="lead">OldTuzin · 2026 · 54 takes · <a href="https://www.youtube.com/watch?v=T_4ve7gRSic" target="_blank" rel="noopener">YouTube ↗</a></p>
     </div>
     <input type="search" id="search" class="search-input" placeholder="Buscar take ou timecode...">
   </header>
   <details class="credits" open>
-    <summary>Ficha Técnica &amp; Créditos (YouTube)</summary>
-    <div class="credits-body">BOXE CLANDESTINO<br><br>PROJETO QUE MARCOU MINHA CARREIRA! DIA 01/11 FEZ 1 ANO DE LANÇAMENTO, SOMOS MAIS DE 800.000 STREAMS. NENHUM JEITO MELHOR DE COMEMORAR DO QUE ESSE! O PRESENTE É PRA GENTE.<br><br>DIREÇÃO: LUCAS RISTOW<br>DIREÇÃO DE FOTOGRAFIA: VITOR GONC<br>OP. CÂMERA: VITOR GONC &amp; DAVI MASSARI<br>ASSIST, CÃMERA: DAVI MASSARI<br>EDIÇÃO: LUCAS RISTOW<br><br>AGRADECIMENTOS À: VINIBEATZ, LUCAS RISTOW, DAVI MASSARI, VITOR GONC &amp; ORLEY<br><br>INSTRAGAM<br>https://www.instagram.com/p/DgOA8WTgehw/?img_index=1<br>https://www.instagram.com/lucasristow/<br>https://www.instagram.com/vi.gonc/<br>https://www.instagram.com/recmicles/<br>https://www.instagram.com/prod.vinibeatz/<br>https://www.instagram.com/orleyxs/<br><br>ORIGINALIDADE SE NASCE, SE CONSTRÓI! PRA ELE FALAR DE ATITUDE, EU… TIVE QUE MOSTRAR.</div>
+    <summary>Ficha Técnica Alinhada</summary>
+    <div class="credits-grid"><div><strong>Direção / Edição:</strong> Lucas Ristow</div><div><strong>Direção de Fotografia:</strong> Vitor Gonc</div><div><strong>Op. Câmera:</strong> Vitor Gonc &amp; Davi Massari</div><div><strong>Assist. Câmera:</strong> Davi Massari</div></div>
   </details>
   <main>
     <div class="grid-horizontal">
-        <div class="card" role="button" tabindex="0" data-num="TZ-001" data-val="TZ-001 | 001_tuzin_take | 00:00.00 (18.52s)" data-search="tz-001 001_tuzin_take 00:00.00">
-          <div class="media-wrap aspect-16-9">
-            <img src="assets/shots/tuzin/001_tuzin_take.jpg" alt="TATUEI NA MINHA COSTELA TODA O OLHO ACTIVISION/BOXE CLANDESTINO (CLIPE OFICIAL) — TZ-001" loading="lazy">
-            <span class="num-badge">TZ-001</span>
+        <div class="card" role="button" tabindex="0" data-num="001" data-val="001 | 00:00:00:00 (18.52s)" data-search="001 00:00:00:00">
+          <div class="media-wrap" style="aspect-ratio: 16 / 9;">
+            <img src="admin/drafts/oldtuzin-boxe-clandestino/takes/take_001.jpg" alt="OldTuzin — TATUEI NA MINHA COSTELA TODA O OLHO ACTIVISION/BOXE CLANDESTINO — Take 001" loading="lazy">
+            <video src="admin/drafts/oldtuzin-boxe-clandestino/takes/take_001.mp4" muted loop playsinline preload="none"></video>
+            <span class="num-badge">#001</span>
             <span class="dur-badge">18.52s</span>
             <span class="state-badge">SELECIONADO</span>
           </div>
           <div class="meta">
-            <div class="title"><span class="num-inline">TZ-001</span> Take 001</div>
-            <div class="sub">00:00.00 · 18.52s</div>
+            <div class="title"><span class="num-inline">#001</span> Take 001</div>
+            <div class="sub">00:00:00:00 · 18.52s</div>
           </div>
         </div>
-        <div class="card" role="button" tabindex="0" data-num="TZ-002" data-val="TZ-002 | 002_tuzin_take | 00:18.52 (15.02s)" data-search="tz-002 002_tuzin_take 00:18.52">
-          <div class="media-wrap aspect-16-9">
-            <img src="assets/shots/tuzin/002_tuzin_take.jpg" alt="TATUEI NA MINHA COSTELA TODA O OLHO ACTIVISION/BOXE CLANDESTINO (CLIPE OFICIAL) — TZ-002" loading="lazy">
-            <span class="num-badge">TZ-002</span>
+        <div class="card" role="button" tabindex="0" data-num="002" data-val="002 | 00:00:18:00 (15.02s)" data-search="002 00:00:18:00">
+          <div class="media-wrap" style="aspect-ratio: 16 / 9;">
+            <img src="admin/drafts/oldtuzin-boxe-clandestino/takes/take_002.jpg" alt="OldTuzin — TATUEI NA MINHA COSTELA TODA O OLHO ACTIVISION/BOXE CLANDESTINO — Take 002" loading="lazy">
+            <video src="admin/drafts/oldtuzin-boxe-clandestino/takes/take_002.mp4" muted loop playsinline preload="none"></video>
+            <span class="num-badge">#002</span>
             <span class="dur-badge">15.02s</span>
             <span class="state-badge">SELECIONADO</span>
           </div>
           <div class="meta">
-            <div class="title"><span class="num-inline">TZ-002</span> Take 002</div>
-            <div class="sub">00:18.52 · 15.02s</div>
+            <div class="title"><span class="num-inline">#002</span> Take 002</div>
+            <div class="sub">00:00:18:00 · 15.02s</div>
           </div>
         </div>
-        <div class="card" role="button" tabindex="0" data-num="TZ-003" data-val="TZ-003 | 003_tuzin_take | 00:33.53 (2.54s)" data-search="tz-003 003_tuzin_take 00:33.53">
-          <div class="media-wrap aspect-16-9">
-            <img src="assets/shots/tuzin/003_tuzin_take.jpg" alt="TATUEI NA MINHA COSTELA TODA O OLHO ACTIVISION/BOXE CLANDESTINO (CLIPE OFICIAL) — TZ-003" loading="lazy">
-            <span class="num-badge">TZ-003</span>
-            <span class="dur-badge">2.54s</span>
+        <div class="card" role="button" tabindex="0" data-num="003" data-val="003 | 00:00:33:00 (2.55s)" data-search="003 00:00:33:00">
+          <div class="media-wrap" style="aspect-ratio: 16 / 9;">
+            <img src="admin/drafts/oldtuzin-boxe-clandestino/takes/take_003.jpg" alt="OldTuzin — TATUEI NA MINHA COSTELA TODA O OLHO ACTIVISION/BOXE CLANDESTINO — Take 003" loading="lazy">
+            <video src="admin/drafts/oldtuzin-boxe-clandestino/takes/take_003.mp4" muted loop playsinline preload="none"></video>
+            <span class="num-badge">#003</span>
+            <span class="dur-badge">2.55s</span>
             <span class="state-badge">SELECIONADO</span>
           </div>
           <div class="meta">
-            <div class="title"><span class="num-inline">TZ-003</span> Take 003</div>
-            <div class="sub">00:33.53 · 2.54s</div>
+            <div class="title"><span class="num-inline">#003</span> Take 003</div>
+            <div class="sub">00:00:33:00 · 2.55s</div>
           </div>
         </div>
-        <div class="card" role="button" tabindex="0" data-num="TZ-004" data-val="TZ-004 | 004_tuzin_take | 00:36.08 (0.79s)" data-search="tz-004 004_tuzin_take 00:36.08">
-          <div class="media-wrap aspect-16-9">
-            <img src="assets/shots/tuzin/004_tuzin_take.jpg" alt="TATUEI NA MINHA COSTELA TODA O OLHO ACTIVISION/BOXE CLANDESTINO (CLIPE OFICIAL) — TZ-004" loading="lazy">
-            <span class="num-badge">TZ-004</span>
+        <div class="card" role="button" tabindex="0" data-num="004" data-val="004 | 00:00:36:00 (0.79s)" data-search="004 00:00:36:00">
+          <div class="media-wrap" style="aspect-ratio: 16 / 9;">
+            <img src="admin/drafts/oldtuzin-boxe-clandestino/takes/take_004.jpg" alt="OldTuzin — TATUEI NA MINHA COSTELA TODA O OLHO ACTIVISION/BOXE CLANDESTINO — Take 004" loading="lazy">
+            <video src="admin/drafts/oldtuzin-boxe-clandestino/takes/take_004.mp4" muted loop playsinline preload="none"></video>
+            <span class="num-badge">#004</span>
             <span class="dur-badge">0.79s</span>
             <span class="state-badge">SELECIONADO</span>
           </div>
           <div class="meta">
-            <div class="title"><span class="num-inline">TZ-004</span> Take 004</div>
-            <div class="sub">00:36.08 · 0.79s</div>
+            <div class="title"><span class="num-inline">#004</span> Take 004</div>
+            <div class="sub">00:00:36:00 · 0.79s</div>
           </div>
         </div>
-        <div class="card" role="button" tabindex="0" data-num="TZ-005" data-val="TZ-005 | 005_tuzin_take | 00:36.87 (0.96s)" data-search="tz-005 005_tuzin_take 00:36.87">
-          <div class="media-wrap aspect-16-9">
-            <img src="assets/shots/tuzin/005_tuzin_take.jpg" alt="TATUEI NA MINHA COSTELA TODA O OLHO ACTIVISION/BOXE CLANDESTINO (CLIPE OFICIAL) — TZ-005" loading="lazy">
-            <span class="num-badge">TZ-005</span>
+        <div class="card" role="button" tabindex="0" data-num="005" data-val="005 | 00:00:36:00 (0.96s)" data-search="005 00:00:36:00">
+          <div class="media-wrap" style="aspect-ratio: 16 / 9;">
+            <img src="admin/drafts/oldtuzin-boxe-clandestino/takes/take_005.jpg" alt="OldTuzin — TATUEI NA MINHA COSTELA TODA O OLHO ACTIVISION/BOXE CLANDESTINO — Take 005" loading="lazy">
+            <video src="admin/drafts/oldtuzin-boxe-clandestino/takes/take_005.mp4" muted loop playsinline preload="none"></video>
+            <span class="num-badge">#005</span>
             <span class="dur-badge">0.96s</span>
             <span class="state-badge">SELECIONADO</span>
           </div>
           <div class="meta">
-            <div class="title"><span class="num-inline">TZ-005</span> Take 005</div>
-            <div class="sub">00:36.87 · 0.96s</div>
+            <div class="title"><span class="num-inline">#005</span> Take 005</div>
+            <div class="sub">00:00:36:00 · 0.96s</div>
           </div>
         </div>
-        <div class="card" role="button" tabindex="0" data-num="TZ-006" data-val="TZ-006 | 006_tuzin_take | 00:37.83 (0.96s)" data-search="tz-006 006_tuzin_take 00:37.83">
-          <div class="media-wrap aspect-16-9">
-            <img src="assets/shots/tuzin/006_tuzin_take.jpg" alt="TATUEI NA MINHA COSTELA TODA O OLHO ACTIVISION/BOXE CLANDESTINO (CLIPE OFICIAL) — TZ-006" loading="lazy">
-            <span class="num-badge">TZ-006</span>
+        <div class="card" role="button" tabindex="0" data-num="006" data-val="006 | 00:00:37:00 (0.96s)" data-search="006 00:00:37:00">
+          <div class="media-wrap" style="aspect-ratio: 16 / 9;">
+            <img src="admin/drafts/oldtuzin-boxe-clandestino/takes/take_006.jpg" alt="OldTuzin — TATUEI NA MINHA COSTELA TODA O OLHO ACTIVISION/BOXE CLANDESTINO — Take 006" loading="lazy">
+            <video src="admin/drafts/oldtuzin-boxe-clandestino/takes/take_006.mp4" muted loop playsinline preload="none"></video>
+            <span class="num-badge">#006</span>
             <span class="dur-badge">0.96s</span>
             <span class="state-badge">SELECIONADO</span>
           </div>
           <div class="meta">
-            <div class="title"><span class="num-inline">TZ-006</span> Take 006</div>
-            <div class="sub">00:37.83 · 0.96s</div>
+            <div class="title"><span class="num-inline">#006</span> Take 006</div>
+            <div class="sub">00:00:37:00 · 0.96s</div>
           </div>
         </div>
-        <div class="card" role="button" tabindex="0" data-num="TZ-007" data-val="TZ-007 | 007_tuzin_take | 00:38.79 (3.46s)" data-search="tz-007 007_tuzin_take 00:38.79">
-          <div class="media-wrap aspect-16-9">
-            <img src="assets/shots/tuzin/007_tuzin_take.jpg" alt="TATUEI NA MINHA COSTELA TODA O OLHO ACTIVISION/BOXE CLANDESTINO (CLIPE OFICIAL) — TZ-007" loading="lazy">
-            <span class="num-badge">TZ-007</span>
+        <div class="card" role="button" tabindex="0" data-num="007" data-val="007 | 00:00:38:00 (3.46s)" data-search="007 00:00:38:00">
+          <div class="media-wrap" style="aspect-ratio: 16 / 9;">
+            <img src="admin/drafts/oldtuzin-boxe-clandestino/takes/take_007.jpg" alt="OldTuzin — TATUEI NA MINHA COSTELA TODA O OLHO ACTIVISION/BOXE CLANDESTINO — Take 007" loading="lazy">
+            <video src="admin/drafts/oldtuzin-boxe-clandestino/takes/take_007.mp4" muted loop playsinline preload="none"></video>
+            <span class="num-badge">#007</span>
             <span class="dur-badge">3.46s</span>
             <span class="state-badge">SELECIONADO</span>
           </div>
           <div class="meta">
-            <div class="title"><span class="num-inline">TZ-007</span> Take 007</div>
-            <div class="sub">00:38.79 · 3.46s</div>
+            <div class="title"><span class="num-inline">#007</span> Take 007</div>
+            <div class="sub">00:00:38:00 · 3.46s</div>
           </div>
         </div>
-        <div class="card" role="button" tabindex="0" data-num="TZ-008" data-val="TZ-008 | 008_tuzin_take | 00:42.25 (14.97s)" data-search="tz-008 008_tuzin_take 00:42.25">
-          <div class="media-wrap aspect-16-9">
-            <img src="assets/shots/tuzin/008_tuzin_take.jpg" alt="TATUEI NA MINHA COSTELA TODA O OLHO ACTIVISION/BOXE CLANDESTINO (CLIPE OFICIAL) — TZ-008" loading="lazy">
-            <span class="num-badge">TZ-008</span>
+        <div class="card" role="button" tabindex="0" data-num="008" data-val="008 | 00:00:42:00 (14.97s)" data-search="008 00:00:42:00">
+          <div class="media-wrap" style="aspect-ratio: 16 / 9;">
+            <img src="admin/drafts/oldtuzin-boxe-clandestino/takes/take_008.jpg" alt="OldTuzin — TATUEI NA MINHA COSTELA TODA O OLHO ACTIVISION/BOXE CLANDESTINO — Take 008" loading="lazy">
+            <video src="admin/drafts/oldtuzin-boxe-clandestino/takes/take_008.mp4" muted loop playsinline preload="none"></video>
+            <span class="num-badge">#008</span>
             <span class="dur-badge">14.97s</span>
             <span class="state-badge">SELECIONADO</span>
           </div>
           <div class="meta">
-            <div class="title"><span class="num-inline">TZ-008</span> Take 008</div>
-            <div class="sub">00:42.25 · 14.97s</div>
+            <div class="title"><span class="num-inline">#008</span> Take 008</div>
+            <div class="sub">00:00:42:00 · 14.97s</div>
           </div>
         </div>
-        <div class="card" role="button" tabindex="0" data-num="TZ-009" data-val="TZ-009 | 009_tuzin_take | 00:57.22 (14.39s)" data-search="tz-009 009_tuzin_take 00:57.22">
-          <div class="media-wrap aspect-16-9">
-            <img src="assets/shots/tuzin/009_tuzin_take.jpg" alt="TATUEI NA MINHA COSTELA TODA O OLHO ACTIVISION/BOXE CLANDESTINO (CLIPE OFICIAL) — TZ-009" loading="lazy">
-            <span class="num-badge">TZ-009</span>
+        <div class="card" role="button" tabindex="0" data-num="009" data-val="009 | 00:00:57:00 (14.39s)" data-search="009 00:00:57:00">
+          <div class="media-wrap" style="aspect-ratio: 16 / 9;">
+            <img src="admin/drafts/oldtuzin-boxe-clandestino/takes/take_009.jpg" alt="OldTuzin — TATUEI NA MINHA COSTELA TODA O OLHO ACTIVISION/BOXE CLANDESTINO — Take 009" loading="lazy">
+            <video src="admin/drafts/oldtuzin-boxe-clandestino/takes/take_009.mp4" muted loop playsinline preload="none"></video>
+            <span class="num-badge">#009</span>
             <span class="dur-badge">14.39s</span>
             <span class="state-badge">SELECIONADO</span>
           </div>
           <div class="meta">
-            <div class="title"><span class="num-inline">TZ-009</span> Take 009</div>
-            <div class="sub">00:57.22 · 14.39s</div>
+            <div class="title"><span class="num-inline">#009</span> Take 009</div>
+            <div class="sub">00:00:57:00 · 14.39s</div>
           </div>
         </div>
-        <div class="card" role="button" tabindex="0" data-num="TZ-010" data-val="TZ-010 | 010_tuzin_take | 01:11.61 (16.02s)" data-search="tz-010 010_tuzin_take 01:11.61">
-          <div class="media-wrap aspect-16-9">
-            <img src="assets/shots/tuzin/010_tuzin_take.jpg" alt="TATUEI NA MINHA COSTELA TODA O OLHO ACTIVISION/BOXE CLANDESTINO (CLIPE OFICIAL) — TZ-010" loading="lazy">
-            <span class="num-badge">TZ-010</span>
+        <div class="card" role="button" tabindex="0" data-num="010" data-val="010 | 00:01:11:00 (16.02s)" data-search="010 00:01:11:00">
+          <div class="media-wrap" style="aspect-ratio: 16 / 9;">
+            <img src="admin/drafts/oldtuzin-boxe-clandestino/takes/take_010.jpg" alt="OldTuzin — TATUEI NA MINHA COSTELA TODA O OLHO ACTIVISION/BOXE CLANDESTINO — Take 010" loading="lazy">
+            <video src="admin/drafts/oldtuzin-boxe-clandestino/takes/take_010.mp4" muted loop playsinline preload="none"></video>
+            <span class="num-badge">#010</span>
             <span class="dur-badge">16.02s</span>
             <span class="state-badge">SELECIONADO</span>
           </div>
           <div class="meta">
-            <div class="title"><span class="num-inline">TZ-010</span> Take 010</div>
-            <div class="sub">01:11.61 · 16.02s</div>
+            <div class="title"><span class="num-inline">#010</span> Take 010</div>
+            <div class="sub">00:01:11:00 · 16.02s</div>
           </div>
         </div>
-        <div class="card" role="button" tabindex="0" data-num="TZ-011" data-val="TZ-011 | 011_tuzin_take | 01:27.63 (5.30s)" data-search="tz-011 011_tuzin_take 01:27.63">
-          <div class="media-wrap aspect-16-9">
-            <img src="assets/shots/tuzin/011_tuzin_take.jpg" alt="TATUEI NA MINHA COSTELA TODA O OLHO ACTIVISION/BOXE CLANDESTINO (CLIPE OFICIAL) — TZ-011" loading="lazy">
-            <span class="num-badge">TZ-011</span>
+        <div class="card" role="button" tabindex="0" data-num="011" data-val="011 | 00:01:27:00 (5.30s)" data-search="011 00:01:27:00">
+          <div class="media-wrap" style="aspect-ratio: 16 / 9;">
+            <img src="admin/drafts/oldtuzin-boxe-clandestino/takes/take_011.jpg" alt="OldTuzin — TATUEI NA MINHA COSTELA TODA O OLHO ACTIVISION/BOXE CLANDESTINO — Take 011" loading="lazy">
+            <video src="admin/drafts/oldtuzin-boxe-clandestino/takes/take_011.mp4" muted loop playsinline preload="none"></video>
+            <span class="num-badge">#011</span>
             <span class="dur-badge">5.30s</span>
             <span class="state-badge">SELECIONADO</span>
           </div>
           <div class="meta">
-            <div class="title"><span class="num-inline">TZ-011</span> Take 011</div>
-            <div class="sub">01:27.63 · 5.30s</div>
+            <div class="title"><span class="num-inline">#011</span> Take 011</div>
+            <div class="sub">00:01:27:00 · 5.30s</div>
           </div>
         </div>
-        <div class="card" role="button" tabindex="0" data-num="TZ-012" data-val="TZ-012 | 012_tuzin_take | 01:32.93 (5.63s)" data-search="tz-012 012_tuzin_take 01:32.93">
-          <div class="media-wrap aspect-16-9">
-            <img src="assets/shots/tuzin/012_tuzin_take.jpg" alt="TATUEI NA MINHA COSTELA TODA O OLHO ACTIVISION/BOXE CLANDESTINO (CLIPE OFICIAL) — TZ-012" loading="lazy">
-            <span class="num-badge">TZ-012</span>
+        <div class="card" role="button" tabindex="0" data-num="012" data-val="012 | 00:01:32:00 (5.63s)" data-search="012 00:01:32:00">
+          <div class="media-wrap" style="aspect-ratio: 16 / 9;">
+            <img src="admin/drafts/oldtuzin-boxe-clandestino/takes/take_012.jpg" alt="OldTuzin — TATUEI NA MINHA COSTELA TODA O OLHO ACTIVISION/BOXE CLANDESTINO — Take 012" loading="lazy">
+            <video src="admin/drafts/oldtuzin-boxe-clandestino/takes/take_012.mp4" muted loop playsinline preload="none"></video>
+            <span class="num-badge">#012</span>
             <span class="dur-badge">5.63s</span>
             <span class="state-badge">SELECIONADO</span>
           </div>
           <div class="meta">
-            <div class="title"><span class="num-inline">TZ-012</span> Take 012</div>
-            <div class="sub">01:32.93 · 5.63s</div>
+            <div class="title"><span class="num-inline">#012</span> Take 012</div>
+            <div class="sub">00:01:32:00 · 5.63s</div>
           </div>
         </div>
-        <div class="card" role="button" tabindex="0" data-num="TZ-013" data-val="TZ-013 | 013_tuzin_take | 01:38.56 (5.05s)" data-search="tz-013 013_tuzin_take 01:38.56">
-          <div class="media-wrap aspect-16-9">
-            <img src="assets/shots/tuzin/013_tuzin_take.jpg" alt="TATUEI NA MINHA COSTELA TODA O OLHO ACTIVISION/BOXE CLANDESTINO (CLIPE OFICIAL) — TZ-013" loading="lazy">
-            <span class="num-badge">TZ-013</span>
+        <div class="card" role="button" tabindex="0" data-num="013" data-val="013 | 00:01:38:00 (5.05s)" data-search="013 00:01:38:00">
+          <div class="media-wrap" style="aspect-ratio: 16 / 9;">
+            <img src="admin/drafts/oldtuzin-boxe-clandestino/takes/take_013.jpg" alt="OldTuzin — TATUEI NA MINHA COSTELA TODA O OLHO ACTIVISION/BOXE CLANDESTINO — Take 013" loading="lazy">
+            <video src="admin/drafts/oldtuzin-boxe-clandestino/takes/take_013.mp4" muted loop playsinline preload="none"></video>
+            <span class="num-badge">#013</span>
             <span class="dur-badge">5.05s</span>
             <span class="state-badge">SELECIONADO</span>
           </div>
           <div class="meta">
-            <div class="title"><span class="num-inline">TZ-013</span> Take 013</div>
-            <div class="sub">01:38.56 · 5.05s</div>
+            <div class="title"><span class="num-inline">#013</span> Take 013</div>
+            <div class="sub">00:01:38:00 · 5.05s</div>
           </div>
         </div>
-        <div class="card" role="button" tabindex="0" data-num="TZ-014" data-val="TZ-014 | 014_tuzin_take | 01:43.60 (2.67s)" data-search="tz-014 014_tuzin_take 01:43.60">
-          <div class="media-wrap aspect-16-9">
-            <img src="assets/shots/tuzin/014_tuzin_take.jpg" alt="TATUEI NA MINHA COSTELA TODA O OLHO ACTIVISION/BOXE CLANDESTINO (CLIPE OFICIAL) — TZ-014" loading="lazy">
-            <span class="num-badge">TZ-014</span>
+        <div class="card" role="button" tabindex="0" data-num="014" data-val="014 | 00:01:43:00 (2.67s)" data-search="014 00:01:43:00">
+          <div class="media-wrap" style="aspect-ratio: 16 / 9;">
+            <img src="admin/drafts/oldtuzin-boxe-clandestino/takes/take_014.jpg" alt="OldTuzin — TATUEI NA MINHA COSTELA TODA O OLHO ACTIVISION/BOXE CLANDESTINO — Take 014" loading="lazy">
+            <video src="admin/drafts/oldtuzin-boxe-clandestino/takes/take_014.mp4" muted loop playsinline preload="none"></video>
+            <span class="num-badge">#014</span>
             <span class="dur-badge">2.67s</span>
             <span class="state-badge">SELECIONADO</span>
           </div>
           <div class="meta">
-            <div class="title"><span class="num-inline">TZ-014</span> Take 014</div>
-            <div class="sub">01:43.60 · 2.67s</div>
+            <div class="title"><span class="num-inline">#014</span> Take 014</div>
+            <div class="sub">00:01:43:00 · 2.67s</div>
           </div>
         </div>
-        <div class="card" role="button" tabindex="0" data-num="TZ-015" data-val="TZ-015 | 015_tuzin_take | 01:46.27 (2.67s)" data-search="tz-015 015_tuzin_take 01:46.27">
-          <div class="media-wrap aspect-16-9">
-            <img src="assets/shots/tuzin/015_tuzin_take.jpg" alt="TATUEI NA MINHA COSTELA TODA O OLHO ACTIVISION/BOXE CLANDESTINO (CLIPE OFICIAL) — TZ-015" loading="lazy">
-            <span class="num-badge">TZ-015</span>
+        <div class="card" role="button" tabindex="0" data-num="015" data-val="015 | 00:01:46:00 (2.67s)" data-search="015 00:01:46:00">
+          <div class="media-wrap" style="aspect-ratio: 16 / 9;">
+            <img src="admin/drafts/oldtuzin-boxe-clandestino/takes/take_015.jpg" alt="OldTuzin — TATUEI NA MINHA COSTELA TODA O OLHO ACTIVISION/BOXE CLANDESTINO — Take 015" loading="lazy">
+            <video src="admin/drafts/oldtuzin-boxe-clandestino/takes/take_015.mp4" muted loop playsinline preload="none"></video>
+            <span class="num-badge">#015</span>
             <span class="dur-badge">2.67s</span>
             <span class="state-badge">SELECIONADO</span>
           </div>
           <div class="meta">
-            <div class="title"><span class="num-inline">TZ-015</span> Take 015</div>
-            <div class="sub">01:46.27 · 2.67s</div>
+            <div class="title"><span class="num-inline">#015</span> Take 015</div>
+            <div class="sub">00:01:46:00 · 2.67s</div>
           </div>
         </div>
-        <div class="card" role="button" tabindex="0" data-num="TZ-016" data-val="TZ-016 | 016_tuzin_take | 01:48.94 (2.50s)" data-search="tz-016 016_tuzin_take 01:48.94">
-          <div class="media-wrap aspect-16-9">
-            <img src="assets/shots/tuzin/016_tuzin_take.jpg" alt="TATUEI NA MINHA COSTELA TODA O OLHO ACTIVISION/BOXE CLANDESTINO (CLIPE OFICIAL) — TZ-016" loading="lazy">
-            <span class="num-badge">TZ-016</span>
+        <div class="card" role="button" tabindex="0" data-num="016" data-val="016 | 00:01:48:00 (2.50s)" data-search="016 00:01:48:00">
+          <div class="media-wrap" style="aspect-ratio: 16 / 9;">
+            <img src="admin/drafts/oldtuzin-boxe-clandestino/takes/take_016.jpg" alt="OldTuzin — TATUEI NA MINHA COSTELA TODA O OLHO ACTIVISION/BOXE CLANDESTINO — Take 016" loading="lazy">
+            <video src="admin/drafts/oldtuzin-boxe-clandestino/takes/take_016.mp4" muted loop playsinline preload="none"></video>
+            <span class="num-badge">#016</span>
             <span class="dur-badge">2.50s</span>
             <span class="state-badge">SELECIONADO</span>
           </div>
           <div class="meta">
-            <div class="title"><span class="num-inline">TZ-016</span> Take 016</div>
-            <div class="sub">01:48.94 · 2.50s</div>
+            <div class="title"><span class="num-inline">#016</span> Take 016</div>
+            <div class="sub">00:01:48:00 · 2.50s</div>
           </div>
         </div>
-        <div class="card" role="button" tabindex="0" data-num="TZ-017" data-val="TZ-017 | 017_tuzin_take | 01:51.44 (2.84s)" data-search="tz-017 017_tuzin_take 01:51.44">
-          <div class="media-wrap aspect-16-9">
-            <img src="assets/shots/tuzin/017_tuzin_take.jpg" alt="TATUEI NA MINHA COSTELA TODA O OLHO ACTIVISION/BOXE CLANDESTINO (CLIPE OFICIAL) — TZ-017" loading="lazy">
-            <span class="num-badge">TZ-017</span>
+        <div class="card" role="button" tabindex="0" data-num="017" data-val="017 | 00:01:51:00 (2.84s)" data-search="017 00:01:51:00">
+          <div class="media-wrap" style="aspect-ratio: 16 / 9;">
+            <img src="admin/drafts/oldtuzin-boxe-clandestino/takes/take_017.jpg" alt="OldTuzin — TATUEI NA MINHA COSTELA TODA O OLHO ACTIVISION/BOXE CLANDESTINO — Take 017" loading="lazy">
+            <video src="admin/drafts/oldtuzin-boxe-clandestino/takes/take_017.mp4" muted loop playsinline preload="none"></video>
+            <span class="num-badge">#017</span>
             <span class="dur-badge">2.84s</span>
             <span class="state-badge">SELECIONADO</span>
           </div>
           <div class="meta">
-            <div class="title"><span class="num-inline">TZ-017</span> Take 017</div>
-            <div class="sub">01:51.44 · 2.84s</div>
+            <div class="title"><span class="num-inline">#017</span> Take 017</div>
+            <div class="sub">00:01:51:00 · 2.84s</div>
           </div>
         </div>
-        <div class="card" role="button" tabindex="0" data-num="TZ-018" data-val="TZ-018 | 018_tuzin_take | 01:54.28 (17.68s)" data-search="tz-018 018_tuzin_take 01:54.28">
-          <div class="media-wrap aspect-16-9">
-            <img src="assets/shots/tuzin/018_tuzin_take.jpg" alt="TATUEI NA MINHA COSTELA TODA O OLHO ACTIVISION/BOXE CLANDESTINO (CLIPE OFICIAL) — TZ-018" loading="lazy">
-            <span class="num-badge">TZ-018</span>
+        <div class="card" role="button" tabindex="0" data-num="018" data-val="018 | 00:01:54:00 (17.68s)" data-search="018 00:01:54:00">
+          <div class="media-wrap" style="aspect-ratio: 16 / 9;">
+            <img src="admin/drafts/oldtuzin-boxe-clandestino/takes/take_018.jpg" alt="OldTuzin — TATUEI NA MINHA COSTELA TODA O OLHO ACTIVISION/BOXE CLANDESTINO — Take 018" loading="lazy">
+            <video src="admin/drafts/oldtuzin-boxe-clandestino/takes/take_018.mp4" muted loop playsinline preload="none"></video>
+            <span class="num-badge">#018</span>
             <span class="dur-badge">17.68s</span>
             <span class="state-badge">SELECIONADO</span>
           </div>
           <div class="meta">
-            <div class="title"><span class="num-inline">TZ-018</span> Take 018</div>
-            <div class="sub">01:54.28 · 17.68s</div>
+            <div class="title"><span class="num-inline">#018</span> Take 018</div>
+            <div class="sub">00:01:54:00 · 17.68s</div>
           </div>
         </div>
-        <div class="card" role="button" tabindex="0" data-num="TZ-019" data-val="TZ-019 | 019_tuzin_take | 02:11.97 (2.71s)" data-search="tz-019 019_tuzin_take 02:11.97">
-          <div class="media-wrap aspect-16-9">
-            <img src="assets/shots/tuzin/019_tuzin_take.jpg" alt="TATUEI NA MINHA COSTELA TODA O OLHO ACTIVISION/BOXE CLANDESTINO (CLIPE OFICIAL) — TZ-019" loading="lazy">
-            <span class="num-badge">TZ-019</span>
+        <div class="card" role="button" tabindex="0" data-num="019" data-val="019 | 00:02:11:00 (2.71s)" data-search="019 00:02:11:00">
+          <div class="media-wrap" style="aspect-ratio: 16 / 9;">
+            <img src="admin/drafts/oldtuzin-boxe-clandestino/takes/take_019.jpg" alt="OldTuzin — TATUEI NA MINHA COSTELA TODA O OLHO ACTIVISION/BOXE CLANDESTINO — Take 019" loading="lazy">
+            <video src="admin/drafts/oldtuzin-boxe-clandestino/takes/take_019.mp4" muted loop playsinline preload="none"></video>
+            <span class="num-badge">#019</span>
             <span class="dur-badge">2.71s</span>
             <span class="state-badge">SELECIONADO</span>
           </div>
           <div class="meta">
-            <div class="title"><span class="num-inline">TZ-019</span> Take 019</div>
-            <div class="sub">02:11.97 · 2.71s</div>
+            <div class="title"><span class="num-inline">#019</span> Take 019</div>
+            <div class="sub">00:02:11:00 · 2.71s</div>
           </div>
         </div>
-        <div class="card" role="button" tabindex="0" data-num="TZ-020" data-val="TZ-020 | 020_tuzin_take | 02:14.68 (2.75s)" data-search="tz-020 020_tuzin_take 02:14.68">
-          <div class="media-wrap aspect-16-9">
-            <img src="assets/shots/tuzin/020_tuzin_take.jpg" alt="TATUEI NA MINHA COSTELA TODA O OLHO ACTIVISION/BOXE CLANDESTINO (CLIPE OFICIAL) — TZ-020" loading="lazy">
-            <span class="num-badge">TZ-020</span>
+        <div class="card" role="button" tabindex="0" data-num="020" data-val="020 | 00:02:14:00 (2.75s)" data-search="020 00:02:14:00">
+          <div class="media-wrap" style="aspect-ratio: 16 / 9;">
+            <img src="admin/drafts/oldtuzin-boxe-clandestino/takes/take_020.jpg" alt="OldTuzin — TATUEI NA MINHA COSTELA TODA O OLHO ACTIVISION/BOXE CLANDESTINO — Take 020" loading="lazy">
+            <video src="admin/drafts/oldtuzin-boxe-clandestino/takes/take_020.mp4" muted loop playsinline preload="none"></video>
+            <span class="num-badge">#020</span>
             <span class="dur-badge">2.75s</span>
             <span class="state-badge">SELECIONADO</span>
           </div>
           <div class="meta">
-            <div class="title"><span class="num-inline">TZ-020</span> Take 020</div>
-            <div class="sub">02:14.68 · 2.75s</div>
+            <div class="title"><span class="num-inline">#020</span> Take 020</div>
+            <div class="sub">00:02:14:00 · 2.75s</div>
           </div>
         </div>
-        <div class="card" role="button" tabindex="0" data-num="TZ-021" data-val="TZ-021 | 021_tuzin_take | 02:17.43 (2.92s)" data-search="tz-021 021_tuzin_take 02:17.43">
-          <div class="media-wrap aspect-16-9">
-            <img src="assets/shots/tuzin/021_tuzin_take.jpg" alt="TATUEI NA MINHA COSTELA TODA O OLHO ACTIVISION/BOXE CLANDESTINO (CLIPE OFICIAL) — TZ-021" loading="lazy">
-            <span class="num-badge">TZ-021</span>
+        <div class="card" role="button" tabindex="0" data-num="021" data-val="021 | 00:02:17:00 (2.92s)" data-search="021 00:02:17:00">
+          <div class="media-wrap" style="aspect-ratio: 16 / 9;">
+            <img src="admin/drafts/oldtuzin-boxe-clandestino/takes/take_021.jpg" alt="OldTuzin — TATUEI NA MINHA COSTELA TODA O OLHO ACTIVISION/BOXE CLANDESTINO — Take 021" loading="lazy">
+            <video src="admin/drafts/oldtuzin-boxe-clandestino/takes/take_021.mp4" muted loop playsinline preload="none"></video>
+            <span class="num-badge">#021</span>
             <span class="dur-badge">2.92s</span>
             <span class="state-badge">SELECIONADO</span>
           </div>
           <div class="meta">
-            <div class="title"><span class="num-inline">TZ-021</span> Take 021</div>
-            <div class="sub">02:17.43 · 2.92s</div>
+            <div class="title"><span class="num-inline">#021</span> Take 021</div>
+            <div class="sub">00:02:17:00 · 2.92s</div>
           </div>
         </div>
-        <div class="card" role="button" tabindex="0" data-num="TZ-022" data-val="TZ-022 | 022_tuzin_take | 02:20.35 (1.08s)" data-search="tz-022 022_tuzin_take 02:20.35">
-          <div class="media-wrap aspect-16-9">
-            <img src="assets/shots/tuzin/022_tuzin_take.jpg" alt="TATUEI NA MINHA COSTELA TODA O OLHO ACTIVISION/BOXE CLANDESTINO (CLIPE OFICIAL) — TZ-022" loading="lazy">
-            <span class="num-badge">TZ-022</span>
+        <div class="card" role="button" tabindex="0" data-num="022" data-val="022 | 00:02:20:00 (1.08s)" data-search="022 00:02:20:00">
+          <div class="media-wrap" style="aspect-ratio: 16 / 9;">
+            <img src="admin/drafts/oldtuzin-boxe-clandestino/takes/take_022.jpg" alt="OldTuzin — TATUEI NA MINHA COSTELA TODA O OLHO ACTIVISION/BOXE CLANDESTINO — Take 022" loading="lazy">
+            <video src="admin/drafts/oldtuzin-boxe-clandestino/takes/take_022.mp4" muted loop playsinline preload="none"></video>
+            <span class="num-badge">#022</span>
             <span class="dur-badge">1.08s</span>
             <span class="state-badge">SELECIONADO</span>
           </div>
           <div class="meta">
-            <div class="title"><span class="num-inline">TZ-022</span> Take 022</div>
-            <div class="sub">02:20.35 · 1.08s</div>
+            <div class="title"><span class="num-inline">#022</span> Take 022</div>
+            <div class="sub">00:02:20:00 · 1.08s</div>
           </div>
         </div>
-        <div class="card" role="button" tabindex="0" data-num="TZ-023" data-val="TZ-023 | 023_tuzin_take | 02:21.43 (1.42s)" data-search="tz-023 023_tuzin_take 02:21.43">
-          <div class="media-wrap aspect-16-9">
-            <img src="assets/shots/tuzin/023_tuzin_take.jpg" alt="TATUEI NA MINHA COSTELA TODA O OLHO ACTIVISION/BOXE CLANDESTINO (CLIPE OFICIAL) — TZ-023" loading="lazy">
-            <span class="num-badge">TZ-023</span>
+        <div class="card" role="button" tabindex="0" data-num="023" data-val="023 | 00:02:21:00 (1.42s)" data-search="023 00:02:21:00">
+          <div class="media-wrap" style="aspect-ratio: 16 / 9;">
+            <img src="admin/drafts/oldtuzin-boxe-clandestino/takes/take_023.jpg" alt="OldTuzin — TATUEI NA MINHA COSTELA TODA O OLHO ACTIVISION/BOXE CLANDESTINO — Take 023" loading="lazy">
+            <video src="admin/drafts/oldtuzin-boxe-clandestino/takes/take_023.mp4" muted loop playsinline preload="none"></video>
+            <span class="num-badge">#023</span>
             <span class="dur-badge">1.42s</span>
             <span class="state-badge">SELECIONADO</span>
           </div>
           <div class="meta">
-            <div class="title"><span class="num-inline">TZ-023</span> Take 023</div>
-            <div class="sub">02:21.43 · 1.42s</div>
+            <div class="title"><span class="num-inline">#023</span> Take 023</div>
+            <div class="sub">00:02:21:00 · 1.42s</div>
           </div>
         </div>
-        <div class="card" role="button" tabindex="0" data-num="TZ-024" data-val="TZ-024 | 024_tuzin_take | 02:22.85 (5.84s)" data-search="tz-024 024_tuzin_take 02:22.85">
-          <div class="media-wrap aspect-16-9">
-            <img src="assets/shots/tuzin/024_tuzin_take.jpg" alt="TATUEI NA MINHA COSTELA TODA O OLHO ACTIVISION/BOXE CLANDESTINO (CLIPE OFICIAL) — TZ-024" loading="lazy">
-            <span class="num-badge">TZ-024</span>
+        <div class="card" role="button" tabindex="0" data-num="024" data-val="024 | 00:02:22:00 (5.84s)" data-search="024 00:02:22:00">
+          <div class="media-wrap" style="aspect-ratio: 16 / 9;">
+            <img src="admin/drafts/oldtuzin-boxe-clandestino/takes/take_024.jpg" alt="OldTuzin — TATUEI NA MINHA COSTELA TODA O OLHO ACTIVISION/BOXE CLANDESTINO — Take 024" loading="lazy">
+            <video src="admin/drafts/oldtuzin-boxe-clandestino/takes/take_024.mp4" muted loop playsinline preload="none"></video>
+            <span class="num-badge">#024</span>
             <span class="dur-badge">5.84s</span>
             <span class="state-badge">SELECIONADO</span>
           </div>
           <div class="meta">
-            <div class="title"><span class="num-inline">TZ-024</span> Take 024</div>
-            <div class="sub">02:22.85 · 5.84s</div>
+            <div class="title"><span class="num-inline">#024</span> Take 024</div>
+            <div class="sub">00:02:22:00 · 5.84s</div>
           </div>
         </div>
-        <div class="card" role="button" tabindex="0" data-num="TZ-025" data-val="TZ-025 | 025_tuzin_take | 02:28.69 (2.63s)" data-search="tz-025 025_tuzin_take 02:28.69">
-          <div class="media-wrap aspect-16-9">
-            <img src="assets/shots/tuzin/025_tuzin_take.jpg" alt="TATUEI NA MINHA COSTELA TODA O OLHO ACTIVISION/BOXE CLANDESTINO (CLIPE OFICIAL) — TZ-025" loading="lazy">
-            <span class="num-badge">TZ-025</span>
+        <div class="card" role="button" tabindex="0" data-num="025" data-val="025 | 00:02:28:00 (2.63s)" data-search="025 00:02:28:00">
+          <div class="media-wrap" style="aspect-ratio: 16 / 9;">
+            <img src="admin/drafts/oldtuzin-boxe-clandestino/takes/take_025.jpg" alt="OldTuzin — TATUEI NA MINHA COSTELA TODA O OLHO ACTIVISION/BOXE CLANDESTINO — Take 025" loading="lazy">
+            <video src="admin/drafts/oldtuzin-boxe-clandestino/takes/take_025.mp4" muted loop playsinline preload="none"></video>
+            <span class="num-badge">#025</span>
             <span class="dur-badge">2.63s</span>
             <span class="state-badge">SELECIONADO</span>
           </div>
           <div class="meta">
-            <div class="title"><span class="num-inline">TZ-025</span> Take 025</div>
-            <div class="sub">02:28.69 · 2.63s</div>
+            <div class="title"><span class="num-inline">#025</span> Take 025</div>
+            <div class="sub">00:02:28:00 · 2.63s</div>
           </div>
         </div>
-        <div class="card" role="button" tabindex="0" data-num="TZ-026" data-val="TZ-026 | 026_tuzin_take | 02:31.32 (2.79s)" data-search="tz-026 026_tuzin_take 02:31.32">
-          <div class="media-wrap aspect-16-9">
-            <img src="assets/shots/tuzin/026_tuzin_take.jpg" alt="TATUEI NA MINHA COSTELA TODA O OLHO ACTIVISION/BOXE CLANDESTINO (CLIPE OFICIAL) — TZ-026" loading="lazy">
-            <span class="num-badge">TZ-026</span>
+        <div class="card" role="button" tabindex="0" data-num="026" data-val="026 | 00:02:31:00 (2.79s)" data-search="026 00:02:31:00">
+          <div class="media-wrap" style="aspect-ratio: 16 / 9;">
+            <img src="admin/drafts/oldtuzin-boxe-clandestino/takes/take_026.jpg" alt="OldTuzin — TATUEI NA MINHA COSTELA TODA O OLHO ACTIVISION/BOXE CLANDESTINO — Take 026" loading="lazy">
+            <video src="admin/drafts/oldtuzin-boxe-clandestino/takes/take_026.mp4" muted loop playsinline preload="none"></video>
+            <span class="num-badge">#026</span>
             <span class="dur-badge">2.79s</span>
             <span class="state-badge">SELECIONADO</span>
           </div>
           <div class="meta">
-            <div class="title"><span class="num-inline">TZ-026</span> Take 026</div>
-            <div class="sub">02:31.32 · 2.79s</div>
+            <div class="title"><span class="num-inline">#026</span> Take 026</div>
+            <div class="sub">00:02:31:00 · 2.79s</div>
           </div>
         </div>
-        <div class="card" role="button" tabindex="0" data-num="TZ-027" data-val="TZ-027 | 027_tuzin_take | 02:34.11 (2.75s)" data-search="tz-027 027_tuzin_take 02:34.11">
-          <div class="media-wrap aspect-16-9">
-            <img src="assets/shots/tuzin/027_tuzin_take.jpg" alt="TATUEI NA MINHA COSTELA TODA O OLHO ACTIVISION/BOXE CLANDESTINO (CLIPE OFICIAL) — TZ-027" loading="lazy">
-            <span class="num-badge">TZ-027</span>
+        <div class="card" role="button" tabindex="0" data-num="027" data-val="027 | 00:02:34:00 (2.75s)" data-search="027 00:02:34:00">
+          <div class="media-wrap" style="aspect-ratio: 16 / 9;">
+            <img src="admin/drafts/oldtuzin-boxe-clandestino/takes/take_027.jpg" alt="OldTuzin — TATUEI NA MINHA COSTELA TODA O OLHO ACTIVISION/BOXE CLANDESTINO — Take 027" loading="lazy">
+            <video src="admin/drafts/oldtuzin-boxe-clandestino/takes/take_027.mp4" muted loop playsinline preload="none"></video>
+            <span class="num-badge">#027</span>
             <span class="dur-badge">2.75s</span>
             <span class="state-badge">SELECIONADO</span>
           </div>
           <div class="meta">
-            <div class="title"><span class="num-inline">TZ-027</span> Take 027</div>
-            <div class="sub">02:34.11 · 2.75s</div>
+            <div class="title"><span class="num-inline">#027</span> Take 027</div>
+            <div class="sub">00:02:34:00 · 2.75s</div>
           </div>
         </div>
-        <div class="card" role="button" tabindex="0" data-num="TZ-028" data-val="TZ-028 | 028_tuzin_take | 02:36.87 (2.96s)" data-search="tz-028 028_tuzin_take 02:36.87">
-          <div class="media-wrap aspect-16-9">
-            <img src="assets/shots/tuzin/028_tuzin_take.jpg" alt="TATUEI NA MINHA COSTELA TODA O OLHO ACTIVISION/BOXE CLANDESTINO (CLIPE OFICIAL) — TZ-028" loading="lazy">
-            <span class="num-badge">TZ-028</span>
+        <div class="card" role="button" tabindex="0" data-num="028" data-val="028 | 00:02:36:00 (2.96s)" data-search="028 00:02:36:00">
+          <div class="media-wrap" style="aspect-ratio: 16 / 9;">
+            <img src="admin/drafts/oldtuzin-boxe-clandestino/takes/take_028.jpg" alt="OldTuzin — TATUEI NA MINHA COSTELA TODA O OLHO ACTIVISION/BOXE CLANDESTINO — Take 028" loading="lazy">
+            <video src="admin/drafts/oldtuzin-boxe-clandestino/takes/take_028.mp4" muted loop playsinline preload="none"></video>
+            <span class="num-badge">#028</span>
             <span class="dur-badge">2.96s</span>
             <span class="state-badge">SELECIONADO</span>
           </div>
           <div class="meta">
-            <div class="title"><span class="num-inline">TZ-028</span> Take 028</div>
-            <div class="sub">02:36.87 · 2.96s</div>
+            <div class="title"><span class="num-inline">#028</span> Take 028</div>
+            <div class="sub">00:02:36:00 · 2.96s</div>
           </div>
         </div>
-        <div class="card" role="button" tabindex="0" data-num="TZ-029" data-val="TZ-029 | 029_tuzin_take | 02:39.83 (2.17s)" data-search="tz-029 029_tuzin_take 02:39.83">
-          <div class="media-wrap aspect-16-9">
-            <img src="assets/shots/tuzin/029_tuzin_take.jpg" alt="TATUEI NA MINHA COSTELA TODA O OLHO ACTIVISION/BOXE CLANDESTINO (CLIPE OFICIAL) — TZ-029" loading="lazy">
-            <span class="num-badge">TZ-029</span>
+        <div class="card" role="button" tabindex="0" data-num="029" data-val="029 | 00:02:39:00 (2.17s)" data-search="029 00:02:39:00">
+          <div class="media-wrap" style="aspect-ratio: 16 / 9;">
+            <img src="admin/drafts/oldtuzin-boxe-clandestino/takes/take_029.jpg" alt="OldTuzin — TATUEI NA MINHA COSTELA TODA O OLHO ACTIVISION/BOXE CLANDESTINO — Take 029" loading="lazy">
+            <video src="admin/drafts/oldtuzin-boxe-clandestino/takes/take_029.mp4" muted loop playsinline preload="none"></video>
+            <span class="num-badge">#029</span>
             <span class="dur-badge">2.17s</span>
             <span class="state-badge">SELECIONADO</span>
           </div>
           <div class="meta">
-            <div class="title"><span class="num-inline">TZ-029</span> Take 029</div>
-            <div class="sub">02:39.83 · 2.17s</div>
+            <div class="title"><span class="num-inline">#029</span> Take 029</div>
+            <div class="sub">00:02:39:00 · 2.17s</div>
           </div>
         </div>
-        <div class="card" role="button" tabindex="0" data-num="TZ-030" data-val="TZ-030 | 030_tuzin_take | 02:42.00 (2.67s)" data-search="tz-030 030_tuzin_take 02:42.00">
-          <div class="media-wrap aspect-16-9">
-            <img src="assets/shots/tuzin/030_tuzin_take.jpg" alt="TATUEI NA MINHA COSTELA TODA O OLHO ACTIVISION/BOXE CLANDESTINO (CLIPE OFICIAL) — TZ-030" loading="lazy">
-            <span class="num-badge">TZ-030</span>
+        <div class="card" role="button" tabindex="0" data-num="030" data-val="030 | 00:02:41:00 (2.67s)" data-search="030 00:02:41:00">
+          <div class="media-wrap" style="aspect-ratio: 16 / 9;">
+            <img src="admin/drafts/oldtuzin-boxe-clandestino/takes/take_030.jpg" alt="OldTuzin — TATUEI NA MINHA COSTELA TODA O OLHO ACTIVISION/BOXE CLANDESTINO — Take 030" loading="lazy">
+            <video src="admin/drafts/oldtuzin-boxe-clandestino/takes/take_030.mp4" muted loop playsinline preload="none"></video>
+            <span class="num-badge">#030</span>
             <span class="dur-badge">2.67s</span>
             <span class="state-badge">SELECIONADO</span>
           </div>
           <div class="meta">
-            <div class="title"><span class="num-inline">TZ-030</span> Take 030</div>
-            <div class="sub">02:42.00 · 2.67s</div>
+            <div class="title"><span class="num-inline">#030</span> Take 030</div>
+            <div class="sub">00:02:41:00 · 2.67s</div>
           </div>
         </div>
-        <div class="card" role="button" tabindex="0" data-num="TZ-031" data-val="TZ-031 | 031_tuzin_take | 02:44.66 (2.08s)" data-search="tz-031 031_tuzin_take 02:44.66">
-          <div class="media-wrap aspect-16-9">
-            <img src="assets/shots/tuzin/031_tuzin_take.jpg" alt="TATUEI NA MINHA COSTELA TODA O OLHO ACTIVISION/BOXE CLANDESTINO (CLIPE OFICIAL) — TZ-031" loading="lazy">
-            <span class="num-badge">TZ-031</span>
-            <span class="dur-badge">2.08s</span>
-            <span class="state-badge">SELECIONADO</span>
-          </div>
-          <div class="meta">
-            <div class="title"><span class="num-inline">TZ-031</span> Take 031</div>
-            <div class="sub">02:44.66 · 2.08s</div>
-          </div>
-        </div>
-        <div class="card" role="button" tabindex="0" data-num="TZ-032" data-val="TZ-032 | 032_tuzin_take | 02:46.75 (1.33s)" data-search="tz-032 032_tuzin_take 02:46.75">
-          <div class="media-wrap aspect-16-9">
-            <img src="assets/shots/tuzin/032_tuzin_take.jpg" alt="TATUEI NA MINHA COSTELA TODA O OLHO ACTIVISION/BOXE CLANDESTINO (CLIPE OFICIAL) — TZ-032" loading="lazy">
-            <span class="num-badge">TZ-032</span>
-            <span class="dur-badge">1.33s</span>
-            <span class="state-badge">SELECIONADO</span>
-          </div>
-          <div class="meta">
-            <div class="title"><span class="num-inline">TZ-032</span> Take 032</div>
-            <div class="sub">02:46.75 · 1.33s</div>
-          </div>
-        </div>
-        <div class="card" role="button" tabindex="0" data-num="TZ-033" data-val="TZ-033 | 033_tuzin_take | 02:48.09 (1.67s)" data-search="tz-033 033_tuzin_take 02:48.09">
-          <div class="media-wrap aspect-16-9">
-            <img src="assets/shots/tuzin/033_tuzin_take.jpg" alt="TATUEI NA MINHA COSTELA TODA O OLHO ACTIVISION/BOXE CLANDESTINO (CLIPE OFICIAL) — TZ-033" loading="lazy">
-            <span class="num-badge">TZ-033</span>
-            <span class="dur-badge">1.67s</span>
-            <span class="state-badge">SELECIONADO</span>
-          </div>
-          <div class="meta">
-            <div class="title"><span class="num-inline">TZ-033</span> Take 033</div>
-            <div class="sub">02:48.09 · 1.67s</div>
-          </div>
-        </div>
-        <div class="card" role="button" tabindex="0" data-num="TZ-034" data-val="TZ-034 | 034_tuzin_take | 02:49.75 (3.46s)" data-search="tz-034 034_tuzin_take 02:49.75">
-          <div class="media-wrap aspect-16-9">
-            <img src="assets/shots/tuzin/034_tuzin_take.jpg" alt="TATUEI NA MINHA COSTELA TODA O OLHO ACTIVISION/BOXE CLANDESTINO (CLIPE OFICIAL) — TZ-034" loading="lazy">
-            <span class="num-badge">TZ-034</span>
-            <span class="dur-badge">3.46s</span>
-            <span class="state-badge">SELECIONADO</span>
-          </div>
-          <div class="meta">
-            <div class="title"><span class="num-inline">TZ-034</span> Take 034</div>
-            <div class="sub">02:49.75 · 3.46s</div>
-          </div>
-        </div>
-        <div class="card" role="button" tabindex="0" data-num="TZ-035" data-val="TZ-035 | 035_tuzin_take | 02:53.22 (2.33s)" data-search="tz-035 035_tuzin_take 02:53.22">
-          <div class="media-wrap aspect-16-9">
-            <img src="assets/shots/tuzin/035_tuzin_take.jpg" alt="TATUEI NA MINHA COSTELA TODA O OLHO ACTIVISION/BOXE CLANDESTINO (CLIPE OFICIAL) — TZ-035" loading="lazy">
-            <span class="num-badge">TZ-035</span>
-            <span class="dur-badge">2.33s</span>
-            <span class="state-badge">SELECIONADO</span>
-          </div>
-          <div class="meta">
-            <div class="title"><span class="num-inline">TZ-035</span> Take 035</div>
-            <div class="sub">02:53.22 · 2.33s</div>
-          </div>
-        </div>
-        <div class="card" role="button" tabindex="0" data-num="TZ-036" data-val="TZ-036 | 036_tuzin_take | 02:55.55 (3.21s)" data-search="tz-036 036_tuzin_take 02:55.55">
-          <div class="media-wrap aspect-16-9">
-            <img src="assets/shots/tuzin/036_tuzin_take.jpg" alt="TATUEI NA MINHA COSTELA TODA O OLHO ACTIVISION/BOXE CLANDESTINO (CLIPE OFICIAL) — TZ-036" loading="lazy">
-            <span class="num-badge">TZ-036</span>
-            <span class="dur-badge">3.21s</span>
-            <span class="state-badge">SELECIONADO</span>
-          </div>
-          <div class="meta">
-            <div class="title"><span class="num-inline">TZ-036</span> Take 036</div>
-            <div class="sub">02:55.55 · 3.21s</div>
-          </div>
-        </div>
-        <div class="card" role="button" tabindex="0" data-num="TZ-037" data-val="TZ-037 | 037_tuzin_take | 02:58.76 (7.76s)" data-search="tz-037 037_tuzin_take 02:58.76">
-          <div class="media-wrap aspect-16-9">
-            <img src="assets/shots/tuzin/037_tuzin_take.jpg" alt="TATUEI NA MINHA COSTELA TODA O OLHO ACTIVISION/BOXE CLANDESTINO (CLIPE OFICIAL) — TZ-037" loading="lazy">
-            <span class="num-badge">TZ-037</span>
-            <span class="dur-badge">7.76s</span>
-            <span class="state-badge">SELECIONADO</span>
-          </div>
-          <div class="meta">
-            <div class="title"><span class="num-inline">TZ-037</span> Take 037</div>
-            <div class="sub">02:58.76 · 7.76s</div>
-          </div>
-        </div>
-        <div class="card" role="button" tabindex="0" data-num="TZ-038" data-val="TZ-038 | 038_tuzin_take | 03:06.52 (5.46s)" data-search="tz-038 038_tuzin_take 03:06.52">
-          <div class="media-wrap aspect-16-9">
-            <img src="assets/shots/tuzin/038_tuzin_take.jpg" alt="TATUEI NA MINHA COSTELA TODA O OLHO ACTIVISION/BOXE CLANDESTINO (CLIPE OFICIAL) — TZ-038" loading="lazy">
-            <span class="num-badge">TZ-038</span>
-            <span class="dur-badge">5.46s</span>
-            <span class="state-badge">SELECIONADO</span>
-          </div>
-          <div class="meta">
-            <div class="title"><span class="num-inline">TZ-038</span> Take 038</div>
-            <div class="sub">03:06.52 · 5.46s</div>
-          </div>
-        </div>
-        <div class="card" role="button" tabindex="0" data-num="TZ-039" data-val="TZ-039 | 039_tuzin_take | 03:11.98 (2.71s)" data-search="tz-039 039_tuzin_take 03:11.98">
-          <div class="media-wrap aspect-16-9">
-            <img src="assets/shots/tuzin/039_tuzin_take.jpg" alt="TATUEI NA MINHA COSTELA TODA O OLHO ACTIVISION/BOXE CLANDESTINO (CLIPE OFICIAL) — TZ-039" loading="lazy">
-            <span class="num-badge">TZ-039</span>
-            <span class="dur-badge">2.71s</span>
-            <span class="state-badge">SELECIONADO</span>
-          </div>
-          <div class="meta">
-            <div class="title"><span class="num-inline">TZ-039</span> Take 039</div>
-            <div class="sub">03:11.98 · 2.71s</div>
-          </div>
-        </div>
-        <div class="card" role="button" tabindex="0" data-num="TZ-040" data-val="TZ-040 | 040_tuzin_take | 03:14.69 (2.67s)" data-search="tz-040 040_tuzin_take 03:14.69">
-          <div class="media-wrap aspect-16-9">
-            <img src="assets/shots/tuzin/040_tuzin_take.jpg" alt="TATUEI NA MINHA COSTELA TODA O OLHO ACTIVISION/BOXE CLANDESTINO (CLIPE OFICIAL) — TZ-040" loading="lazy">
-            <span class="num-badge">TZ-040</span>
-            <span class="dur-badge">2.67s</span>
-            <span class="state-badge">SELECIONADO</span>
-          </div>
-          <div class="meta">
-            <div class="title"><span class="num-inline">TZ-040</span> Take 040</div>
-            <div class="sub">03:14.69 · 2.67s</div>
-          </div>
-        </div>
-        <div class="card" role="button" tabindex="0" data-num="TZ-041" data-val="TZ-041 | 041_tuzin_take | 03:17.36 (2.88s)" data-search="tz-041 041_tuzin_take 03:17.36">
-          <div class="media-wrap aspect-16-9">
-            <img src="assets/shots/tuzin/041_tuzin_take.jpg" alt="TATUEI NA MINHA COSTELA TODA O OLHO ACTIVISION/BOXE CLANDESTINO (CLIPE OFICIAL) — TZ-041" loading="lazy">
-            <span class="num-badge">TZ-041</span>
-            <span class="dur-badge">2.88s</span>
-            <span class="state-badge">SELECIONADO</span>
-          </div>
-          <div class="meta">
-            <div class="title"><span class="num-inline">TZ-041</span> Take 041</div>
-            <div class="sub">03:17.36 · 2.88s</div>
-          </div>
-        </div>
-        <div class="card" role="button" tabindex="0" data-num="TZ-042" data-val="TZ-042 | 042_tuzin_take | 03:20.24 (1.33s)" data-search="tz-042 042_tuzin_take 03:20.24">
-          <div class="media-wrap aspect-16-9">
-            <img src="assets/shots/tuzin/042_tuzin_take.jpg" alt="TATUEI NA MINHA COSTELA TODA O OLHO ACTIVISION/BOXE CLANDESTINO (CLIPE OFICIAL) — TZ-042" loading="lazy">
-            <span class="num-badge">TZ-042</span>
-            <span class="dur-badge">1.33s</span>
-            <span class="state-badge">SELECIONADO</span>
-          </div>
-          <div class="meta">
-            <div class="title"><span class="num-inline">TZ-042</span> Take 042</div>
-            <div class="sub">03:20.24 · 1.33s</div>
-          </div>
-        </div>
-        <div class="card" role="button" tabindex="0" data-num="TZ-043" data-val="TZ-043 | 043_tuzin_take | 03:21.58 (1.29s)" data-search="tz-043 043_tuzin_take 03:21.58">
-          <div class="media-wrap aspect-16-9">
-            <img src="assets/shots/tuzin/043_tuzin_take.jpg" alt="TATUEI NA MINHA COSTELA TODA O OLHO ACTIVISION/BOXE CLANDESTINO (CLIPE OFICIAL) — TZ-043" loading="lazy">
-            <span class="num-badge">TZ-043</span>
-            <span class="dur-badge">1.29s</span>
-            <span class="state-badge">SELECIONADO</span>
-          </div>
-          <div class="meta">
-            <div class="title"><span class="num-inline">TZ-043</span> Take 043</div>
-            <div class="sub">03:21.58 · 1.29s</div>
-          </div>
-        </div>
-        <div class="card" role="button" tabindex="0" data-num="TZ-044" data-val="TZ-044 | 044_tuzin_take | 03:22.87 (5.46s)" data-search="tz-044 044_tuzin_take 03:22.87">
-          <div class="media-wrap aspect-16-9">
-            <img src="assets/shots/tuzin/044_tuzin_take.jpg" alt="TATUEI NA MINHA COSTELA TODA O OLHO ACTIVISION/BOXE CLANDESTINO (CLIPE OFICIAL) — TZ-044" loading="lazy">
-            <span class="num-badge">TZ-044</span>
-            <span class="dur-badge">5.46s</span>
-            <span class="state-badge">SELECIONADO</span>
-          </div>
-          <div class="meta">
-            <div class="title"><span class="num-inline">TZ-044</span> Take 044</div>
-            <div class="sub">03:22.87 · 5.46s</div>
-          </div>
-        </div>
-        <div class="card" role="button" tabindex="0" data-num="TZ-045" data-val="TZ-045 | 045_tuzin_take | 03:28.33 (2.21s)" data-search="tz-045 045_tuzin_take 03:28.33">
-          <div class="media-wrap aspect-16-9">
-            <img src="assets/shots/tuzin/045_tuzin_take.jpg" alt="TATUEI NA MINHA COSTELA TODA O OLHO ACTIVISION/BOXE CLANDESTINO (CLIPE OFICIAL) — TZ-045" loading="lazy">
-            <span class="num-badge">TZ-045</span>
-            <span class="dur-badge">2.21s</span>
-            <span class="state-badge">SELECIONADO</span>
-          </div>
-          <div class="meta">
-            <div class="title"><span class="num-inline">TZ-045</span> Take 045</div>
-            <div class="sub">03:28.33 · 2.21s</div>
-          </div>
-        </div>
-        <div class="card" role="button" tabindex="0" data-num="TZ-046" data-val="TZ-046 | 046_tuzin_take | 03:30.54 (2.88s)" data-search="tz-046 046_tuzin_take 03:30.54">
-          <div class="media-wrap aspect-16-9">
-            <img src="assets/shots/tuzin/046_tuzin_take.jpg" alt="TATUEI NA MINHA COSTELA TODA O OLHO ACTIVISION/BOXE CLANDESTINO (CLIPE OFICIAL) — TZ-046" loading="lazy">
-            <span class="num-badge">TZ-046</span>
-            <span class="dur-badge">2.88s</span>
-            <span class="state-badge">SELECIONADO</span>
-          </div>
-          <div class="meta">
-            <div class="title"><span class="num-inline">TZ-046</span> Take 046</div>
-            <div class="sub">03:30.54 · 2.88s</div>
-          </div>
-        </div>
-        <div class="card" role="button" tabindex="0" data-num="TZ-047" data-val="TZ-047 | 047_tuzin_take | 03:33.42 (3.09s)" data-search="tz-047 047_tuzin_take 03:33.42">
-          <div class="media-wrap aspect-16-9">
-            <img src="assets/shots/tuzin/047_tuzin_take.jpg" alt="TATUEI NA MINHA COSTELA TODA O OLHO ACTIVISION/BOXE CLANDESTINO (CLIPE OFICIAL) — TZ-047" loading="lazy">
-            <span class="num-badge">TZ-047</span>
-            <span class="dur-badge">3.09s</span>
-            <span class="state-badge">SELECIONADO</span>
-          </div>
-          <div class="meta">
-            <div class="title"><span class="num-inline">TZ-047</span> Take 047</div>
-            <div class="sub">03:33.42 · 3.09s</div>
-          </div>
-        </div>
-        <div class="card" role="button" tabindex="0" data-num="TZ-048" data-val="TZ-048 | 048_tuzin_take | 03:36.51 (2.75s)" data-search="tz-048 048_tuzin_take 03:36.51">
-          <div class="media-wrap aspect-16-9">
-            <img src="assets/shots/tuzin/048_tuzin_take.jpg" alt="TATUEI NA MINHA COSTELA TODA O OLHO ACTIVISION/BOXE CLANDESTINO (CLIPE OFICIAL) — TZ-048" loading="lazy">
-            <span class="num-badge">TZ-048</span>
-            <span class="dur-badge">2.75s</span>
-            <span class="state-badge">SELECIONADO</span>
-          </div>
-          <div class="meta">
-            <div class="title"><span class="num-inline">TZ-048</span> Take 048</div>
-            <div class="sub">03:36.51 · 2.75s</div>
-          </div>
-        </div>
-        <div class="card" role="button" tabindex="0" data-num="TZ-049" data-val="TZ-049 | 049_tuzin_take | 03:39.26 (2.54s)" data-search="tz-049 049_tuzin_take 03:39.26">
-          <div class="media-wrap aspect-16-9">
-            <img src="assets/shots/tuzin/049_tuzin_take.jpg" alt="TATUEI NA MINHA COSTELA TODA O OLHO ACTIVISION/BOXE CLANDESTINO (CLIPE OFICIAL) — TZ-049" loading="lazy">
-            <span class="num-badge">TZ-049</span>
-            <span class="dur-badge">2.54s</span>
-            <span class="state-badge">SELECIONADO</span>
-          </div>
-          <div class="meta">
-            <div class="title"><span class="num-inline">TZ-049</span> Take 049</div>
-            <div class="sub">03:39.26 · 2.54s</div>
-          </div>
-        </div>
-        <div class="card" role="button" tabindex="0" data-num="TZ-050" data-val="TZ-050 | 050_tuzin_take | 03:41.81 (5.63s)" data-search="tz-050 050_tuzin_take 03:41.81">
-          <div class="media-wrap aspect-16-9">
-            <img src="assets/shots/tuzin/050_tuzin_take.jpg" alt="TATUEI NA MINHA COSTELA TODA O OLHO ACTIVISION/BOXE CLANDESTINO (CLIPE OFICIAL) — TZ-050" loading="lazy">
-            <span class="num-badge">TZ-050</span>
-            <span class="dur-badge">5.63s</span>
-            <span class="state-badge">SELECIONADO</span>
-          </div>
-          <div class="meta">
-            <div class="title"><span class="num-inline">TZ-050</span> Take 050</div>
-            <div class="sub">03:41.81 · 5.63s</div>
-          </div>
-        </div>
-        <div class="card" role="button" tabindex="0" data-num="TZ-051" data-val="TZ-051 | 051_tuzin_take | 03:47.44 (2.71s)" data-search="tz-051 051_tuzin_take 03:47.44">
-          <div class="media-wrap aspect-16-9">
-            <img src="assets/shots/tuzin/051_tuzin_take.jpg" alt="TATUEI NA MINHA COSTELA TODA O OLHO ACTIVISION/BOXE CLANDESTINO (CLIPE OFICIAL) — TZ-051" loading="lazy">
-            <span class="num-badge">TZ-051</span>
-            <span class="dur-badge">2.71s</span>
-            <span class="state-badge">SELECIONADO</span>
-          </div>
-          <div class="meta">
-            <div class="title"><span class="num-inline">TZ-051</span> Take 051</div>
-            <div class="sub">03:47.44 · 2.71s</div>
-          </div>
-        </div>
-        <div class="card" role="button" tabindex="0" data-num="TZ-052" data-val="TZ-052 | 052_tuzin_take | 03:50.15 (2.04s)" data-search="tz-052 052_tuzin_take 03:50.15">
-          <div class="media-wrap aspect-16-9">
-            <img src="assets/shots/tuzin/052_tuzin_take.jpg" alt="TATUEI NA MINHA COSTELA TODA O OLHO ACTIVISION/BOXE CLANDESTINO (CLIPE OFICIAL) — TZ-052" loading="lazy">
-            <span class="num-badge">TZ-052</span>
-            <span class="dur-badge">2.04s</span>
-            <span class="state-badge">SELECIONADO</span>
-          </div>
-          <div class="meta">
-            <div class="title"><span class="num-inline">TZ-052</span> Take 052</div>
-            <div class="sub">03:50.15 · 2.04s</div>
-          </div>
-        </div>
-        <div class="card" role="button" tabindex="0" data-num="TZ-053" data-val="TZ-053 | 053_tuzin_take | 03:52.19 (2.09s)" data-search="tz-053 053_tuzin_take 03:52.19">
-          <div class="media-wrap aspect-16-9">
-            <img src="assets/shots/tuzin/053_tuzin_take.jpg" alt="TATUEI NA MINHA COSTELA TODA O OLHO ACTIVISION/BOXE CLANDESTINO (CLIPE OFICIAL) — TZ-053" loading="lazy">
-            <span class="num-badge">TZ-053</span>
+        <div class="card" role="button" tabindex="0" data-num="031" data-val="031 | 00:02:44:00 (2.09s)" data-search="031 00:02:44:00">
+          <div class="media-wrap" style="aspect-ratio: 16 / 9;">
+            <img src="admin/drafts/oldtuzin-boxe-clandestino/takes/take_031.jpg" alt="OldTuzin — TATUEI NA MINHA COSTELA TODA O OLHO ACTIVISION/BOXE CLANDESTINO — Take 031" loading="lazy">
+            <video src="admin/drafts/oldtuzin-boxe-clandestino/takes/take_031.mp4" muted loop playsinline preload="none"></video>
+            <span class="num-badge">#031</span>
             <span class="dur-badge">2.09s</span>
             <span class="state-badge">SELECIONADO</span>
           </div>
           <div class="meta">
-            <div class="title"><span class="num-inline">TZ-053</span> Take 053</div>
-            <div class="sub">03:52.19 · 2.09s</div>
+            <div class="title"><span class="num-inline">#031</span> Take 031</div>
+            <div class="sub">00:02:44:00 · 2.09s</div>
           </div>
         </div>
-        <div class="card" role="button" tabindex="0" data-num="TZ-054" data-val="TZ-054 | 054_tuzin_take | 03:54.28 (6.79s)" data-search="tz-054 054_tuzin_take 03:54.28">
-          <div class="media-wrap aspect-16-9">
-            <img src="assets/shots/tuzin/054_tuzin_take.jpg" alt="TATUEI NA MINHA COSTELA TODA O OLHO ACTIVISION/BOXE CLANDESTINO (CLIPE OFICIAL) — TZ-054" loading="lazy">
-            <span class="num-badge">TZ-054</span>
+        <div class="card" role="button" tabindex="0" data-num="032" data-val="032 | 00:02:46:00 (1.34s)" data-search="032 00:02:46:00">
+          <div class="media-wrap" style="aspect-ratio: 16 / 9;">
+            <img src="admin/drafts/oldtuzin-boxe-clandestino/takes/take_032.jpg" alt="OldTuzin — TATUEI NA MINHA COSTELA TODA O OLHO ACTIVISION/BOXE CLANDESTINO — Take 032" loading="lazy">
+            <video src="admin/drafts/oldtuzin-boxe-clandestino/takes/take_032.mp4" muted loop playsinline preload="none"></video>
+            <span class="num-badge">#032</span>
+            <span class="dur-badge">1.34s</span>
+            <span class="state-badge">SELECIONADO</span>
+          </div>
+          <div class="meta">
+            <div class="title"><span class="num-inline">#032</span> Take 032</div>
+            <div class="sub">00:02:46:00 · 1.34s</div>
+          </div>
+        </div>
+        <div class="card" role="button" tabindex="0" data-num="033" data-val="033 | 00:02:48:00 (1.67s)" data-search="033 00:02:48:00">
+          <div class="media-wrap" style="aspect-ratio: 16 / 9;">
+            <img src="admin/drafts/oldtuzin-boxe-clandestino/takes/take_033.jpg" alt="OldTuzin — TATUEI NA MINHA COSTELA TODA O OLHO ACTIVISION/BOXE CLANDESTINO — Take 033" loading="lazy">
+            <video src="admin/drafts/oldtuzin-boxe-clandestino/takes/take_033.mp4" muted loop playsinline preload="none"></video>
+            <span class="num-badge">#033</span>
+            <span class="dur-badge">1.67s</span>
+            <span class="state-badge">SELECIONADO</span>
+          </div>
+          <div class="meta">
+            <div class="title"><span class="num-inline">#033</span> Take 033</div>
+            <div class="sub">00:02:48:00 · 1.67s</div>
+          </div>
+        </div>
+        <div class="card" role="button" tabindex="0" data-num="034" data-val="034 | 00:02:49:00 (3.46s)" data-search="034 00:02:49:00">
+          <div class="media-wrap" style="aspect-ratio: 16 / 9;">
+            <img src="admin/drafts/oldtuzin-boxe-clandestino/takes/take_034.jpg" alt="OldTuzin — TATUEI NA MINHA COSTELA TODA O OLHO ACTIVISION/BOXE CLANDESTINO — Take 034" loading="lazy">
+            <video src="admin/drafts/oldtuzin-boxe-clandestino/takes/take_034.mp4" muted loop playsinline preload="none"></video>
+            <span class="num-badge">#034</span>
+            <span class="dur-badge">3.46s</span>
+            <span class="state-badge">SELECIONADO</span>
+          </div>
+          <div class="meta">
+            <div class="title"><span class="num-inline">#034</span> Take 034</div>
+            <div class="sub">00:02:49:00 · 3.46s</div>
+          </div>
+        </div>
+        <div class="card" role="button" tabindex="0" data-num="035" data-val="035 | 00:02:53:00 (2.34s)" data-search="035 00:02:53:00">
+          <div class="media-wrap" style="aspect-ratio: 16 / 9;">
+            <img src="admin/drafts/oldtuzin-boxe-clandestino/takes/take_035.jpg" alt="OldTuzin — TATUEI NA MINHA COSTELA TODA O OLHO ACTIVISION/BOXE CLANDESTINO — Take 035" loading="lazy">
+            <video src="admin/drafts/oldtuzin-boxe-clandestino/takes/take_035.mp4" muted loop playsinline preload="none"></video>
+            <span class="num-badge">#035</span>
+            <span class="dur-badge">2.34s</span>
+            <span class="state-badge">SELECIONADO</span>
+          </div>
+          <div class="meta">
+            <div class="title"><span class="num-inline">#035</span> Take 035</div>
+            <div class="sub">00:02:53:00 · 2.34s</div>
+          </div>
+        </div>
+        <div class="card" role="button" tabindex="0" data-num="036" data-val="036 | 00:02:55:00 (3.21s)" data-search="036 00:02:55:00">
+          <div class="media-wrap" style="aspect-ratio: 16 / 9;">
+            <img src="admin/drafts/oldtuzin-boxe-clandestino/takes/take_036.jpg" alt="OldTuzin — TATUEI NA MINHA COSTELA TODA O OLHO ACTIVISION/BOXE CLANDESTINO — Take 036" loading="lazy">
+            <video src="admin/drafts/oldtuzin-boxe-clandestino/takes/take_036.mp4" muted loop playsinline preload="none"></video>
+            <span class="num-badge">#036</span>
+            <span class="dur-badge">3.21s</span>
+            <span class="state-badge">SELECIONADO</span>
+          </div>
+          <div class="meta">
+            <div class="title"><span class="num-inline">#036</span> Take 036</div>
+            <div class="sub">00:02:55:00 · 3.21s</div>
+          </div>
+        </div>
+        <div class="card" role="button" tabindex="0" data-num="037" data-val="037 | 00:02:58:00 (7.76s)" data-search="037 00:02:58:00">
+          <div class="media-wrap" style="aspect-ratio: 16 / 9;">
+            <img src="admin/drafts/oldtuzin-boxe-clandestino/takes/take_037.jpg" alt="OldTuzin — TATUEI NA MINHA COSTELA TODA O OLHO ACTIVISION/BOXE CLANDESTINO — Take 037" loading="lazy">
+            <video src="admin/drafts/oldtuzin-boxe-clandestino/takes/take_037.mp4" muted loop playsinline preload="none"></video>
+            <span class="num-badge">#037</span>
+            <span class="dur-badge">7.76s</span>
+            <span class="state-badge">SELECIONADO</span>
+          </div>
+          <div class="meta">
+            <div class="title"><span class="num-inline">#037</span> Take 037</div>
+            <div class="sub">00:02:58:00 · 7.76s</div>
+          </div>
+        </div>
+        <div class="card" role="button" tabindex="0" data-num="038" data-val="038 | 00:03:06:00 (5.46s)" data-search="038 00:03:06:00">
+          <div class="media-wrap" style="aspect-ratio: 16 / 9;">
+            <img src="admin/drafts/oldtuzin-boxe-clandestino/takes/take_038.jpg" alt="OldTuzin — TATUEI NA MINHA COSTELA TODA O OLHO ACTIVISION/BOXE CLANDESTINO — Take 038" loading="lazy">
+            <video src="admin/drafts/oldtuzin-boxe-clandestino/takes/take_038.mp4" muted loop playsinline preload="none"></video>
+            <span class="num-badge">#038</span>
+            <span class="dur-badge">5.46s</span>
+            <span class="state-badge">SELECIONADO</span>
+          </div>
+          <div class="meta">
+            <div class="title"><span class="num-inline">#038</span> Take 038</div>
+            <div class="sub">00:03:06:00 · 5.46s</div>
+          </div>
+        </div>
+        <div class="card" role="button" tabindex="0" data-num="039" data-val="039 | 00:03:11:00 (2.71s)" data-search="039 00:03:11:00">
+          <div class="media-wrap" style="aspect-ratio: 16 / 9;">
+            <img src="admin/drafts/oldtuzin-boxe-clandestino/takes/take_039.jpg" alt="OldTuzin — TATUEI NA MINHA COSTELA TODA O OLHO ACTIVISION/BOXE CLANDESTINO — Take 039" loading="lazy">
+            <video src="admin/drafts/oldtuzin-boxe-clandestino/takes/take_039.mp4" muted loop playsinline preload="none"></video>
+            <span class="num-badge">#039</span>
+            <span class="dur-badge">2.71s</span>
+            <span class="state-badge">SELECIONADO</span>
+          </div>
+          <div class="meta">
+            <div class="title"><span class="num-inline">#039</span> Take 039</div>
+            <div class="sub">00:03:11:00 · 2.71s</div>
+          </div>
+        </div>
+        <div class="card" role="button" tabindex="0" data-num="040" data-val="040 | 00:03:14:00 (2.67s)" data-search="040 00:03:14:00">
+          <div class="media-wrap" style="aspect-ratio: 16 / 9;">
+            <img src="admin/drafts/oldtuzin-boxe-clandestino/takes/take_040.jpg" alt="OldTuzin — TATUEI NA MINHA COSTELA TODA O OLHO ACTIVISION/BOXE CLANDESTINO — Take 040" loading="lazy">
+            <video src="admin/drafts/oldtuzin-boxe-clandestino/takes/take_040.mp4" muted loop playsinline preload="none"></video>
+            <span class="num-badge">#040</span>
+            <span class="dur-badge">2.67s</span>
+            <span class="state-badge">SELECIONADO</span>
+          </div>
+          <div class="meta">
+            <div class="title"><span class="num-inline">#040</span> Take 040</div>
+            <div class="sub">00:03:14:00 · 2.67s</div>
+          </div>
+        </div>
+        <div class="card" role="button" tabindex="0" data-num="041" data-val="041 | 00:03:17:00 (2.88s)" data-search="041 00:03:17:00">
+          <div class="media-wrap" style="aspect-ratio: 16 / 9;">
+            <img src="admin/drafts/oldtuzin-boxe-clandestino/takes/take_041.jpg" alt="OldTuzin — TATUEI NA MINHA COSTELA TODA O OLHO ACTIVISION/BOXE CLANDESTINO — Take 041" loading="lazy">
+            <video src="admin/drafts/oldtuzin-boxe-clandestino/takes/take_041.mp4" muted loop playsinline preload="none"></video>
+            <span class="num-badge">#041</span>
+            <span class="dur-badge">2.88s</span>
+            <span class="state-badge">SELECIONADO</span>
+          </div>
+          <div class="meta">
+            <div class="title"><span class="num-inline">#041</span> Take 041</div>
+            <div class="sub">00:03:17:00 · 2.88s</div>
+          </div>
+        </div>
+        <div class="card" role="button" tabindex="0" data-num="042" data-val="042 | 00:03:20:00 (1.33s)" data-search="042 00:03:20:00">
+          <div class="media-wrap" style="aspect-ratio: 16 / 9;">
+            <img src="admin/drafts/oldtuzin-boxe-clandestino/takes/take_042.jpg" alt="OldTuzin — TATUEI NA MINHA COSTELA TODA O OLHO ACTIVISION/BOXE CLANDESTINO — Take 042" loading="lazy">
+            <video src="admin/drafts/oldtuzin-boxe-clandestino/takes/take_042.mp4" muted loop playsinline preload="none"></video>
+            <span class="num-badge">#042</span>
+            <span class="dur-badge">1.33s</span>
+            <span class="state-badge">SELECIONADO</span>
+          </div>
+          <div class="meta">
+            <div class="title"><span class="num-inline">#042</span> Take 042</div>
+            <div class="sub">00:03:20:00 · 1.33s</div>
+          </div>
+        </div>
+        <div class="card" role="button" tabindex="0" data-num="043" data-val="043 | 00:03:21:00 (1.29s)" data-search="043 00:03:21:00">
+          <div class="media-wrap" style="aspect-ratio: 16 / 9;">
+            <img src="admin/drafts/oldtuzin-boxe-clandestino/takes/take_043.jpg" alt="OldTuzin — TATUEI NA MINHA COSTELA TODA O OLHO ACTIVISION/BOXE CLANDESTINO — Take 043" loading="lazy">
+            <video src="admin/drafts/oldtuzin-boxe-clandestino/takes/take_043.mp4" muted loop playsinline preload="none"></video>
+            <span class="num-badge">#043</span>
+            <span class="dur-badge">1.29s</span>
+            <span class="state-badge">SELECIONADO</span>
+          </div>
+          <div class="meta">
+            <div class="title"><span class="num-inline">#043</span> Take 043</div>
+            <div class="sub">00:03:21:00 · 1.29s</div>
+          </div>
+        </div>
+        <div class="card" role="button" tabindex="0" data-num="044" data-val="044 | 00:03:22:00 (5.46s)" data-search="044 00:03:22:00">
+          <div class="media-wrap" style="aspect-ratio: 16 / 9;">
+            <img src="admin/drafts/oldtuzin-boxe-clandestino/takes/take_044.jpg" alt="OldTuzin — TATUEI NA MINHA COSTELA TODA O OLHO ACTIVISION/BOXE CLANDESTINO — Take 044" loading="lazy">
+            <video src="admin/drafts/oldtuzin-boxe-clandestino/takes/take_044.mp4" muted loop playsinline preload="none"></video>
+            <span class="num-badge">#044</span>
+            <span class="dur-badge">5.46s</span>
+            <span class="state-badge">SELECIONADO</span>
+          </div>
+          <div class="meta">
+            <div class="title"><span class="num-inline">#044</span> Take 044</div>
+            <div class="sub">00:03:22:00 · 5.46s</div>
+          </div>
+        </div>
+        <div class="card" role="button" tabindex="0" data-num="045" data-val="045 | 00:03:28:00 (2.21s)" data-search="045 00:03:28:00">
+          <div class="media-wrap" style="aspect-ratio: 16 / 9;">
+            <img src="admin/drafts/oldtuzin-boxe-clandestino/takes/take_045.jpg" alt="OldTuzin — TATUEI NA MINHA COSTELA TODA O OLHO ACTIVISION/BOXE CLANDESTINO — Take 045" loading="lazy">
+            <video src="admin/drafts/oldtuzin-boxe-clandestino/takes/take_045.mp4" muted loop playsinline preload="none"></video>
+            <span class="num-badge">#045</span>
+            <span class="dur-badge">2.21s</span>
+            <span class="state-badge">SELECIONADO</span>
+          </div>
+          <div class="meta">
+            <div class="title"><span class="num-inline">#045</span> Take 045</div>
+            <div class="sub">00:03:28:00 · 2.21s</div>
+          </div>
+        </div>
+        <div class="card" role="button" tabindex="0" data-num="046" data-val="046 | 00:03:30:00 (2.88s)" data-search="046 00:03:30:00">
+          <div class="media-wrap" style="aspect-ratio: 16 / 9;">
+            <img src="admin/drafts/oldtuzin-boxe-clandestino/takes/take_046.jpg" alt="OldTuzin — TATUEI NA MINHA COSTELA TODA O OLHO ACTIVISION/BOXE CLANDESTINO — Take 046" loading="lazy">
+            <video src="admin/drafts/oldtuzin-boxe-clandestino/takes/take_046.mp4" muted loop playsinline preload="none"></video>
+            <span class="num-badge">#046</span>
+            <span class="dur-badge">2.88s</span>
+            <span class="state-badge">SELECIONADO</span>
+          </div>
+          <div class="meta">
+            <div class="title"><span class="num-inline">#046</span> Take 046</div>
+            <div class="sub">00:03:30:00 · 2.88s</div>
+          </div>
+        </div>
+        <div class="card" role="button" tabindex="0" data-num="047" data-val="047 | 00:03:33:00 (3.09s)" data-search="047 00:03:33:00">
+          <div class="media-wrap" style="aspect-ratio: 16 / 9;">
+            <img src="admin/drafts/oldtuzin-boxe-clandestino/takes/take_047.jpg" alt="OldTuzin — TATUEI NA MINHA COSTELA TODA O OLHO ACTIVISION/BOXE CLANDESTINO — Take 047" loading="lazy">
+            <video src="admin/drafts/oldtuzin-boxe-clandestino/takes/take_047.mp4" muted loop playsinline preload="none"></video>
+            <span class="num-badge">#047</span>
+            <span class="dur-badge">3.09s</span>
+            <span class="state-badge">SELECIONADO</span>
+          </div>
+          <div class="meta">
+            <div class="title"><span class="num-inline">#047</span> Take 047</div>
+            <div class="sub">00:03:33:00 · 3.09s</div>
+          </div>
+        </div>
+        <div class="card" role="button" tabindex="0" data-num="048" data-val="048 | 00:03:36:00 (2.75s)" data-search="048 00:03:36:00">
+          <div class="media-wrap" style="aspect-ratio: 16 / 9;">
+            <img src="admin/drafts/oldtuzin-boxe-clandestino/takes/take_048.jpg" alt="OldTuzin — TATUEI NA MINHA COSTELA TODA O OLHO ACTIVISION/BOXE CLANDESTINO — Take 048" loading="lazy">
+            <video src="admin/drafts/oldtuzin-boxe-clandestino/takes/take_048.mp4" muted loop playsinline preload="none"></video>
+            <span class="num-badge">#048</span>
+            <span class="dur-badge">2.75s</span>
+            <span class="state-badge">SELECIONADO</span>
+          </div>
+          <div class="meta">
+            <div class="title"><span class="num-inline">#048</span> Take 048</div>
+            <div class="sub">00:03:36:00 · 2.75s</div>
+          </div>
+        </div>
+        <div class="card" role="button" tabindex="0" data-num="049" data-val="049 | 00:03:39:00 (2.54s)" data-search="049 00:03:39:00">
+          <div class="media-wrap" style="aspect-ratio: 16 / 9;">
+            <img src="admin/drafts/oldtuzin-boxe-clandestino/takes/take_049.jpg" alt="OldTuzin — TATUEI NA MINHA COSTELA TODA O OLHO ACTIVISION/BOXE CLANDESTINO — Take 049" loading="lazy">
+            <video src="admin/drafts/oldtuzin-boxe-clandestino/takes/take_049.mp4" muted loop playsinline preload="none"></video>
+            <span class="num-badge">#049</span>
+            <span class="dur-badge">2.54s</span>
+            <span class="state-badge">SELECIONADO</span>
+          </div>
+          <div class="meta">
+            <div class="title"><span class="num-inline">#049</span> Take 049</div>
+            <div class="sub">00:03:39:00 · 2.54s</div>
+          </div>
+        </div>
+        <div class="card" role="button" tabindex="0" data-num="050" data-val="050 | 00:03:41:00 (5.63s)" data-search="050 00:03:41:00">
+          <div class="media-wrap" style="aspect-ratio: 16 / 9;">
+            <img src="admin/drafts/oldtuzin-boxe-clandestino/takes/take_050.jpg" alt="OldTuzin — TATUEI NA MINHA COSTELA TODA O OLHO ACTIVISION/BOXE CLANDESTINO — Take 050" loading="lazy">
+            <video src="admin/drafts/oldtuzin-boxe-clandestino/takes/take_050.mp4" muted loop playsinline preload="none"></video>
+            <span class="num-badge">#050</span>
+            <span class="dur-badge">5.63s</span>
+            <span class="state-badge">SELECIONADO</span>
+          </div>
+          <div class="meta">
+            <div class="title"><span class="num-inline">#050</span> Take 050</div>
+            <div class="sub">00:03:41:00 · 5.63s</div>
+          </div>
+        </div>
+        <div class="card" role="button" tabindex="0" data-num="051" data-val="051 | 00:03:47:00 (2.71s)" data-search="051 00:03:47:00">
+          <div class="media-wrap" style="aspect-ratio: 16 / 9;">
+            <img src="admin/drafts/oldtuzin-boxe-clandestino/takes/take_051.jpg" alt="OldTuzin — TATUEI NA MINHA COSTELA TODA O OLHO ACTIVISION/BOXE CLANDESTINO — Take 051" loading="lazy">
+            <video src="admin/drafts/oldtuzin-boxe-clandestino/takes/take_051.mp4" muted loop playsinline preload="none"></video>
+            <span class="num-badge">#051</span>
+            <span class="dur-badge">2.71s</span>
+            <span class="state-badge">SELECIONADO</span>
+          </div>
+          <div class="meta">
+            <div class="title"><span class="num-inline">#051</span> Take 051</div>
+            <div class="sub">00:03:47:00 · 2.71s</div>
+          </div>
+        </div>
+        <div class="card" role="button" tabindex="0" data-num="052" data-val="052 | 00:03:50:00 (2.04s)" data-search="052 00:03:50:00">
+          <div class="media-wrap" style="aspect-ratio: 16 / 9;">
+            <img src="admin/drafts/oldtuzin-boxe-clandestino/takes/take_052.jpg" alt="OldTuzin — TATUEI NA MINHA COSTELA TODA O OLHO ACTIVISION/BOXE CLANDESTINO — Take 052" loading="lazy">
+            <video src="admin/drafts/oldtuzin-boxe-clandestino/takes/take_052.mp4" muted loop playsinline preload="none"></video>
+            <span class="num-badge">#052</span>
+            <span class="dur-badge">2.04s</span>
+            <span class="state-badge">SELECIONADO</span>
+          </div>
+          <div class="meta">
+            <div class="title"><span class="num-inline">#052</span> Take 052</div>
+            <div class="sub">00:03:50:00 · 2.04s</div>
+          </div>
+        </div>
+        <div class="card" role="button" tabindex="0" data-num="053" data-val="053 | 00:03:52:00 (2.09s)" data-search="053 00:03:52:00">
+          <div class="media-wrap" style="aspect-ratio: 16 / 9;">
+            <img src="admin/drafts/oldtuzin-boxe-clandestino/takes/take_053.jpg" alt="OldTuzin — TATUEI NA MINHA COSTELA TODA O OLHO ACTIVISION/BOXE CLANDESTINO — Take 053" loading="lazy">
+            <video src="admin/drafts/oldtuzin-boxe-clandestino/takes/take_053.mp4" muted loop playsinline preload="none"></video>
+            <span class="num-badge">#053</span>
+            <span class="dur-badge">2.09s</span>
+            <span class="state-badge">SELECIONADO</span>
+          </div>
+          <div class="meta">
+            <div class="title"><span class="num-inline">#053</span> Take 053</div>
+            <div class="sub">00:03:52:00 · 2.09s</div>
+          </div>
+        </div>
+        <div class="card" role="button" tabindex="0" data-num="054" data-val="054 | 00:03:54:00 (6.79s)" data-search="054 00:03:54:00">
+          <div class="media-wrap" style="aspect-ratio: 16 / 9;">
+            <img src="admin/drafts/oldtuzin-boxe-clandestino/takes/take_054.jpg" alt="OldTuzin — TATUEI NA MINHA COSTELA TODA O OLHO ACTIVISION/BOXE CLANDESTINO — Take 054" loading="lazy">
+            <video src="admin/drafts/oldtuzin-boxe-clandestino/takes/take_054.mp4" muted loop playsinline preload="none"></video>
+            <span class="num-badge">#054</span>
             <span class="dur-badge">6.79s</span>
             <span class="state-badge">SELECIONADO</span>
           </div>
           <div class="meta">
-            <div class="title"><span class="num-inline">TZ-054</span> Take 054</div>
-            <div class="sub">03:54.28 · 6.79s</div>
+            <div class="title"><span class="num-inline">#054</span> Take 054</div>
+            <div class="sub">00:03:54:00 · 6.79s</div>
           </div>
         </div>
     </div>
@@ -711,49 +763,38 @@
     <button class="btn ghost" id="clearBtn">Limpar</button>
   </div>
   <script>
-    const STORAGE_KEY = 'awa_guide_pick_tuzin';
+    const KEY = 'awa_guide_pick_oldtuzin-boxe-clandestino';
     const cards = Array.from(document.querySelectorAll('.card'));
-    const picked = new Set(JSON.parse(localStorage.getItem(STORAGE_KEY) || '[]'));
-
-    function syncUI() {
-      for (const c of cards) {
-        c.classList.toggle('is-picked', picked.has(c.dataset.num));
-      }
+    const picked = new Set(JSON.parse(localStorage.getItem(KEY) || '[]'));
+    function sync() {
+      for (const c of cards) c.classList.toggle('is-picked', picked.has(c.dataset.num));
       document.getElementById('count').textContent = picked.size + ' selecionado' + (picked.size === 1 ? '' : 's');
-      localStorage.setItem(STORAGE_KEY, JSON.stringify([...picked]));
+      localStorage.setItem(KEY, JSON.stringify([...picked]));
     }
-
     cards.forEach(c => {
+      const v = c.querySelector('video');
+      c.addEventListener('mouseenter', () => v && v.play().catch(() => {}));
+      c.addEventListener('mouseleave', () => { if (v) { v.pause(); v.currentTime = 0; } });
       c.addEventListener('click', () => {
-        const num = c.dataset.num;
-        if (picked.has(num)) picked.delete(num); else picked.add(num);
-        syncUI();
+        const n = c.dataset.num;
+        if (picked.has(n)) picked.delete(n); else picked.add(n);
+        sync();
       });
     });
-
-    document.getElementById('search').addEventListener('input', (e) => {
+    document.getElementById('search').addEventListener('input', e => {
       const q = e.target.value.trim().toLowerCase();
-      for (const c of cards) {
-        c.classList.toggle('hidden', q && !c.dataset.search.includes(q));
-      }
+      for (const c of cards) c.classList.toggle('hidden', q && !c.dataset.search.includes(q));
     });
-
     document.getElementById('copyBtn').addEventListener('click', async () => {
       const lines = cards.filter(c => picked.has(c.dataset.num)).map(c => c.dataset.val);
       if (!lines.length) return;
       await navigator.clipboard.writeText(lines.join('
 '));
-      const btn = document.getElementById('copyBtn');
-      btn.textContent = 'Copiado!';
-      setTimeout(() => btn.textContent = 'Copiar seleção', 1500);
+      const b = document.getElementById('copyBtn'); b.textContent = 'Copiado!';
+      setTimeout(() => b.textContent = 'Copiar seleção', 1500);
     });
-
-    document.getElementById('clearBtn').addEventListener('click', () => {
-      picked.clear();
-      syncUI();
-    });
-
-    syncUI();
+    document.getElementById('clearBtn').addEventListener('click', () => { picked.clear(); sync(); });
+    sync();
   </script>
 </body>
 </html>
