@@ -794,10 +794,15 @@ def main() -> int:
 
     new_drafts: list[dict[str, Any]] = []
     failed_folders: list[str] = []
+    max_folders = int(os.environ.get("MAX_FOLDERS_PER_RUN", "3") or "3")
+    processed_count = 0
     for folder in folders:
         if not force and folder["id"] in existing_ids:
             print(f"[skip] already indexed: {folder['name']}")
             continue
+        if max_folders > 0 and processed_count >= max_folders:
+            print(f"[limit] reached MAX_FOLDERS_PER_RUN={max_folders}; remaining folders will run next.")
+            break
         print(f"[ingest] processing {folder['name']}...")
         try:
             draft = process_project_folder(service, folder)
@@ -806,6 +811,7 @@ def main() -> int:
             failed_folders.append(folder["name"])
             continue
         if draft:
+            processed_count += 1
             index_data["drafts"] = [d for d in index_data.get("drafts", []) if d["id"] != draft["id"]]
             index_data["drafts"].insert(0, draft)
             index_data["updatedAt"] = datetime.now(timezone.utc).isoformat()
