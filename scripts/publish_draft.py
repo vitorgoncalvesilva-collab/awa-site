@@ -103,7 +103,30 @@ def concat_videos(video_paths: list[Path], out_mp4: Path) -> None:
         list_path = Path(tf.name)
 
     try:
-        for crf in ("26", "30", "34"):
+        # First try lossless stream copy so already-encoded 720p takes don't suffer generation loss
+        copy_proc = subprocess.run(
+            [
+                "ffmpeg",
+                "-y",
+                "-f",
+                "concat",
+                "-safe",
+                "0",
+                "-i",
+                str(list_path),
+                "-c",
+                "copy",
+                "-movflags",
+                "+faststart",
+                str(out_mp4),
+            ],
+            stdout=subprocess.DEVNULL,
+            stderr=subprocess.DEVNULL,
+        )
+        if copy_proc.returncode == 0 and out_mp4.exists() and 0 < out_mp4.stat().st_size <= 950_000:
+            return
+
+        for crf in ("22", "25", "28"):
             proc = subprocess.run(
                 [
                     "ffmpeg",
@@ -118,7 +141,7 @@ def concat_videos(video_paths: list[Path], out_mp4: Path) -> None:
                     "-c:v",
                     "libx264",
                     "-preset",
-                    "veryfast",
+                    "medium",
                     "-crf",
                     crf,
                     "-pix_fmt",
@@ -130,19 +153,19 @@ def concat_videos(video_paths: list[Path], out_mp4: Path) -> None:
                 stdout=subprocess.DEVNULL,
                 stderr=subprocess.DEVNULL,
             )
-            if proc.returncode == 0 and out_mp4.exists() and out_mp4.stat().st_size <= 500_000:
+            if proc.returncode == 0 and out_mp4.exists() and out_mp4.stat().st_size <= 850_000:
                 return
         if out_mp4.exists() and out_mp4.stat().st_size > 0:
             return
-        # Fallback for clips with differing dimensions/FPS: normalize via filter_complex
+        # Fallback for clips with differing dimensions/FPS: normalize at 720p via filter_complex
         cmd = ["ffmpeg", "-y"]
         filters = []
         for idx, vp in enumerate(video_paths):
             cmd.extend(["-i", str(vp)])
-            filters.append(f"[{idx}:v]scale=854:480:force_original_aspect_ratio=decrease,pad=854:480:(ow-iw)/2:(oh-ih)/2,setsar=1,fps=24[v{idx}]")
+            filters.append(f"[{idx}:v]scale=1280:720:force_original_aspect_ratio=decrease,pad=1280:720:(ow-iw)/2:(oh-ih)/2,setsar=1,fps=24[v{idx}]")
         concat_inputs = "".join(f"[v{i}]" for i in range(len(video_paths)))
         filters.append(f"{concat_inputs}concat=n={len(video_paths)}:v=1:a=0[outv]")
-        cmd.extend(["-filter_complex", ";".join(filters), "-map", "[outv]", "-an", "-c:v", "libx264", "-preset", "veryfast", "-crf", "28", "-pix_fmt", "yuv420p", "-movflags", "+faststart", str(out_mp4)])
+        cmd.extend(["-filter_complex", ";".join(filters), "-map", "[outv]", "-an", "-c:v", "libx264", "-preset", "medium", "-crf", "24", "-pix_fmt", "yuv420p", "-movflags", "+faststart", str(out_mp4)])
         subprocess.run(cmd, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL, check=True)
     finally:
         list_path.unlink(missing_ok=True)

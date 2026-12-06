@@ -219,7 +219,7 @@ def encode_take_preview(
     safe_end = max(safe_start + 0.35, end_s - inset)
     clip_dur = safe_end - safe_start
     mid_s = safe_start + min(clip_dur * 0.45, 1.5)
-    scale_filter = "scale=480:-2" if is_vertical else "scale=-2:480"
+    scale_filter = "scale=720:-2" if is_vertical else "scale=-2:720"
 
     jpg_pre = max(0.0, mid_s - 1.5)
     jpg_fine = mid_s - jpg_pre
@@ -238,7 +238,7 @@ def encode_take_preview(
             "-vf",
             scale_filter,
             "-q:v",
-            "4",
+            "2",
             str(out_jpg),
         ],
         stdout=subprocess.DEVNULL,
@@ -249,7 +249,7 @@ def encode_take_preview(
     # Hybrid accurate seek: fast jump before -i, frame-accurate decode after -i
     pre_seek = max(0.0, safe_start - 2.5)
     fine_seek = safe_start - pre_seek
-    for crf in ("28", "32", "36"):
+    for crf in ("22", "25", "28"):
         subprocess.run(
             [
                 "ffmpeg",
@@ -268,7 +268,7 @@ def encode_take_preview(
                 "-c:v",
                 "libx264",
                 "-preset",
-                "veryfast",
+                "medium",
                 "-crf",
                 crf,
                 "-pix_fmt",
@@ -281,7 +281,7 @@ def encode_take_preview(
             stderr=subprocess.DEVNULL,
             check=True,
         )
-        if out_mp4.stat().st_size <= 490_000:
+        if out_mp4.stat().st_size <= 750_000:
             break
 
 
