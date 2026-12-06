@@ -470,7 +470,7 @@ window.AWA_PROJECTS = [
     "lenses": "",
     "format": "Full HD / 4K · Cor",
     "status": "Publicado",
-    "hidden": true,
+    "hidden": false,
     "youtubeUrl": "https://www.youtube.com/watch?v=Q5A4r9qfs-g",
     "logline": "Show ao vivo e intimista gravado no Galpão Arthur Neto (Mogi das Cruzes), com apoio da Lei Paulo Gustavo / Prefeitura de Poá-SP.",
     "synopsis": "📍 Gravado com recursos da Lei Paulo Gustavo | Apoio: Prefeitura de Poá-SP\n\nA Lei Complementar nº 195/2022, conhecida como Lei Paulo Gustavo, foi criada com o objetivo de incentivar a produção artística e cultural no Brasil, garantindo apoio financeiro a artistas independentes, especialmente após os impactos da pandemia. É uma homenagem ao saudoso ator e comediante Paulo Gustavo, símbolo da cultura nacional.\n\nO IG SESSIONS é um show ao vivo e intimista, gravado no primeiro semestre de 2025 onde apresento versões especiais de músicas do meu álbum \"Meu Erro\", além da estreia da canção inédita \"AMIGO DO MEU EX\", uma composição autoral.\nTodas as músicas apresentadas são de minha autoria e fazem parte da minha jornada enquanto cantor, compositor e sensitivo.\n______________\n👥 FICHA TÉCNICA — IG SESSIONS\nVoz e Direção Artística: @EuIgorleandro  \nProdução Musical: @andrehfortunato e @EuIgorleandro  \nDireção de Vídeo: @vi.gonc \nVideomaker: @brenoemori\nDireção de Arte: @gabrielastano_\nBaixo: @diego_alvesbx\nGuitarra: @juliobravoaraujo \nTeclado:  @andrehfortunato\nBateria: @juniiordrums\nBacking vocals: @kojimagno @eucarladejesus @hey_charles\nBackstage: @backstagedoiza\nCaptação, Mix e Master:  @andrehfortunato e @estudiomusicshop\nBeleza: @izaiasnunes_  e @Esugbami\nStaff: @Esugbami\nLocação: Galpão Arthur Neto, localizado em Mogi das Cruzes.\n\n\n\n\n\nInstagram: @euigorleandro\nFacebook: facebook.com/igor.leandro.148",
@@ -543,7 +543,8 @@ window.AWA_PROJECTS = [
         "name": "Lei Paulo Gustavo / Prefeitura de Poá-SP"
       }
     ],
-    "duration": "11 Takes & Sequências"
+    "duration": "11 Takes & Sequências",
+    "liveUrl": "https://vitorgoncalvesilva-collab.github.io/awa-site/projeto.html?id=ig-session"
   },
   {
     "id": "goes-atelie",
