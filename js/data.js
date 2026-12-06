@@ -204,6 +204,30 @@ window.AWA_NEWS = [
 
 window.AWA_PROJECTS = [
   {
+    "id": "alessandra-leao",
+    "title": "Alessandra Leão",
+    "category": "Show Ao Vivo",
+    "categories": [
+      "Show Ao Vivo"
+    ],
+    "year": "2026",
+    "client": "",
+    "aspectRatio": "16:9 (1920×1080)",
+    "camera": "",
+    "lenses": "",
+    "format": "Full HD / 4K · Cor",
+    "status": "Publicado",
+    "hidden": false,
+    "youtubeUrl": "https://www.youtube.com/watch?v=SUINHWBs1Ig",
+    "logline": "",
+    "synopsis": "",
+    "directorNote": "",
+    "coverImage": "assets/shots/alessandra_leao/01_alessandra_leao.jpg",
+    "coverVideo": "assets/videos/alessandra_leao/01_alessandra_leao.mp4",
+    "credits": [],
+    "duration": "21 Takes & Sequências"
+  },
+  {
     "id": "mari",
     "title": "A Mata Avisa - Mari Ana",
     "category": "Videoclipe",
@@ -37840,6 +37864,573 @@ window.AWA_SHOTS = [
       "videoclipe",
       "a mata avisa - mari ana",
       "mari ana"
+    ]
+  },
+  {
+    "id": "alessandra-leao-01",
+    "projectId": "alessandra-leao",
+    "title": "Alessandra Leão",
+    "timecode": "00:01:16:00",
+    "category": "Show Ao Vivo",
+    "categories": [
+      "Show Ao Vivo"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "—",
+    "camera": "—",
+    "cor": "Colorido",
+    "image": "assets/shots/alessandra_leao/01_alessandra_leao.jpg",
+    "video": "assets/videos/alessandra_leao/01_alessandra_leao.mp4",
+    "aspect": "1920 / 1080",
+    "popularity": 90,
+    "addedOrder": 1683,
+    "youtubeUrl": "https://www.youtube.com/watch?v=SUINHWBs1Ig",
+    "notes": "Take selecionado de Alessandra Leão.",
+    "tags": [
+      "show ao vivo",
+      "alessandra leão"
+    ]
+  },
+  {
+    "id": "alessandra-leao-02",
+    "projectId": "alessandra-leao",
+    "title": "Alessandra Leão",
+    "timecode": "00:01:28:00",
+    "category": "Show Ao Vivo",
+    "categories": [
+      "Show Ao Vivo"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "—",
+    "camera": "—",
+    "cor": "Colorido",
+    "image": "assets/shots/alessandra_leao/02_alessandra_leao.jpg",
+    "video": "assets/videos/alessandra_leao/02_alessandra_leao.mp4",
+    "aspect": "1920 / 1080",
+    "popularity": 90,
+    "addedOrder": 1684,
+    "youtubeUrl": "https://www.youtube.com/watch?v=SUINHWBs1Ig",
+    "notes": "Take selecionado de Alessandra Leão.",
+    "tags": [
+      "show ao vivo",
+      "alessandra leão"
+    ]
+  },
+  {
+    "id": "alessandra-leao-03",
+    "projectId": "alessandra-leao",
+    "title": "Alessandra Leão",
+    "timecode": "00:01:18:00",
+    "category": "Show Ao Vivo",
+    "categories": [
+      "Show Ao Vivo"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "—",
+    "camera": "—",
+    "cor": "Colorido",
+    "image": "assets/shots/alessandra_leao/03_alessandra_leao.jpg",
+    "video": "assets/videos/alessandra_leao/03_alessandra_leao.mp4",
+    "aspect": "1920 / 1080",
+    "popularity": 90,
+    "addedOrder": 1685,
+    "youtubeUrl": "https://www.youtube.com/watch?v=SUINHWBs1Ig",
+    "notes": "Take selecionado de Alessandra Leão.",
+    "tags": [
+      "show ao vivo",
+      "alessandra leão"
+    ]
+  },
+  {
+    "id": "alessandra-leao-04",
+    "projectId": "alessandra-leao",
+    "title": "Alessandra Leão",
+    "timecode": "00:02:51:00",
+    "category": "Show Ao Vivo",
+    "categories": [
+      "Show Ao Vivo"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "—",
+    "camera": "—",
+    "cor": "Colorido",
+    "image": "assets/shots/alessandra_leao/04_alessandra_leao.jpg",
+    "video": "assets/videos/alessandra_leao/04_alessandra_leao.mp4",
+    "aspect": "1920 / 1080",
+    "popularity": 90,
+    "addedOrder": 1686,
+    "youtubeUrl": "https://www.youtube.com/watch?v=SUINHWBs1Ig",
+    "notes": "Take selecionado de Alessandra Leão.",
+    "tags": [
+      "show ao vivo",
+      "alessandra leão"
+    ]
+  },
+  {
+    "id": "alessandra-leao-05",
+    "projectId": "alessandra-leao",
+    "title": "Alessandra Leão",
+    "timecode": "00:03:21:00",
+    "category": "Show Ao Vivo",
+    "categories": [
+      "Show Ao Vivo"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "—",
+    "camera": "—",
+    "cor": "Colorido",
+    "image": "assets/shots/alessandra_leao/05_alessandra_leao.jpg",
+    "video": "assets/videos/alessandra_leao/05_alessandra_leao.mp4",
+    "aspect": "1920 / 1080",
+    "popularity": 90,
+    "addedOrder": 1687,
+    "youtubeUrl": "https://www.youtube.com/watch?v=SUINHWBs1Ig",
+    "notes": "Take selecionado de Alessandra Leão.",
+    "tags": [
+      "show ao vivo",
+      "alessandra leão"
+    ]
+  },
+  {
+    "id": "alessandra-leao-06",
+    "projectId": "alessandra-leao",
+    "title": "Alessandra Leão",
+    "timecode": "00:04:22:00",
+    "category": "Show Ao Vivo",
+    "categories": [
+      "Show Ao Vivo"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "—",
+    "camera": "—",
+    "cor": "Colorido",
+    "image": "assets/shots/alessandra_leao/06_alessandra_leao.jpg",
+    "video": "assets/videos/alessandra_leao/06_alessandra_leao.mp4",
+    "aspect": "1920 / 1080",
+    "popularity": 90,
+    "addedOrder": 1688,
+    "youtubeUrl": "https://www.youtube.com/watch?v=SUINHWBs1Ig",
+    "notes": "Take selecionado de Alessandra Leão.",
+    "tags": [
+      "show ao vivo",
+      "alessandra leão"
+    ]
+  },
+  {
+    "id": "alessandra-leao-07",
+    "projectId": "alessandra-leao",
+    "title": "Alessandra Leão",
+    "timecode": "00:06:25:00",
+    "category": "Show Ao Vivo",
+    "categories": [
+      "Show Ao Vivo"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "—",
+    "camera": "—",
+    "cor": "Colorido",
+    "image": "assets/shots/alessandra_leao/07_alessandra_leao.jpg",
+    "video": "assets/videos/alessandra_leao/07_alessandra_leao.mp4",
+    "aspect": "1920 / 1080",
+    "popularity": 90,
+    "addedOrder": 1689,
+    "youtubeUrl": "https://www.youtube.com/watch?v=SUINHWBs1Ig",
+    "notes": "Take selecionado de Alessandra Leão.",
+    "tags": [
+      "show ao vivo",
+      "alessandra leão"
+    ]
+  },
+  {
+    "id": "alessandra-leao-08",
+    "projectId": "alessandra-leao",
+    "title": "Alessandra Leão",
+    "timecode": "00:07:08:00",
+    "category": "Show Ao Vivo",
+    "categories": [
+      "Show Ao Vivo"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "—",
+    "camera": "—",
+    "cor": "Colorido",
+    "image": "assets/shots/alessandra_leao/08_alessandra_leao.jpg",
+    "video": "assets/videos/alessandra_leao/08_alessandra_leao.mp4",
+    "aspect": "1920 / 1080",
+    "popularity": 90,
+    "addedOrder": 1690,
+    "youtubeUrl": "https://www.youtube.com/watch?v=SUINHWBs1Ig",
+    "notes": "Take selecionado de Alessandra Leão.",
+    "tags": [
+      "show ao vivo",
+      "alessandra leão"
+    ]
+  },
+  {
+    "id": "alessandra-leao-09",
+    "projectId": "alessandra-leao",
+    "title": "Alessandra Leão",
+    "timecode": "00:11:18:00",
+    "category": "Show Ao Vivo",
+    "categories": [
+      "Show Ao Vivo"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "—",
+    "camera": "—",
+    "cor": "Colorido",
+    "image": "assets/shots/alessandra_leao/09_alessandra_leao.jpg",
+    "video": "assets/videos/alessandra_leao/09_alessandra_leao.mp4",
+    "aspect": "1920 / 1080",
+    "popularity": 90,
+    "addedOrder": 1691,
+    "youtubeUrl": "https://www.youtube.com/watch?v=SUINHWBs1Ig",
+    "notes": "Take selecionado de Alessandra Leão.",
+    "tags": [
+      "show ao vivo",
+      "alessandra leão"
+    ]
+  },
+  {
+    "id": "alessandra-leao-10",
+    "projectId": "alessandra-leao",
+    "title": "Alessandra Leão",
+    "timecode": "00:15:17:00",
+    "category": "Show Ao Vivo",
+    "categories": [
+      "Show Ao Vivo"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "—",
+    "camera": "—",
+    "cor": "Colorido",
+    "image": "assets/shots/alessandra_leao/10_alessandra_leao.jpg",
+    "video": "assets/videos/alessandra_leao/10_alessandra_leao.mp4",
+    "aspect": "1920 / 1080",
+    "popularity": 90,
+    "addedOrder": 1692,
+    "youtubeUrl": "https://www.youtube.com/watch?v=SUINHWBs1Ig",
+    "notes": "Take selecionado de Alessandra Leão.",
+    "tags": [
+      "show ao vivo",
+      "alessandra leão"
+    ]
+  },
+  {
+    "id": "alessandra-leao-11",
+    "projectId": "alessandra-leao",
+    "title": "Alessandra Leão",
+    "timecode": "00:21:49:00",
+    "category": "Show Ao Vivo",
+    "categories": [
+      "Show Ao Vivo"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "—",
+    "camera": "—",
+    "cor": "Colorido",
+    "image": "assets/shots/alessandra_leao/11_alessandra_leao.jpg",
+    "video": "assets/videos/alessandra_leao/11_alessandra_leao.mp4",
+    "aspect": "1920 / 1080",
+    "popularity": 90,
+    "addedOrder": 1693,
+    "youtubeUrl": "https://www.youtube.com/watch?v=SUINHWBs1Ig",
+    "notes": "Take selecionado de Alessandra Leão.",
+    "tags": [
+      "show ao vivo",
+      "alessandra leão"
+    ]
+  },
+  {
+    "id": "alessandra-leao-12",
+    "projectId": "alessandra-leao",
+    "title": "Alessandra Leão",
+    "timecode": "00:26:01:00",
+    "category": "Show Ao Vivo",
+    "categories": [
+      "Show Ao Vivo"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "—",
+    "camera": "—",
+    "cor": "Colorido",
+    "image": "assets/shots/alessandra_leao/12_alessandra_leao.jpg",
+    "video": "assets/videos/alessandra_leao/12_alessandra_leao.mp4",
+    "aspect": "1920 / 1080",
+    "popularity": 90,
+    "addedOrder": 1694,
+    "youtubeUrl": "https://www.youtube.com/watch?v=SUINHWBs1Ig",
+    "notes": "Take selecionado de Alessandra Leão.",
+    "tags": [
+      "show ao vivo",
+      "alessandra leão"
+    ]
+  },
+  {
+    "id": "alessandra-leao-13",
+    "projectId": "alessandra-leao",
+    "title": "Alessandra Leão",
+    "timecode": "00:29:40:00",
+    "category": "Show Ao Vivo",
+    "categories": [
+      "Show Ao Vivo"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "—",
+    "camera": "—",
+    "cor": "Colorido",
+    "image": "assets/shots/alessandra_leao/13_alessandra_leao.jpg",
+    "video": "assets/videos/alessandra_leao/13_alessandra_leao.mp4",
+    "aspect": "1920 / 1080",
+    "popularity": 90,
+    "addedOrder": 1695,
+    "youtubeUrl": "https://www.youtube.com/watch?v=SUINHWBs1Ig",
+    "notes": "Take selecionado de Alessandra Leão.",
+    "tags": [
+      "show ao vivo",
+      "alessandra leão"
+    ]
+  },
+  {
+    "id": "alessandra-leao-14",
+    "projectId": "alessandra-leao",
+    "title": "Alessandra Leão",
+    "timecode": "00:34:35:00",
+    "category": "Show Ao Vivo",
+    "categories": [
+      "Show Ao Vivo"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "—",
+    "camera": "—",
+    "cor": "Colorido",
+    "image": "assets/shots/alessandra_leao/14_alessandra_leao.jpg",
+    "video": "assets/videos/alessandra_leao/14_alessandra_leao.mp4",
+    "aspect": "1920 / 1080",
+    "popularity": 90,
+    "addedOrder": 1696,
+    "youtubeUrl": "https://www.youtube.com/watch?v=SUINHWBs1Ig",
+    "notes": "Take selecionado de Alessandra Leão.",
+    "tags": [
+      "show ao vivo",
+      "alessandra leão"
+    ]
+  },
+  {
+    "id": "alessandra-leao-15",
+    "projectId": "alessandra-leao",
+    "title": "Alessandra Leão",
+    "timecode": "00:36:00:00",
+    "category": "Show Ao Vivo",
+    "categories": [
+      "Show Ao Vivo"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "—",
+    "camera": "—",
+    "cor": "Colorido",
+    "image": "assets/shots/alessandra_leao/15_alessandra_leao.jpg",
+    "video": "assets/videos/alessandra_leao/15_alessandra_leao.mp4",
+    "aspect": "1920 / 1080",
+    "popularity": 90,
+    "addedOrder": 1697,
+    "youtubeUrl": "https://www.youtube.com/watch?v=SUINHWBs1Ig",
+    "notes": "Take selecionado de Alessandra Leão.",
+    "tags": [
+      "show ao vivo",
+      "alessandra leão"
+    ]
+  },
+  {
+    "id": "alessandra-leao-16",
+    "projectId": "alessandra-leao",
+    "title": "Alessandra Leão",
+    "timecode": "00:37:08:00",
+    "category": "Show Ao Vivo",
+    "categories": [
+      "Show Ao Vivo"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "—",
+    "camera": "—",
+    "cor": "Colorido",
+    "image": "assets/shots/alessandra_leao/16_alessandra_leao.jpg",
+    "video": "assets/videos/alessandra_leao/16_alessandra_leao.mp4",
+    "aspect": "1920 / 1080",
+    "popularity": 90,
+    "addedOrder": 1698,
+    "youtubeUrl": "https://www.youtube.com/watch?v=SUINHWBs1Ig",
+    "notes": "Take selecionado de Alessandra Leão.",
+    "tags": [
+      "show ao vivo",
+      "alessandra leão"
+    ]
+  },
+  {
+    "id": "alessandra-leao-17",
+    "projectId": "alessandra-leao",
+    "title": "Alessandra Leão",
+    "timecode": "01:06:10:00",
+    "category": "Show Ao Vivo",
+    "categories": [
+      "Show Ao Vivo"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "—",
+    "camera": "—",
+    "cor": "Colorido",
+    "image": "assets/shots/alessandra_leao/17_alessandra_leao.jpg",
+    "video": "assets/videos/alessandra_leao/17_alessandra_leao.mp4",
+    "aspect": "1920 / 1080",
+    "popularity": 90,
+    "addedOrder": 1699,
+    "youtubeUrl": "https://www.youtube.com/watch?v=SUINHWBs1Ig",
+    "notes": "Take selecionado de Alessandra Leão.",
+    "tags": [
+      "show ao vivo",
+      "alessandra leão"
+    ]
+  },
+  {
+    "id": "alessandra-leao-18",
+    "projectId": "alessandra-leao",
+    "title": "Alessandra Leão",
+    "timecode": "00:07:54:00",
+    "category": "Show Ao Vivo",
+    "categories": [
+      "Show Ao Vivo"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "—",
+    "camera": "—",
+    "cor": "Colorido",
+    "image": "assets/shots/alessandra_leao/18_alessandra_leao.jpg",
+    "video": "assets/videos/alessandra_leao/18_alessandra_leao.mp4",
+    "aspect": "1920 / 1080",
+    "popularity": 90,
+    "addedOrder": 1700,
+    "youtubeUrl": "https://www.youtube.com/watch?v=SUINHWBs1Ig",
+    "notes": "Take selecionado de Alessandra Leão.",
+    "tags": [
+      "show ao vivo",
+      "alessandra leão"
+    ]
+  },
+  {
+    "id": "alessandra-leao-19",
+    "projectId": "alessandra-leao",
+    "title": "Alessandra Leão",
+    "timecode": "00:17:04:00",
+    "category": "Show Ao Vivo",
+    "categories": [
+      "Show Ao Vivo"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "—",
+    "camera": "—",
+    "cor": "Colorido",
+    "image": "assets/shots/alessandra_leao/19_alessandra_leao.jpg",
+    "video": "assets/videos/alessandra_leao/19_alessandra_leao.mp4",
+    "aspect": "1920 / 1080",
+    "popularity": 90,
+    "addedOrder": 1701,
+    "youtubeUrl": "https://www.youtube.com/watch?v=SUINHWBs1Ig",
+    "notes": "Take selecionado de Alessandra Leão.",
+    "tags": [
+      "show ao vivo",
+      "alessandra leão"
+    ]
+  },
+  {
+    "id": "alessandra-leao-20",
+    "projectId": "alessandra-leao",
+    "title": "Alessandra Leão",
+    "timecode": "00:38:25:00",
+    "category": "Show Ao Vivo",
+    "categories": [
+      "Show Ao Vivo"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "—",
+    "camera": "—",
+    "cor": "Colorido",
+    "image": "assets/shots/alessandra_leao/20_alessandra_leao.jpg",
+    "video": "assets/videos/alessandra_leao/20_alessandra_leao.mp4",
+    "aspect": "1920 / 1080",
+    "popularity": 90,
+    "addedOrder": 1702,
+    "youtubeUrl": "https://www.youtube.com/watch?v=SUINHWBs1Ig",
+    "notes": "Take selecionado de Alessandra Leão.",
+    "tags": [
+      "show ao vivo",
+      "alessandra leão"
+    ]
+  },
+  {
+    "id": "alessandra-leao-21",
+    "projectId": "alessandra-leao",
+    "title": "Alessandra Leão",
+    "timecode": "01:11:58:00",
+    "category": "Show Ao Vivo",
+    "categories": [
+      "Show Ao Vivo"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "—",
+    "camera": "—",
+    "cor": "Colorido",
+    "image": "assets/shots/alessandra_leao/21_alessandra_leao.jpg",
+    "video": "assets/videos/alessandra_leao/21_alessandra_leao.mp4",
+    "aspect": "1920 / 1080",
+    "popularity": 90,
+    "addedOrder": 1703,
+    "youtubeUrl": "https://www.youtube.com/watch?v=SUINHWBs1Ig",
+    "notes": "Take selecionado de Alessandra Leão.",
+    "tags": [
+      "show ao vivo",
+      "alessandra leão"
     ]
   }
 ];
