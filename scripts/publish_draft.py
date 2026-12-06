@@ -384,6 +384,15 @@ def main() -> int:
     updated_data_js = replace_js_arrays(data_src, projects, shots)
     DATA_JS_PATH.write_text(updated_data_js, encoding="utf-8")
 
+    # Bump data.js cache-busting query param across root HTML files so browsers never serve stale data.js
+    import re
+    ver_tag = datetime.now(timezone.utc).strftime("%Y%m%d%H%M%S")
+    for html_file in REPO_ROOT.glob("*.html"):
+        html_src = html_file.read_text(encoding="utf-8")
+        new_html = re.sub(r"js/data\.js(?:\?v=[A-Za-z0-9_.-]+)?", f"js/data.js?v={ver_tag}", html_src)
+        if new_html != html_src:
+            html_file.write_text(new_html, encoding="utf-8")
+
     if is_draft:
         index_data = load_json(DRAFTS_INDEX_PATH, {"updatedAt": None, "drafts": []})
         index_data["drafts"] = [d for d in index_data.get("drafts", []) if d.get("id") != proj_id]
