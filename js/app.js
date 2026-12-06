@@ -2079,26 +2079,28 @@
     const clientsWall = document.getElementById("clients-wall");
     const projectsTableBody = document.getElementById("projects-index-body");
     const categoryFilterBar = document.getElementById("clientes-category-filters");
-    if (!clientsWall || !projectsTableBody) return;
+    if (!projectsTableBody) return;
 
     let activeFilter = "Todos";
     const cats = ["Todos", "Show Ao Vivo", "Ficção", "Documentário", "Videoclipe", "Publicidade", "Bastidores"];
 
-    clientsWall.innerHTML = window.AWA_CLIENTS.filter((c) => !isProjectHidden(c.projectId)).map(
-      (c) => `
-      <a href="projeto.html?id=${encodeURIComponent(c.projectId)}" class="client-tile">
-        <div>
-          <div class="mono" style="font-size:0.68rem;letter-spacing:0.14em;text-transform:uppercase;color:var(--fg-muted);margin-bottom:10px;">
-            ${c.sector}
+    if (clientsWall) {
+      clientsWall.innerHTML = window.AWA_CLIENTS.filter((c) => !isProjectHidden(c.projectId)).map(
+        (c) => `
+        <a href="projeto.html?id=${encodeURIComponent(c.projectId)}" class="client-tile">
+          <div>
+            <div class="mono" style="font-size:0.68rem;letter-spacing:0.14em;text-transform:uppercase;color:var(--fg-muted);margin-bottom:10px;">
+              ${c.sector}
+            </div>
+            <h3 class="client-name">${c.name}</h3>
           </div>
-          <h3 class="client-name">${c.name}</h3>
-        </div>
-        <div style="display:flex;justify-content:space-between;align-items:center;padding-top:14px;border-top:1px solid var(--border);font-family:var(--font-mono);font-size:0.7rem;color:var(--fg-soft);">
-          <span>${c.projectsCount} · ${c.highlight}</span>
-          <span>→</span>
-        </div>
-      </a>`
-    ).join("");
+          <div style="display:flex;justify-content:space-between;align-items:center;padding-top:14px;border-top:1px solid var(--border);font-family:var(--font-mono);font-size:0.7rem;color:var(--fg-soft);">
+            <span>${c.projectsCount} · ${c.highlight}</span>
+            <span>→</span>
+          </div>
+        </a>`
+      ).join("");
+    }
 
     function renderTable() {
       const publicProjects = getPublicProjects();
