@@ -204,6 +204,30 @@ window.AWA_NEWS = [
 
 window.AWA_PROJECTS = [
   {
+    "id": "formare",
+    "title": "e-Formare Polimix",
+    "category": "Publicidade",
+    "categories": [
+      "Publicidade"
+    ],
+    "year": "2023",
+    "client": "Formare / Rodrigo Campos",
+    "aspectRatio": "16:9 (1920×1080)",
+    "camera": "",
+    "lenses": "",
+    "format": "Full HD / 4K · Cor",
+    "status": "Publicado",
+    "hidden": false,
+    "youtubeUrl": "",
+    "logline": "",
+    "synopsis": "",
+    "directorNote": "",
+    "coverImage": "assets/shots/formare/01_formare.jpg",
+    "coverVideo": "assets/videos/formare/01_formare.mp4",
+    "credits": [],
+    "duration": "22 Takes & Sequências"
+  },
+  {
     "id": "alessandra-leao",
     "title": "Alessandra Leão",
     "category": "Show Ao Vivo",
@@ -38431,6 +38455,622 @@ window.AWA_SHOTS = [
     "tags": [
       "show ao vivo",
       "alessandra leão"
+    ]
+  },
+  {
+    "id": "formare-01",
+    "projectId": "formare",
+    "title": "e-Formare Polimix",
+    "timecode": "00:00:06:00",
+    "category": "Publicidade",
+    "categories": [
+      "Publicidade"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "—",
+    "camera": "—",
+    "cor": "Colorido",
+    "image": "assets/shots/formare/01_formare.jpg",
+    "video": "assets/videos/formare/01_formare.mp4",
+    "aspect": "1920 / 1080",
+    "popularity": 90,
+    "addedOrder": 1704,
+    "youtubeUrl": "",
+    "notes": "Take selecionado de e-Formare Polimix.",
+    "tags": [
+      "publicidade",
+      "e-formare polimix",
+      "formare / rodrigo campos"
+    ]
+  },
+  {
+    "id": "formare-02",
+    "projectId": "formare",
+    "title": "e-Formare Polimix",
+    "timecode": "00:00:12:00",
+    "category": "Publicidade",
+    "categories": [
+      "Publicidade"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "—",
+    "camera": "—",
+    "cor": "Colorido",
+    "image": "assets/shots/formare/02_formare.jpg",
+    "video": "assets/videos/formare/02_formare.mp4",
+    "aspect": "1920 / 1080",
+    "popularity": 90,
+    "addedOrder": 1705,
+    "youtubeUrl": "",
+    "notes": "Take selecionado de e-Formare Polimix.",
+    "tags": [
+      "publicidade",
+      "e-formare polimix",
+      "formare / rodrigo campos"
+    ]
+  },
+  {
+    "id": "formare-03",
+    "projectId": "formare",
+    "title": "e-Formare Polimix",
+    "timecode": "00:00:14:00",
+    "category": "Publicidade",
+    "categories": [
+      "Publicidade"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "—",
+    "camera": "—",
+    "cor": "Colorido",
+    "image": "assets/shots/formare/03_formare.jpg",
+    "video": "assets/videos/formare/03_formare.mp4",
+    "aspect": "1920 / 1080",
+    "popularity": 90,
+    "addedOrder": 1706,
+    "youtubeUrl": "",
+    "notes": "Take selecionado de e-Formare Polimix.",
+    "tags": [
+      "publicidade",
+      "e-formare polimix",
+      "formare / rodrigo campos"
+    ]
+  },
+  {
+    "id": "formare-04",
+    "projectId": "formare",
+    "title": "e-Formare Polimix",
+    "timecode": "00:00:16:00",
+    "category": "Publicidade",
+    "categories": [
+      "Publicidade"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "—",
+    "camera": "—",
+    "cor": "Colorido",
+    "image": "assets/shots/formare/04_formare.jpg",
+    "video": "assets/videos/formare/04_formare.mp4",
+    "aspect": "1920 / 1080",
+    "popularity": 90,
+    "addedOrder": 1707,
+    "youtubeUrl": "",
+    "notes": "Take selecionado de e-Formare Polimix.",
+    "tags": [
+      "publicidade",
+      "e-formare polimix",
+      "formare / rodrigo campos"
+    ]
+  },
+  {
+    "id": "formare-05",
+    "projectId": "formare",
+    "title": "e-Formare Polimix",
+    "timecode": "00:00:19:00",
+    "category": "Publicidade",
+    "categories": [
+      "Publicidade"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "—",
+    "camera": "—",
+    "cor": "Colorido",
+    "image": "assets/shots/formare/05_formare.jpg",
+    "video": "assets/videos/formare/05_formare.mp4",
+    "aspect": "1920 / 1080",
+    "popularity": 90,
+    "addedOrder": 1708,
+    "youtubeUrl": "",
+    "notes": "Take selecionado de e-Formare Polimix.",
+    "tags": [
+      "publicidade",
+      "e-formare polimix",
+      "formare / rodrigo campos"
+    ]
+  },
+  {
+    "id": "formare-06",
+    "projectId": "formare",
+    "title": "e-Formare Polimix",
+    "timecode": "00:00:22:00",
+    "category": "Publicidade",
+    "categories": [
+      "Publicidade"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "—",
+    "camera": "—",
+    "cor": "Colorido",
+    "image": "assets/shots/formare/06_formare.jpg",
+    "video": "assets/videos/formare/06_formare.mp4",
+    "aspect": "1920 / 1080",
+    "popularity": 90,
+    "addedOrder": 1709,
+    "youtubeUrl": "",
+    "notes": "Take selecionado de e-Formare Polimix.",
+    "tags": [
+      "publicidade",
+      "e-formare polimix",
+      "formare / rodrigo campos"
+    ]
+  },
+  {
+    "id": "formare-07",
+    "projectId": "formare",
+    "title": "e-Formare Polimix",
+    "timecode": "00:00:27:00",
+    "category": "Publicidade",
+    "categories": [
+      "Publicidade"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "—",
+    "camera": "—",
+    "cor": "Colorido",
+    "image": "assets/shots/formare/07_formare.jpg",
+    "video": "assets/videos/formare/07_formare.mp4",
+    "aspect": "1920 / 1080",
+    "popularity": 90,
+    "addedOrder": 1710,
+    "youtubeUrl": "",
+    "notes": "Take selecionado de e-Formare Polimix.",
+    "tags": [
+      "publicidade",
+      "e-formare polimix",
+      "formare / rodrigo campos"
+    ]
+  },
+  {
+    "id": "formare-08",
+    "projectId": "formare",
+    "title": "e-Formare Polimix",
+    "timecode": "00:00:29:00",
+    "category": "Publicidade",
+    "categories": [
+      "Publicidade"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "—",
+    "camera": "—",
+    "cor": "Colorido",
+    "image": "assets/shots/formare/08_formare.jpg",
+    "video": "assets/videos/formare/08_formare.mp4",
+    "aspect": "1920 / 1080",
+    "popularity": 90,
+    "addedOrder": 1711,
+    "youtubeUrl": "",
+    "notes": "Take selecionado de e-Formare Polimix.",
+    "tags": [
+      "publicidade",
+      "e-formare polimix",
+      "formare / rodrigo campos"
+    ]
+  },
+  {
+    "id": "formare-09",
+    "projectId": "formare",
+    "title": "e-Formare Polimix",
+    "timecode": "00:00:35:00",
+    "category": "Publicidade",
+    "categories": [
+      "Publicidade"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "—",
+    "camera": "—",
+    "cor": "Colorido",
+    "image": "assets/shots/formare/09_formare.jpg",
+    "video": "assets/videos/formare/09_formare.mp4",
+    "aspect": "1920 / 1080",
+    "popularity": 90,
+    "addedOrder": 1712,
+    "youtubeUrl": "",
+    "notes": "Take selecionado de e-Formare Polimix.",
+    "tags": [
+      "publicidade",
+      "e-formare polimix",
+      "formare / rodrigo campos"
+    ]
+  },
+  {
+    "id": "formare-10",
+    "projectId": "formare",
+    "title": "e-Formare Polimix",
+    "timecode": "00:00:42:00",
+    "category": "Publicidade",
+    "categories": [
+      "Publicidade"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "—",
+    "camera": "—",
+    "cor": "Colorido",
+    "image": "assets/shots/formare/10_formare.jpg",
+    "video": "assets/videos/formare/10_formare.mp4",
+    "aspect": "1920 / 1080",
+    "popularity": 90,
+    "addedOrder": 1713,
+    "youtubeUrl": "",
+    "notes": "Take selecionado de e-Formare Polimix.",
+    "tags": [
+      "publicidade",
+      "e-formare polimix",
+      "formare / rodrigo campos"
+    ]
+  },
+  {
+    "id": "formare-11",
+    "projectId": "formare",
+    "title": "e-Formare Polimix",
+    "timecode": "00:00:52:00",
+    "category": "Publicidade",
+    "categories": [
+      "Publicidade"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "—",
+    "camera": "—",
+    "cor": "Colorido",
+    "image": "assets/shots/formare/11_formare.jpg",
+    "video": "assets/videos/formare/11_formare.mp4",
+    "aspect": "1920 / 1080",
+    "popularity": 90,
+    "addedOrder": 1714,
+    "youtubeUrl": "",
+    "notes": "Take selecionado de e-Formare Polimix.",
+    "tags": [
+      "publicidade",
+      "e-formare polimix",
+      "formare / rodrigo campos"
+    ]
+  },
+  {
+    "id": "formare-12",
+    "projectId": "formare",
+    "title": "e-Formare Polimix",
+    "timecode": "00:00:55:00",
+    "category": "Publicidade",
+    "categories": [
+      "Publicidade"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "—",
+    "camera": "—",
+    "cor": "Colorido",
+    "image": "assets/shots/formare/12_formare.jpg",
+    "video": "assets/videos/formare/12_formare.mp4",
+    "aspect": "1920 / 1080",
+    "popularity": 90,
+    "addedOrder": 1715,
+    "youtubeUrl": "",
+    "notes": "Take selecionado de e-Formare Polimix.",
+    "tags": [
+      "publicidade",
+      "e-formare polimix",
+      "formare / rodrigo campos"
+    ]
+  },
+  {
+    "id": "formare-13",
+    "projectId": "formare",
+    "title": "e-Formare Polimix",
+    "timecode": "00:01:09:00",
+    "category": "Publicidade",
+    "categories": [
+      "Publicidade"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "—",
+    "camera": "—",
+    "cor": "Colorido",
+    "image": "assets/shots/formare/13_formare.jpg",
+    "video": "assets/videos/formare/13_formare.mp4",
+    "aspect": "1920 / 1080",
+    "popularity": 90,
+    "addedOrder": 1716,
+    "youtubeUrl": "",
+    "notes": "Take selecionado de e-Formare Polimix.",
+    "tags": [
+      "publicidade",
+      "e-formare polimix",
+      "formare / rodrigo campos"
+    ]
+  },
+  {
+    "id": "formare-14",
+    "projectId": "formare",
+    "title": "e-Formare Polimix",
+    "timecode": "00:01:20:00",
+    "category": "Publicidade",
+    "categories": [
+      "Publicidade"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "—",
+    "camera": "—",
+    "cor": "Colorido",
+    "image": "assets/shots/formare/14_formare.jpg",
+    "video": "assets/videos/formare/14_formare.mp4",
+    "aspect": "1920 / 1080",
+    "popularity": 90,
+    "addedOrder": 1717,
+    "youtubeUrl": "",
+    "notes": "Take selecionado de e-Formare Polimix.",
+    "tags": [
+      "publicidade",
+      "e-formare polimix",
+      "formare / rodrigo campos"
+    ]
+  },
+  {
+    "id": "formare-15",
+    "projectId": "formare",
+    "title": "e-Formare Polimix",
+    "timecode": "00:01:25:00",
+    "category": "Publicidade",
+    "categories": [
+      "Publicidade"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "—",
+    "camera": "—",
+    "cor": "Colorido",
+    "image": "assets/shots/formare/15_formare.jpg",
+    "video": "assets/videos/formare/15_formare.mp4",
+    "aspect": "1920 / 1080",
+    "popularity": 90,
+    "addedOrder": 1718,
+    "youtubeUrl": "",
+    "notes": "Take selecionado de e-Formare Polimix.",
+    "tags": [
+      "publicidade",
+      "e-formare polimix",
+      "formare / rodrigo campos"
+    ]
+  },
+  {
+    "id": "formare-16",
+    "projectId": "formare",
+    "title": "e-Formare Polimix",
+    "timecode": "00:01:37:00",
+    "category": "Publicidade",
+    "categories": [
+      "Publicidade"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "—",
+    "camera": "—",
+    "cor": "Colorido",
+    "image": "assets/shots/formare/16_formare.jpg",
+    "video": "assets/videos/formare/16_formare.mp4",
+    "aspect": "1920 / 1080",
+    "popularity": 90,
+    "addedOrder": 1719,
+    "youtubeUrl": "",
+    "notes": "Take selecionado de e-Formare Polimix.",
+    "tags": [
+      "publicidade",
+      "e-formare polimix",
+      "formare / rodrigo campos"
+    ]
+  },
+  {
+    "id": "formare-17",
+    "projectId": "formare",
+    "title": "e-Formare Polimix",
+    "timecode": "00:01:54:00",
+    "category": "Publicidade",
+    "categories": [
+      "Publicidade"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "—",
+    "camera": "—",
+    "cor": "Colorido",
+    "image": "assets/shots/formare/17_formare.jpg",
+    "video": "assets/videos/formare/17_formare.mp4",
+    "aspect": "1920 / 1080",
+    "popularity": 90,
+    "addedOrder": 1720,
+    "youtubeUrl": "",
+    "notes": "Take selecionado de e-Formare Polimix.",
+    "tags": [
+      "publicidade",
+      "e-formare polimix",
+      "formare / rodrigo campos"
+    ]
+  },
+  {
+    "id": "formare-18",
+    "projectId": "formare",
+    "title": "e-Formare Polimix",
+    "timecode": "00:01:56:00",
+    "category": "Publicidade",
+    "categories": [
+      "Publicidade"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "—",
+    "camera": "—",
+    "cor": "Colorido",
+    "image": "assets/shots/formare/18_formare.jpg",
+    "video": "assets/videos/formare/18_formare.mp4",
+    "aspect": "1920 / 1080",
+    "popularity": 90,
+    "addedOrder": 1721,
+    "youtubeUrl": "",
+    "notes": "Take selecionado de e-Formare Polimix.",
+    "tags": [
+      "publicidade",
+      "e-formare polimix",
+      "formare / rodrigo campos"
+    ]
+  },
+  {
+    "id": "formare-19",
+    "projectId": "formare",
+    "title": "e-Formare Polimix",
+    "timecode": "00:02:02:00",
+    "category": "Publicidade",
+    "categories": [
+      "Publicidade"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "—",
+    "camera": "—",
+    "cor": "Colorido",
+    "image": "assets/shots/formare/19_formare.jpg",
+    "video": "assets/videos/formare/19_formare.mp4",
+    "aspect": "1920 / 1080",
+    "popularity": 90,
+    "addedOrder": 1722,
+    "youtubeUrl": "",
+    "notes": "Take selecionado de e-Formare Polimix.",
+    "tags": [
+      "publicidade",
+      "e-formare polimix",
+      "formare / rodrigo campos"
+    ]
+  },
+  {
+    "id": "formare-20",
+    "projectId": "formare",
+    "title": "e-Formare Polimix",
+    "timecode": "00:02:18:00",
+    "category": "Publicidade",
+    "categories": [
+      "Publicidade"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "—",
+    "camera": "—",
+    "cor": "Colorido",
+    "image": "assets/shots/formare/20_formare.jpg",
+    "video": "assets/videos/formare/20_formare.mp4",
+    "aspect": "1920 / 1080",
+    "popularity": 90,
+    "addedOrder": 1723,
+    "youtubeUrl": "",
+    "notes": "Take selecionado de e-Formare Polimix.",
+    "tags": [
+      "publicidade",
+      "e-formare polimix",
+      "formare / rodrigo campos"
+    ]
+  },
+  {
+    "id": "formare-21",
+    "projectId": "formare",
+    "title": "e-Formare Polimix",
+    "timecode": "00:02:31:00",
+    "category": "Publicidade",
+    "categories": [
+      "Publicidade"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "—",
+    "camera": "—",
+    "cor": "Colorido",
+    "image": "assets/shots/formare/21_formare.jpg",
+    "video": "assets/videos/formare/21_formare.mp4",
+    "aspect": "1920 / 1080",
+    "popularity": 90,
+    "addedOrder": 1724,
+    "youtubeUrl": "",
+    "notes": "Take selecionado de e-Formare Polimix.",
+    "tags": [
+      "publicidade",
+      "e-formare polimix",
+      "formare / rodrigo campos"
+    ]
+  },
+  {
+    "id": "formare-22",
+    "projectId": "formare",
+    "title": "e-Formare Polimix",
+    "timecode": "00:02:52:00",
+    "category": "Publicidade",
+    "categories": [
+      "Publicidade"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "—",
+    "camera": "—",
+    "cor": "Colorido",
+    "image": "assets/shots/formare/22_formare.jpg",
+    "video": "assets/videos/formare/22_formare.mp4",
+    "aspect": "1920 / 1080",
+    "popularity": 90,
+    "addedOrder": 1725,
+    "youtubeUrl": "",
+    "notes": "Take selecionado de e-Formare Polimix.",
+    "tags": [
+      "publicidade",
+      "e-formare polimix",
+      "formare / rodrigo campos"
     ]
   }
 ];
