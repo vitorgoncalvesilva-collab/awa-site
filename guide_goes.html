@@ -1,0 +1,963 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ÀWA — Guia Visual · Rodrigo Goes, Papi Beats - Ateliê (71 Takes)</title>
+  <style>
+    :root { --bg: #050505; --card: #111; --border: #242424; --fg: #f4f4f4; --dim: #8f8f8f; --accent: #ffffff; --green: #4ade80; --pink: #ff4081; }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: var(--bg); color: var(--fg); font-family: -apple-system, BlinkMacSystemFont, "Inter", sans-serif; padding: 20px clamp(14px, 2vw, 32px) 120px; }
+    header { max-width: 2200px; margin: 0 auto 14px; border-bottom: 1px solid var(--border); padding-bottom: 14px; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 14px; align-items: flex-end; }
+    h1 { margin: 0 0 4px; font-size: 1.35rem; letter-spacing: -0.02em; }
+    p.lead { margin: 0; color: var(--dim); font-size: 0.85rem; }
+    p.lead a { color: var(--pink); text-decoration: none; }
+    p.lead a:hover { text-decoration: underline; }
+    .credits { max-width: 2200px; margin: 0 auto 18px; background: #0c0c0c; border: 1px solid #1e1e1e; border-radius: 8px; padding: 12px 14px; font-size: 0.78rem; line-height: 1.5; color: #cfcfcf; }
+    .credits summary { cursor: pointer; font-weight: 600; color: #fff; user-select: none; }
+    .credits-body { margin-top: 10px; color: #b5b5b5; }
+    .toolbar { max-width: 2200px; margin: 0 auto 18px; display: flex; flex-wrap: wrap; gap: 10px; align-items: center; justify-content: space-between; position: sticky; top: 0; z-index: 20; background: rgba(5,5,5,0.95); backdrop-filter: blur(8px); padding: 10px 0; border-bottom: 1px solid #181818; }
+    .search-input { background: #111; color: var(--fg); border: 1px solid var(--border); border-radius: 6px; padding: 7px 12px; font-size: 0.82rem; width: 260px; outline: none; }
+    .search-input:focus { border-color: #666; }
+    .btn { background: var(--accent); color: #000; border: 0; padding: 8px 14px; border-radius: 6px; font-weight: 600; cursor: pointer; font-size: 0.8rem; }
+    .btn.ghost { background: transparent; color: var(--fg); border: 1px solid var(--border); }
+    main { max-width: 2200px; margin: 0 auto; }
+    .grid-horizontal { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 12px; }
+    .card { display: block; background: var(--card); border: 2px solid var(--border); border-radius: 7px; overflow: hidden; cursor: pointer; user-select: none; transition: border-color 0.14s, background 0.14s; }
+    .card:hover { border-color: #4a4a4a; }
+    .card.hidden { display: none !important; }
+    .card.is-picked { border-color: var(--green); background: #0c1910; }
+    .media-wrap { position: relative; background: #000; overflow: hidden; aspect-ratio: 16 / 9; }
+    .media-wrap img { width: 100%; height: 100%; object-fit: cover; display: block; pointer-events: none; }
+    .num-badge { position: absolute; top: 6px; left: 6px; background: rgba(0,0,0,0.86); color: #fff; border: 1px solid rgba(255,255,255,0.24); font-family: ui-monospace, SFMono-Regular, monospace; font-size: 0.7rem; font-weight: 700; padding: 2px 6px; border-radius: 4px; }
+    .dur-badge { position: absolute; bottom: 6px; right: 6px; background: rgba(0,0,0,0.82); color: #bbb; font-family: ui-monospace, monospace; font-size: 0.64rem; padding: 2px 5px; border-radius: 4px; border: 1px solid rgba(255,255,255,0.1); }
+    .state-badge { display: none; position: absolute; bottom: 6px; left: 6px; font-family: ui-monospace, SFMono-Regular, monospace; font-size: 0.64rem; font-weight: 800; padding: 2px 7px; border-radius: 4px; background: var(--green); color: #052e16; }
+    .card.is-picked .state-badge { display: inline-block; }
+    .meta { padding: 8px 9px 10px; }
+    .title { font-size: 0.78rem; font-weight: 600; line-height: 1.25; }
+    .num-inline { font-family: ui-monospace, SFMono-Regular, monospace; color: var(--green); margin-right: 3px; }
+    .sub { margin-top: 4px; font-size: 0.65rem; color: var(--dim); font-family: ui-monospace, SFMono-Regular, monospace; }
+    .dock { position: fixed; bottom: 16px; left: 50%; transform: translateX(-50%); background: rgba(15,15,15,0.96); border: 1px solid #333; backdrop-filter: blur(10px); padding: 10px 16px; border-radius: 10px; display: flex; align-items: center; gap: 12px; z-index: 40; box-shadow: 0 10px 30px rgba(0,0,0,0.6); }
+    .dock-count { font-family: ui-monospace, SFMono-Regular, monospace; font-size: 0.82rem; color: var(--green); font-weight: 700; }
+  </style>
+</head>
+<body>
+  <header>
+    <div>
+      <h1>ÀWA — Guia Visual · Rodrigo Goes, Papi Beats - Ateliê</h1>
+      <p class="lead">Salud Records · 71 takes · 236.7s · <a href="https://www.youtube.com/watch?v=E85v-MuYfvs" target="_blank" rel="noopener">Assistir no YouTube ↗</a></p>
+    </div>
+    <input type="search" id="search" class="search-input" placeholder="Buscar take ou timecode...">
+  </header>
+  <details class="credits" open>
+    <summary>Ficha Técnica &amp; Créditos (YouTube)</summary>
+    <div class="credits-body">Ouça &#x27;Ateliê&#x27; no Spotify: https://open.spotify.com/track/1MHvoEevsM0mLB9WeUPWB9?si=A3Tj2LM7SBKyc_3H_uS0Wg&amp;utm_source=copy-link<br><br>Ficha técnica do som:<br><br>Composição: Rodrigo Goes e Casual @goessoando @itscasualmusic <br>Instrumental: Papi Beats @papi.beats<br>Mixagem: Papi Beats @papi.beats<br>Masterização: Papi Beats @papi.beats<br>Captação: Papi Beats/Salud Records<br><br>Ficha técnica do clipe:<br><br>Direção: Vitor Gonc<br>Produção Audiovisual: Rolo B Cinematografia<br>Iluminação/Direção de Fotografia/Captação/Imagens Aéreas/Edição e Colorização: Vitor Gonc<br><br>Aparecem neste clipe: Caio Gomes, Sal Lopes, Michele e Vitor Gonçalves<br><br>Concepção e Brainstorm: Caio Gomes, Natacha Galvão, Rodrigo Goes e Vitor Gonc<br><br>Uma realização Salud Records</div>
+  </details>
+  <main>
+    <div class="grid-horizontal">
+        <div class="card" role="button" tabindex="0" data-num="GO-001" data-val="GO-001 | 001_goes_take | 00:00.00 (3.25s)" data-search="go-001 001_goes_take 00:00.00">
+          <div class="media-wrap aspect-16-9">
+            <img src="assets/shots/goes/001_goes_take.jpg" alt="Rodrigo Goes, Papi Beats - Ateliê — GO-001" loading="lazy">
+            <span class="num-badge">GO-001</span>
+            <span class="dur-badge">3.25s</span>
+            <span class="state-badge">SELECIONADO</span>
+          </div>
+          <div class="meta">
+            <div class="title"><span class="num-inline">GO-001</span> Take 001</div>
+            <div class="sub">00:00.00 · 3.25s</div>
+          </div>
+        </div>
+        <div class="card" role="button" tabindex="0" data-num="GO-002" data-val="GO-002 | 002_goes_take | 00:03.25 (3.34s)" data-search="go-002 002_goes_take 00:03.25">
+          <div class="media-wrap aspect-16-9">
+            <img src="assets/shots/goes/002_goes_take.jpg" alt="Rodrigo Goes, Papi Beats - Ateliê — GO-002" loading="lazy">
+            <span class="num-badge">GO-002</span>
+            <span class="dur-badge">3.34s</span>
+            <span class="state-badge">SELECIONADO</span>
+          </div>
+          <div class="meta">
+            <div class="title"><span class="num-inline">GO-002</span> Take 002</div>
+            <div class="sub">00:03.25 · 3.34s</div>
+          </div>
+        </div>
+        <div class="card" role="button" tabindex="0" data-num="GO-003" data-val="GO-003 | 003_goes_take | 00:06.59 (8.47s)" data-search="go-003 003_goes_take 00:06.59">
+          <div class="media-wrap aspect-16-9">
+            <img src="assets/shots/goes/003_goes_take.jpg" alt="Rodrigo Goes, Papi Beats - Ateliê — GO-003" loading="lazy">
+            <span class="num-badge">GO-003</span>
+            <span class="dur-badge">8.47s</span>
+            <span class="state-badge">SELECIONADO</span>
+          </div>
+          <div class="meta">
+            <div class="title"><span class="num-inline">GO-003</span> Take 003</div>
+            <div class="sub">00:06.59 · 8.47s</div>
+          </div>
+        </div>
+        <div class="card" role="button" tabindex="0" data-num="GO-004" data-val="GO-004 | 004_goes_take | 00:15.06 (1.04s)" data-search="go-004 004_goes_take 00:15.06">
+          <div class="media-wrap aspect-16-9">
+            <img src="assets/shots/goes/004_goes_take.jpg" alt="Rodrigo Goes, Papi Beats - Ateliê — GO-004" loading="lazy">
+            <span class="num-badge">GO-004</span>
+            <span class="dur-badge">1.04s</span>
+            <span class="state-badge">SELECIONADO</span>
+          </div>
+          <div class="meta">
+            <div class="title"><span class="num-inline">GO-004</span> Take 004</div>
+            <div class="sub">00:15.06 · 1.04s</div>
+          </div>
+        </div>
+        <div class="card" role="button" tabindex="0" data-num="GO-005" data-val="GO-005 | 005_goes_take | 00:16.10 (2.29s)" data-search="go-005 005_goes_take 00:16.10">
+          <div class="media-wrap aspect-16-9">
+            <img src="assets/shots/goes/005_goes_take.jpg" alt="Rodrigo Goes, Papi Beats - Ateliê — GO-005" loading="lazy">
+            <span class="num-badge">GO-005</span>
+            <span class="dur-badge">2.29s</span>
+            <span class="state-badge">SELECIONADO</span>
+          </div>
+          <div class="meta">
+            <div class="title"><span class="num-inline">GO-005</span> Take 005</div>
+            <div class="sub">00:16.10 · 2.29s</div>
+          </div>
+        </div>
+        <div class="card" role="button" tabindex="0" data-num="GO-006" data-val="GO-006 | 006_goes_take | 00:18.39 (6.42s)" data-search="go-006 006_goes_take 00:18.39">
+          <div class="media-wrap aspect-16-9">
+            <img src="assets/shots/goes/006_goes_take.jpg" alt="Rodrigo Goes, Papi Beats - Ateliê — GO-006" loading="lazy">
+            <span class="num-badge">GO-006</span>
+            <span class="dur-badge">6.42s</span>
+            <span class="state-badge">SELECIONADO</span>
+          </div>
+          <div class="meta">
+            <div class="title"><span class="num-inline">GO-006</span> Take 006</div>
+            <div class="sub">00:18.39 · 6.42s</div>
+          </div>
+        </div>
+        <div class="card" role="button" tabindex="0" data-num="GO-007" data-val="GO-007 | 007_goes_take | 00:24.82 (3.34s)" data-search="go-007 007_goes_take 00:24.82">
+          <div class="media-wrap aspect-16-9">
+            <img src="assets/shots/goes/007_goes_take.jpg" alt="Rodrigo Goes, Papi Beats - Ateliê — GO-007" loading="lazy">
+            <span class="num-badge">GO-007</span>
+            <span class="dur-badge">3.34s</span>
+            <span class="state-badge">SELECIONADO</span>
+          </div>
+          <div class="meta">
+            <div class="title"><span class="num-inline">GO-007</span> Take 007</div>
+            <div class="sub">00:24.82 · 3.34s</div>
+          </div>
+        </div>
+        <div class="card" role="button" tabindex="0" data-num="GO-008" data-val="GO-008 | 008_goes_take | 00:28.15 (2.88s)" data-search="go-008 008_goes_take 00:28.15">
+          <div class="media-wrap aspect-16-9">
+            <img src="assets/shots/goes/008_goes_take.jpg" alt="Rodrigo Goes, Papi Beats - Ateliê — GO-008" loading="lazy">
+            <span class="num-badge">GO-008</span>
+            <span class="dur-badge">2.88s</span>
+            <span class="state-badge">SELECIONADO</span>
+          </div>
+          <div class="meta">
+            <div class="title"><span class="num-inline">GO-008</span> Take 008</div>
+            <div class="sub">00:28.15 · 2.88s</div>
+          </div>
+        </div>
+        <div class="card" role="button" tabindex="0" data-num="GO-009" data-val="GO-009 | 009_goes_take | 00:31.03 (11.68s)" data-search="go-009 009_goes_take 00:31.03">
+          <div class="media-wrap aspect-16-9">
+            <img src="assets/shots/goes/009_goes_take.jpg" alt="Rodrigo Goes, Papi Beats - Ateliê — GO-009" loading="lazy">
+            <span class="num-badge">GO-009</span>
+            <span class="dur-badge">11.68s</span>
+            <span class="state-badge">SELECIONADO</span>
+          </div>
+          <div class="meta">
+            <div class="title"><span class="num-inline">GO-009</span> Take 009</div>
+            <div class="sub">00:31.03 · 11.68s</div>
+          </div>
+        </div>
+        <div class="card" role="button" tabindex="0" data-num="GO-010" data-val="GO-010 | 010_goes_take | 00:42.71 (2.79s)" data-search="go-010 010_goes_take 00:42.71">
+          <div class="media-wrap aspect-16-9">
+            <img src="assets/shots/goes/010_goes_take.jpg" alt="Rodrigo Goes, Papi Beats - Ateliê — GO-010" loading="lazy">
+            <span class="num-badge">GO-010</span>
+            <span class="dur-badge">2.79s</span>
+            <span class="state-badge">SELECIONADO</span>
+          </div>
+          <div class="meta">
+            <div class="title"><span class="num-inline">GO-010</span> Take 010</div>
+            <div class="sub">00:42.71 · 2.79s</div>
+          </div>
+        </div>
+        <div class="card" role="button" tabindex="0" data-num="GO-011" data-val="GO-011 | 011_goes_take | 00:45.50 (2.67s)" data-search="go-011 011_goes_take 00:45.50">
+          <div class="media-wrap aspect-16-9">
+            <img src="assets/shots/goes/011_goes_take.jpg" alt="Rodrigo Goes, Papi Beats - Ateliê — GO-011" loading="lazy">
+            <span class="num-badge">GO-011</span>
+            <span class="dur-badge">2.67s</span>
+            <span class="state-badge">SELECIONADO</span>
+          </div>
+          <div class="meta">
+            <div class="title"><span class="num-inline">GO-011</span> Take 011</div>
+            <div class="sub">00:45.50 · 2.67s</div>
+          </div>
+        </div>
+        <div class="card" role="button" tabindex="0" data-num="GO-012" data-val="GO-012 | 012_goes_take | 00:48.17 (7.55s)" data-search="go-012 012_goes_take 00:48.17">
+          <div class="media-wrap aspect-16-9">
+            <img src="assets/shots/goes/012_goes_take.jpg" alt="Rodrigo Goes, Papi Beats - Ateliê — GO-012" loading="lazy">
+            <span class="num-badge">GO-012</span>
+            <span class="dur-badge">7.55s</span>
+            <span class="state-badge">SELECIONADO</span>
+          </div>
+          <div class="meta">
+            <div class="title"><span class="num-inline">GO-012</span> Take 012</div>
+            <div class="sub">00:48.17 · 7.55s</div>
+          </div>
+        </div>
+        <div class="card" role="button" tabindex="0" data-num="GO-013" data-val="GO-013 | 013_goes_take | 00:55.72 (6.13s)" data-search="go-013 013_goes_take 00:55.72">
+          <div class="media-wrap aspect-16-9">
+            <img src="assets/shots/goes/013_goes_take.jpg" alt="Rodrigo Goes, Papi Beats - Ateliê — GO-013" loading="lazy">
+            <span class="num-badge">GO-013</span>
+            <span class="dur-badge">6.13s</span>
+            <span class="state-badge">SELECIONADO</span>
+          </div>
+          <div class="meta">
+            <div class="title"><span class="num-inline">GO-013</span> Take 013</div>
+            <div class="sub">00:55.72 · 6.13s</div>
+          </div>
+        </div>
+        <div class="card" role="button" tabindex="0" data-num="GO-014" data-val="GO-014 | 014_goes_take | 01:01.85 (3.21s)" data-search="go-014 014_goes_take 01:01.85">
+          <div class="media-wrap aspect-16-9">
+            <img src="assets/shots/goes/014_goes_take.jpg" alt="Rodrigo Goes, Papi Beats - Ateliê — GO-014" loading="lazy">
+            <span class="num-badge">GO-014</span>
+            <span class="dur-badge">3.21s</span>
+            <span class="state-badge">SELECIONADO</span>
+          </div>
+          <div class="meta">
+            <div class="title"><span class="num-inline">GO-014</span> Take 014</div>
+            <div class="sub">01:01.85 · 3.21s</div>
+          </div>
+        </div>
+        <div class="card" role="button" tabindex="0" data-num="GO-015" data-val="GO-015 | 015_goes_take | 01:05.06 (6.59s)" data-search="go-015 015_goes_take 01:05.06">
+          <div class="media-wrap aspect-16-9">
+            <img src="assets/shots/goes/015_goes_take.jpg" alt="Rodrigo Goes, Papi Beats - Ateliê — GO-015" loading="lazy">
+            <span class="num-badge">GO-015</span>
+            <span class="dur-badge">6.59s</span>
+            <span class="state-badge">SELECIONADO</span>
+          </div>
+          <div class="meta">
+            <div class="title"><span class="num-inline">GO-015</span> Take 015</div>
+            <div class="sub">01:05.06 · 6.59s</div>
+          </div>
+        </div>
+        <div class="card" role="button" tabindex="0" data-num="GO-016" data-val="GO-016 | 016_goes_take | 01:11.66 (1.88s)" data-search="go-016 016_goes_take 01:11.66">
+          <div class="media-wrap aspect-16-9">
+            <img src="assets/shots/goes/016_goes_take.jpg" alt="Rodrigo Goes, Papi Beats - Ateliê — GO-016" loading="lazy">
+            <span class="num-badge">GO-016</span>
+            <span class="dur-badge">1.88s</span>
+            <span class="state-badge">SELECIONADO</span>
+          </div>
+          <div class="meta">
+            <div class="title"><span class="num-inline">GO-016</span> Take 016</div>
+            <div class="sub">01:11.66 · 1.88s</div>
+          </div>
+        </div>
+        <div class="card" role="button" tabindex="0" data-num="GO-017" data-val="GO-017 | 017_goes_take | 01:13.53 (1.42s)" data-search="go-017 017_goes_take 01:13.53">
+          <div class="media-wrap aspect-16-9">
+            <img src="assets/shots/goes/017_goes_take.jpg" alt="Rodrigo Goes, Papi Beats - Ateliê — GO-017" loading="lazy">
+            <span class="num-badge">GO-017</span>
+            <span class="dur-badge">1.42s</span>
+            <span class="state-badge">SELECIONADO</span>
+          </div>
+          <div class="meta">
+            <div class="title"><span class="num-inline">GO-017</span> Take 017</div>
+            <div class="sub">01:13.53 · 1.42s</div>
+          </div>
+        </div>
+        <div class="card" role="button" tabindex="0" data-num="GO-018" data-val="GO-018 | 018_goes_take | 01:14.95 (1.00s)" data-search="go-018 018_goes_take 01:14.95">
+          <div class="media-wrap aspect-16-9">
+            <img src="assets/shots/goes/018_goes_take.jpg" alt="Rodrigo Goes, Papi Beats - Ateliê — GO-018" loading="lazy">
+            <span class="num-badge">GO-018</span>
+            <span class="dur-badge">1.00s</span>
+            <span class="state-badge">SELECIONADO</span>
+          </div>
+          <div class="meta">
+            <div class="title"><span class="num-inline">GO-018</span> Take 018</div>
+            <div class="sub">01:14.95 · 1.00s</div>
+          </div>
+        </div>
+        <div class="card" role="button" tabindex="0" data-num="GO-019" data-val="GO-019 | 019_goes_take | 01:15.95 (0.92s)" data-search="go-019 019_goes_take 01:15.95">
+          <div class="media-wrap aspect-16-9">
+            <img src="assets/shots/goes/019_goes_take.jpg" alt="Rodrigo Goes, Papi Beats - Ateliê — GO-019" loading="lazy">
+            <span class="num-badge">GO-019</span>
+            <span class="dur-badge">0.92s</span>
+            <span class="state-badge">SELECIONADO</span>
+          </div>
+          <div class="meta">
+            <div class="title"><span class="num-inline">GO-019</span> Take 019</div>
+            <div class="sub">01:15.95 · 0.92s</div>
+          </div>
+        </div>
+        <div class="card" role="button" tabindex="0" data-num="GO-020" data-val="GO-020 | 020_goes_take | 01:16.87 (4.96s)" data-search="go-020 020_goes_take 01:16.87">
+          <div class="media-wrap aspect-16-9">
+            <img src="assets/shots/goes/020_goes_take.jpg" alt="Rodrigo Goes, Papi Beats - Ateliê — GO-020" loading="lazy">
+            <span class="num-badge">GO-020</span>
+            <span class="dur-badge">4.96s</span>
+            <span class="state-badge">SELECIONADO</span>
+          </div>
+          <div class="meta">
+            <div class="title"><span class="num-inline">GO-020</span> Take 020</div>
+            <div class="sub">01:16.87 · 4.96s</div>
+          </div>
+        </div>
+        <div class="card" role="button" tabindex="0" data-num="GO-021" data-val="GO-021 | 021_goes_take | 01:21.83 (0.92s)" data-search="go-021 021_goes_take 01:21.83">
+          <div class="media-wrap aspect-16-9">
+            <img src="assets/shots/goes/021_goes_take.jpg" alt="Rodrigo Goes, Papi Beats - Ateliê — GO-021" loading="lazy">
+            <span class="num-badge">GO-021</span>
+            <span class="dur-badge">0.92s</span>
+            <span class="state-badge">SELECIONADO</span>
+          </div>
+          <div class="meta">
+            <div class="title"><span class="num-inline">GO-021</span> Take 021</div>
+            <div class="sub">01:21.83 · 0.92s</div>
+          </div>
+        </div>
+        <div class="card" role="button" tabindex="0" data-num="GO-022" data-val="GO-022 | 022_goes_take | 01:22.75 (0.71s)" data-search="go-022 022_goes_take 01:22.75">
+          <div class="media-wrap aspect-16-9">
+            <img src="assets/shots/goes/022_goes_take.jpg" alt="Rodrigo Goes, Papi Beats - Ateliê — GO-022" loading="lazy">
+            <span class="num-badge">GO-022</span>
+            <span class="dur-badge">0.71s</span>
+            <span class="state-badge">SELECIONADO</span>
+          </div>
+          <div class="meta">
+            <div class="title"><span class="num-inline">GO-022</span> Take 022</div>
+            <div class="sub">01:22.75 · 0.71s</div>
+          </div>
+        </div>
+        <div class="card" role="button" tabindex="0" data-num="GO-023" data-val="GO-023 | 023_goes_take | 01:23.46 (1.00s)" data-search="go-023 023_goes_take 01:23.46">
+          <div class="media-wrap aspect-16-9">
+            <img src="assets/shots/goes/023_goes_take.jpg" alt="Rodrigo Goes, Papi Beats - Ateliê — GO-023" loading="lazy">
+            <span class="num-badge">GO-023</span>
+            <span class="dur-badge">1.00s</span>
+            <span class="state-badge">SELECIONADO</span>
+          </div>
+          <div class="meta">
+            <div class="title"><span class="num-inline">GO-023</span> Take 023</div>
+            <div class="sub">01:23.46 · 1.00s</div>
+          </div>
+        </div>
+        <div class="card" role="button" tabindex="0" data-num="GO-024" data-val="GO-024 | 024_goes_take | 01:24.46 (1.46s)" data-search="go-024 024_goes_take 01:24.46">
+          <div class="media-wrap aspect-16-9">
+            <img src="assets/shots/goes/024_goes_take.jpg" alt="Rodrigo Goes, Papi Beats - Ateliê — GO-024" loading="lazy">
+            <span class="num-badge">GO-024</span>
+            <span class="dur-badge">1.46s</span>
+            <span class="state-badge">SELECIONADO</span>
+          </div>
+          <div class="meta">
+            <div class="title"><span class="num-inline">GO-024</span> Take 024</div>
+            <div class="sub">01:24.46 · 1.46s</div>
+          </div>
+        </div>
+        <div class="card" role="button" tabindex="0" data-num="GO-025" data-val="GO-025 | 025_goes_take | 01:25.92 (1.50s)" data-search="go-025 025_goes_take 01:25.92">
+          <div class="media-wrap aspect-16-9">
+            <img src="assets/shots/goes/025_goes_take.jpg" alt="Rodrigo Goes, Papi Beats - Ateliê — GO-025" loading="lazy">
+            <span class="num-badge">GO-025</span>
+            <span class="dur-badge">1.50s</span>
+            <span class="state-badge">SELECIONADO</span>
+          </div>
+          <div class="meta">
+            <div class="title"><span class="num-inline">GO-025</span> Take 025</div>
+            <div class="sub">01:25.92 · 1.50s</div>
+          </div>
+        </div>
+        <div class="card" role="button" tabindex="0" data-num="GO-026" data-val="GO-026 | 026_goes_take | 01:27.42 (3.04s)" data-search="go-026 026_goes_take 01:27.42">
+          <div class="media-wrap aspect-16-9">
+            <img src="assets/shots/goes/026_goes_take.jpg" alt="Rodrigo Goes, Papi Beats - Ateliê — GO-026" loading="lazy">
+            <span class="num-badge">GO-026</span>
+            <span class="dur-badge">3.04s</span>
+            <span class="state-badge">SELECIONADO</span>
+          </div>
+          <div class="meta">
+            <div class="title"><span class="num-inline">GO-026</span> Take 026</div>
+            <div class="sub">01:27.42 · 3.04s</div>
+          </div>
+        </div>
+        <div class="card" role="button" tabindex="0" data-num="GO-027" data-val="GO-027 | 027_goes_take | 01:30.47 (1.83s)" data-search="go-027 027_goes_take 01:30.47">
+          <div class="media-wrap aspect-16-9">
+            <img src="assets/shots/goes/027_goes_take.jpg" alt="Rodrigo Goes, Papi Beats - Ateliê — GO-027" loading="lazy">
+            <span class="num-badge">GO-027</span>
+            <span class="dur-badge">1.83s</span>
+            <span class="state-badge">SELECIONADO</span>
+          </div>
+          <div class="meta">
+            <div class="title"><span class="num-inline">GO-027</span> Take 027</div>
+            <div class="sub">01:30.47 · 1.83s</div>
+          </div>
+        </div>
+        <div class="card" role="button" tabindex="0" data-num="GO-028" data-val="GO-028 | 028_goes_take | 01:32.30 (1.13s)" data-search="go-028 028_goes_take 01:32.30">
+          <div class="media-wrap aspect-16-9">
+            <img src="assets/shots/goes/028_goes_take.jpg" alt="Rodrigo Goes, Papi Beats - Ateliê — GO-028" loading="lazy">
+            <span class="num-badge">GO-028</span>
+            <span class="dur-badge">1.13s</span>
+            <span class="state-badge">SELECIONADO</span>
+          </div>
+          <div class="meta">
+            <div class="title"><span class="num-inline">GO-028</span> Take 028</div>
+            <div class="sub">01:32.30 · 1.13s</div>
+          </div>
+        </div>
+        <div class="card" role="button" tabindex="0" data-num="GO-029" data-val="GO-029 | 029_goes_take | 01:33.43 (2.79s)" data-search="go-029 029_goes_take 01:33.43">
+          <div class="media-wrap aspect-16-9">
+            <img src="assets/shots/goes/029_goes_take.jpg" alt="Rodrigo Goes, Papi Beats - Ateliê — GO-029" loading="lazy">
+            <span class="num-badge">GO-029</span>
+            <span class="dur-badge">2.79s</span>
+            <span class="state-badge">SELECIONADO</span>
+          </div>
+          <div class="meta">
+            <div class="title"><span class="num-inline">GO-029</span> Take 029</div>
+            <div class="sub">01:33.43 · 2.79s</div>
+          </div>
+        </div>
+        <div class="card" role="button" tabindex="0" data-num="GO-030" data-val="GO-030 | 030_goes_take | 01:36.22 (3.34s)" data-search="go-030 030_goes_take 01:36.22">
+          <div class="media-wrap aspect-16-9">
+            <img src="assets/shots/goes/030_goes_take.jpg" alt="Rodrigo Goes, Papi Beats - Ateliê — GO-030" loading="lazy">
+            <span class="num-badge">GO-030</span>
+            <span class="dur-badge">3.34s</span>
+            <span class="state-badge">SELECIONADO</span>
+          </div>
+          <div class="meta">
+            <div class="title"><span class="num-inline">GO-030</span> Take 030</div>
+            <div class="sub">01:36.22 · 3.34s</div>
+          </div>
+        </div>
+        <div class="card" role="button" tabindex="0" data-num="GO-031" data-val="GO-031 | 031_goes_take | 01:39.56 (7.63s)" data-search="go-031 031_goes_take 01:39.56">
+          <div class="media-wrap aspect-16-9">
+            <img src="assets/shots/goes/031_goes_take.jpg" alt="Rodrigo Goes, Papi Beats - Ateliê — GO-031" loading="lazy">
+            <span class="num-badge">GO-031</span>
+            <span class="dur-badge">7.63s</span>
+            <span class="state-badge">SELECIONADO</span>
+          </div>
+          <div class="meta">
+            <div class="title"><span class="num-inline">GO-031</span> Take 031</div>
+            <div class="sub">01:39.56 · 7.63s</div>
+          </div>
+        </div>
+        <div class="card" role="button" tabindex="0" data-num="GO-032" data-val="GO-032 | 032_goes_take | 01:47.19 (4.88s)" data-search="go-032 032_goes_take 01:47.19">
+          <div class="media-wrap aspect-16-9">
+            <img src="assets/shots/goes/032_goes_take.jpg" alt="Rodrigo Goes, Papi Beats - Ateliê — GO-032" loading="lazy">
+            <span class="num-badge">GO-032</span>
+            <span class="dur-badge">4.88s</span>
+            <span class="state-badge">SELECIONADO</span>
+          </div>
+          <div class="meta">
+            <div class="title"><span class="num-inline">GO-032</span> Take 032</div>
+            <div class="sub">01:47.19 · 4.88s</div>
+          </div>
+        </div>
+        <div class="card" role="button" tabindex="0" data-num="GO-033" data-val="GO-033 | 033_goes_take | 01:52.07 (5.92s)" data-search="go-033 033_goes_take 01:52.07">
+          <div class="media-wrap aspect-16-9">
+            <img src="assets/shots/goes/033_goes_take.jpg" alt="Rodrigo Goes, Papi Beats - Ateliê — GO-033" loading="lazy">
+            <span class="num-badge">GO-033</span>
+            <span class="dur-badge">5.92s</span>
+            <span class="state-badge">SELECIONADO</span>
+          </div>
+          <div class="meta">
+            <div class="title"><span class="num-inline">GO-033</span> Take 033</div>
+            <div class="sub">01:52.07 · 5.92s</div>
+          </div>
+        </div>
+        <div class="card" role="button" tabindex="0" data-num="GO-034" data-val="GO-034 | 034_goes_take | 01:57.99 (2.59s)" data-search="go-034 034_goes_take 01:57.99">
+          <div class="media-wrap aspect-16-9">
+            <img src="assets/shots/goes/034_goes_take.jpg" alt="Rodrigo Goes, Papi Beats - Ateliê — GO-034" loading="lazy">
+            <span class="num-badge">GO-034</span>
+            <span class="dur-badge">2.59s</span>
+            <span class="state-badge">SELECIONADO</span>
+          </div>
+          <div class="meta">
+            <div class="title"><span class="num-inline">GO-034</span> Take 034</div>
+            <div class="sub">01:57.99 · 2.59s</div>
+          </div>
+        </div>
+        <div class="card" role="button" tabindex="0" data-num="GO-035" data-val="GO-035 | 035_goes_take | 02:00.58 (1.08s)" data-search="go-035 035_goes_take 02:00.58">
+          <div class="media-wrap aspect-16-9">
+            <img src="assets/shots/goes/035_goes_take.jpg" alt="Rodrigo Goes, Papi Beats - Ateliê — GO-035" loading="lazy">
+            <span class="num-badge">GO-035</span>
+            <span class="dur-badge">1.08s</span>
+            <span class="state-badge">SELECIONADO</span>
+          </div>
+          <div class="meta">
+            <div class="title"><span class="num-inline">GO-035</span> Take 035</div>
+            <div class="sub">02:00.58 · 1.08s</div>
+          </div>
+        </div>
+        <div class="card" role="button" tabindex="0" data-num="GO-036" data-val="GO-036 | 036_goes_take | 02:01.66 (3.21s)" data-search="go-036 036_goes_take 02:01.66">
+          <div class="media-wrap aspect-16-9">
+            <img src="assets/shots/goes/036_goes_take.jpg" alt="Rodrigo Goes, Papi Beats - Ateliê — GO-036" loading="lazy">
+            <span class="num-badge">GO-036</span>
+            <span class="dur-badge">3.21s</span>
+            <span class="state-badge">SELECIONADO</span>
+          </div>
+          <div class="meta">
+            <div class="title"><span class="num-inline">GO-036</span> Take 036</div>
+            <div class="sub">02:01.66 · 3.21s</div>
+          </div>
+        </div>
+        <div class="card" role="button" tabindex="0" data-num="GO-037" data-val="GO-037 | 037_goes_take | 02:04.88 (5.67s)" data-search="go-037 037_goes_take 02:04.88">
+          <div class="media-wrap aspect-16-9">
+            <img src="assets/shots/goes/037_goes_take.jpg" alt="Rodrigo Goes, Papi Beats - Ateliê — GO-037" loading="lazy">
+            <span class="num-badge">GO-037</span>
+            <span class="dur-badge">5.67s</span>
+            <span class="state-badge">SELECIONADO</span>
+          </div>
+          <div class="meta">
+            <div class="title"><span class="num-inline">GO-037</span> Take 037</div>
+            <div class="sub">02:04.88 · 5.67s</div>
+          </div>
+        </div>
+        <div class="card" role="button" tabindex="0" data-num="GO-038" data-val="GO-038 | 038_goes_take | 02:10.55 (1.83s)" data-search="go-038 038_goes_take 02:10.55">
+          <div class="media-wrap aspect-16-9">
+            <img src="assets/shots/goes/038_goes_take.jpg" alt="Rodrigo Goes, Papi Beats - Ateliê — GO-038" loading="lazy">
+            <span class="num-badge">GO-038</span>
+            <span class="dur-badge">1.83s</span>
+            <span class="state-badge">SELECIONADO</span>
+          </div>
+          <div class="meta">
+            <div class="title"><span class="num-inline">GO-038</span> Take 038</div>
+            <div class="sub">02:10.55 · 1.83s</div>
+          </div>
+        </div>
+        <div class="card" role="button" tabindex="0" data-num="GO-039" data-val="GO-039 | 039_goes_take | 02:12.38 (1.29s)" data-search="go-039 039_goes_take 02:12.38">
+          <div class="media-wrap aspect-16-9">
+            <img src="assets/shots/goes/039_goes_take.jpg" alt="Rodrigo Goes, Papi Beats - Ateliê — GO-039" loading="lazy">
+            <span class="num-badge">GO-039</span>
+            <span class="dur-badge">1.29s</span>
+            <span class="state-badge">SELECIONADO</span>
+          </div>
+          <div class="meta">
+            <div class="title"><span class="num-inline">GO-039</span> Take 039</div>
+            <div class="sub">02:12.38 · 1.29s</div>
+          </div>
+        </div>
+        <div class="card" role="button" tabindex="0" data-num="GO-040" data-val="GO-040 | 040_goes_take | 02:13.68 (1.42s)" data-search="go-040 040_goes_take 02:13.68">
+          <div class="media-wrap aspect-16-9">
+            <img src="assets/shots/goes/040_goes_take.jpg" alt="Rodrigo Goes, Papi Beats - Ateliê — GO-040" loading="lazy">
+            <span class="num-badge">GO-040</span>
+            <span class="dur-badge">1.42s</span>
+            <span class="state-badge">SELECIONADO</span>
+          </div>
+          <div class="meta">
+            <div class="title"><span class="num-inline">GO-040</span> Take 040</div>
+            <div class="sub">02:13.68 · 1.42s</div>
+          </div>
+        </div>
+        <div class="card" role="button" tabindex="0" data-num="GO-041" data-val="GO-041 | 041_goes_take | 02:15.09 (2.29s)" data-search="go-041 041_goes_take 02:15.09">
+          <div class="media-wrap aspect-16-9">
+            <img src="assets/shots/goes/041_goes_take.jpg" alt="Rodrigo Goes, Papi Beats - Ateliê — GO-041" loading="lazy">
+            <span class="num-badge">GO-041</span>
+            <span class="dur-badge">2.29s</span>
+            <span class="state-badge">SELECIONADO</span>
+          </div>
+          <div class="meta">
+            <div class="title"><span class="num-inline">GO-041</span> Take 041</div>
+            <div class="sub">02:15.09 · 2.29s</div>
+          </div>
+        </div>
+        <div class="card" role="button" tabindex="0" data-num="GO-042" data-val="GO-042 | 042_goes_take | 02:17.39 (0.92s)" data-search="go-042 042_goes_take 02:17.39">
+          <div class="media-wrap aspect-16-9">
+            <img src="assets/shots/goes/042_goes_take.jpg" alt="Rodrigo Goes, Papi Beats - Ateliê — GO-042" loading="lazy">
+            <span class="num-badge">GO-042</span>
+            <span class="dur-badge">0.92s</span>
+            <span class="state-badge">SELECIONADO</span>
+          </div>
+          <div class="meta">
+            <div class="title"><span class="num-inline">GO-042</span> Take 042</div>
+            <div class="sub">02:17.39 · 0.92s</div>
+          </div>
+        </div>
+        <div class="card" role="button" tabindex="0" data-num="GO-043" data-val="GO-043 | 043_goes_take | 02:18.31 (1.00s)" data-search="go-043 043_goes_take 02:18.31">
+          <div class="media-wrap aspect-16-9">
+            <img src="assets/shots/goes/043_goes_take.jpg" alt="Rodrigo Goes, Papi Beats - Ateliê — GO-043" loading="lazy">
+            <span class="num-badge">GO-043</span>
+            <span class="dur-badge">1.00s</span>
+            <span class="state-badge">SELECIONADO</span>
+          </div>
+          <div class="meta">
+            <div class="title"><span class="num-inline">GO-043</span> Take 043</div>
+            <div class="sub">02:18.31 · 1.00s</div>
+          </div>
+        </div>
+        <div class="card" role="button" tabindex="0" data-num="GO-044" data-val="GO-044 | 044_goes_take | 02:19.31 (9.38s)" data-search="go-044 044_goes_take 02:19.31">
+          <div class="media-wrap aspect-16-9">
+            <img src="assets/shots/goes/044_goes_take.jpg" alt="Rodrigo Goes, Papi Beats - Ateliê — GO-044" loading="lazy">
+            <span class="num-badge">GO-044</span>
+            <span class="dur-badge">9.38s</span>
+            <span class="state-badge">SELECIONADO</span>
+          </div>
+          <div class="meta">
+            <div class="title"><span class="num-inline">GO-044</span> Take 044</div>
+            <div class="sub">02:19.31 · 9.38s</div>
+          </div>
+        </div>
+        <div class="card" role="button" tabindex="0" data-num="GO-045" data-val="GO-045 | 045_goes_take | 02:28.69 (2.34s)" data-search="go-045 045_goes_take 02:28.69">
+          <div class="media-wrap aspect-16-9">
+            <img src="assets/shots/goes/045_goes_take.jpg" alt="Rodrigo Goes, Papi Beats - Ateliê — GO-045" loading="lazy">
+            <span class="num-badge">GO-045</span>
+            <span class="dur-badge">2.34s</span>
+            <span class="state-badge">SELECIONADO</span>
+          </div>
+          <div class="meta">
+            <div class="title"><span class="num-inline">GO-045</span> Take 045</div>
+            <div class="sub">02:28.69 · 2.34s</div>
+          </div>
+        </div>
+        <div class="card" role="button" tabindex="0" data-num="GO-046" data-val="GO-046 | 046_goes_take | 02:31.03 (1.00s)" data-search="go-046 046_goes_take 02:31.03">
+          <div class="media-wrap aspect-16-9">
+            <img src="assets/shots/goes/046_goes_take.jpg" alt="Rodrigo Goes, Papi Beats - Ateliê — GO-046" loading="lazy">
+            <span class="num-badge">GO-046</span>
+            <span class="dur-badge">1.00s</span>
+            <span class="state-badge">SELECIONADO</span>
+          </div>
+          <div class="meta">
+            <div class="title"><span class="num-inline">GO-046</span> Take 046</div>
+            <div class="sub">02:31.03 · 1.00s</div>
+          </div>
+        </div>
+        <div class="card" role="button" tabindex="0" data-num="GO-047" data-val="GO-047 | 047_goes_take | 02:32.03 (2.63s)" data-search="go-047 047_goes_take 02:32.03">
+          <div class="media-wrap aspect-16-9">
+            <img src="assets/shots/goes/047_goes_take.jpg" alt="Rodrigo Goes, Papi Beats - Ateliê — GO-047" loading="lazy">
+            <span class="num-badge">GO-047</span>
+            <span class="dur-badge">2.63s</span>
+            <span class="state-badge">SELECIONADO</span>
+          </div>
+          <div class="meta">
+            <div class="title"><span class="num-inline">GO-047</span> Take 047</div>
+            <div class="sub">02:32.03 · 2.63s</div>
+          </div>
+        </div>
+        <div class="card" role="button" tabindex="0" data-num="GO-048" data-val="GO-048 | 048_goes_take | 02:34.65 (2.59s)" data-search="go-048 048_goes_take 02:34.65">
+          <div class="media-wrap aspect-16-9">
+            <img src="assets/shots/goes/048_goes_take.jpg" alt="Rodrigo Goes, Papi Beats - Ateliê — GO-048" loading="lazy">
+            <span class="num-badge">GO-048</span>
+            <span class="dur-badge">2.59s</span>
+            <span class="state-badge">SELECIONADO</span>
+          </div>
+          <div class="meta">
+            <div class="title"><span class="num-inline">GO-048</span> Take 048</div>
+            <div class="sub">02:34.65 · 2.59s</div>
+          </div>
+        </div>
+        <div class="card" role="button" tabindex="0" data-num="GO-049" data-val="GO-049 | 049_goes_take | 02:37.24 (0.88s)" data-search="go-049 049_goes_take 02:37.24">
+          <div class="media-wrap aspect-16-9">
+            <img src="assets/shots/goes/049_goes_take.jpg" alt="Rodrigo Goes, Papi Beats - Ateliê — GO-049" loading="lazy">
+            <span class="num-badge">GO-049</span>
+            <span class="dur-badge">0.88s</span>
+            <span class="state-badge">SELECIONADO</span>
+          </div>
+          <div class="meta">
+            <div class="title"><span class="num-inline">GO-049</span> Take 049</div>
+            <div class="sub">02:37.24 · 0.88s</div>
+          </div>
+        </div>
+        <div class="card" role="button" tabindex="0" data-num="GO-050" data-val="GO-050 | 050_goes_take | 02:38.12 (1.38s)" data-search="go-050 050_goes_take 02:38.12">
+          <div class="media-wrap aspect-16-9">
+            <img src="assets/shots/goes/050_goes_take.jpg" alt="Rodrigo Goes, Papi Beats - Ateliê — GO-050" loading="lazy">
+            <span class="num-badge">GO-050</span>
+            <span class="dur-badge">1.38s</span>
+            <span class="state-badge">SELECIONADO</span>
+          </div>
+          <div class="meta">
+            <div class="title"><span class="num-inline">GO-050</span> Take 050</div>
+            <div class="sub">02:38.12 · 1.38s</div>
+          </div>
+        </div>
+        <div class="card" role="button" tabindex="0" data-num="GO-051" data-val="GO-051 | 051_goes_take | 02:39.49 (2.63s)" data-search="go-051 051_goes_take 02:39.49">
+          <div class="media-wrap aspect-16-9">
+            <img src="assets/shots/goes/051_goes_take.jpg" alt="Rodrigo Goes, Papi Beats - Ateliê — GO-051" loading="lazy">
+            <span class="num-badge">GO-051</span>
+            <span class="dur-badge">2.63s</span>
+            <span class="state-badge">SELECIONADO</span>
+          </div>
+          <div class="meta">
+            <div class="title"><span class="num-inline">GO-051</span> Take 051</div>
+            <div class="sub">02:39.49 · 2.63s</div>
+          </div>
+        </div>
+        <div class="card" role="button" tabindex="0" data-num="GO-052" data-val="GO-052 | 052_goes_take | 02:42.12 (3.13s)" data-search="go-052 052_goes_take 02:42.12">
+          <div class="media-wrap aspect-16-9">
+            <img src="assets/shots/goes/052_goes_take.jpg" alt="Rodrigo Goes, Papi Beats - Ateliê — GO-052" loading="lazy">
+            <span class="num-badge">GO-052</span>
+            <span class="dur-badge">3.13s</span>
+            <span class="state-badge">SELECIONADO</span>
+          </div>
+          <div class="meta">
+            <div class="title"><span class="num-inline">GO-052</span> Take 052</div>
+            <div class="sub">02:42.12 · 3.13s</div>
+          </div>
+        </div>
+        <div class="card" role="button" tabindex="0" data-num="GO-053" data-val="GO-053 | 053_goes_take | 02:45.25 (5.38s)" data-search="go-053 053_goes_take 02:45.25">
+          <div class="media-wrap aspect-16-9">
+            <img src="assets/shots/goes/053_goes_take.jpg" alt="Rodrigo Goes, Papi Beats - Ateliê — GO-053" loading="lazy">
+            <span class="num-badge">GO-053</span>
+            <span class="dur-badge">5.38s</span>
+            <span class="state-badge">SELECIONADO</span>
+          </div>
+          <div class="meta">
+            <div class="title"><span class="num-inline">GO-053</span> Take 053</div>
+            <div class="sub">02:45.25 · 5.38s</div>
+          </div>
+        </div>
+        <div class="card" role="button" tabindex="0" data-num="GO-054" data-val="GO-054 | 054_goes_take | 02:50.63 (2.59s)" data-search="go-054 054_goes_take 02:50.63">
+          <div class="media-wrap aspect-16-9">
+            <img src="assets/shots/goes/054_goes_take.jpg" alt="Rodrigo Goes, Papi Beats - Ateliê — GO-054" loading="lazy">
+            <span class="num-badge">GO-054</span>
+            <span class="dur-badge">2.59s</span>
+            <span class="state-badge">SELECIONADO</span>
+          </div>
+          <div class="meta">
+            <div class="title"><span class="num-inline">GO-054</span> Take 054</div>
+            <div class="sub">02:50.63 · 2.59s</div>
+          </div>
+        </div>
+        <div class="card" role="button" tabindex="0" data-num="GO-055" data-val="GO-055 | 055_goes_take | 02:53.22 (1.54s)" data-search="go-055 055_goes_take 02:53.22">
+          <div class="media-wrap aspect-16-9">
+            <img src="assets/shots/goes/055_goes_take.jpg" alt="Rodrigo Goes, Papi Beats - Ateliê — GO-055" loading="lazy">
+            <span class="num-badge">GO-055</span>
+            <span class="dur-badge">1.54s</span>
+            <span class="state-badge">SELECIONADO</span>
+          </div>
+          <div class="meta">
+            <div class="title"><span class="num-inline">GO-055</span> Take 055</div>
+            <div class="sub">02:53.22 · 1.54s</div>
+          </div>
+        </div>
+        <div class="card" role="button" tabindex="0" data-num="GO-056" data-val="GO-056 | 056_goes_take | 02:54.76 (3.84s)" data-search="go-056 056_goes_take 02:54.76">
+          <div class="media-wrap aspect-16-9">
+            <img src="assets/shots/goes/056_goes_take.jpg" alt="Rodrigo Goes, Papi Beats - Ateliê — GO-056" loading="lazy">
+            <span class="num-badge">GO-056</span>
+            <span class="dur-badge">3.84s</span>
+            <span class="state-badge">SELECIONADO</span>
+          </div>
+          <div class="meta">
+            <div class="title"><span class="num-inline">GO-056</span> Take 056</div>
+            <div class="sub">02:54.76 · 3.84s</div>
+          </div>
+        </div>
+        <div class="card" role="button" tabindex="0" data-num="GO-057" data-val="GO-057 | 057_goes_take | 02:58.59 (4.30s)" data-search="go-057 057_goes_take 02:58.59">
+          <div class="media-wrap aspect-16-9">
+            <img src="assets/shots/goes/057_goes_take.jpg" alt="Rodrigo Goes, Papi Beats - Ateliê — GO-057" loading="lazy">
+            <span class="num-badge">GO-057</span>
+            <span class="dur-badge">4.30s</span>
+            <span class="state-badge">SELECIONADO</span>
+          </div>
+          <div class="meta">
+            <div class="title"><span class="num-inline">GO-057</span> Take 057</div>
+            <div class="sub">02:58.59 · 4.30s</div>
+          </div>
+        </div>
+        <div class="card" role="button" tabindex="0" data-num="GO-058" data-val="GO-058 | 058_goes_take | 03:02.89 (4.17s)" data-search="go-058 058_goes_take 03:02.89">
+          <div class="media-wrap aspect-16-9">
+            <img src="assets/shots/goes/058_goes_take.jpg" alt="Rodrigo Goes, Papi Beats - Ateliê — GO-058" loading="lazy">
+            <span class="num-badge">GO-058</span>
+            <span class="dur-badge">4.17s</span>
+            <span class="state-badge">SELECIONADO</span>
+          </div>
+          <div class="meta">
+            <div class="title"><span class="num-inline">GO-058</span> Take 058</div>
+            <div class="sub">03:02.89 · 4.17s</div>
+          </div>
+        </div>
+        <div class="card" role="button" tabindex="0" data-num="GO-059" data-val="GO-059 | 059_goes_take | 03:07.06 (3.13s)" data-search="go-059 059_goes_take 03:07.06">
+          <div class="media-wrap aspect-16-9">
+            <img src="assets/shots/goes/059_goes_take.jpg" alt="Rodrigo Goes, Papi Beats - Ateliê — GO-059" loading="lazy">
+            <span class="num-badge">GO-059</span>
+            <span class="dur-badge">3.13s</span>
+            <span class="state-badge">SELECIONADO</span>
+          </div>
+          <div class="meta">
+            <div class="title"><span class="num-inline">GO-059</span> Take 059</div>
+            <div class="sub">03:07.06 · 3.13s</div>
+          </div>
+        </div>
+        <div class="card" role="button" tabindex="0" data-num="GO-060" data-val="GO-060 | 060_goes_take | 03:10.19 (4.80s)" data-search="go-060 060_goes_take 03:10.19">
+          <div class="media-wrap aspect-16-9">
+            <img src="assets/shots/goes/060_goes_take.jpg" alt="Rodrigo Goes, Papi Beats - Ateliê — GO-060" loading="lazy">
+            <span class="num-badge">GO-060</span>
+            <span class="dur-badge">4.80s</span>
+            <span class="state-badge">SELECIONADO</span>
+          </div>
+          <div class="meta">
+            <div class="title"><span class="num-inline">GO-060</span> Take 060</div>
+            <div class="sub">03:10.19 · 4.80s</div>
+          </div>
+        </div>
+        <div class="card" role="button" tabindex="0" data-num="GO-061" data-val="GO-061 | 061_goes_take | 03:14.99 (1.08s)" data-search="go-061 061_goes_take 03:14.99">
+          <div class="media-wrap aspect-16-9">
+            <img src="assets/shots/goes/061_goes_take.jpg" alt="Rodrigo Goes, Papi Beats - Ateliê — GO-061" loading="lazy">
+            <span class="num-badge">GO-061</span>
+            <span class="dur-badge">1.08s</span>
+            <span class="state-badge">SELECIONADO</span>
+          </div>
+          <div class="meta">
+            <div class="title"><span class="num-inline">GO-061</span> Take 061</div>
+            <div class="sub">03:14.99 · 1.08s</div>
+          </div>
+        </div>
+        <div class="card" role="button" tabindex="0" data-num="GO-062" data-val="GO-062 | 062_goes_take | 03:16.07 (3.50s)" data-search="go-062 062_goes_take 03:16.07">
+          <div class="media-wrap aspect-16-9">
+            <img src="assets/shots/goes/062_goes_take.jpg" alt="Rodrigo Goes, Papi Beats - Ateliê — GO-062" loading="lazy">
+            <span class="num-badge">GO-062</span>
+            <span class="dur-badge">3.50s</span>
+            <span class="state-badge">SELECIONADO</span>
+          </div>
+          <div class="meta">
+            <div class="title"><span class="num-inline">GO-062</span> Take 062</div>
+            <div class="sub">03:16.07 · 3.50s</div>
+          </div>
+        </div>
+        <div class="card" role="button" tabindex="0" data-num="GO-063" data-val="GO-063 | 063_goes_take | 03:19.57 (2.75s)" data-search="go-063 063_goes_take 03:19.57">
+          <div class="media-wrap aspect-16-9">
+            <img src="assets/shots/goes/063_goes_take.jpg" alt="Rodrigo Goes, Papi Beats - Ateliê — GO-063" loading="lazy">
+            <span class="num-badge">GO-063</span>
+            <span class="dur-badge">2.75s</span>
+            <span class="state-badge">SELECIONADO</span>
+          </div>
+          <div class="meta">
+            <div class="title"><span class="num-inline">GO-063</span> Take 063</div>
+            <div class="sub">03:19.57 · 2.75s</div>
+          </div>
+        </div>
+        <div class="card" role="button" tabindex="0" data-num="GO-064" data-val="GO-064 | 064_goes_take | 03:22.33 (1.71s)" data-search="go-064 064_goes_take 03:22.33">
+          <div class="media-wrap aspect-16-9">
+            <img src="assets/shots/goes/064_goes_take.jpg" alt="Rodrigo Goes, Papi Beats - Ateliê — GO-064" loading="lazy">
+            <span class="num-badge">GO-064</span>
+            <span class="dur-badge">1.71s</span>
+            <span class="state-badge">SELECIONADO</span>
+          </div>
+          <div class="meta">
+            <div class="title"><span class="num-inline">GO-064</span> Take 064</div>
+            <div class="sub">03:22.33 · 1.71s</div>
+          </div>
+        </div>
+        <div class="card" role="button" tabindex="0" data-num="GO-065" data-val="GO-065 | 065_goes_take | 03:24.04 (1.71s)" data-search="go-065 065_goes_take 03:24.04">
+          <div class="media-wrap aspect-16-9">
+            <img src="assets/shots/goes/065_goes_take.jpg" alt="Rodrigo Goes, Papi Beats - Ateliê — GO-065" loading="lazy">
+            <span class="num-badge">GO-065</span>
+            <span class="dur-badge">1.71s</span>
+            <span class="state-badge">SELECIONADO</span>
+          </div>
+          <div class="meta">
+            <div class="title"><span class="num-inline">GO-065</span> Take 065</div>
+            <div class="sub">03:24.04 · 1.71s</div>
+          </div>
+        </div>
+        <div class="card" role="button" tabindex="0" data-num="GO-066" data-val="GO-066 | 066_goes_take | 03:25.75 (1.21s)" data-search="go-066 066_goes_take 03:25.75">
+          <div class="media-wrap aspect-16-9">
+            <img src="assets/shots/goes/066_goes_take.jpg" alt="Rodrigo Goes, Papi Beats - Ateliê — GO-066" loading="lazy">
+            <span class="num-badge">GO-066</span>
+            <span class="dur-badge">1.21s</span>
+            <span class="state-badge">SELECIONADO</span>
+          </div>
+          <div class="meta">
+            <div class="title"><span class="num-inline">GO-066</span> Take 066</div>
+            <div class="sub">03:25.75 · 1.21s</div>
+          </div>
+        </div>
+        <div class="card" role="button" tabindex="0" data-num="GO-067" data-val="GO-067 | 067_goes_take | 03:26.96 (1.13s)" data-search="go-067 067_goes_take 03:26.96">
+          <div class="media-wrap aspect-16-9">
+            <img src="assets/shots/goes/067_goes_take.jpg" alt="Rodrigo Goes, Papi Beats - Ateliê — GO-067" loading="lazy">
+            <span class="num-badge">GO-067</span>
+            <span class="dur-badge">1.13s</span>
+            <span class="state-badge">SELECIONADO</span>
+          </div>
+          <div class="meta">
+            <div class="title"><span class="num-inline">GO-067</span> Take 067</div>
+            <div class="sub">03:26.96 · 1.13s</div>
+          </div>
+        </div>
+        <div class="card" role="button" tabindex="0" data-num="GO-068" data-val="GO-068 | 068_goes_take | 03:28.08 (4.42s)" data-search="go-068 068_goes_take 03:28.08">
+          <div class="media-wrap aspect-16-9">
+            <img src="assets/shots/goes/068_goes_take.jpg" alt="Rodrigo Goes, Papi Beats - Ateliê — GO-068" loading="lazy">
+            <span class="num-badge">GO-068</span>
+            <span class="dur-badge">4.42s</span>
+            <span class="state-badge">SELECIONADO</span>
+          </div>
+          <div class="meta">
+            <div class="title"><span class="num-inline">GO-068</span> Take 068</div>
+            <div class="sub">03:28.08 · 4.42s</div>
+          </div>
+        </div>
+        <div class="card" role="button" tabindex="0" data-num="GO-069" data-val="GO-069 | 069_goes_take | 03:32.50 (4.42s)" data-search="go-069 069_goes_take 03:32.50">
+          <div class="media-wrap aspect-16-9">
+            <img src="assets/shots/goes/069_goes_take.jpg" alt="Rodrigo Goes, Papi Beats - Ateliê — GO-069" loading="lazy">
+            <span class="num-badge">GO-069</span>
+            <span class="dur-badge">4.42s</span>
+            <span class="state-badge">SELECIONADO</span>
+          </div>
+          <div class="meta">
+            <div class="title"><span class="num-inline">GO-069</span> Take 069</div>
+            <div class="sub">03:32.50 · 4.42s</div>
+          </div>
+        </div>
+        <div class="card" role="button" tabindex="0" data-num="GO-070" data-val="GO-070 | 070_goes_take | 03:36.93 (2.88s)" data-search="go-070 070_goes_take 03:36.93">
+          <div class="media-wrap aspect-16-9">
+            <img src="assets/shots/goes/070_goes_take.jpg" alt="Rodrigo Goes, Papi Beats - Ateliê — GO-070" loading="lazy">
+            <span class="num-badge">GO-070</span>
+            <span class="dur-badge">2.88s</span>
+            <span class="state-badge">SELECIONADO</span>
+          </div>
+          <div class="meta">
+            <div class="title"><span class="num-inline">GO-070</span> Take 070</div>
+            <div class="sub">03:36.93 · 2.88s</div>
+          </div>
+        </div>
+        <div class="card" role="button" tabindex="0" data-num="GO-071" data-val="GO-071 | 071_goes_take | 03:39.80 (16.85s)" data-search="go-071 071_goes_take 03:39.80">
+          <div class="media-wrap aspect-16-9">
+            <img src="assets/shots/goes/071_goes_take.jpg" alt="Rodrigo Goes, Papi Beats - Ateliê — GO-071" loading="lazy">
+            <span class="num-badge">GO-071</span>
+            <span class="dur-badge">16.85s</span>
+            <span class="state-badge">SELECIONADO</span>
+          </div>
+          <div class="meta">
+            <div class="title"><span class="num-inline">GO-071</span> Take 071</div>
+            <div class="sub">03:39.80 · 16.85s</div>
+          </div>
+        </div>
+    </div>
+  </main>
+  <div class="dock">
+    <span class="dock-count" id="count">0 selecionados</span>
+    <button class="btn" id="copyBtn">Copiar seleção</button>
+    <button class="btn ghost" id="clearBtn">Limpar</button>
+  </div>
+  <script>
+    const STORAGE_KEY = 'awa_guide_pick_goes';
+    const cards = Array.from(document.querySelectorAll('.card'));
+    const picked = new Set(JSON.parse(localStorage.getItem(STORAGE_KEY) || '[]'));
+
+    function syncUI() {
+      for (const c of cards) {
+        c.classList.toggle('is-picked', picked.has(c.dataset.num));
+      }
+      document.getElementById('count').textContent = picked.size + ' selecionado' + (picked.size === 1 ? '' : 's');
+      localStorage.setItem(STORAGE_KEY, JSON.stringify([...picked]));
+    }
+
+    cards.forEach(c => {
+      c.addEventListener('click', () => {
+        const num = c.dataset.num;
+        if (picked.has(num)) picked.delete(num); else picked.add(num);
+        syncUI();
+      });
+    });
+
+    document.getElementById('search').addEventListener('input', (e) => {
+      const q = e.target.value.trim().toLowerCase();
+      for (const c of cards) {
+        c.classList.toggle('hidden', q && !c.dataset.search.includes(q));
+      }
+    });
+
+    document.getElementById('copyBtn').addEventListener('click', async () => {
+      const lines = cards.filter(c => picked.has(c.dataset.num)).map(c => c.dataset.val);
+      if (!lines.length) return;
+      await navigator.clipboard.writeText(lines.join('
+'));
+      const btn = document.getElementById('copyBtn');
+      btn.textContent = 'Copiado!';
+      setTimeout(() => btn.textContent = 'Copiar seleção', 1500);
+    });
+
+    document.getElementById('clearBtn').addEventListener('click', () => {
+      picked.clear();
+      syncUI();
+    });
+
+    syncUI();
+  </script>
+</body>
+</html>

@@ -1,0 +1,2151 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ÀWA — Guia Visual · IG SESSIONS —  Ao vivo | Igor Leandro (170 Takes)</title>
+  <style>
+    :root { --bg: #050505; --card: #111; --border: #242424; --fg: #f4f4f4; --dim: #8f8f8f; --accent: #ffffff; --green: #4ade80; --pink: #ff4081; }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: var(--bg); color: var(--fg); font-family: -apple-system, BlinkMacSystemFont, "Inter", sans-serif; padding: 20px clamp(14px, 2vw, 32px) 120px; }
+    header { max-width: 2200px; margin: 0 auto 14px; border-bottom: 1px solid var(--border); padding-bottom: 14px; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 14px; align-items: flex-end; }
+    h1 { margin: 0 0 4px; font-size: 1.35rem; letter-spacing: -0.02em; }
+    p.lead { margin: 0; color: var(--dim); font-size: 0.85rem; }
+    p.lead a { color: var(--pink); text-decoration: none; }
+    p.lead a:hover { text-decoration: underline; }
+    .credits { max-width: 2200px; margin: 0 auto 18px; background: #0c0c0c; border: 1px solid #1e1e1e; border-radius: 8px; padding: 12px 14px; font-size: 0.78rem; line-height: 1.5; color: #cfcfcf; }
+    .credits summary { cursor: pointer; font-weight: 600; color: #fff; user-select: none; }
+    .credits-body { margin-top: 10px; color: #b5b5b5; }
+    .toolbar { max-width: 2200px; margin: 0 auto 18px; display: flex; flex-wrap: wrap; gap: 10px; align-items: center; justify-content: space-between; position: sticky; top: 0; z-index: 20; background: rgba(5,5,5,0.95); backdrop-filter: blur(8px); padding: 10px 0; border-bottom: 1px solid #181818; }
+    .search-input { background: #111; color: var(--fg); border: 1px solid var(--border); border-radius: 6px; padding: 7px 12px; font-size: 0.82rem; width: 260px; outline: none; }
+    .search-input:focus { border-color: #666; }
+    .btn { background: var(--accent); color: #000; border: 0; padding: 8px 14px; border-radius: 6px; font-weight: 600; cursor: pointer; font-size: 0.8rem; }
+    .btn.ghost { background: transparent; color: var(--fg); border: 1px solid var(--border); }
+    main { max-width: 2200px; margin: 0 auto; }
+    .grid-horizontal { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 12px; }
+    .card { display: block; background: var(--card); border: 2px solid var(--border); border-radius: 7px; overflow: hidden; cursor: pointer; user-select: none; transition: border-color 0.14s, background 0.14s; }
+    .card:hover { border-color: #4a4a4a; }
+    .card.hidden { display: none !important; }
+    .card.is-picked { border-color: var(--green); background: #0c1910; }
+    .media-wrap { position: relative; background: #000; overflow: hidden; aspect-ratio: 16 / 9; }
+    .media-wrap img { width: 100%; height: 100%; object-fit: cover; display: block; pointer-events: none; }
+    .num-badge { position: absolute; top: 6px; left: 6px; background: rgba(0,0,0,0.86); color: #fff; border: 1px solid rgba(255,255,255,0.24); font-family: ui-monospace, SFMono-Regular, monospace; font-size: 0.7rem; font-weight: 700; padding: 2px 6px; border-radius: 4px; }
+    .dur-badge { position: absolute; bottom: 6px; right: 6px; background: rgba(0,0,0,0.82); color: #bbb; font-family: ui-monospace, monospace; font-size: 0.64rem; padding: 2px 5px; border-radius: 4px; border: 1px solid rgba(255,255,255,0.1); }
+    .state-badge { display: none; position: absolute; bottom: 6px; left: 6px; font-family: ui-monospace, SFMono-Regular, monospace; font-size: 0.64rem; font-weight: 800; padding: 2px 7px; border-radius: 4px; background: var(--green); color: #052e16; }
+    .card.is-picked .state-badge { display: inline-block; }
+    .meta { padding: 8px 9px 10px; }
+    .title { font-size: 0.78rem; font-weight: 600; line-height: 1.25; }
+    .num-inline { font-family: ui-monospace, SFMono-Regular, monospace; color: var(--green); margin-right: 3px; }
+    .sub { margin-top: 4px; font-size: 0.65rem; color: var(--dim); font-family: ui-monospace, SFMono-Regular, monospace; }
+    .dock { position: fixed; bottom: 16px; left: 50%; transform: translateX(-50%); background: rgba(15,15,15,0.96); border: 1px solid #333; backdrop-filter: blur(10px); padding: 10px 16px; border-radius: 10px; display: flex; align-items: center; gap: 12px; z-index: 40; box-shadow: 0 10px 30px rgba(0,0,0,0.6); }
+    .dock-count { font-family: ui-monospace, SFMono-Regular, monospace; font-size: 0.82rem; color: var(--green); font-weight: 700; }
+  </style>
+</head>
+<body>
+  <header>
+    <div>
+      <h1>ÀWA — Guia Visual · IG SESSIONS —  Ao vivo | Igor Leandro</h1>
+      <p class="lead">Sensitivo Igor · 170 takes · 641.7s · <a href="https://www.youtube.com/watch?v=Q5A4r9qfs-g" target="_blank" rel="noopener">Assistir no YouTube ↗</a></p>
+    </div>
+    <input type="search" id="search" class="search-input" placeholder="Buscar take ou timecode...">
+  </header>
+  <details class="credits" open>
+    <summary>Ficha Técnica &amp; Créditos (YouTube)</summary>
+    <div class="credits-body">📍 Gravado com recursos da Lei Paulo Gustavo | Apoio: Prefeitura de Poá-SP<br><br>A Lei Complementar nº 195/2022, conhecida como Lei Paulo Gustavo, foi criada com o objetivo de incentivar a produção artística e cultural no Brasil, garantindo apoio financeiro a artistas independentes, especialmente após os impactos da pandemia. É uma homenagem ao saudoso ator e comediante Paulo Gustavo, símbolo da cultura nacional.<br><br>O IG SESSIONS é um show ao vivo e intimista, gravado no primeiro semestre de 2025 onde apresento versões especiais de músicas do meu álbum &quot;Meu Erro&quot;, além da estreia da canção inédita &quot;AMIGO DO MEU EX&quot;, uma composição autoral.<br>Todas as músicas apresentadas são de minha autoria e fazem parte da minha jornada enquanto cantor, compositor e sensitivo.<br>______________<br>👥 FICHA TÉCNICA — IG SESSIONS<br>Voz e Direção Artística: @EuIgorleandro  <br>Produção Musical: @andrehfortunato e @EuIgorleandro  <br>Direção de Vídeo: @vi.gonc <br>Videomaker: @brenoemori<br>Direção de Arte: @gabrielastano_<br>Baixo: @diego_alvesbx<br>Guitarra: @juliobravoaraujo <br>Teclado:  @andrehfortunato<br>Bateria: @juniiordrums<br>Backing vocals: @kojimagno @eucarladejesus @hey_charles<br>Backstage: @backstagedoiza<br>Captação, Mix e Master:  @andrehfortunato e @estudiomusicshop<br>Beleza: @izaiasnunes_  e @Esugbami<br>Staff: @Esugbami<br>Locação: Galpão Arthur Neto, localizado em Mogi das Cruzes.<br><br><br><br><br><br>Instagram: @euigorleandro<br>Facebook: facebook.com/igor.leandro.148</div>
+  </details>
+  <main>
+    <div class="grid-horizontal">
+        <div class="card" role="button" tabindex="0" data-num="IG-001" data-val="IG-001 | 001_ig_take | 00:00.00 (8.93s)" data-search="ig-001 001_ig_take 00:00.00">
+          <div class="media-wrap aspect-16-9">
+            <img src="assets/shots/ig/001_ig_take.jpg" alt="IG SESSIONS —  Ao vivo | Igor Leandro — IG-001" loading="lazy">
+            <span class="num-badge">IG-001</span>
+            <span class="dur-badge">8.93s</span>
+            <span class="state-badge">SELECIONADO</span>
+          </div>
+          <div class="meta">
+            <div class="title"><span class="num-inline">IG-001</span> Take 001</div>
+            <div class="sub">00:00.00 · 8.93s</div>
+          </div>
+        </div>
+        <div class="card" role="button" tabindex="0" data-num="IG-002" data-val="IG-002 | 002_ig_take | 00:08.93 (1.67s)" data-search="ig-002 002_ig_take 00:08.93">
+          <div class="media-wrap aspect-16-9">
+            <img src="assets/shots/ig/002_ig_take.jpg" alt="IG SESSIONS —  Ao vivo | Igor Leandro — IG-002" loading="lazy">
+            <span class="num-badge">IG-002</span>
+            <span class="dur-badge">1.67s</span>
+            <span class="state-badge">SELECIONADO</span>
+          </div>
+          <div class="meta">
+            <div class="title"><span class="num-inline">IG-002</span> Take 002</div>
+            <div class="sub">00:08.93 · 1.67s</div>
+          </div>
+        </div>
+        <div class="card" role="button" tabindex="0" data-num="IG-003" data-val="IG-003 | 003_ig_take | 00:10.59 (5.00s)" data-search="ig-003 003_ig_take 00:10.59">
+          <div class="media-wrap aspect-16-9">
+            <img src="assets/shots/ig/003_ig_take.jpg" alt="IG SESSIONS —  Ao vivo | Igor Leandro — IG-003" loading="lazy">
+            <span class="num-badge">IG-003</span>
+            <span class="dur-badge">5.00s</span>
+            <span class="state-badge">SELECIONADO</span>
+          </div>
+          <div class="meta">
+            <div class="title"><span class="num-inline">IG-003</span> Take 003</div>
+            <div class="sub">00:10.59 · 5.00s</div>
+          </div>
+        </div>
+        <div class="card" role="button" tabindex="0" data-num="IG-004" data-val="IG-004 | 004_ig_take | 00:15.60 (13.68s)" data-search="ig-004 004_ig_take 00:15.60">
+          <div class="media-wrap aspect-16-9">
+            <img src="assets/shots/ig/004_ig_take.jpg" alt="IG SESSIONS —  Ao vivo | Igor Leandro — IG-004" loading="lazy">
+            <span class="num-badge">IG-004</span>
+            <span class="dur-badge">13.68s</span>
+            <span class="state-badge">SELECIONADO</span>
+          </div>
+          <div class="meta">
+            <div class="title"><span class="num-inline">IG-004</span> Take 004</div>
+            <div class="sub">00:15.60 · 13.68s</div>
+          </div>
+        </div>
+        <div class="card" role="button" tabindex="0" data-num="IG-005" data-val="IG-005 | 005_ig_take | 00:29.28 (1.67s)" data-search="ig-005 005_ig_take 00:29.28">
+          <div class="media-wrap aspect-16-9">
+            <img src="assets/shots/ig/005_ig_take.jpg" alt="IG SESSIONS —  Ao vivo | Igor Leandro — IG-005" loading="lazy">
+            <span class="num-badge">IG-005</span>
+            <span class="dur-badge">1.67s</span>
+            <span class="state-badge">SELECIONADO</span>
+          </div>
+          <div class="meta">
+            <div class="title"><span class="num-inline">IG-005</span> Take 005</div>
+            <div class="sub">00:29.28 · 1.67s</div>
+          </div>
+        </div>
+        <div class="card" role="button" tabindex="0" data-num="IG-006" data-val="IG-006 | 006_ig_take | 00:30.95 (10.51s)" data-search="ig-006 006_ig_take 00:30.95">
+          <div class="media-wrap aspect-16-9">
+            <img src="assets/shots/ig/006_ig_take.jpg" alt="IG SESSIONS —  Ao vivo | Igor Leandro — IG-006" loading="lazy">
+            <span class="num-badge">IG-006</span>
+            <span class="dur-badge">10.51s</span>
+            <span class="state-badge">SELECIONADO</span>
+          </div>
+          <div class="meta">
+            <div class="title"><span class="num-inline">IG-006</span> Take 006</div>
+            <div class="sub">00:30.95 · 10.51s</div>
+          </div>
+        </div>
+        <div class="card" role="button" tabindex="0" data-num="IG-007" data-val="IG-007 | 007_ig_take | 00:41.46 (0.71s)" data-search="ig-007 007_ig_take 00:41.46">
+          <div class="media-wrap aspect-16-9">
+            <img src="assets/shots/ig/007_ig_take.jpg" alt="IG SESSIONS —  Ao vivo | Igor Leandro — IG-007" loading="lazy">
+            <span class="num-badge">IG-007</span>
+            <span class="dur-badge">0.71s</span>
+            <span class="state-badge">SELECIONADO</span>
+          </div>
+          <div class="meta">
+            <div class="title"><span class="num-inline">IG-007</span> Take 007</div>
+            <div class="sub">00:41.46 · 0.71s</div>
+          </div>
+        </div>
+        <div class="card" role="button" tabindex="0" data-num="IG-008" data-val="IG-008 | 008_ig_take | 00:42.17 (0.75s)" data-search="ig-008 008_ig_take 00:42.17">
+          <div class="media-wrap aspect-16-9">
+            <img src="assets/shots/ig/008_ig_take.jpg" alt="IG SESSIONS —  Ao vivo | Igor Leandro — IG-008" loading="lazy">
+            <span class="num-badge">IG-008</span>
+            <span class="dur-badge">0.75s</span>
+            <span class="state-badge">SELECIONADO</span>
+          </div>
+          <div class="meta">
+            <div class="title"><span class="num-inline">IG-008</span> Take 008</div>
+            <div class="sub">00:42.17 · 0.75s</div>
+          </div>
+        </div>
+        <div class="card" role="button" tabindex="0" data-num="IG-009" data-val="IG-009 | 009_ig_take | 00:42.92 (0.75s)" data-search="ig-009 009_ig_take 00:42.92">
+          <div class="media-wrap aspect-16-9">
+            <img src="assets/shots/ig/009_ig_take.jpg" alt="IG SESSIONS —  Ao vivo | Igor Leandro — IG-009" loading="lazy">
+            <span class="num-badge">IG-009</span>
+            <span class="dur-badge">0.75s</span>
+            <span class="state-badge">SELECIONADO</span>
+          </div>
+          <div class="meta">
+            <div class="title"><span class="num-inline">IG-009</span> Take 009</div>
+            <div class="sub">00:42.92 · 0.75s</div>
+          </div>
+        </div>
+        <div class="card" role="button" tabindex="0" data-num="IG-010" data-val="IG-010 | 010_ig_take | 00:43.67 (6.09s)" data-search="ig-010 010_ig_take 00:43.67">
+          <div class="media-wrap aspect-16-9">
+            <img src="assets/shots/ig/010_ig_take.jpg" alt="IG SESSIONS —  Ao vivo | Igor Leandro — IG-010" loading="lazy">
+            <span class="num-badge">IG-010</span>
+            <span class="dur-badge">6.09s</span>
+            <span class="state-badge">SELECIONADO</span>
+          </div>
+          <div class="meta">
+            <div class="title"><span class="num-inline">IG-010</span> Take 010</div>
+            <div class="sub">00:43.67 · 6.09s</div>
+          </div>
+        </div>
+        <div class="card" role="button" tabindex="0" data-num="IG-011" data-val="IG-011 | 011_ig_take | 00:49.76 (1.54s)" data-search="ig-011 011_ig_take 00:49.76">
+          <div class="media-wrap aspect-16-9">
+            <img src="assets/shots/ig/011_ig_take.jpg" alt="IG SESSIONS —  Ao vivo | Igor Leandro — IG-011" loading="lazy">
+            <span class="num-badge">IG-011</span>
+            <span class="dur-badge">1.54s</span>
+            <span class="state-badge">SELECIONADO</span>
+          </div>
+          <div class="meta">
+            <div class="title"><span class="num-inline">IG-011</span> Take 011</div>
+            <div class="sub">00:49.76 · 1.54s</div>
+          </div>
+        </div>
+        <div class="card" role="button" tabindex="0" data-num="IG-012" data-val="IG-012 | 012_ig_take | 00:51.30 (1.00s)" data-search="ig-012 012_ig_take 00:51.30">
+          <div class="media-wrap aspect-16-9">
+            <img src="assets/shots/ig/012_ig_take.jpg" alt="IG SESSIONS —  Ao vivo | Igor Leandro — IG-012" loading="lazy">
+            <span class="num-badge">IG-012</span>
+            <span class="dur-badge">1.00s</span>
+            <span class="state-badge">SELECIONADO</span>
+          </div>
+          <div class="meta">
+            <div class="title"><span class="num-inline">IG-012</span> Take 012</div>
+            <div class="sub">00:51.30 · 1.00s</div>
+          </div>
+        </div>
+        <div class="card" role="button" tabindex="0" data-num="IG-013" data-val="IG-013 | 013_ig_take | 00:52.30 (4.59s)" data-search="ig-013 013_ig_take 00:52.30">
+          <div class="media-wrap aspect-16-9">
+            <img src="assets/shots/ig/013_ig_take.jpg" alt="IG SESSIONS —  Ao vivo | Igor Leandro — IG-013" loading="lazy">
+            <span class="num-badge">IG-013</span>
+            <span class="dur-badge">4.59s</span>
+            <span class="state-badge">SELECIONADO</span>
+          </div>
+          <div class="meta">
+            <div class="title"><span class="num-inline">IG-013</span> Take 013</div>
+            <div class="sub">00:52.30 · 4.59s</div>
+          </div>
+        </div>
+        <div class="card" role="button" tabindex="0" data-num="IG-014" data-val="IG-014 | 014_ig_take | 00:56.89 (3.67s)" data-search="ig-014 014_ig_take 00:56.89">
+          <div class="media-wrap aspect-16-9">
+            <img src="assets/shots/ig/014_ig_take.jpg" alt="IG SESSIONS —  Ao vivo | Igor Leandro — IG-014" loading="lazy">
+            <span class="num-badge">IG-014</span>
+            <span class="dur-badge">3.67s</span>
+            <span class="state-badge">SELECIONADO</span>
+          </div>
+          <div class="meta">
+            <div class="title"><span class="num-inline">IG-014</span> Take 014</div>
+            <div class="sub">00:56.89 · 3.67s</div>
+          </div>
+        </div>
+        <div class="card" role="button" tabindex="0" data-num="IG-015" data-val="IG-015 | 015_ig_take | 01:00.56 (2.13s)" data-search="ig-015 015_ig_take 01:00.56">
+          <div class="media-wrap aspect-16-9">
+            <img src="assets/shots/ig/015_ig_take.jpg" alt="IG SESSIONS —  Ao vivo | Igor Leandro — IG-015" loading="lazy">
+            <span class="num-badge">IG-015</span>
+            <span class="dur-badge">2.13s</span>
+            <span class="state-badge">SELECIONADO</span>
+          </div>
+          <div class="meta">
+            <div class="title"><span class="num-inline">IG-015</span> Take 015</div>
+            <div class="sub">01:00.56 · 2.13s</div>
+          </div>
+        </div>
+        <div class="card" role="button" tabindex="0" data-num="IG-016" data-val="IG-016 | 016_ig_take | 01:02.69 (0.71s)" data-search="ig-016 016_ig_take 01:02.69">
+          <div class="media-wrap aspect-16-9">
+            <img src="assets/shots/ig/016_ig_take.jpg" alt="IG SESSIONS —  Ao vivo | Igor Leandro — IG-016" loading="lazy">
+            <span class="num-badge">IG-016</span>
+            <span class="dur-badge">0.71s</span>
+            <span class="state-badge">SELECIONADO</span>
+          </div>
+          <div class="meta">
+            <div class="title"><span class="num-inline">IG-016</span> Take 016</div>
+            <div class="sub">01:02.69 · 0.71s</div>
+          </div>
+        </div>
+        <div class="card" role="button" tabindex="0" data-num="IG-017" data-val="IG-017 | 017_ig_take | 01:03.40 (0.71s)" data-search="ig-017 017_ig_take 01:03.40">
+          <div class="media-wrap aspect-16-9">
+            <img src="assets/shots/ig/017_ig_take.jpg" alt="IG SESSIONS —  Ao vivo | Igor Leandro — IG-017" loading="lazy">
+            <span class="num-badge">IG-017</span>
+            <span class="dur-badge">0.71s</span>
+            <span class="state-badge">SELECIONADO</span>
+          </div>
+          <div class="meta">
+            <div class="title"><span class="num-inline">IG-017</span> Take 017</div>
+            <div class="sub">01:03.40 · 0.71s</div>
+          </div>
+        </div>
+        <div class="card" role="button" tabindex="0" data-num="IG-018" data-val="IG-018 | 018_ig_take | 01:04.11 (0.42s)" data-search="ig-018 018_ig_take 01:04.11">
+          <div class="media-wrap aspect-16-9">
+            <img src="assets/shots/ig/018_ig_take.jpg" alt="IG SESSIONS —  Ao vivo | Igor Leandro — IG-018" loading="lazy">
+            <span class="num-badge">IG-018</span>
+            <span class="dur-badge">0.42s</span>
+            <span class="state-badge">SELECIONADO</span>
+          </div>
+          <div class="meta">
+            <div class="title"><span class="num-inline">IG-018</span> Take 018</div>
+            <div class="sub">01:04.11 · 0.42s</div>
+          </div>
+        </div>
+        <div class="card" role="button" tabindex="0" data-num="IG-019" data-val="IG-019 | 019_ig_take | 01:04.52 (0.50s)" data-search="ig-019 019_ig_take 01:04.52">
+          <div class="media-wrap aspect-16-9">
+            <img src="assets/shots/ig/019_ig_take.jpg" alt="IG SESSIONS —  Ao vivo | Igor Leandro — IG-019" loading="lazy">
+            <span class="num-badge">IG-019</span>
+            <span class="dur-badge">0.50s</span>
+            <span class="state-badge">SELECIONADO</span>
+          </div>
+          <div class="meta">
+            <div class="title"><span class="num-inline">IG-019</span> Take 019</div>
+            <div class="sub">01:04.52 · 0.50s</div>
+          </div>
+        </div>
+        <div class="card" role="button" tabindex="0" data-num="IG-020" data-val="IG-020 | 020_ig_take | 01:05.02 (0.46s)" data-search="ig-020 020_ig_take 01:05.02">
+          <div class="media-wrap aspect-16-9">
+            <img src="assets/shots/ig/020_ig_take.jpg" alt="IG SESSIONS —  Ao vivo | Igor Leandro — IG-020" loading="lazy">
+            <span class="num-badge">IG-020</span>
+            <span class="dur-badge">0.46s</span>
+            <span class="state-badge">SELECIONADO</span>
+          </div>
+          <div class="meta">
+            <div class="title"><span class="num-inline">IG-020</span> Take 020</div>
+            <div class="sub">01:05.02 · 0.46s</div>
+          </div>
+        </div>
+        <div class="card" role="button" tabindex="0" data-num="IG-021" data-val="IG-021 | 021_ig_take | 01:05.48 (5.42s)" data-search="ig-021 021_ig_take 01:05.48">
+          <div class="media-wrap aspect-16-9">
+            <img src="assets/shots/ig/021_ig_take.jpg" alt="IG SESSIONS —  Ao vivo | Igor Leandro — IG-021" loading="lazy">
+            <span class="num-badge">IG-021</span>
+            <span class="dur-badge">5.42s</span>
+            <span class="state-badge">SELECIONADO</span>
+          </div>
+          <div class="meta">
+            <div class="title"><span class="num-inline">IG-021</span> Take 021</div>
+            <div class="sub">01:05.48 · 5.42s</div>
+          </div>
+        </div>
+        <div class="card" role="button" tabindex="0" data-num="IG-022" data-val="IG-022 | 022_ig_take | 01:10.90 (0.67s)" data-search="ig-022 022_ig_take 01:10.90">
+          <div class="media-wrap aspect-16-9">
+            <img src="assets/shots/ig/022_ig_take.jpg" alt="IG SESSIONS —  Ao vivo | Igor Leandro — IG-022" loading="lazy">
+            <span class="num-badge">IG-022</span>
+            <span class="dur-badge">0.67s</span>
+            <span class="state-badge">SELECIONADO</span>
+          </div>
+          <div class="meta">
+            <div class="title"><span class="num-inline">IG-022</span> Take 022</div>
+            <div class="sub">01:10.90 · 0.67s</div>
+          </div>
+        </div>
+        <div class="card" role="button" tabindex="0" data-num="IG-023" data-val="IG-023 | 023_ig_take | 01:11.57 (1.79s)" data-search="ig-023 023_ig_take 01:11.57">
+          <div class="media-wrap aspect-16-9">
+            <img src="assets/shots/ig/023_ig_take.jpg" alt="IG SESSIONS —  Ao vivo | Igor Leandro — IG-023" loading="lazy">
+            <span class="num-badge">IG-023</span>
+            <span class="dur-badge">1.79s</span>
+            <span class="state-badge">SELECIONADO</span>
+          </div>
+          <div class="meta">
+            <div class="title"><span class="num-inline">IG-023</span> Take 023</div>
+            <div class="sub">01:11.57 · 1.79s</div>
+          </div>
+        </div>
+        <div class="card" role="button" tabindex="0" data-num="IG-024" data-val="IG-024 | 024_ig_take | 01:13.36 (1.25s)" data-search="ig-024 024_ig_take 01:13.36">
+          <div class="media-wrap aspect-16-9">
+            <img src="assets/shots/ig/024_ig_take.jpg" alt="IG SESSIONS —  Ao vivo | Igor Leandro — IG-024" loading="lazy">
+            <span class="num-badge">IG-024</span>
+            <span class="dur-badge">1.25s</span>
+            <span class="state-badge">SELECIONADO</span>
+          </div>
+          <div class="meta">
+            <div class="title"><span class="num-inline">IG-024</span> Take 024</div>
+            <div class="sub">01:13.36 · 1.25s</div>
+          </div>
+        </div>
+        <div class="card" role="button" tabindex="0" data-num="IG-025" data-val="IG-025 | 025_ig_take | 01:14.62 (1.92s)" data-search="ig-025 025_ig_take 01:14.62">
+          <div class="media-wrap aspect-16-9">
+            <img src="assets/shots/ig/025_ig_take.jpg" alt="IG SESSIONS —  Ao vivo | Igor Leandro — IG-025" loading="lazy">
+            <span class="num-badge">IG-025</span>
+            <span class="dur-badge">1.92s</span>
+            <span class="state-badge">SELECIONADO</span>
+          </div>
+          <div class="meta">
+            <div class="title"><span class="num-inline">IG-025</span> Take 025</div>
+            <div class="sub">01:14.62 · 1.92s</div>
+          </div>
+        </div>
+        <div class="card" role="button" tabindex="0" data-num="IG-026" data-val="IG-026 | 026_ig_take | 01:16.53 (1.71s)" data-search="ig-026 026_ig_take 01:16.53">
+          <div class="media-wrap aspect-16-9">
+            <img src="assets/shots/ig/026_ig_take.jpg" alt="IG SESSIONS —  Ao vivo | Igor Leandro — IG-026" loading="lazy">
+            <span class="num-badge">IG-026</span>
+            <span class="dur-badge">1.71s</span>
+            <span class="state-badge">SELECIONADO</span>
+          </div>
+          <div class="meta">
+            <div class="title"><span class="num-inline">IG-026</span> Take 026</div>
+            <div class="sub">01:16.53 · 1.71s</div>
+          </div>
+        </div>
+        <div class="card" role="button" tabindex="0" data-num="IG-027" data-val="IG-027 | 027_ig_take | 01:18.25 (1.88s)" data-search="ig-027 027_ig_take 01:18.25">
+          <div class="media-wrap aspect-16-9">
+            <img src="assets/shots/ig/027_ig_take.jpg" alt="IG SESSIONS —  Ao vivo | Igor Leandro — IG-027" loading="lazy">
+            <span class="num-badge">IG-027</span>
+            <span class="dur-badge">1.88s</span>
+            <span class="state-badge">SELECIONADO</span>
+          </div>
+          <div class="meta">
+            <div class="title"><span class="num-inline">IG-027</span> Take 027</div>
+            <div class="sub">01:18.25 · 1.88s</div>
+          </div>
+        </div>
+        <div class="card" role="button" tabindex="0" data-num="IG-028" data-val="IG-028 | 028_ig_take | 01:20.12 (5.55s)" data-search="ig-028 028_ig_take 01:20.12">
+          <div class="media-wrap aspect-16-9">
+            <img src="assets/shots/ig/028_ig_take.jpg" alt="IG SESSIONS —  Ao vivo | Igor Leandro — IG-028" loading="lazy">
+            <span class="num-badge">IG-028</span>
+            <span class="dur-badge">5.55s</span>
+            <span class="state-badge">SELECIONADO</span>
+          </div>
+          <div class="meta">
+            <div class="title"><span class="num-inline">IG-028</span> Take 028</div>
+            <div class="sub">01:20.12 · 5.55s</div>
+          </div>
+        </div>
+        <div class="card" role="button" tabindex="0" data-num="IG-029" data-val="IG-029 | 029_ig_take | 01:25.67 (1.79s)" data-search="ig-029 029_ig_take 01:25.67">
+          <div class="media-wrap aspect-16-9">
+            <img src="assets/shots/ig/029_ig_take.jpg" alt="IG SESSIONS —  Ao vivo | Igor Leandro — IG-029" loading="lazy">
+            <span class="num-badge">IG-029</span>
+            <span class="dur-badge">1.79s</span>
+            <span class="state-badge">SELECIONADO</span>
+          </div>
+          <div class="meta">
+            <div class="title"><span class="num-inline">IG-029</span> Take 029</div>
+            <div class="sub">01:25.67 · 1.79s</div>
+          </div>
+        </div>
+        <div class="card" role="button" tabindex="0" data-num="IG-030" data-val="IG-030 | 030_ig_take | 01:27.46 (1.63s)" data-search="ig-030 030_ig_take 01:27.46">
+          <div class="media-wrap aspect-16-9">
+            <img src="assets/shots/ig/030_ig_take.jpg" alt="IG SESSIONS —  Ao vivo | Igor Leandro — IG-030" loading="lazy">
+            <span class="num-badge">IG-030</span>
+            <span class="dur-badge">1.63s</span>
+            <span class="state-badge">SELECIONADO</span>
+          </div>
+          <div class="meta">
+            <div class="title"><span class="num-inline">IG-030</span> Take 030</div>
+            <div class="sub">01:27.46 · 1.63s</div>
+          </div>
+        </div>
+        <div class="card" role="button" tabindex="0" data-num="IG-031" data-val="IG-031 | 031_ig_take | 01:29.09 (1.71s)" data-search="ig-031 031_ig_take 01:29.09">
+          <div class="media-wrap aspect-16-9">
+            <img src="assets/shots/ig/031_ig_take.jpg" alt="IG SESSIONS —  Ao vivo | Igor Leandro — IG-031" loading="lazy">
+            <span class="num-badge">IG-031</span>
+            <span class="dur-badge">1.71s</span>
+            <span class="state-badge">SELECIONADO</span>
+          </div>
+          <div class="meta">
+            <div class="title"><span class="num-inline">IG-031</span> Take 031</div>
+            <div class="sub">01:29.09 · 1.71s</div>
+          </div>
+        </div>
+        <div class="card" role="button" tabindex="0" data-num="IG-032" data-val="IG-032 | 032_ig_take | 01:30.80 (1.71s)" data-search="ig-032 032_ig_take 01:30.80">
+          <div class="media-wrap aspect-16-9">
+            <img src="assets/shots/ig/032_ig_take.jpg" alt="IG SESSIONS —  Ao vivo | Igor Leandro — IG-032" loading="lazy">
+            <span class="num-badge">IG-032</span>
+            <span class="dur-badge">1.71s</span>
+            <span class="state-badge">SELECIONADO</span>
+          </div>
+          <div class="meta">
+            <div class="title"><span class="num-inline">IG-032</span> Take 032</div>
+            <div class="sub">01:30.80 · 1.71s</div>
+          </div>
+        </div>
+        <div class="card" role="button" tabindex="0" data-num="IG-033" data-val="IG-033 | 033_ig_take | 01:32.51 (2.75s)" data-search="ig-033 033_ig_take 01:32.51">
+          <div class="media-wrap aspect-16-9">
+            <img src="assets/shots/ig/033_ig_take.jpg" alt="IG SESSIONS —  Ao vivo | Igor Leandro — IG-033" loading="lazy">
+            <span class="num-badge">IG-033</span>
+            <span class="dur-badge">2.75s</span>
+            <span class="state-badge">SELECIONADO</span>
+          </div>
+          <div class="meta">
+            <div class="title"><span class="num-inline">IG-033</span> Take 033</div>
+            <div class="sub">01:32.51 · 2.75s</div>
+          </div>
+        </div>
+        <div class="card" role="button" tabindex="0" data-num="IG-034" data-val="IG-034 | 034_ig_take | 01:35.26 (4.25s)" data-search="ig-034 034_ig_take 01:35.26">
+          <div class="media-wrap aspect-16-9">
+            <img src="assets/shots/ig/034_ig_take.jpg" alt="IG SESSIONS —  Ao vivo | Igor Leandro — IG-034" loading="lazy">
+            <span class="num-badge">IG-034</span>
+            <span class="dur-badge">4.25s</span>
+            <span class="state-badge">SELECIONADO</span>
+          </div>
+          <div class="meta">
+            <div class="title"><span class="num-inline">IG-034</span> Take 034</div>
+            <div class="sub">01:35.26 · 4.25s</div>
+          </div>
+        </div>
+        <div class="card" role="button" tabindex="0" data-num="IG-035" data-val="IG-035 | 035_ig_take | 01:39.52 (12.10s)" data-search="ig-035 035_ig_take 01:39.52">
+          <div class="media-wrap aspect-16-9">
+            <img src="assets/shots/ig/035_ig_take.jpg" alt="IG SESSIONS —  Ao vivo | Igor Leandro — IG-035" loading="lazy">
+            <span class="num-badge">IG-035</span>
+            <span class="dur-badge">12.10s</span>
+            <span class="state-badge">SELECIONADO</span>
+          </div>
+          <div class="meta">
+            <div class="title"><span class="num-inline">IG-035</span> Take 035</div>
+            <div class="sub">01:39.52 · 12.10s</div>
+          </div>
+        </div>
+        <div class="card" role="button" tabindex="0" data-num="IG-036" data-val="IG-036 | 036_ig_take | 01:51.61 (8.22s)" data-search="ig-036 036_ig_take 01:51.61">
+          <div class="media-wrap aspect-16-9">
+            <img src="assets/shots/ig/036_ig_take.jpg" alt="IG SESSIONS —  Ao vivo | Igor Leandro — IG-036" loading="lazy">
+            <span class="num-badge">IG-036</span>
+            <span class="dur-badge">8.22s</span>
+            <span class="state-badge">SELECIONADO</span>
+          </div>
+          <div class="meta">
+            <div class="title"><span class="num-inline">IG-036</span> Take 036</div>
+            <div class="sub">01:51.61 · 8.22s</div>
+          </div>
+        </div>
+        <div class="card" role="button" tabindex="0" data-num="IG-037" data-val="IG-037 | 037_ig_take | 01:59.83 (6.13s)" data-search="ig-037 037_ig_take 01:59.83">
+          <div class="media-wrap aspect-16-9">
+            <img src="assets/shots/ig/037_ig_take.jpg" alt="IG SESSIONS —  Ao vivo | Igor Leandro — IG-037" loading="lazy">
+            <span class="num-badge">IG-037</span>
+            <span class="dur-badge">6.13s</span>
+            <span class="state-badge">SELECIONADO</span>
+          </div>
+          <div class="meta">
+            <div class="title"><span class="num-inline">IG-037</span> Take 037</div>
+            <div class="sub">01:59.83 · 6.13s</div>
+          </div>
+        </div>
+        <div class="card" role="button" tabindex="0" data-num="IG-038" data-val="IG-038 | 038_ig_take | 02:05.96 (1.58s)" data-search="ig-038 038_ig_take 02:05.96">
+          <div class="media-wrap aspect-16-9">
+            <img src="assets/shots/ig/038_ig_take.jpg" alt="IG SESSIONS —  Ao vivo | Igor Leandro — IG-038" loading="lazy">
+            <span class="num-badge">IG-038</span>
+            <span class="dur-badge">1.58s</span>
+            <span class="state-badge">SELECIONADO</span>
+          </div>
+          <div class="meta">
+            <div class="title"><span class="num-inline">IG-038</span> Take 038</div>
+            <div class="sub">02:05.96 · 1.58s</div>
+          </div>
+        </div>
+        <div class="card" role="button" tabindex="0" data-num="IG-039" data-val="IG-039 | 039_ig_take | 02:07.54 (4.17s)" data-search="ig-039 039_ig_take 02:07.54">
+          <div class="media-wrap aspect-16-9">
+            <img src="assets/shots/ig/039_ig_take.jpg" alt="IG SESSIONS —  Ao vivo | Igor Leandro — IG-039" loading="lazy">
+            <span class="num-badge">IG-039</span>
+            <span class="dur-badge">4.17s</span>
+            <span class="state-badge">SELECIONADO</span>
+          </div>
+          <div class="meta">
+            <div class="title"><span class="num-inline">IG-039</span> Take 039</div>
+            <div class="sub">02:07.54 · 4.17s</div>
+          </div>
+        </div>
+        <div class="card" role="button" tabindex="0" data-num="IG-040" data-val="IG-040 | 040_ig_take | 02:11.72 (1.17s)" data-search="ig-040 040_ig_take 02:11.72">
+          <div class="media-wrap aspect-16-9">
+            <img src="assets/shots/ig/040_ig_take.jpg" alt="IG SESSIONS —  Ao vivo | Igor Leandro — IG-040" loading="lazy">
+            <span class="num-badge">IG-040</span>
+            <span class="dur-badge">1.17s</span>
+            <span class="state-badge">SELECIONADO</span>
+          </div>
+          <div class="meta">
+            <div class="title"><span class="num-inline">IG-040</span> Take 040</div>
+            <div class="sub">02:11.72 · 1.17s</div>
+          </div>
+        </div>
+        <div class="card" role="button" tabindex="0" data-num="IG-041" data-val="IG-041 | 041_ig_take | 02:12.88 (2.33s)" data-search="ig-041 041_ig_take 02:12.88">
+          <div class="media-wrap aspect-16-9">
+            <img src="assets/shots/ig/041_ig_take.jpg" alt="IG SESSIONS —  Ao vivo | Igor Leandro — IG-041" loading="lazy">
+            <span class="num-badge">IG-041</span>
+            <span class="dur-badge">2.33s</span>
+            <span class="state-badge">SELECIONADO</span>
+          </div>
+          <div class="meta">
+            <div class="title"><span class="num-inline">IG-041</span> Take 041</div>
+            <div class="sub">02:12.88 · 2.33s</div>
+          </div>
+        </div>
+        <div class="card" role="button" tabindex="0" data-num="IG-042" data-val="IG-042 | 042_ig_take | 02:15.22 (3.38s)" data-search="ig-042 042_ig_take 02:15.22">
+          <div class="media-wrap aspect-16-9">
+            <img src="assets/shots/ig/042_ig_take.jpg" alt="IG SESSIONS —  Ao vivo | Igor Leandro — IG-042" loading="lazy">
+            <span class="num-badge">IG-042</span>
+            <span class="dur-badge">3.38s</span>
+            <span class="state-badge">SELECIONADO</span>
+          </div>
+          <div class="meta">
+            <div class="title"><span class="num-inline">IG-042</span> Take 042</div>
+            <div class="sub">02:15.22 · 3.38s</div>
+          </div>
+        </div>
+        <div class="card" role="button" tabindex="0" data-num="IG-043" data-val="IG-043 | 043_ig_take | 02:18.60 (2.21s)" data-search="ig-043 043_ig_take 02:18.60">
+          <div class="media-wrap aspect-16-9">
+            <img src="assets/shots/ig/043_ig_take.jpg" alt="IG SESSIONS —  Ao vivo | Igor Leandro — IG-043" loading="lazy">
+            <span class="num-badge">IG-043</span>
+            <span class="dur-badge">2.21s</span>
+            <span class="state-badge">SELECIONADO</span>
+          </div>
+          <div class="meta">
+            <div class="title"><span class="num-inline">IG-043</span> Take 043</div>
+            <div class="sub">02:18.60 · 2.21s</div>
+          </div>
+        </div>
+        <div class="card" role="button" tabindex="0" data-num="IG-044" data-val="IG-044 | 044_ig_take | 02:20.81 (3.46s)" data-search="ig-044 044_ig_take 02:20.81">
+          <div class="media-wrap aspect-16-9">
+            <img src="assets/shots/ig/044_ig_take.jpg" alt="IG SESSIONS —  Ao vivo | Igor Leandro — IG-044" loading="lazy">
+            <span class="num-badge">IG-044</span>
+            <span class="dur-badge">3.46s</span>
+            <span class="state-badge">SELECIONADO</span>
+          </div>
+          <div class="meta">
+            <div class="title"><span class="num-inline">IG-044</span> Take 044</div>
+            <div class="sub">02:20.81 · 3.46s</div>
+          </div>
+        </div>
+        <div class="card" role="button" tabindex="0" data-num="IG-045" data-val="IG-045 | 045_ig_take | 02:24.27 (0.71s)" data-search="ig-045 045_ig_take 02:24.27">
+          <div class="media-wrap aspect-16-9">
+            <img src="assets/shots/ig/045_ig_take.jpg" alt="IG SESSIONS —  Ao vivo | Igor Leandro — IG-045" loading="lazy">
+            <span class="num-badge">IG-045</span>
+            <span class="dur-badge">0.71s</span>
+            <span class="state-badge">SELECIONADO</span>
+          </div>
+          <div class="meta">
+            <div class="title"><span class="num-inline">IG-045</span> Take 045</div>
+            <div class="sub">02:24.27 · 0.71s</div>
+          </div>
+        </div>
+        <div class="card" role="button" tabindex="0" data-num="IG-046" data-val="IG-046 | 046_ig_take | 02:24.98 (5.25s)" data-search="ig-046 046_ig_take 02:24.98">
+          <div class="media-wrap aspect-16-9">
+            <img src="assets/shots/ig/046_ig_take.jpg" alt="IG SESSIONS —  Ao vivo | Igor Leandro — IG-046" loading="lazy">
+            <span class="num-badge">IG-046</span>
+            <span class="dur-badge">5.25s</span>
+            <span class="state-badge">SELECIONADO</span>
+          </div>
+          <div class="meta">
+            <div class="title"><span class="num-inline">IG-046</span> Take 046</div>
+            <div class="sub">02:24.98 · 5.25s</div>
+          </div>
+        </div>
+        <div class="card" role="button" tabindex="0" data-num="IG-047" data-val="IG-047 | 047_ig_take | 02:30.23 (4.55s)" data-search="ig-047 047_ig_take 02:30.23">
+          <div class="media-wrap aspect-16-9">
+            <img src="assets/shots/ig/047_ig_take.jpg" alt="IG SESSIONS —  Ao vivo | Igor Leandro — IG-047" loading="lazy">
+            <span class="num-badge">IG-047</span>
+            <span class="dur-badge">4.55s</span>
+            <span class="state-badge">SELECIONADO</span>
+          </div>
+          <div class="meta">
+            <div class="title"><span class="num-inline">IG-047</span> Take 047</div>
+            <div class="sub">02:30.23 · 4.55s</div>
+          </div>
+        </div>
+        <div class="card" role="button" tabindex="0" data-num="IG-048" data-val="IG-048 | 048_ig_take | 02:34.78 (2.84s)" data-search="ig-048 048_ig_take 02:34.78">
+          <div class="media-wrap aspect-16-9">
+            <img src="assets/shots/ig/048_ig_take.jpg" alt="IG SESSIONS —  Ao vivo | Igor Leandro — IG-048" loading="lazy">
+            <span class="num-badge">IG-048</span>
+            <span class="dur-badge">2.84s</span>
+            <span class="state-badge">SELECIONADO</span>
+          </div>
+          <div class="meta">
+            <div class="title"><span class="num-inline">IG-048</span> Take 048</div>
+            <div class="sub">02:34.78 · 2.84s</div>
+          </div>
+        </div>
+        <div class="card" role="button" tabindex="0" data-num="IG-049" data-val="IG-049 | 049_ig_take | 02:37.62 (1.88s)" data-search="ig-049 049_ig_take 02:37.62">
+          <div class="media-wrap aspect-16-9">
+            <img src="assets/shots/ig/049_ig_take.jpg" alt="IG SESSIONS —  Ao vivo | Igor Leandro — IG-049" loading="lazy">
+            <span class="num-badge">IG-049</span>
+            <span class="dur-badge">1.88s</span>
+            <span class="state-badge">SELECIONADO</span>
+          </div>
+          <div class="meta">
+            <div class="title"><span class="num-inline">IG-049</span> Take 049</div>
+            <div class="sub">02:37.62 · 1.88s</div>
+          </div>
+        </div>
+        <div class="card" role="button" tabindex="0" data-num="IG-050" data-val="IG-050 | 050_ig_take | 02:39.49 (1.83s)" data-search="ig-050 050_ig_take 02:39.49">
+          <div class="media-wrap aspect-16-9">
+            <img src="assets/shots/ig/050_ig_take.jpg" alt="IG SESSIONS —  Ao vivo | Igor Leandro — IG-050" loading="lazy">
+            <span class="num-badge">IG-050</span>
+            <span class="dur-badge">1.83s</span>
+            <span class="state-badge">SELECIONADO</span>
+          </div>
+          <div class="meta">
+            <div class="title"><span class="num-inline">IG-050</span> Take 050</div>
+            <div class="sub">02:39.49 · 1.83s</div>
+          </div>
+        </div>
+        <div class="card" role="button" tabindex="0" data-num="IG-051" data-val="IG-051 | 051_ig_take | 02:41.33 (5.88s)" data-search="ig-051 051_ig_take 02:41.33">
+          <div class="media-wrap aspect-16-9">
+            <img src="assets/shots/ig/051_ig_take.jpg" alt="IG SESSIONS —  Ao vivo | Igor Leandro — IG-051" loading="lazy">
+            <span class="num-badge">IG-051</span>
+            <span class="dur-badge">5.88s</span>
+            <span class="state-badge">SELECIONADO</span>
+          </div>
+          <div class="meta">
+            <div class="title"><span class="num-inline">IG-051</span> Take 051</div>
+            <div class="sub">02:41.33 · 5.88s</div>
+          </div>
+        </div>
+        <div class="card" role="button" tabindex="0" data-num="IG-052" data-val="IG-052 | 052_ig_take | 02:47.21 (3.29s)" data-search="ig-052 052_ig_take 02:47.21">
+          <div class="media-wrap aspect-16-9">
+            <img src="assets/shots/ig/052_ig_take.jpg" alt="IG SESSIONS —  Ao vivo | Igor Leandro — IG-052" loading="lazy">
+            <span class="num-badge">IG-052</span>
+            <span class="dur-badge">3.29s</span>
+            <span class="state-badge">SELECIONADO</span>
+          </div>
+          <div class="meta">
+            <div class="title"><span class="num-inline">IG-052</span> Take 052</div>
+            <div class="sub">02:47.21 · 3.29s</div>
+          </div>
+        </div>
+        <div class="card" role="button" tabindex="0" data-num="IG-053" data-val="IG-053 | 053_ig_take | 02:50.50 (1.17s)" data-search="ig-053 053_ig_take 02:50.50">
+          <div class="media-wrap aspect-16-9">
+            <img src="assets/shots/ig/053_ig_take.jpg" alt="IG SESSIONS —  Ao vivo | Igor Leandro — IG-053" loading="lazy">
+            <span class="num-badge">IG-053</span>
+            <span class="dur-badge">1.17s</span>
+            <span class="state-badge">SELECIONADO</span>
+          </div>
+          <div class="meta">
+            <div class="title"><span class="num-inline">IG-053</span> Take 053</div>
+            <div class="sub">02:50.50 · 1.17s</div>
+          </div>
+        </div>
+        <div class="card" role="button" tabindex="0" data-num="IG-054" data-val="IG-054 | 054_ig_take | 02:51.67 (7.47s)" data-search="ig-054 054_ig_take 02:51.67">
+          <div class="media-wrap aspect-16-9">
+            <img src="assets/shots/ig/054_ig_take.jpg" alt="IG SESSIONS —  Ao vivo | Igor Leandro — IG-054" loading="lazy">
+            <span class="num-badge">IG-054</span>
+            <span class="dur-badge">7.47s</span>
+            <span class="state-badge">SELECIONADO</span>
+          </div>
+          <div class="meta">
+            <div class="title"><span class="num-inline">IG-054</span> Take 054</div>
+            <div class="sub">02:51.67 · 7.47s</div>
+          </div>
+        </div>
+        <div class="card" role="button" tabindex="0" data-num="IG-055" data-val="IG-055 | 055_ig_take | 02:59.14 (6.38s)" data-search="ig-055 055_ig_take 02:59.14">
+          <div class="media-wrap aspect-16-9">
+            <img src="assets/shots/ig/055_ig_take.jpg" alt="IG SESSIONS —  Ao vivo | Igor Leandro — IG-055" loading="lazy">
+            <span class="num-badge">IG-055</span>
+            <span class="dur-badge">6.38s</span>
+            <span class="state-badge">SELECIONADO</span>
+          </div>
+          <div class="meta">
+            <div class="title"><span class="num-inline">IG-055</span> Take 055</div>
+            <div class="sub">02:59.14 · 6.38s</div>
+          </div>
+        </div>
+        <div class="card" role="button" tabindex="0" data-num="IG-056" data-val="IG-056 | 056_ig_take | 03:05.52 (2.13s)" data-search="ig-056 056_ig_take 03:05.52">
+          <div class="media-wrap aspect-16-9">
+            <img src="assets/shots/ig/056_ig_take.jpg" alt="IG SESSIONS —  Ao vivo | Igor Leandro — IG-056" loading="lazy">
+            <span class="num-badge">IG-056</span>
+            <span class="dur-badge">2.13s</span>
+            <span class="state-badge">SELECIONADO</span>
+          </div>
+          <div class="meta">
+            <div class="title"><span class="num-inline">IG-056</span> Take 056</div>
+            <div class="sub">03:05.52 · 2.13s</div>
+          </div>
+        </div>
+        <div class="card" role="button" tabindex="0" data-num="IG-057" data-val="IG-057 | 057_ig_take | 03:07.65 (12.26s)" data-search="ig-057 057_ig_take 03:07.65">
+          <div class="media-wrap aspect-16-9">
+            <img src="assets/shots/ig/057_ig_take.jpg" alt="IG SESSIONS —  Ao vivo | Igor Leandro — IG-057" loading="lazy">
+            <span class="num-badge">IG-057</span>
+            <span class="dur-badge">12.26s</span>
+            <span class="state-badge">SELECIONADO</span>
+          </div>
+          <div class="meta">
+            <div class="title"><span class="num-inline">IG-057</span> Take 057</div>
+            <div class="sub">03:07.65 · 12.26s</div>
+          </div>
+        </div>
+        <div class="card" role="button" tabindex="0" data-num="IG-058" data-val="IG-058 | 058_ig_take | 03:19.91 (1.83s)" data-search="ig-058 058_ig_take 03:19.91">
+          <div class="media-wrap aspect-16-9">
+            <img src="assets/shots/ig/058_ig_take.jpg" alt="IG SESSIONS —  Ao vivo | Igor Leandro — IG-058" loading="lazy">
+            <span class="num-badge">IG-058</span>
+            <span class="dur-badge">1.83s</span>
+            <span class="state-badge">SELECIONADO</span>
+          </div>
+          <div class="meta">
+            <div class="title"><span class="num-inline">IG-058</span> Take 058</div>
+            <div class="sub">03:19.91 · 1.83s</div>
+          </div>
+        </div>
+        <div class="card" role="button" tabindex="0" data-num="IG-059" data-val="IG-059 | 059_ig_take | 03:21.74 (1.25s)" data-search="ig-059 059_ig_take 03:21.74">
+          <div class="media-wrap aspect-16-9">
+            <img src="assets/shots/ig/059_ig_take.jpg" alt="IG SESSIONS —  Ao vivo | Igor Leandro — IG-059" loading="lazy">
+            <span class="num-badge">IG-059</span>
+            <span class="dur-badge">1.25s</span>
+            <span class="state-badge">SELECIONADO</span>
+          </div>
+          <div class="meta">
+            <div class="title"><span class="num-inline">IG-059</span> Take 059</div>
+            <div class="sub">03:21.74 · 1.25s</div>
+          </div>
+        </div>
+        <div class="card" role="button" tabindex="0" data-num="IG-060" data-val="IG-060 | 060_ig_take | 03:22.99 (1.42s)" data-search="ig-060 060_ig_take 03:22.99">
+          <div class="media-wrap aspect-16-9">
+            <img src="assets/shots/ig/060_ig_take.jpg" alt="IG SESSIONS —  Ao vivo | Igor Leandro — IG-060" loading="lazy">
+            <span class="num-badge">IG-060</span>
+            <span class="dur-badge">1.42s</span>
+            <span class="state-badge">SELECIONADO</span>
+          </div>
+          <div class="meta">
+            <div class="title"><span class="num-inline">IG-060</span> Take 060</div>
+            <div class="sub">03:22.99 · 1.42s</div>
+          </div>
+        </div>
+        <div class="card" role="button" tabindex="0" data-num="IG-061" data-val="IG-061 | 061_ig_take | 03:24.41 (9.34s)" data-search="ig-061 061_ig_take 03:24.41">
+          <div class="media-wrap aspect-16-9">
+            <img src="assets/shots/ig/061_ig_take.jpg" alt="IG SESSIONS —  Ao vivo | Igor Leandro — IG-061" loading="lazy">
+            <span class="num-badge">IG-061</span>
+            <span class="dur-badge">9.34s</span>
+            <span class="state-badge">SELECIONADO</span>
+          </div>
+          <div class="meta">
+            <div class="title"><span class="num-inline">IG-061</span> Take 061</div>
+            <div class="sub">03:24.41 · 9.34s</div>
+          </div>
+        </div>
+        <div class="card" role="button" tabindex="0" data-num="IG-062" data-val="IG-062 | 062_ig_take | 03:33.75 (1.75s)" data-search="ig-062 062_ig_take 03:33.75">
+          <div class="media-wrap aspect-16-9">
+            <img src="assets/shots/ig/062_ig_take.jpg" alt="IG SESSIONS —  Ao vivo | Igor Leandro — IG-062" loading="lazy">
+            <span class="num-badge">IG-062</span>
+            <span class="dur-badge">1.75s</span>
+            <span class="state-badge">SELECIONADO</span>
+          </div>
+          <div class="meta">
+            <div class="title"><span class="num-inline">IG-062</span> Take 062</div>
+            <div class="sub">03:33.75 · 1.75s</div>
+          </div>
+        </div>
+        <div class="card" role="button" tabindex="0" data-num="IG-063" data-val="IG-063 | 063_ig_take | 03:35.51 (1.04s)" data-search="ig-063 063_ig_take 03:35.51">
+          <div class="media-wrap aspect-16-9">
+            <img src="assets/shots/ig/063_ig_take.jpg" alt="IG SESSIONS —  Ao vivo | Igor Leandro — IG-063" loading="lazy">
+            <span class="num-badge">IG-063</span>
+            <span class="dur-badge">1.04s</span>
+            <span class="state-badge">SELECIONADO</span>
+          </div>
+          <div class="meta">
+            <div class="title"><span class="num-inline">IG-063</span> Take 063</div>
+            <div class="sub">03:35.51 · 1.04s</div>
+          </div>
+        </div>
+        <div class="card" role="button" tabindex="0" data-num="IG-064" data-val="IG-064 | 064_ig_take | 03:36.55 (3.71s)" data-search="ig-064 064_ig_take 03:36.55">
+          <div class="media-wrap aspect-16-9">
+            <img src="assets/shots/ig/064_ig_take.jpg" alt="IG SESSIONS —  Ao vivo | Igor Leandro — IG-064" loading="lazy">
+            <span class="num-badge">IG-064</span>
+            <span class="dur-badge">3.71s</span>
+            <span class="state-badge">SELECIONADO</span>
+          </div>
+          <div class="meta">
+            <div class="title"><span class="num-inline">IG-064</span> Take 064</div>
+            <div class="sub">03:36.55 · 3.71s</div>
+          </div>
+        </div>
+        <div class="card" role="button" tabindex="0" data-num="IG-065" data-val="IG-065 | 065_ig_take | 03:40.26 (3.50s)" data-search="ig-065 065_ig_take 03:40.26">
+          <div class="media-wrap aspect-16-9">
+            <img src="assets/shots/ig/065_ig_take.jpg" alt="IG SESSIONS —  Ao vivo | Igor Leandro — IG-065" loading="lazy">
+            <span class="num-badge">IG-065</span>
+            <span class="dur-badge">3.50s</span>
+            <span class="state-badge">SELECIONADO</span>
+          </div>
+          <div class="meta">
+            <div class="title"><span class="num-inline">IG-065</span> Take 065</div>
+            <div class="sub">03:40.26 · 3.50s</div>
+          </div>
+        </div>
+        <div class="card" role="button" tabindex="0" data-num="IG-066" data-val="IG-066 | 066_ig_take | 03:43.76 (0.96s)" data-search="ig-066 066_ig_take 03:43.76">
+          <div class="media-wrap aspect-16-9">
+            <img src="assets/shots/ig/066_ig_take.jpg" alt="IG SESSIONS —  Ao vivo | Igor Leandro — IG-066" loading="lazy">
+            <span class="num-badge">IG-066</span>
+            <span class="dur-badge">0.96s</span>
+            <span class="state-badge">SELECIONADO</span>
+          </div>
+          <div class="meta">
+            <div class="title"><span class="num-inline">IG-066</span> Take 066</div>
+            <div class="sub">03:43.76 · 0.96s</div>
+          </div>
+        </div>
+        <div class="card" role="button" tabindex="0" data-num="IG-067" data-val="IG-067 | 067_ig_take | 03:44.72 (6.46s)" data-search="ig-067 067_ig_take 03:44.72">
+          <div class="media-wrap aspect-16-9">
+            <img src="assets/shots/ig/067_ig_take.jpg" alt="IG SESSIONS —  Ao vivo | Igor Leandro — IG-067" loading="lazy">
+            <span class="num-badge">IG-067</span>
+            <span class="dur-badge">6.46s</span>
+            <span class="state-badge">SELECIONADO</span>
+          </div>
+          <div class="meta">
+            <div class="title"><span class="num-inline">IG-067</span> Take 067</div>
+            <div class="sub">03:44.72 · 6.46s</div>
+          </div>
+        </div>
+        <div class="card" role="button" tabindex="0" data-num="IG-068" data-val="IG-068 | 068_ig_take | 03:51.19 (5.09s)" data-search="ig-068 068_ig_take 03:51.19">
+          <div class="media-wrap aspect-16-9">
+            <img src="assets/shots/ig/068_ig_take.jpg" alt="IG SESSIONS —  Ao vivo | Igor Leandro — IG-068" loading="lazy">
+            <span class="num-badge">IG-068</span>
+            <span class="dur-badge">5.09s</span>
+            <span class="state-badge">SELECIONADO</span>
+          </div>
+          <div class="meta">
+            <div class="title"><span class="num-inline">IG-068</span> Take 068</div>
+            <div class="sub">03:51.19 · 5.09s</div>
+          </div>
+        </div>
+        <div class="card" role="button" tabindex="0" data-num="IG-069" data-val="IG-069 | 069_ig_take | 03:56.28 (1.58s)" data-search="ig-069 069_ig_take 03:56.28">
+          <div class="media-wrap aspect-16-9">
+            <img src="assets/shots/ig/069_ig_take.jpg" alt="IG SESSIONS —  Ao vivo | Igor Leandro — IG-069" loading="lazy">
+            <span class="num-badge">IG-069</span>
+            <span class="dur-badge">1.58s</span>
+            <span class="state-badge">SELECIONADO</span>
+          </div>
+          <div class="meta">
+            <div class="title"><span class="num-inline">IG-069</span> Take 069</div>
+            <div class="sub">03:56.28 · 1.58s</div>
+          </div>
+        </div>
+        <div class="card" role="button" tabindex="0" data-num="IG-070" data-val="IG-070 | 070_ig_take | 03:57.86 (1.08s)" data-search="ig-070 070_ig_take 03:57.86">
+          <div class="media-wrap aspect-16-9">
+            <img src="assets/shots/ig/070_ig_take.jpg" alt="IG SESSIONS —  Ao vivo | Igor Leandro — IG-070" loading="lazy">
+            <span class="num-badge">IG-070</span>
+            <span class="dur-badge">1.08s</span>
+            <span class="state-badge">SELECIONADO</span>
+          </div>
+          <div class="meta">
+            <div class="title"><span class="num-inline">IG-070</span> Take 070</div>
+            <div class="sub">03:57.86 · 1.08s</div>
+          </div>
+        </div>
+        <div class="card" role="button" tabindex="0" data-num="IG-071" data-val="IG-071 | 071_ig_take | 03:58.95 (1.00s)" data-search="ig-071 071_ig_take 03:58.95">
+          <div class="media-wrap aspect-16-9">
+            <img src="assets/shots/ig/071_ig_take.jpg" alt="IG SESSIONS —  Ao vivo | Igor Leandro — IG-071" loading="lazy">
+            <span class="num-badge">IG-071</span>
+            <span class="dur-badge">1.00s</span>
+            <span class="state-badge">SELECIONADO</span>
+          </div>
+          <div class="meta">
+            <div class="title"><span class="num-inline">IG-071</span> Take 071</div>
+            <div class="sub">03:58.95 · 1.00s</div>
+          </div>
+        </div>
+        <div class="card" role="button" tabindex="0" data-num="IG-072" data-val="IG-072 | 072_ig_take | 03:59.95 (3.25s)" data-search="ig-072 072_ig_take 03:59.95">
+          <div class="media-wrap aspect-16-9">
+            <img src="assets/shots/ig/072_ig_take.jpg" alt="IG SESSIONS —  Ao vivo | Igor Leandro — IG-072" loading="lazy">
+            <span class="num-badge">IG-072</span>
+            <span class="dur-badge">3.25s</span>
+            <span class="state-badge">SELECIONADO</span>
+          </div>
+          <div class="meta">
+            <div class="title"><span class="num-inline">IG-072</span> Take 072</div>
+            <div class="sub">03:59.95 · 3.25s</div>
+          </div>
+        </div>
+        <div class="card" role="button" tabindex="0" data-num="IG-073" data-val="IG-073 | 073_ig_take | 04:03.20 (4.38s)" data-search="ig-073 073_ig_take 04:03.20">
+          <div class="media-wrap aspect-16-9">
+            <img src="assets/shots/ig/073_ig_take.jpg" alt="IG SESSIONS —  Ao vivo | Igor Leandro — IG-073" loading="lazy">
+            <span class="num-badge">IG-073</span>
+            <span class="dur-badge">4.38s</span>
+            <span class="state-badge">SELECIONADO</span>
+          </div>
+          <div class="meta">
+            <div class="title"><span class="num-inline">IG-073</span> Take 073</div>
+            <div class="sub">04:03.20 · 4.38s</div>
+          </div>
+        </div>
+        <div class="card" role="button" tabindex="0" data-num="IG-074" data-val="IG-074 | 074_ig_take | 04:07.58 (2.00s)" data-search="ig-074 074_ig_take 04:07.58">
+          <div class="media-wrap aspect-16-9">
+            <img src="assets/shots/ig/074_ig_take.jpg" alt="IG SESSIONS —  Ao vivo | Igor Leandro — IG-074" loading="lazy">
+            <span class="num-badge">IG-074</span>
+            <span class="dur-badge">2.00s</span>
+            <span class="state-badge">SELECIONADO</span>
+          </div>
+          <div class="meta">
+            <div class="title"><span class="num-inline">IG-074</span> Take 074</div>
+            <div class="sub">04:07.58 · 2.00s</div>
+          </div>
+        </div>
+        <div class="card" role="button" tabindex="0" data-num="IG-075" data-val="IG-075 | 075_ig_take | 04:09.58 (2.00s)" data-search="ig-075 075_ig_take 04:09.58">
+          <div class="media-wrap aspect-16-9">
+            <img src="assets/shots/ig/075_ig_take.jpg" alt="IG SESSIONS —  Ao vivo | Igor Leandro — IG-075" loading="lazy">
+            <span class="num-badge">IG-075</span>
+            <span class="dur-badge">2.00s</span>
+            <span class="state-badge">SELECIONADO</span>
+          </div>
+          <div class="meta">
+            <div class="title"><span class="num-inline">IG-075</span> Take 075</div>
+            <div class="sub">04:09.58 · 2.00s</div>
+          </div>
+        </div>
+        <div class="card" role="button" tabindex="0" data-num="IG-076" data-val="IG-076 | 076_ig_take | 04:11.59 (8.22s)" data-search="ig-076 076_ig_take 04:11.59">
+          <div class="media-wrap aspect-16-9">
+            <img src="assets/shots/ig/076_ig_take.jpg" alt="IG SESSIONS —  Ao vivo | Igor Leandro — IG-076" loading="lazy">
+            <span class="num-badge">IG-076</span>
+            <span class="dur-badge">8.22s</span>
+            <span class="state-badge">SELECIONADO</span>
+          </div>
+          <div class="meta">
+            <div class="title"><span class="num-inline">IG-076</span> Take 076</div>
+            <div class="sub">04:11.59 · 8.22s</div>
+          </div>
+        </div>
+        <div class="card" role="button" tabindex="0" data-num="IG-077" data-val="IG-077 | 077_ig_take | 04:19.80 (3.96s)" data-search="ig-077 077_ig_take 04:19.80">
+          <div class="media-wrap aspect-16-9">
+            <img src="assets/shots/ig/077_ig_take.jpg" alt="IG SESSIONS —  Ao vivo | Igor Leandro — IG-077" loading="lazy">
+            <span class="num-badge">IG-077</span>
+            <span class="dur-badge">3.96s</span>
+            <span class="state-badge">SELECIONADO</span>
+          </div>
+          <div class="meta">
+            <div class="title"><span class="num-inline">IG-077</span> Take 077</div>
+            <div class="sub">04:19.80 · 3.96s</div>
+          </div>
+        </div>
+        <div class="card" role="button" tabindex="0" data-num="IG-078" data-val="IG-078 | 078_ig_take | 04:23.76 (1.71s)" data-search="ig-078 078_ig_take 04:23.76">
+          <div class="media-wrap aspect-16-9">
+            <img src="assets/shots/ig/078_ig_take.jpg" alt="IG SESSIONS —  Ao vivo | Igor Leandro — IG-078" loading="lazy">
+            <span class="num-badge">IG-078</span>
+            <span class="dur-badge">1.71s</span>
+            <span class="state-badge">SELECIONADO</span>
+          </div>
+          <div class="meta">
+            <div class="title"><span class="num-inline">IG-078</span> Take 078</div>
+            <div class="sub">04:23.76 · 1.71s</div>
+          </div>
+        </div>
+        <div class="card" role="button" tabindex="0" data-num="IG-079" data-val="IG-079 | 079_ig_take | 04:25.47 (1.96s)" data-search="ig-079 079_ig_take 04:25.47">
+          <div class="media-wrap aspect-16-9">
+            <img src="assets/shots/ig/079_ig_take.jpg" alt="IG SESSIONS —  Ao vivo | Igor Leandro — IG-079" loading="lazy">
+            <span class="num-badge">IG-079</span>
+            <span class="dur-badge">1.96s</span>
+            <span class="state-badge">SELECIONADO</span>
+          </div>
+          <div class="meta">
+            <div class="title"><span class="num-inline">IG-079</span> Take 079</div>
+            <div class="sub">04:25.47 · 1.96s</div>
+          </div>
+        </div>
+        <div class="card" role="button" tabindex="0" data-num="IG-080" data-val="IG-080 | 080_ig_take | 04:27.43 (3.67s)" data-search="ig-080 080_ig_take 04:27.43">
+          <div class="media-wrap aspect-16-9">
+            <img src="assets/shots/ig/080_ig_take.jpg" alt="IG SESSIONS —  Ao vivo | Igor Leandro — IG-080" loading="lazy">
+            <span class="num-badge">IG-080</span>
+            <span class="dur-badge">3.67s</span>
+            <span class="state-badge">SELECIONADO</span>
+          </div>
+          <div class="meta">
+            <div class="title"><span class="num-inline">IG-080</span> Take 080</div>
+            <div class="sub">04:27.43 · 3.67s</div>
+          </div>
+        </div>
+        <div class="card" role="button" tabindex="0" data-num="IG-081" data-val="IG-081 | 081_ig_take | 04:31.10 (5.88s)" data-search="ig-081 081_ig_take 04:31.10">
+          <div class="media-wrap aspect-16-9">
+            <img src="assets/shots/ig/081_ig_take.jpg" alt="IG SESSIONS —  Ao vivo | Igor Leandro — IG-081" loading="lazy">
+            <span class="num-badge">IG-081</span>
+            <span class="dur-badge">5.88s</span>
+            <span class="state-badge">SELECIONADO</span>
+          </div>
+          <div class="meta">
+            <div class="title"><span class="num-inline">IG-081</span> Take 081</div>
+            <div class="sub">04:31.10 · 5.88s</div>
+          </div>
+        </div>
+        <div class="card" role="button" tabindex="0" data-num="IG-082" data-val="IG-082 | 082_ig_take | 04:36.99 (12.30s)" data-search="ig-082 082_ig_take 04:36.99">
+          <div class="media-wrap aspect-16-9">
+            <img src="assets/shots/ig/082_ig_take.jpg" alt="IG SESSIONS —  Ao vivo | Igor Leandro — IG-082" loading="lazy">
+            <span class="num-badge">IG-082</span>
+            <span class="dur-badge">12.30s</span>
+            <span class="state-badge">SELECIONADO</span>
+          </div>
+          <div class="meta">
+            <div class="title"><span class="num-inline">IG-082</span> Take 082</div>
+            <div class="sub">04:36.99 · 12.30s</div>
+          </div>
+        </div>
+        <div class="card" role="button" tabindex="0" data-num="IG-083" data-val="IG-083 | 083_ig_take | 04:49.29 (1.17s)" data-search="ig-083 083_ig_take 04:49.29">
+          <div class="media-wrap aspect-16-9">
+            <img src="assets/shots/ig/083_ig_take.jpg" alt="IG SESSIONS —  Ao vivo | Igor Leandro — IG-083" loading="lazy">
+            <span class="num-badge">IG-083</span>
+            <span class="dur-badge">1.17s</span>
+            <span class="state-badge">SELECIONADO</span>
+          </div>
+          <div class="meta">
+            <div class="title"><span class="num-inline">IG-083</span> Take 083</div>
+            <div class="sub">04:49.29 · 1.17s</div>
+          </div>
+        </div>
+        <div class="card" role="button" tabindex="0" data-num="IG-084" data-val="IG-084 | 084_ig_take | 04:50.46 (3.00s)" data-search="ig-084 084_ig_take 04:50.46">
+          <div class="media-wrap aspect-16-9">
+            <img src="assets/shots/ig/084_ig_take.jpg" alt="IG SESSIONS —  Ao vivo | Igor Leandro — IG-084" loading="lazy">
+            <span class="num-badge">IG-084</span>
+            <span class="dur-badge">3.00s</span>
+            <span class="state-badge">SELECIONADO</span>
+          </div>
+          <div class="meta">
+            <div class="title"><span class="num-inline">IG-084</span> Take 084</div>
+            <div class="sub">04:50.46 · 3.00s</div>
+          </div>
+        </div>
+        <div class="card" role="button" tabindex="0" data-num="IG-085" data-val="IG-085 | 085_ig_take | 04:53.46 (3.63s)" data-search="ig-085 085_ig_take 04:53.46">
+          <div class="media-wrap aspect-16-9">
+            <img src="assets/shots/ig/085_ig_take.jpg" alt="IG SESSIONS —  Ao vivo | Igor Leandro — IG-085" loading="lazy">
+            <span class="num-badge">IG-085</span>
+            <span class="dur-badge">3.63s</span>
+            <span class="state-badge">SELECIONADO</span>
+          </div>
+          <div class="meta">
+            <div class="title"><span class="num-inline">IG-085</span> Take 085</div>
+            <div class="sub">04:53.46 · 3.63s</div>
+          </div>
+        </div>
+        <div class="card" role="button" tabindex="0" data-num="IG-086" data-val="IG-086 | 086_ig_take | 04:57.09 (2.96s)" data-search="ig-086 086_ig_take 04:57.09">
+          <div class="media-wrap aspect-16-9">
+            <img src="assets/shots/ig/086_ig_take.jpg" alt="IG SESSIONS —  Ao vivo | Igor Leandro — IG-086" loading="lazy">
+            <span class="num-badge">IG-086</span>
+            <span class="dur-badge">2.96s</span>
+            <span class="state-badge">SELECIONADO</span>
+          </div>
+          <div class="meta">
+            <div class="title"><span class="num-inline">IG-086</span> Take 086</div>
+            <div class="sub">04:57.09 · 2.96s</div>
+          </div>
+        </div>
+        <div class="card" role="button" tabindex="0" data-num="IG-087" data-val="IG-087 | 087_ig_take | 05:00.05 (1.08s)" data-search="ig-087 087_ig_take 05:00.05">
+          <div class="media-wrap aspect-16-9">
+            <img src="assets/shots/ig/087_ig_take.jpg" alt="IG SESSIONS —  Ao vivo | Igor Leandro — IG-087" loading="lazy">
+            <span class="num-badge">IG-087</span>
+            <span class="dur-badge">1.08s</span>
+            <span class="state-badge">SELECIONADO</span>
+          </div>
+          <div class="meta">
+            <div class="title"><span class="num-inline">IG-087</span> Take 087</div>
+            <div class="sub">05:00.05 · 1.08s</div>
+          </div>
+        </div>
+        <div class="card" role="button" tabindex="0" data-num="IG-088" data-val="IG-088 | 088_ig_take | 05:01.13 (3.88s)" data-search="ig-088 088_ig_take 05:01.13">
+          <div class="media-wrap aspect-16-9">
+            <img src="assets/shots/ig/088_ig_take.jpg" alt="IG SESSIONS —  Ao vivo | Igor Leandro — IG-088" loading="lazy">
+            <span class="num-badge">IG-088</span>
+            <span class="dur-badge">3.88s</span>
+            <span class="state-badge">SELECIONADO</span>
+          </div>
+          <div class="meta">
+            <div class="title"><span class="num-inline">IG-088</span> Take 088</div>
+            <div class="sub">05:01.13 · 3.88s</div>
+          </div>
+        </div>
+        <div class="card" role="button" tabindex="0" data-num="IG-089" data-val="IG-089 | 089_ig_take | 05:05.01 (4.55s)" data-search="ig-089 089_ig_take 05:05.01">
+          <div class="media-wrap aspect-16-9">
+            <img src="assets/shots/ig/089_ig_take.jpg" alt="IG SESSIONS —  Ao vivo | Igor Leandro — IG-089" loading="lazy">
+            <span class="num-badge">IG-089</span>
+            <span class="dur-badge">4.55s</span>
+            <span class="state-badge">SELECIONADO</span>
+          </div>
+          <div class="meta">
+            <div class="title"><span class="num-inline">IG-089</span> Take 089</div>
+            <div class="sub">05:05.01 · 4.55s</div>
+          </div>
+        </div>
+        <div class="card" role="button" tabindex="0" data-num="IG-090" data-val="IG-090 | 090_ig_take | 05:09.56 (3.88s)" data-search="ig-090 090_ig_take 05:09.56">
+          <div class="media-wrap aspect-16-9">
+            <img src="assets/shots/ig/090_ig_take.jpg" alt="IG SESSIONS —  Ao vivo | Igor Leandro — IG-090" loading="lazy">
+            <span class="num-badge">IG-090</span>
+            <span class="dur-badge">3.88s</span>
+            <span class="state-badge">SELECIONADO</span>
+          </div>
+          <div class="meta">
+            <div class="title"><span class="num-inline">IG-090</span> Take 090</div>
+            <div class="sub">05:09.56 · 3.88s</div>
+          </div>
+        </div>
+        <div class="card" role="button" tabindex="0" data-num="IG-091" data-val="IG-091 | 091_ig_take | 05:13.44 (14.43s)" data-search="ig-091 091_ig_take 05:13.44">
+          <div class="media-wrap aspect-16-9">
+            <img src="assets/shots/ig/091_ig_take.jpg" alt="IG SESSIONS —  Ao vivo | Igor Leandro — IG-091" loading="lazy">
+            <span class="num-badge">IG-091</span>
+            <span class="dur-badge">14.43s</span>
+            <span class="state-badge">SELECIONADO</span>
+          </div>
+          <div class="meta">
+            <div class="title"><span class="num-inline">IG-091</span> Take 091</div>
+            <div class="sub">05:13.44 · 14.43s</div>
+          </div>
+        </div>
+        <div class="card" role="button" tabindex="0" data-num="IG-092" data-val="IG-092 | 092_ig_take | 05:27.87 (1.25s)" data-search="ig-092 092_ig_take 05:27.87">
+          <div class="media-wrap aspect-16-9">
+            <img src="assets/shots/ig/092_ig_take.jpg" alt="IG SESSIONS —  Ao vivo | Igor Leandro — IG-092" loading="lazy">
+            <span class="num-badge">IG-092</span>
+            <span class="dur-badge">1.25s</span>
+            <span class="state-badge">SELECIONADO</span>
+          </div>
+          <div class="meta">
+            <div class="title"><span class="num-inline">IG-092</span> Take 092</div>
+            <div class="sub">05:27.87 · 1.25s</div>
+          </div>
+        </div>
+        <div class="card" role="button" tabindex="0" data-num="IG-093" data-val="IG-093 | 093_ig_take | 05:29.12 (0.71s)" data-search="ig-093 093_ig_take 05:29.12">
+          <div class="media-wrap aspect-16-9">
+            <img src="assets/shots/ig/093_ig_take.jpg" alt="IG SESSIONS —  Ao vivo | Igor Leandro — IG-093" loading="lazy">
+            <span class="num-badge">IG-093</span>
+            <span class="dur-badge">0.71s</span>
+            <span class="state-badge">SELECIONADO</span>
+          </div>
+          <div class="meta">
+            <div class="title"><span class="num-inline">IG-093</span> Take 093</div>
+            <div class="sub">05:29.12 · 0.71s</div>
+          </div>
+        </div>
+        <div class="card" role="button" tabindex="0" data-num="IG-094" data-val="IG-094 | 094_ig_take | 05:29.83 (3.25s)" data-search="ig-094 094_ig_take 05:29.83">
+          <div class="media-wrap aspect-16-9">
+            <img src="assets/shots/ig/094_ig_take.jpg" alt="IG SESSIONS —  Ao vivo | Igor Leandro — IG-094" loading="lazy">
+            <span class="num-badge">IG-094</span>
+            <span class="dur-badge">3.25s</span>
+            <span class="state-badge">SELECIONADO</span>
+          </div>
+          <div class="meta">
+            <div class="title"><span class="num-inline">IG-094</span> Take 094</div>
+            <div class="sub">05:29.83 · 3.25s</div>
+          </div>
+        </div>
+        <div class="card" role="button" tabindex="0" data-num="IG-095" data-val="IG-095 | 095_ig_take | 05:33.08 (1.88s)" data-search="ig-095 095_ig_take 05:33.08">
+          <div class="media-wrap aspect-16-9">
+            <img src="assets/shots/ig/095_ig_take.jpg" alt="IG SESSIONS —  Ao vivo | Igor Leandro — IG-095" loading="lazy">
+            <span class="num-badge">IG-095</span>
+            <span class="dur-badge">1.88s</span>
+            <span class="state-badge">SELECIONADO</span>
+          </div>
+          <div class="meta">
+            <div class="title"><span class="num-inline">IG-095</span> Take 095</div>
+            <div class="sub">05:33.08 · 1.88s</div>
+          </div>
+        </div>
+        <div class="card" role="button" tabindex="0" data-num="IG-096" data-val="IG-096 | 096_ig_take | 05:34.96 (11.55s)" data-search="ig-096 096_ig_take 05:34.96">
+          <div class="media-wrap aspect-16-9">
+            <img src="assets/shots/ig/096_ig_take.jpg" alt="IG SESSIONS —  Ao vivo | Igor Leandro — IG-096" loading="lazy">
+            <span class="num-badge">IG-096</span>
+            <span class="dur-badge">11.55s</span>
+            <span class="state-badge">SELECIONADO</span>
+          </div>
+          <div class="meta">
+            <div class="title"><span class="num-inline">IG-096</span> Take 096</div>
+            <div class="sub">05:34.96 · 11.55s</div>
+          </div>
+        </div>
+        <div class="card" role="button" tabindex="0" data-num="IG-097" data-val="IG-097 | 097_ig_take | 05:46.51 (4.34s)" data-search="ig-097 097_ig_take 05:46.51">
+          <div class="media-wrap aspect-16-9">
+            <img src="assets/shots/ig/097_ig_take.jpg" alt="IG SESSIONS —  Ao vivo | Igor Leandro — IG-097" loading="lazy">
+            <span class="num-badge">IG-097</span>
+            <span class="dur-badge">4.34s</span>
+            <span class="state-badge">SELECIONADO</span>
+          </div>
+          <div class="meta">
+            <div class="title"><span class="num-inline">IG-097</span> Take 097</div>
+            <div class="sub">05:46.51 · 4.34s</div>
+          </div>
+        </div>
+        <div class="card" role="button" tabindex="0" data-num="IG-098" data-val="IG-098 | 098_ig_take | 05:50.85 (0.50s)" data-search="ig-098 098_ig_take 05:50.85">
+          <div class="media-wrap aspect-16-9">
+            <img src="assets/shots/ig/098_ig_take.jpg" alt="IG SESSIONS —  Ao vivo | Igor Leandro — IG-098" loading="lazy">
+            <span class="num-badge">IG-098</span>
+            <span class="dur-badge">0.50s</span>
+            <span class="state-badge">SELECIONADO</span>
+          </div>
+          <div class="meta">
+            <div class="title"><span class="num-inline">IG-098</span> Take 098</div>
+            <div class="sub">05:50.85 · 0.50s</div>
+          </div>
+        </div>
+        <div class="card" role="button" tabindex="0" data-num="IG-099" data-val="IG-099 | 099_ig_take | 05:51.35 (1.21s)" data-search="ig-099 099_ig_take 05:51.35">
+          <div class="media-wrap aspect-16-9">
+            <img src="assets/shots/ig/099_ig_take.jpg" alt="IG SESSIONS —  Ao vivo | Igor Leandro — IG-099" loading="lazy">
+            <span class="num-badge">IG-099</span>
+            <span class="dur-badge">1.21s</span>
+            <span class="state-badge">SELECIONADO</span>
+          </div>
+          <div class="meta">
+            <div class="title"><span class="num-inline">IG-099</span> Take 099</div>
+            <div class="sub">05:51.35 · 1.21s</div>
+          </div>
+        </div>
+        <div class="card" role="button" tabindex="0" data-num="IG-100" data-val="IG-100 | 100_ig_take | 05:52.56 (1.42s)" data-search="ig-100 100_ig_take 05:52.56">
+          <div class="media-wrap aspect-16-9">
+            <img src="assets/shots/ig/100_ig_take.jpg" alt="IG SESSIONS —  Ao vivo | Igor Leandro — IG-100" loading="lazy">
+            <span class="num-badge">IG-100</span>
+            <span class="dur-badge">1.42s</span>
+            <span class="state-badge">SELECIONADO</span>
+          </div>
+          <div class="meta">
+            <div class="title"><span class="num-inline">IG-100</span> Take 100</div>
+            <div class="sub">05:52.56 · 1.42s</div>
+          </div>
+        </div>
+        <div class="card" role="button" tabindex="0" data-num="IG-101" data-val="IG-101 | 101_ig_take | 05:53.98 (8.01s)" data-search="ig-101 101_ig_take 05:53.98">
+          <div class="media-wrap aspect-16-9">
+            <img src="assets/shots/ig/101_ig_take.jpg" alt="IG SESSIONS —  Ao vivo | Igor Leandro — IG-101" loading="lazy">
+            <span class="num-badge">IG-101</span>
+            <span class="dur-badge">8.01s</span>
+            <span class="state-badge">SELECIONADO</span>
+          </div>
+          <div class="meta">
+            <div class="title"><span class="num-inline">IG-101</span> Take 101</div>
+            <div class="sub">05:53.98 · 8.01s</div>
+          </div>
+        </div>
+        <div class="card" role="button" tabindex="0" data-num="IG-102" data-val="IG-102 | 102_ig_take | 06:01.99 (2.13s)" data-search="ig-102 102_ig_take 06:01.99">
+          <div class="media-wrap aspect-16-9">
+            <img src="assets/shots/ig/102_ig_take.jpg" alt="IG SESSIONS —  Ao vivo | Igor Leandro — IG-102" loading="lazy">
+            <span class="num-badge">IG-102</span>
+            <span class="dur-badge">2.13s</span>
+            <span class="state-badge">SELECIONADO</span>
+          </div>
+          <div class="meta">
+            <div class="title"><span class="num-inline">IG-102</span> Take 102</div>
+            <div class="sub">06:01.99 · 2.13s</div>
+          </div>
+        </div>
+        <div class="card" role="button" tabindex="0" data-num="IG-103" data-val="IG-103 | 103_ig_take | 06:04.11 (1.75s)" data-search="ig-103 103_ig_take 06:04.11">
+          <div class="media-wrap aspect-16-9">
+            <img src="assets/shots/ig/103_ig_take.jpg" alt="IG SESSIONS —  Ao vivo | Igor Leandro — IG-103" loading="lazy">
+            <span class="num-badge">IG-103</span>
+            <span class="dur-badge">1.75s</span>
+            <span class="state-badge">SELECIONADO</span>
+          </div>
+          <div class="meta">
+            <div class="title"><span class="num-inline">IG-103</span> Take 103</div>
+            <div class="sub">06:04.11 · 1.75s</div>
+          </div>
+        </div>
+        <div class="card" role="button" tabindex="0" data-num="IG-104" data-val="IG-104 | 104_ig_take | 06:05.87 (2.34s)" data-search="ig-104 104_ig_take 06:05.87">
+          <div class="media-wrap aspect-16-9">
+            <img src="assets/shots/ig/104_ig_take.jpg" alt="IG SESSIONS —  Ao vivo | Igor Leandro — IG-104" loading="lazy">
+            <span class="num-badge">IG-104</span>
+            <span class="dur-badge">2.34s</span>
+            <span class="state-badge">SELECIONADO</span>
+          </div>
+          <div class="meta">
+            <div class="title"><span class="num-inline">IG-104</span> Take 104</div>
+            <div class="sub">06:05.87 · 2.34s</div>
+          </div>
+        </div>
+        <div class="card" role="button" tabindex="0" data-num="IG-105" data-val="IG-105 | 105_ig_take | 06:08.20 (3.80s)" data-search="ig-105 105_ig_take 06:08.20">
+          <div class="media-wrap aspect-16-9">
+            <img src="assets/shots/ig/105_ig_take.jpg" alt="IG SESSIONS —  Ao vivo | Igor Leandro — IG-105" loading="lazy">
+            <span class="num-badge">IG-105</span>
+            <span class="dur-badge">3.80s</span>
+            <span class="state-badge">SELECIONADO</span>
+          </div>
+          <div class="meta">
+            <div class="title"><span class="num-inline">IG-105</span> Take 105</div>
+            <div class="sub">06:08.20 · 3.80s</div>
+          </div>
+        </div>
+        <div class="card" role="button" tabindex="0" data-num="IG-106" data-val="IG-106 | 106_ig_take | 06:12.00 (2.21s)" data-search="ig-106 106_ig_take 06:12.00">
+          <div class="media-wrap aspect-16-9">
+            <img src="assets/shots/ig/106_ig_take.jpg" alt="IG SESSIONS —  Ao vivo | Igor Leandro — IG-106" loading="lazy">
+            <span class="num-badge">IG-106</span>
+            <span class="dur-badge">2.21s</span>
+            <span class="state-badge">SELECIONADO</span>
+          </div>
+          <div class="meta">
+            <div class="title"><span class="num-inline">IG-106</span> Take 106</div>
+            <div class="sub">06:12.00 · 2.21s</div>
+          </div>
+        </div>
+        <div class="card" role="button" tabindex="0" data-num="IG-107" data-val="IG-107 | 107_ig_take | 06:14.21 (1.75s)" data-search="ig-107 107_ig_take 06:14.21">
+          <div class="media-wrap aspect-16-9">
+            <img src="assets/shots/ig/107_ig_take.jpg" alt="IG SESSIONS —  Ao vivo | Igor Leandro — IG-107" loading="lazy">
+            <span class="num-badge">IG-107</span>
+            <span class="dur-badge">1.75s</span>
+            <span class="state-badge">SELECIONADO</span>
+          </div>
+          <div class="meta">
+            <div class="title"><span class="num-inline">IG-107</span> Take 107</div>
+            <div class="sub">06:14.21 · 1.75s</div>
+          </div>
+        </div>
+        <div class="card" role="button" tabindex="0" data-num="IG-108" data-val="IG-108 | 108_ig_take | 06:15.96 (2.46s)" data-search="ig-108 108_ig_take 06:15.96">
+          <div class="media-wrap aspect-16-9">
+            <img src="assets/shots/ig/108_ig_take.jpg" alt="IG SESSIONS —  Ao vivo | Igor Leandro — IG-108" loading="lazy">
+            <span class="num-badge">IG-108</span>
+            <span class="dur-badge">2.46s</span>
+            <span class="state-badge">SELECIONADO</span>
+          </div>
+          <div class="meta">
+            <div class="title"><span class="num-inline">IG-108</span> Take 108</div>
+            <div class="sub">06:15.96 · 2.46s</div>
+          </div>
+        </div>
+        <div class="card" role="button" tabindex="0" data-num="IG-109" data-val="IG-109 | 109_ig_take | 06:18.42 (10.68s)" data-search="ig-109 109_ig_take 06:18.42">
+          <div class="media-wrap aspect-16-9">
+            <img src="assets/shots/ig/109_ig_take.jpg" alt="IG SESSIONS —  Ao vivo | Igor Leandro — IG-109" loading="lazy">
+            <span class="num-badge">IG-109</span>
+            <span class="dur-badge">10.68s</span>
+            <span class="state-badge">SELECIONADO</span>
+          </div>
+          <div class="meta">
+            <div class="title"><span class="num-inline">IG-109</span> Take 109</div>
+            <div class="sub">06:18.42 · 10.68s</div>
+          </div>
+        </div>
+        <div class="card" role="button" tabindex="0" data-num="IG-110" data-val="IG-110 | 110_ig_take | 06:29.10 (3.21s)" data-search="ig-110 110_ig_take 06:29.10">
+          <div class="media-wrap aspect-16-9">
+            <img src="assets/shots/ig/110_ig_take.jpg" alt="IG SESSIONS —  Ao vivo | Igor Leandro — IG-110" loading="lazy">
+            <span class="num-badge">IG-110</span>
+            <span class="dur-badge">3.21s</span>
+            <span class="state-badge">SELECIONADO</span>
+          </div>
+          <div class="meta">
+            <div class="title"><span class="num-inline">IG-110</span> Take 110</div>
+            <div class="sub">06:29.10 · 3.21s</div>
+          </div>
+        </div>
+        <div class="card" role="button" tabindex="0" data-num="IG-111" data-val="IG-111 | 111_ig_take | 06:32.31 (0.88s)" data-search="ig-111 111_ig_take 06:32.31">
+          <div class="media-wrap aspect-16-9">
+            <img src="assets/shots/ig/111_ig_take.jpg" alt="IG SESSIONS —  Ao vivo | Igor Leandro — IG-111" loading="lazy">
+            <span class="num-badge">IG-111</span>
+            <span class="dur-badge">0.88s</span>
+            <span class="state-badge">SELECIONADO</span>
+          </div>
+          <div class="meta">
+            <div class="title"><span class="num-inline">IG-111</span> Take 111</div>
+            <div class="sub">06:32.31 · 0.88s</div>
+          </div>
+        </div>
+        <div class="card" role="button" tabindex="0" data-num="IG-112" data-val="IG-112 | 112_ig_take | 06:33.18 (7.47s)" data-search="ig-112 112_ig_take 06:33.18">
+          <div class="media-wrap aspect-16-9">
+            <img src="assets/shots/ig/112_ig_take.jpg" alt="IG SESSIONS —  Ao vivo | Igor Leandro — IG-112" loading="lazy">
+            <span class="num-badge">IG-112</span>
+            <span class="dur-badge">7.47s</span>
+            <span class="state-badge">SELECIONADO</span>
+          </div>
+          <div class="meta">
+            <div class="title"><span class="num-inline">IG-112</span> Take 112</div>
+            <div class="sub">06:33.18 · 7.47s</div>
+          </div>
+        </div>
+        <div class="card" role="button" tabindex="0" data-num="IG-113" data-val="IG-113 | 113_ig_take | 06:40.65 (21.61s)" data-search="ig-113 113_ig_take 06:40.65">
+          <div class="media-wrap aspect-16-9">
+            <img src="assets/shots/ig/113_ig_take.jpg" alt="IG SESSIONS —  Ao vivo | Igor Leandro — IG-113" loading="lazy">
+            <span class="num-badge">IG-113</span>
+            <span class="dur-badge">21.61s</span>
+            <span class="state-badge">SELECIONADO</span>
+          </div>
+          <div class="meta">
+            <div class="title"><span class="num-inline">IG-113</span> Take 113</div>
+            <div class="sub">06:40.65 · 21.61s</div>
+          </div>
+        </div>
+        <div class="card" role="button" tabindex="0" data-num="IG-114" data-val="IG-114 | 114_ig_take | 07:02.25 (4.92s)" data-search="ig-114 114_ig_take 07:02.25">
+          <div class="media-wrap aspect-16-9">
+            <img src="assets/shots/ig/114_ig_take.jpg" alt="IG SESSIONS —  Ao vivo | Igor Leandro — IG-114" loading="lazy">
+            <span class="num-badge">IG-114</span>
+            <span class="dur-badge">4.92s</span>
+            <span class="state-badge">SELECIONADO</span>
+          </div>
+          <div class="meta">
+            <div class="title"><span class="num-inline">IG-114</span> Take 114</div>
+            <div class="sub">07:02.25 · 4.92s</div>
+          </div>
+        </div>
+        <div class="card" role="button" tabindex="0" data-num="IG-115" data-val="IG-115 | 115_ig_take | 07:07.18 (1.92s)" data-search="ig-115 115_ig_take 07:07.18">
+          <div class="media-wrap aspect-16-9">
+            <img src="assets/shots/ig/115_ig_take.jpg" alt="IG SESSIONS —  Ao vivo | Igor Leandro — IG-115" loading="lazy">
+            <span class="num-badge">IG-115</span>
+            <span class="dur-badge">1.92s</span>
+            <span class="state-badge">SELECIONADO</span>
+          </div>
+          <div class="meta">
+            <div class="title"><span class="num-inline">IG-115</span> Take 115</div>
+            <div class="sub">07:07.18 · 1.92s</div>
+          </div>
+        </div>
+        <div class="card" role="button" tabindex="0" data-num="IG-116" data-val="IG-116 | 116_ig_take | 07:09.10 (1.71s)" data-search="ig-116 116_ig_take 07:09.10">
+          <div class="media-wrap aspect-16-9">
+            <img src="assets/shots/ig/116_ig_take.jpg" alt="IG SESSIONS —  Ao vivo | Igor Leandro — IG-116" loading="lazy">
+            <span class="num-badge">IG-116</span>
+            <span class="dur-badge">1.71s</span>
+            <span class="state-badge">SELECIONADO</span>
+          </div>
+          <div class="meta">
+            <div class="title"><span class="num-inline">IG-116</span> Take 116</div>
+            <div class="sub">07:09.10 · 1.71s</div>
+          </div>
+        </div>
+        <div class="card" role="button" tabindex="0" data-num="IG-117" data-val="IG-117 | 117_ig_take | 07:10.81 (4.46s)" data-search="ig-117 117_ig_take 07:10.81">
+          <div class="media-wrap aspect-16-9">
+            <img src="assets/shots/ig/117_ig_take.jpg" alt="IG SESSIONS —  Ao vivo | Igor Leandro — IG-117" loading="lazy">
+            <span class="num-badge">IG-117</span>
+            <span class="dur-badge">4.46s</span>
+            <span class="state-badge">SELECIONADO</span>
+          </div>
+          <div class="meta">
+            <div class="title"><span class="num-inline">IG-117</span> Take 117</div>
+            <div class="sub">07:10.81 · 4.46s</div>
+          </div>
+        </div>
+        <div class="card" role="button" tabindex="0" data-num="IG-118" data-val="IG-118 | 118_ig_take | 07:15.27 (1.33s)" data-search="ig-118 118_ig_take 07:15.27">
+          <div class="media-wrap aspect-16-9">
+            <img src="assets/shots/ig/118_ig_take.jpg" alt="IG SESSIONS —  Ao vivo | Igor Leandro — IG-118" loading="lazy">
+            <span class="num-badge">IG-118</span>
+            <span class="dur-badge">1.33s</span>
+            <span class="state-badge">SELECIONADO</span>
+          </div>
+          <div class="meta">
+            <div class="title"><span class="num-inline">IG-118</span> Take 118</div>
+            <div class="sub">07:15.27 · 1.33s</div>
+          </div>
+        </div>
+        <div class="card" role="button" tabindex="0" data-num="IG-119" data-val="IG-119 | 119_ig_take | 07:16.60 (2.00s)" data-search="ig-119 119_ig_take 07:16.60">
+          <div class="media-wrap aspect-16-9">
+            <img src="assets/shots/ig/119_ig_take.jpg" alt="IG SESSIONS —  Ao vivo | Igor Leandro — IG-119" loading="lazy">
+            <span class="num-badge">IG-119</span>
+            <span class="dur-badge">2.00s</span>
+            <span class="state-badge">SELECIONADO</span>
+          </div>
+          <div class="meta">
+            <div class="title"><span class="num-inline">IG-119</span> Take 119</div>
+            <div class="sub">07:16.60 · 2.00s</div>
+          </div>
+        </div>
+        <div class="card" role="button" tabindex="0" data-num="IG-120" data-val="IG-120 | 120_ig_take | 07:18.61 (1.83s)" data-search="ig-120 120_ig_take 07:18.61">
+          <div class="media-wrap aspect-16-9">
+            <img src="assets/shots/ig/120_ig_take.jpg" alt="IG SESSIONS —  Ao vivo | Igor Leandro — IG-120" loading="lazy">
+            <span class="num-badge">IG-120</span>
+            <span class="dur-badge">1.83s</span>
+            <span class="state-badge">SELECIONADO</span>
+          </div>
+          <div class="meta">
+            <div class="title"><span class="num-inline">IG-120</span> Take 120</div>
+            <div class="sub">07:18.61 · 1.83s</div>
+          </div>
+        </div>
+        <div class="card" role="button" tabindex="0" data-num="IG-121" data-val="IG-121 | 121_ig_take | 07:20.44 (1.17s)" data-search="ig-121 121_ig_take 07:20.44">
+          <div class="media-wrap aspect-16-9">
+            <img src="assets/shots/ig/121_ig_take.jpg" alt="IG SESSIONS —  Ao vivo | Igor Leandro — IG-121" loading="lazy">
+            <span class="num-badge">IG-121</span>
+            <span class="dur-badge">1.17s</span>
+            <span class="state-badge">SELECIONADO</span>
+          </div>
+          <div class="meta">
+            <div class="title"><span class="num-inline">IG-121</span> Take 121</div>
+            <div class="sub">07:20.44 · 1.17s</div>
+          </div>
+        </div>
+        <div class="card" role="button" tabindex="0" data-num="IG-122" data-val="IG-122 | 122_ig_take | 07:21.61 (4.30s)" data-search="ig-122 122_ig_take 07:21.61">
+          <div class="media-wrap aspect-16-9">
+            <img src="assets/shots/ig/122_ig_take.jpg" alt="IG SESSIONS —  Ao vivo | Igor Leandro — IG-122" loading="lazy">
+            <span class="num-badge">IG-122</span>
+            <span class="dur-badge">4.30s</span>
+            <span class="state-badge">SELECIONADO</span>
+          </div>
+          <div class="meta">
+            <div class="title"><span class="num-inline">IG-122</span> Take 122</div>
+            <div class="sub">07:21.61 · 4.30s</div>
+          </div>
+        </div>
+        <div class="card" role="button" tabindex="0" data-num="IG-123" data-val="IG-123 | 123_ig_take | 07:25.90 (12.01s)" data-search="ig-123 123_ig_take 07:25.90">
+          <div class="media-wrap aspect-16-9">
+            <img src="assets/shots/ig/123_ig_take.jpg" alt="IG SESSIONS —  Ao vivo | Igor Leandro — IG-123" loading="lazy">
+            <span class="num-badge">IG-123</span>
+            <span class="dur-badge">12.01s</span>
+            <span class="state-badge">SELECIONADO</span>
+          </div>
+          <div class="meta">
+            <div class="title"><span class="num-inline">IG-123</span> Take 123</div>
+            <div class="sub">07:25.90 · 12.01s</div>
+          </div>
+        </div>
+        <div class="card" role="button" tabindex="0" data-num="IG-124" data-val="IG-124 | 124_ig_take | 07:37.92 (0.88s)" data-search="ig-124 124_ig_take 07:37.92">
+          <div class="media-wrap aspect-16-9">
+            <img src="assets/shots/ig/124_ig_take.jpg" alt="IG SESSIONS —  Ao vivo | Igor Leandro — IG-124" loading="lazy">
+            <span class="num-badge">IG-124</span>
+            <span class="dur-badge">0.88s</span>
+            <span class="state-badge">SELECIONADO</span>
+          </div>
+          <div class="meta">
+            <div class="title"><span class="num-inline">IG-124</span> Take 124</div>
+            <div class="sub">07:37.92 · 0.88s</div>
+          </div>
+        </div>
+        <div class="card" role="button" tabindex="0" data-num="IG-125" data-val="IG-125 | 125_ig_take | 07:38.79 (1.13s)" data-search="ig-125 125_ig_take 07:38.79">
+          <div class="media-wrap aspect-16-9">
+            <img src="assets/shots/ig/125_ig_take.jpg" alt="IG SESSIONS —  Ao vivo | Igor Leandro — IG-125" loading="lazy">
+            <span class="num-badge">IG-125</span>
+            <span class="dur-badge">1.13s</span>
+            <span class="state-badge">SELECIONADO</span>
+          </div>
+          <div class="meta">
+            <div class="title"><span class="num-inline">IG-125</span> Take 125</div>
+            <div class="sub">07:38.79 · 1.13s</div>
+          </div>
+        </div>
+        <div class="card" role="button" tabindex="0" data-num="IG-126" data-val="IG-126 | 126_ig_take | 07:39.92 (1.17s)" data-search="ig-126 126_ig_take 07:39.92">
+          <div class="media-wrap aspect-16-9">
+            <img src="assets/shots/ig/126_ig_take.jpg" alt="IG SESSIONS —  Ao vivo | Igor Leandro — IG-126" loading="lazy">
+            <span class="num-badge">IG-126</span>
+            <span class="dur-badge">1.17s</span>
+            <span class="state-badge">SELECIONADO</span>
+          </div>
+          <div class="meta">
+            <div class="title"><span class="num-inline">IG-126</span> Take 126</div>
+            <div class="sub">07:39.92 · 1.17s</div>
+          </div>
+        </div>
+        <div class="card" role="button" tabindex="0" data-num="IG-127" data-val="IG-127 | 127_ig_take | 07:41.09 (1.50s)" data-search="ig-127 127_ig_take 07:41.09">
+          <div class="media-wrap aspect-16-9">
+            <img src="assets/shots/ig/127_ig_take.jpg" alt="IG SESSIONS —  Ao vivo | Igor Leandro — IG-127" loading="lazy">
+            <span class="num-badge">IG-127</span>
+            <span class="dur-badge">1.50s</span>
+            <span class="state-badge">SELECIONADO</span>
+          </div>
+          <div class="meta">
+            <div class="title"><span class="num-inline">IG-127</span> Take 127</div>
+            <div class="sub">07:41.09 · 1.50s</div>
+          </div>
+        </div>
+        <div class="card" role="button" tabindex="0" data-num="IG-128" data-val="IG-128 | 128_ig_take | 07:42.59 (1.92s)" data-search="ig-128 128_ig_take 07:42.59">
+          <div class="media-wrap aspect-16-9">
+            <img src="assets/shots/ig/128_ig_take.jpg" alt="IG SESSIONS —  Ao vivo | Igor Leandro — IG-128" loading="lazy">
+            <span class="num-badge">IG-128</span>
+            <span class="dur-badge">1.92s</span>
+            <span class="state-badge">SELECIONADO</span>
+          </div>
+          <div class="meta">
+            <div class="title"><span class="num-inline">IG-128</span> Take 128</div>
+            <div class="sub">07:42.59 · 1.92s</div>
+          </div>
+        </div>
+        <div class="card" role="button" tabindex="0" data-num="IG-129" data-val="IG-129 | 129_ig_take | 07:44.51 (5.55s)" data-search="ig-129 129_ig_take 07:44.51">
+          <div class="media-wrap aspect-16-9">
+            <img src="assets/shots/ig/129_ig_take.jpg" alt="IG SESSIONS —  Ao vivo | Igor Leandro — IG-129" loading="lazy">
+            <span class="num-badge">IG-129</span>
+            <span class="dur-badge">5.55s</span>
+            <span class="state-badge">SELECIONADO</span>
+          </div>
+          <div class="meta">
+            <div class="title"><span class="num-inline">IG-129</span> Take 129</div>
+            <div class="sub">07:44.51 · 5.55s</div>
+          </div>
+        </div>
+        <div class="card" role="button" tabindex="0" data-num="IG-130" data-val="IG-130 | 130_ig_take | 07:50.05 (1.17s)" data-search="ig-130 130_ig_take 07:50.05">
+          <div class="media-wrap aspect-16-9">
+            <img src="assets/shots/ig/130_ig_take.jpg" alt="IG SESSIONS —  Ao vivo | Igor Leandro — IG-130" loading="lazy">
+            <span class="num-badge">IG-130</span>
+            <span class="dur-badge">1.17s</span>
+            <span class="state-badge">SELECIONADO</span>
+          </div>
+          <div class="meta">
+            <div class="title"><span class="num-inline">IG-130</span> Take 130</div>
+            <div class="sub">07:50.05 · 1.17s</div>
+          </div>
+        </div>
+        <div class="card" role="button" tabindex="0" data-num="IG-131" data-val="IG-131 | 131_ig_take | 07:51.22 (2.29s)" data-search="ig-131 131_ig_take 07:51.22">
+          <div class="media-wrap aspect-16-9">
+            <img src="assets/shots/ig/131_ig_take.jpg" alt="IG SESSIONS —  Ao vivo | Igor Leandro — IG-131" loading="lazy">
+            <span class="num-badge">IG-131</span>
+            <span class="dur-badge">2.29s</span>
+            <span class="state-badge">SELECIONADO</span>
+          </div>
+          <div class="meta">
+            <div class="title"><span class="num-inline">IG-131</span> Take 131</div>
+            <div class="sub">07:51.22 · 2.29s</div>
+          </div>
+        </div>
+        <div class="card" role="button" tabindex="0" data-num="IG-132" data-val="IG-132 | 132_ig_take | 07:53.51 (1.33s)" data-search="ig-132 132_ig_take 07:53.51">
+          <div class="media-wrap aspect-16-9">
+            <img src="assets/shots/ig/132_ig_take.jpg" alt="IG SESSIONS —  Ao vivo | Igor Leandro — IG-132" loading="lazy">
+            <span class="num-badge">IG-132</span>
+            <span class="dur-badge">1.33s</span>
+            <span class="state-badge">SELECIONADO</span>
+          </div>
+          <div class="meta">
+            <div class="title"><span class="num-inline">IG-132</span> Take 132</div>
+            <div class="sub">07:53.51 · 1.33s</div>
+          </div>
+        </div>
+        <div class="card" role="button" tabindex="0" data-num="IG-133" data-val="IG-133 | 133_ig_take | 07:54.85 (2.25s)" data-search="ig-133 133_ig_take 07:54.85">
+          <div class="media-wrap aspect-16-9">
+            <img src="assets/shots/ig/133_ig_take.jpg" alt="IG SESSIONS —  Ao vivo | Igor Leandro — IG-133" loading="lazy">
+            <span class="num-badge">IG-133</span>
+            <span class="dur-badge">2.25s</span>
+            <span class="state-badge">SELECIONADO</span>
+          </div>
+          <div class="meta">
+            <div class="title"><span class="num-inline">IG-133</span> Take 133</div>
+            <div class="sub">07:54.85 · 2.25s</div>
+          </div>
+        </div>
+        <div class="card" role="button" tabindex="0" data-num="IG-134" data-val="IG-134 | 134_ig_take | 07:57.10 (4.71s)" data-search="ig-134 134_ig_take 07:57.10">
+          <div class="media-wrap aspect-16-9">
+            <img src="assets/shots/ig/134_ig_take.jpg" alt="IG SESSIONS —  Ao vivo | Igor Leandro — IG-134" loading="lazy">
+            <span class="num-badge">IG-134</span>
+            <span class="dur-badge">4.71s</span>
+            <span class="state-badge">SELECIONADO</span>
+          </div>
+          <div class="meta">
+            <div class="title"><span class="num-inline">IG-134</span> Take 134</div>
+            <div class="sub">07:57.10 · 4.71s</div>
+          </div>
+        </div>
+        <div class="card" role="button" tabindex="0" data-num="IG-135" data-val="IG-135 | 135_ig_take | 08:01.81 (19.73s)" data-search="ig-135 135_ig_take 08:01.81">
+          <div class="media-wrap aspect-16-9">
+            <img src="assets/shots/ig/135_ig_take.jpg" alt="IG SESSIONS —  Ao vivo | Igor Leandro — IG-135" loading="lazy">
+            <span class="num-badge">IG-135</span>
+            <span class="dur-badge">19.73s</span>
+            <span class="state-badge">SELECIONADO</span>
+          </div>
+          <div class="meta">
+            <div class="title"><span class="num-inline">IG-135</span> Take 135</div>
+            <div class="sub">08:01.81 · 19.73s</div>
+          </div>
+        </div>
+        <div class="card" role="button" tabindex="0" data-num="IG-136" data-val="IG-136 | 136_ig_take | 08:21.54 (2.00s)" data-search="ig-136 136_ig_take 08:21.54">
+          <div class="media-wrap aspect-16-9">
+            <img src="assets/shots/ig/136_ig_take.jpg" alt="IG SESSIONS —  Ao vivo | Igor Leandro — IG-136" loading="lazy">
+            <span class="num-badge">IG-136</span>
+            <span class="dur-badge">2.00s</span>
+            <span class="state-badge">SELECIONADO</span>
+          </div>
+          <div class="meta">
+            <div class="title"><span class="num-inline">IG-136</span> Take 136</div>
+            <div class="sub">08:21.54 · 2.00s</div>
+          </div>
+        </div>
+        <div class="card" role="button" tabindex="0" data-num="IG-137" data-val="IG-137 | 137_ig_take | 08:23.55 (10.47s)" data-search="ig-137 137_ig_take 08:23.55">
+          <div class="media-wrap aspect-16-9">
+            <img src="assets/shots/ig/137_ig_take.jpg" alt="IG SESSIONS —  Ao vivo | Igor Leandro — IG-137" loading="lazy">
+            <span class="num-badge">IG-137</span>
+            <span class="dur-badge">10.47s</span>
+            <span class="state-badge">SELECIONADO</span>
+          </div>
+          <div class="meta">
+            <div class="title"><span class="num-inline">IG-137</span> Take 137</div>
+            <div class="sub">08:23.55 · 10.47s</div>
+          </div>
+        </div>
+        <div class="card" role="button" tabindex="0" data-num="IG-138" data-val="IG-138 | 138_ig_take | 08:34.01 (4.04s)" data-search="ig-138 138_ig_take 08:34.01">
+          <div class="media-wrap aspect-16-9">
+            <img src="assets/shots/ig/138_ig_take.jpg" alt="IG SESSIONS —  Ao vivo | Igor Leandro — IG-138" loading="lazy">
+            <span class="num-badge">IG-138</span>
+            <span class="dur-badge">4.04s</span>
+            <span class="state-badge">SELECIONADO</span>
+          </div>
+          <div class="meta">
+            <div class="title"><span class="num-inline">IG-138</span> Take 138</div>
+            <div class="sub">08:34.01 · 4.04s</div>
+          </div>
+        </div>
+        <div class="card" role="button" tabindex="0" data-num="IG-139" data-val="IG-139 | 139_ig_take | 08:38.06 (0.50s)" data-search="ig-139 139_ig_take 08:38.06">
+          <div class="media-wrap aspect-16-9">
+            <img src="assets/shots/ig/139_ig_take.jpg" alt="IG SESSIONS —  Ao vivo | Igor Leandro — IG-139" loading="lazy">
+            <span class="num-badge">IG-139</span>
+            <span class="dur-badge">0.50s</span>
+            <span class="state-badge">SELECIONADO</span>
+          </div>
+          <div class="meta">
+            <div class="title"><span class="num-inline">IG-139</span> Take 139</div>
+            <div class="sub">08:38.06 · 0.50s</div>
+          </div>
+        </div>
+        <div class="card" role="button" tabindex="0" data-num="IG-140" data-val="IG-140 | 140_ig_take | 08:38.56 (4.30s)" data-search="ig-140 140_ig_take 08:38.56">
+          <div class="media-wrap aspect-16-9">
+            <img src="assets/shots/ig/140_ig_take.jpg" alt="IG SESSIONS —  Ao vivo | Igor Leandro — IG-140" loading="lazy">
+            <span class="num-badge">IG-140</span>
+            <span class="dur-badge">4.30s</span>
+            <span class="state-badge">SELECIONADO</span>
+          </div>
+          <div class="meta">
+            <div class="title"><span class="num-inline">IG-140</span> Take 140</div>
+            <div class="sub">08:38.56 · 4.30s</div>
+          </div>
+        </div>
+        <div class="card" role="button" tabindex="0" data-num="IG-141" data-val="IG-141 | 141_ig_take | 08:42.86 (11.72s)" data-search="ig-141 141_ig_take 08:42.86">
+          <div class="media-wrap aspect-16-9">
+            <img src="assets/shots/ig/141_ig_take.jpg" alt="IG SESSIONS —  Ao vivo | Igor Leandro — IG-141" loading="lazy">
+            <span class="num-badge">IG-141</span>
+            <span class="dur-badge">11.72s</span>
+            <span class="state-badge">SELECIONADO</span>
+          </div>
+          <div class="meta">
+            <div class="title"><span class="num-inline">IG-141</span> Take 141</div>
+            <div class="sub">08:42.86 · 11.72s</div>
+          </div>
+        </div>
+        <div class="card" role="button" tabindex="0" data-num="IG-142" data-val="IG-142 | 142_ig_take | 08:54.58 (1.92s)" data-search="ig-142 142_ig_take 08:54.58">
+          <div class="media-wrap aspect-16-9">
+            <img src="assets/shots/ig/142_ig_take.jpg" alt="IG SESSIONS —  Ao vivo | Igor Leandro — IG-142" loading="lazy">
+            <span class="num-badge">IG-142</span>
+            <span class="dur-badge">1.92s</span>
+            <span class="state-badge">SELECIONADO</span>
+          </div>
+          <div class="meta">
+            <div class="title"><span class="num-inline">IG-142</span> Take 142</div>
+            <div class="sub">08:54.58 · 1.92s</div>
+          </div>
+        </div>
+        <div class="card" role="button" tabindex="0" data-num="IG-143" data-val="IG-143 | 143_ig_take | 08:56.49 (4.59s)" data-search="ig-143 143_ig_take 08:56.49">
+          <div class="media-wrap aspect-16-9">
+            <img src="assets/shots/ig/143_ig_take.jpg" alt="IG SESSIONS —  Ao vivo | Igor Leandro — IG-143" loading="lazy">
+            <span class="num-badge">IG-143</span>
+            <span class="dur-badge">4.59s</span>
+            <span class="state-badge">SELECIONADO</span>
+          </div>
+          <div class="meta">
+            <div class="title"><span class="num-inline">IG-143</span> Take 143</div>
+            <div class="sub">08:56.49 · 4.59s</div>
+          </div>
+        </div>
+        <div class="card" role="button" tabindex="0" data-num="IG-144" data-val="IG-144 | 144_ig_take | 09:01.08 (0.79s)" data-search="ig-144 144_ig_take 09:01.08">
+          <div class="media-wrap aspect-16-9">
+            <img src="assets/shots/ig/144_ig_take.jpg" alt="IG SESSIONS —  Ao vivo | Igor Leandro — IG-144" loading="lazy">
+            <span class="num-badge">IG-144</span>
+            <span class="dur-badge">0.79s</span>
+            <span class="state-badge">SELECIONADO</span>
+          </div>
+          <div class="meta">
+            <div class="title"><span class="num-inline">IG-144</span> Take 144</div>
+            <div class="sub">09:01.08 · 0.79s</div>
+          </div>
+        </div>
+        <div class="card" role="button" tabindex="0" data-num="IG-145" data-val="IG-145 | 145_ig_take | 09:01.88 (4.17s)" data-search="ig-145 145_ig_take 09:01.88">
+          <div class="media-wrap aspect-16-9">
+            <img src="assets/shots/ig/145_ig_take.jpg" alt="IG SESSIONS —  Ao vivo | Igor Leandro — IG-145" loading="lazy">
+            <span class="num-badge">IG-145</span>
+            <span class="dur-badge">4.17s</span>
+            <span class="state-badge">SELECIONADO</span>
+          </div>
+          <div class="meta">
+            <div class="title"><span class="num-inline">IG-145</span> Take 145</div>
+            <div class="sub">09:01.88 · 4.17s</div>
+          </div>
+        </div>
+        <div class="card" role="button" tabindex="0" data-num="IG-146" data-val="IG-146 | 146_ig_take | 09:06.04 (3.59s)" data-search="ig-146 146_ig_take 09:06.04">
+          <div class="media-wrap aspect-16-9">
+            <img src="assets/shots/ig/146_ig_take.jpg" alt="IG SESSIONS —  Ao vivo | Igor Leandro — IG-146" loading="lazy">
+            <span class="num-badge">IG-146</span>
+            <span class="dur-badge">3.59s</span>
+            <span class="state-badge">SELECIONADO</span>
+          </div>
+          <div class="meta">
+            <div class="title"><span class="num-inline">IG-146</span> Take 146</div>
+            <div class="sub">09:06.04 · 3.59s</div>
+          </div>
+        </div>
+        <div class="card" role="button" tabindex="0" data-num="IG-147" data-val="IG-147 | 147_ig_take | 09:09.63 (1.75s)" data-search="ig-147 147_ig_take 09:09.63">
+          <div class="media-wrap aspect-16-9">
+            <img src="assets/shots/ig/147_ig_take.jpg" alt="IG SESSIONS —  Ao vivo | Igor Leandro — IG-147" loading="lazy">
+            <span class="num-badge">IG-147</span>
+            <span class="dur-badge">1.75s</span>
+            <span class="state-badge">SELECIONADO</span>
+          </div>
+          <div class="meta">
+            <div class="title"><span class="num-inline">IG-147</span> Take 147</div>
+            <div class="sub">09:09.63 · 1.75s</div>
+          </div>
+        </div>
+        <div class="card" role="button" tabindex="0" data-num="IG-148" data-val="IG-148 | 148_ig_take | 09:11.38 (1.75s)" data-search="ig-148 148_ig_take 09:11.38">
+          <div class="media-wrap aspect-16-9">
+            <img src="assets/shots/ig/148_ig_take.jpg" alt="IG SESSIONS —  Ao vivo | Igor Leandro — IG-148" loading="lazy">
+            <span class="num-badge">IG-148</span>
+            <span class="dur-badge">1.75s</span>
+            <span class="state-badge">SELECIONADO</span>
+          </div>
+          <div class="meta">
+            <div class="title"><span class="num-inline">IG-148</span> Take 148</div>
+            <div class="sub">09:11.38 · 1.75s</div>
+          </div>
+        </div>
+        <div class="card" role="button" tabindex="0" data-num="IG-149" data-val="IG-149 | 149_ig_take | 09:13.14 (2.38s)" data-search="ig-149 149_ig_take 09:13.14">
+          <div class="media-wrap aspect-16-9">
+            <img src="assets/shots/ig/149_ig_take.jpg" alt="IG SESSIONS —  Ao vivo | Igor Leandro — IG-149" loading="lazy">
+            <span class="num-badge">IG-149</span>
+            <span class="dur-badge">2.38s</span>
+            <span class="state-badge">SELECIONADO</span>
+          </div>
+          <div class="meta">
+            <div class="title"><span class="num-inline">IG-149</span> Take 149</div>
+            <div class="sub">09:13.14 · 2.38s</div>
+          </div>
+        </div>
+        <div class="card" role="button" tabindex="0" data-num="IG-150" data-val="IG-150 | 150_ig_take | 09:15.51 (3.75s)" data-search="ig-150 150_ig_take 09:15.51">
+          <div class="media-wrap aspect-16-9">
+            <img src="assets/shots/ig/150_ig_take.jpg" alt="IG SESSIONS —  Ao vivo | Igor Leandro — IG-150" loading="lazy">
+            <span class="num-badge">IG-150</span>
+            <span class="dur-badge">3.75s</span>
+            <span class="state-badge">SELECIONADO</span>
+          </div>
+          <div class="meta">
+            <div class="title"><span class="num-inline">IG-150</span> Take 150</div>
+            <div class="sub">09:15.51 · 3.75s</div>
+          </div>
+        </div>
+        <div class="card" role="button" tabindex="0" data-num="IG-151" data-val="IG-151 | 151_ig_take | 09:19.27 (1.83s)" data-search="ig-151 151_ig_take 09:19.27">
+          <div class="media-wrap aspect-16-9">
+            <img src="assets/shots/ig/151_ig_take.jpg" alt="IG SESSIONS —  Ao vivo | Igor Leandro — IG-151" loading="lazy">
+            <span class="num-badge">IG-151</span>
+            <span class="dur-badge">1.83s</span>
+            <span class="state-badge">SELECIONADO</span>
+          </div>
+          <div class="meta">
+            <div class="title"><span class="num-inline">IG-151</span> Take 151</div>
+            <div class="sub">09:19.27 · 1.83s</div>
+          </div>
+        </div>
+        <div class="card" role="button" tabindex="0" data-num="IG-152" data-val="IG-152 | 152_ig_take | 09:21.10 (1.71s)" data-search="ig-152 152_ig_take 09:21.10">
+          <div class="media-wrap aspect-16-9">
+            <img src="assets/shots/ig/152_ig_take.jpg" alt="IG SESSIONS —  Ao vivo | Igor Leandro — IG-152" loading="lazy">
+            <span class="num-badge">IG-152</span>
+            <span class="dur-badge">1.71s</span>
+            <span class="state-badge">SELECIONADO</span>
+          </div>
+          <div class="meta">
+            <div class="title"><span class="num-inline">IG-152</span> Take 152</div>
+            <div class="sub">09:21.10 · 1.71s</div>
+          </div>
+        </div>
+        <div class="card" role="button" tabindex="0" data-num="IG-153" data-val="IG-153 | 153_ig_take | 09:22.81 (1.38s)" data-search="ig-153 153_ig_take 09:22.81">
+          <div class="media-wrap aspect-16-9">
+            <img src="assets/shots/ig/153_ig_take.jpg" alt="IG SESSIONS —  Ao vivo | Igor Leandro — IG-153" loading="lazy">
+            <span class="num-badge">IG-153</span>
+            <span class="dur-badge">1.38s</span>
+            <span class="state-badge">SELECIONADO</span>
+          </div>
+          <div class="meta">
+            <div class="title"><span class="num-inline">IG-153</span> Take 153</div>
+            <div class="sub">09:22.81 · 1.38s</div>
+          </div>
+        </div>
+        <div class="card" role="button" tabindex="0" data-num="IG-154" data-val="IG-154 | 154_ig_take | 09:24.19 (3.59s)" data-search="ig-154 154_ig_take 09:24.19">
+          <div class="media-wrap aspect-16-9">
+            <img src="assets/shots/ig/154_ig_take.jpg" alt="IG SESSIONS —  Ao vivo | Igor Leandro — IG-154" loading="lazy">
+            <span class="num-badge">IG-154</span>
+            <span class="dur-badge">3.59s</span>
+            <span class="state-badge">SELECIONADO</span>
+          </div>
+          <div class="meta">
+            <div class="title"><span class="num-inline">IG-154</span> Take 154</div>
+            <div class="sub">09:24.19 · 3.59s</div>
+          </div>
+        </div>
+        <div class="card" role="button" tabindex="0" data-num="IG-155" data-val="IG-155 | 155_ig_take | 09:27.78 (1.63s)" data-search="ig-155 155_ig_take 09:27.78">
+          <div class="media-wrap aspect-16-9">
+            <img src="assets/shots/ig/155_ig_take.jpg" alt="IG SESSIONS —  Ao vivo | Igor Leandro — IG-155" loading="lazy">
+            <span class="num-badge">IG-155</span>
+            <span class="dur-badge">1.63s</span>
+            <span class="state-badge">SELECIONADO</span>
+          </div>
+          <div class="meta">
+            <div class="title"><span class="num-inline">IG-155</span> Take 155</div>
+            <div class="sub">09:27.78 · 1.63s</div>
+          </div>
+        </div>
+        <div class="card" role="button" tabindex="0" data-num="IG-156" data-val="IG-156 | 156_ig_take | 09:29.40 (1.50s)" data-search="ig-156 156_ig_take 09:29.40">
+          <div class="media-wrap aspect-16-9">
+            <img src="assets/shots/ig/156_ig_take.jpg" alt="IG SESSIONS —  Ao vivo | Igor Leandro — IG-156" loading="lazy">
+            <span class="num-badge">IG-156</span>
+            <span class="dur-badge">1.50s</span>
+            <span class="state-badge">SELECIONADO</span>
+          </div>
+          <div class="meta">
+            <div class="title"><span class="num-inline">IG-156</span> Take 156</div>
+            <div class="sub">09:29.40 · 1.50s</div>
+          </div>
+        </div>
+        <div class="card" role="button" tabindex="0" data-num="IG-157" data-val="IG-157 | 157_ig_take | 09:30.90 (2.13s)" data-search="ig-157 157_ig_take 09:30.90">
+          <div class="media-wrap aspect-16-9">
+            <img src="assets/shots/ig/157_ig_take.jpg" alt="IG SESSIONS —  Ao vivo | Igor Leandro — IG-157" loading="lazy">
+            <span class="num-badge">IG-157</span>
+            <span class="dur-badge">2.13s</span>
+            <span class="state-badge">SELECIONADO</span>
+          </div>
+          <div class="meta">
+            <div class="title"><span class="num-inline">IG-157</span> Take 157</div>
+            <div class="sub">09:30.90 · 2.13s</div>
+          </div>
+        </div>
+        <div class="card" role="button" tabindex="0" data-num="IG-158" data-val="IG-158 | 158_ig_take | 09:33.03 (4.09s)" data-search="ig-158 158_ig_take 09:33.03">
+          <div class="media-wrap aspect-16-9">
+            <img src="assets/shots/ig/158_ig_take.jpg" alt="IG SESSIONS —  Ao vivo | Igor Leandro — IG-158" loading="lazy">
+            <span class="num-badge">IG-158</span>
+            <span class="dur-badge">4.09s</span>
+            <span class="state-badge">SELECIONADO</span>
+          </div>
+          <div class="meta">
+            <div class="title"><span class="num-inline">IG-158</span> Take 158</div>
+            <div class="sub">09:33.03 · 4.09s</div>
+          </div>
+        </div>
+        <div class="card" role="button" tabindex="0" data-num="IG-159" data-val="IG-159 | 159_ig_take | 09:37.12 (2.67s)" data-search="ig-159 159_ig_take 09:37.12">
+          <div class="media-wrap aspect-16-9">
+            <img src="assets/shots/ig/159_ig_take.jpg" alt="IG SESSIONS —  Ao vivo | Igor Leandro — IG-159" loading="lazy">
+            <span class="num-badge">IG-159</span>
+            <span class="dur-badge">2.67s</span>
+            <span class="state-badge">SELECIONADO</span>
+          </div>
+          <div class="meta">
+            <div class="title"><span class="num-inline">IG-159</span> Take 159</div>
+            <div class="sub">09:37.12 · 2.67s</div>
+          </div>
+        </div>
+        <div class="card" role="button" tabindex="0" data-num="IG-160" data-val="IG-160 | 160_ig_take | 09:39.79 (5.46s)" data-search="ig-160 160_ig_take 09:39.79">
+          <div class="media-wrap aspect-16-9">
+            <img src="assets/shots/ig/160_ig_take.jpg" alt="IG SESSIONS —  Ao vivo | Igor Leandro — IG-160" loading="lazy">
+            <span class="num-badge">IG-160</span>
+            <span class="dur-badge">5.46s</span>
+            <span class="state-badge">SELECIONADO</span>
+          </div>
+          <div class="meta">
+            <div class="title"><span class="num-inline">IG-160</span> Take 160</div>
+            <div class="sub">09:39.79 · 5.46s</div>
+          </div>
+        </div>
+        <div class="card" role="button" tabindex="0" data-num="IG-161" data-val="IG-161 | 161_ig_take | 09:45.25 (1.13s)" data-search="ig-161 161_ig_take 09:45.25">
+          <div class="media-wrap aspect-16-9">
+            <img src="assets/shots/ig/161_ig_take.jpg" alt="IG SESSIONS —  Ao vivo | Igor Leandro — IG-161" loading="lazy">
+            <span class="num-badge">IG-161</span>
+            <span class="dur-badge">1.13s</span>
+            <span class="state-badge">SELECIONADO</span>
+          </div>
+          <div class="meta">
+            <div class="title"><span class="num-inline">IG-161</span> Take 161</div>
+            <div class="sub">09:45.25 · 1.13s</div>
+          </div>
+        </div>
+        <div class="card" role="button" tabindex="0" data-num="IG-162" data-val="IG-162 | 162_ig_take | 09:46.38 (4.34s)" data-search="ig-162 162_ig_take 09:46.38">
+          <div class="media-wrap aspect-16-9">
+            <img src="assets/shots/ig/162_ig_take.jpg" alt="IG SESSIONS —  Ao vivo | Igor Leandro — IG-162" loading="lazy">
+            <span class="num-badge">IG-162</span>
+            <span class="dur-badge">4.34s</span>
+            <span class="state-badge">SELECIONADO</span>
+          </div>
+          <div class="meta">
+            <div class="title"><span class="num-inline">IG-162</span> Take 162</div>
+            <div class="sub">09:46.38 · 4.34s</div>
+          </div>
+        </div>
+        <div class="card" role="button" tabindex="0" data-num="IG-163" data-val="IG-163 | 163_ig_take | 09:50.72 (1.29s)" data-search="ig-163 163_ig_take 09:50.72">
+          <div class="media-wrap aspect-16-9">
+            <img src="assets/shots/ig/163_ig_take.jpg" alt="IG SESSIONS —  Ao vivo | Igor Leandro — IG-163" loading="lazy">
+            <span class="num-badge">IG-163</span>
+            <span class="dur-badge">1.29s</span>
+            <span class="state-badge">SELECIONADO</span>
+          </div>
+          <div class="meta">
+            <div class="title"><span class="num-inline">IG-163</span> Take 163</div>
+            <div class="sub">09:50.72 · 1.29s</div>
+          </div>
+        </div>
+        <div class="card" role="button" tabindex="0" data-num="IG-164" data-val="IG-164 | 164_ig_take | 09:52.01 (4.59s)" data-search="ig-164 164_ig_take 09:52.01">
+          <div class="media-wrap aspect-16-9">
+            <img src="assets/shots/ig/164_ig_take.jpg" alt="IG SESSIONS —  Ao vivo | Igor Leandro — IG-164" loading="lazy">
+            <span class="num-badge">IG-164</span>
+            <span class="dur-badge">4.59s</span>
+            <span class="state-badge">SELECIONADO</span>
+          </div>
+          <div class="meta">
+            <div class="title"><span class="num-inline">IG-164</span> Take 164</div>
+            <div class="sub">09:52.01 · 4.59s</div>
+          </div>
+        </div>
+        <div class="card" role="button" tabindex="0" data-num="IG-165" data-val="IG-165 | 165_ig_take | 09:56.60 (1.75s)" data-search="ig-165 165_ig_take 09:56.60">
+          <div class="media-wrap aspect-16-9">
+            <img src="assets/shots/ig/165_ig_take.jpg" alt="IG SESSIONS —  Ao vivo | Igor Leandro — IG-165" loading="lazy">
+            <span class="num-badge">IG-165</span>
+            <span class="dur-badge">1.75s</span>
+            <span class="state-badge">SELECIONADO</span>
+          </div>
+          <div class="meta">
+            <div class="title"><span class="num-inline">IG-165</span> Take 165</div>
+            <div class="sub">09:56.60 · 1.75s</div>
+          </div>
+        </div>
+        <div class="card" role="button" tabindex="0" data-num="IG-166" data-val="IG-166 | 166_ig_take | 09:58.35 (0.92s)" data-search="ig-166 166_ig_take 09:58.35">
+          <div class="media-wrap aspect-16-9">
+            <img src="assets/shots/ig/166_ig_take.jpg" alt="IG SESSIONS —  Ao vivo | Igor Leandro — IG-166" loading="lazy">
+            <span class="num-badge">IG-166</span>
+            <span class="dur-badge">0.92s</span>
+            <span class="state-badge">SELECIONADO</span>
+          </div>
+          <div class="meta">
+            <div class="title"><span class="num-inline">IG-166</span> Take 166</div>
+            <div class="sub">09:58.35 · 0.92s</div>
+          </div>
+        </div>
+        <div class="card" role="button" tabindex="0" data-num="IG-167" data-val="IG-167 | 167_ig_take | 09:59.26 (11.18s)" data-search="ig-167 167_ig_take 09:59.26">
+          <div class="media-wrap aspect-16-9">
+            <img src="assets/shots/ig/167_ig_take.jpg" alt="IG SESSIONS —  Ao vivo | Igor Leandro — IG-167" loading="lazy">
+            <span class="num-badge">IG-167</span>
+            <span class="dur-badge">11.18s</span>
+            <span class="state-badge">SELECIONADO</span>
+          </div>
+          <div class="meta">
+            <div class="title"><span class="num-inline">IG-167</span> Take 167</div>
+            <div class="sub">09:59.26 · 11.18s</div>
+          </div>
+        </div>
+        <div class="card" role="button" tabindex="0" data-num="IG-168" data-val="IG-168 | 168_ig_take | 10:10.44 (8.80s)" data-search="ig-168 168_ig_take 10:10.44">
+          <div class="media-wrap aspect-16-9">
+            <img src="assets/shots/ig/168_ig_take.jpg" alt="IG SESSIONS —  Ao vivo | Igor Leandro — IG-168" loading="lazy">
+            <span class="num-badge">IG-168</span>
+            <span class="dur-badge">8.80s</span>
+            <span class="state-badge">SELECIONADO</span>
+          </div>
+          <div class="meta">
+            <div class="title"><span class="num-inline">IG-168</span> Take 168</div>
+            <div class="sub">10:10.44 · 8.80s</div>
+          </div>
+        </div>
+        <div class="card" role="button" tabindex="0" data-num="IG-169" data-val="IG-169 | 169_ig_take | 10:19.24 (2.67s)" data-search="ig-169 169_ig_take 10:19.24">
+          <div class="media-wrap aspect-16-9">
+            <img src="assets/shots/ig/169_ig_take.jpg" alt="IG SESSIONS —  Ao vivo | Igor Leandro — IG-169" loading="lazy">
+            <span class="num-badge">IG-169</span>
+            <span class="dur-badge">2.67s</span>
+            <span class="state-badge">SELECIONADO</span>
+          </div>
+          <div class="meta">
+            <div class="title"><span class="num-inline">IG-169</span> Take 169</div>
+            <div class="sub">10:19.24 · 2.67s</div>
+          </div>
+        </div>
+        <div class="card" role="button" tabindex="0" data-num="IG-170" data-val="IG-170 | 170_ig_take | 10:21.91 (19.80s)" data-search="ig-170 170_ig_take 10:21.91">
+          <div class="media-wrap aspect-16-9">
+            <img src="assets/shots/ig/170_ig_take.jpg" alt="IG SESSIONS —  Ao vivo | Igor Leandro — IG-170" loading="lazy">
+            <span class="num-badge">IG-170</span>
+            <span class="dur-badge">19.80s</span>
+            <span class="state-badge">SELECIONADO</span>
+          </div>
+          <div class="meta">
+            <div class="title"><span class="num-inline">IG-170</span> Take 170</div>
+            <div class="sub">10:21.91 · 19.80s</div>
+          </div>
+        </div>
+    </div>
+  </main>
+  <div class="dock">
+    <span class="dock-count" id="count">0 selecionados</span>
+    <button class="btn" id="copyBtn">Copiar seleção</button>
+    <button class="btn ghost" id="clearBtn">Limpar</button>
+  </div>
+  <script>
+    const STORAGE_KEY = 'awa_guide_pick_ig';
+    const cards = Array.from(document.querySelectorAll('.card'));
+    const picked = new Set(JSON.parse(localStorage.getItem(STORAGE_KEY) || '[]'));
+
+    function syncUI() {
+      for (const c of cards) {
+        c.classList.toggle('is-picked', picked.has(c.dataset.num));
+      }
+      document.getElementById('count').textContent = picked.size + ' selecionado' + (picked.size === 1 ? '' : 's');
+      localStorage.setItem(STORAGE_KEY, JSON.stringify([...picked]));
+    }
+
+    cards.forEach(c => {
+      c.addEventListener('click', () => {
+        const num = c.dataset.num;
+        if (picked.has(num)) picked.delete(num); else picked.add(num);
+        syncUI();
+      });
+    });
+
+    document.getElementById('search').addEventListener('input', (e) => {
+      const q = e.target.value.trim().toLowerCase();
+      for (const c of cards) {
+        c.classList.toggle('hidden', q && !c.dataset.search.includes(q));
+      }
+    });
+
+    document.getElementById('copyBtn').addEventListener('click', async () => {
+      const lines = cards.filter(c => picked.has(c.dataset.num)).map(c => c.dataset.val);
+      if (!lines.length) return;
+      await navigator.clipboard.writeText(lines.join('
+'));
+      const btn = document.getElementById('copyBtn');
+      btn.textContent = 'Copiado!';
+      setTimeout(() => btn.textContent = 'Copiar seleção', 1500);
+    });
+
+    document.getElementById('clearBtn').addEventListener('click', () => {
+      picked.clear();
+      syncUI();
+    });
+
+    syncUI();
+  </script>
+</body>
+</html>
