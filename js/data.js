@@ -204,6 +204,30 @@ window.AWA_NEWS = [
 
 window.AWA_PROJECTS = [
   {
+    "id": "mari",
+    "title": "A Mata Avisa - Mari Ana",
+    "category": "Videoclipe",
+    "categories": [
+      "Videoclipe"
+    ],
+    "year": "2024",
+    "client": "Mari Ana",
+    "aspectRatio": "16:9 (2160×1620)",
+    "camera": "Sony a6500",
+    "lenses": "Newyi 25mm f1.8",
+    "format": "Full HD / 4K · Cor",
+    "status": "Publicado",
+    "hidden": false,
+    "youtubeUrl": "",
+    "logline": "",
+    "synopsis": "",
+    "directorNote": "",
+    "coverImage": "assets/shots/mari/01_mari.jpg",
+    "coverVideo": "assets/videos/mari/01_mari.mp4",
+    "credits": [],
+    "duration": "1 Takes & Sequências"
+  },
+  {
     "id": "oldtuzin-boxe-clandestino",
     "title": "OldTuzin — TATUEI NA MINHA COSTELA TODA O OLHO ACTIVISION/BOXE CLANDESTINO",
     "category": "Videoclipe",
@@ -37788,6 +37812,34 @@ window.AWA_SHOTS = [
       "lucas ristow",
       "vitor gonc",
       "davi massari"
+    ]
+  },
+  {
+    "id": "mari-01",
+    "projectId": "mari",
+    "title": "A Mata Avisa - Mari Ana",
+    "timecode": "00:00:00:00",
+    "category": "Videoclipe",
+    "categories": [
+      "Videoclipe"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "Newyi 25mm f1.8",
+    "camera": "Sony a6500",
+    "cor": "Colorido",
+    "image": "assets/shots/mari/01_mari.jpg",
+    "video": "assets/videos/mari/01_mari.mp4",
+    "aspect": "2160 / 1620",
+    "popularity": 90,
+    "addedOrder": 1682,
+    "youtubeUrl": "",
+    "notes": "Take selecionado de A Mata Avisa - Mari Ana.",
+    "tags": [
+      "videoclipe",
+      "a mata avisa - mari ana",
+      "mari ana"
     ]
   }
 ];
