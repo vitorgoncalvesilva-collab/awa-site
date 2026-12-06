@@ -45,6 +45,7 @@ let panelInitialized = false;
 let toastTimer = null;
 let loadedDrafts = [];
 let activeDraftState = null;
+let takeAutoplayObserver = null;
 
 function showToast(msg) {
   if (!toastEl) return;
@@ -359,7 +360,8 @@ function openGuideForDraft(rawDraft) {
     selectedSet: new Set(Array.isArray(merged.selectedIds) ? merged.selectedIds : []),
     groups: Array.isArray(merged.groups) ? merged.groups : [],
     groupMode: false,
-    pendingGroupIds: new Set()
+    pendingGroupIds: new Set(),
+    autoplayEnabled: activeDraftState?.autoplayEnabled ?? true
   };
 
   renderDraftsQueue();
@@ -392,14 +394,24 @@ function renderGuideWorkspace() {
         <div class="guide-toolbar">
           <div class="guide-toolbar-stats" id="guide-stats-text"></div>
           <div class="guide-toolbar-actions">
+            <button type="button" class="guide-autoplay-btn ${d.autoplayEnabled ? "is-on" : ""}" id="guide-autoplay-toggle" title="Tocar vídeos visíveis automaticamente sem precisar passar o mouse">
+              <span class="guide-autoplay-dot"></span>
+              <span>Autoplay: ${d.autoplayEnabled ? "ON" : "OFF"}</span>
+            </button>
             <button type="button" class="btn btn-ghost btn-sm" id="guide-select-all">Selecionar Todos</button>
             <button type="button" class="btn btn-ghost btn-sm" id="guide-clear-all">Limpar</button>
             <button type="button" class="btn ${d.groupMode ? "btn-primary" : "btn-ghost"} btn-sm" id="guide-toggle-group-mode">
-              ${d.groupMode ? `Agrupando (${d.pendingGroupIds.size})` : "Modo Agrupar Sequência"}
+              ${
+                d.groupMode
+                  ? `Agrupando (${d.pendingGroupIds.size})`
+                  : d.pendingGroupIds.size > 0
+                    ? `Agrupar Seq. (${d.pendingGroupIds.size})`
+                    : "Modo Agrupar Sequência"
+              }
             </button>
             ${
-              d.groupMode && d.pendingGroupIds.size >= 2
-                ? `<button type="button" class="btn btn-primary btn-sm" id="guide-commit-group">Juntar ${d.pendingGroupIds.size} Takes ✓</button>`
+              d.groupMode
+                ? `<button type="button" class="btn btn-sm guide-btn-create-seq" id="guide-commit-group" ${d.pendingGroupIds.size < 2 ? "disabled" : ""}>Criar Sequência${d.pendingGroupIds.size >= 2 ? ` (${d.pendingGroupIds.size}) ✓` : ""}</button>`
                 : ""
             }
           </div>
@@ -410,10 +422,13 @@ function renderGuideWorkspace() {
       </div>
 
       <!-- COLUNA DIREITA: EDITOR DE FICHA TÉCNICA & LINKS -->
-      <aside class="admin-editor-card">
-        <div>
-          <div class="eyebrow" style="margin-bottom:6px;">Ficha Técnica & Links</div>
-          <h3 style="font-family:var(--font-display);font-size:1.25rem;font-weight:500;">${escapeHtml(d.title || d.id)}</h3>
+      <aside class="admin-editor-card" id="admin-editor-card">
+        <div style="display:flex;align-items:flex-start;justify-content:space-between;gap:10px;">
+          <div>
+            <div class="eyebrow" style="margin-bottom:6px;">Ficha Técnica & Links</div>
+            <h3 style="font-family:var(--font-display);font-size:1.25rem;font-weight:500;">${escapeHtml(d.title || d.id)}</h3>
+          </div>
+          <button type="button" class="mobile-ficha-close" id="mobile-ficha-close">Fechar ✕</button>
         </div>
 
         <label class="admin-field">
@@ -538,6 +553,15 @@ function renderGuideWorkspace() {
         <div class="admin-publish-status" id="ed-publish-status" hidden></div>
       </aside>
     </div>
+
+    <div class="mobile-ficha-bar" id="mobile-ficha-bar">
+      <div class="mobile-ficha-bar-info">
+        <div class="mobile-ficha-bar-title">${escapeHtml(d.title || d.id)}</div>
+        <div class="mobile-ficha-bar-sub">${escapeHtml(d.category || "")} · ${escapeHtml(d.year || "")}</div>
+      </div>
+      <button type="button" class="btn btn-ghost btn-sm" id="mobile-ficha-open">Ficha</button>
+      <button type="button" class="btn btn-primary btn-sm" id="mobile-ficha-publish">Publicar ↑</button>
+    </div>
   `;
 
   bindGuideToolbar();
@@ -567,7 +591,7 @@ function commitPendingGroup() {
   ids.forEach((tid) => activeDraftState.selectedSet.delete(tid));
   activeDraftState.pendingGroupIds.clear();
   activeDraftState.groupMode = false;
-  renderGuideTakes();
+  renderGuideWorkspace();
   showToast(`Sequência ${num} criada com ${ids.length} takes.`);
 }
 
@@ -590,11 +614,23 @@ function bindCmdGroupRelease() {
 
 function bindGuideToolbar() {
   bindCmdGroupRelease();
+  const autoplayBtn = document.getElementById("guide-autoplay-toggle");
   const selectAllBtn = document.getElementById("guide-select-all");
   const clearAllBtn = document.getElementById("guide-clear-all");
   const groupModeBtn = document.getElementById("guide-toggle-group-mode");
   const commitGroupBtn = document.getElementById("guide-commit-group");
+  const mobileOpenBtn = document.getElementById("mobile-ficha-open");
+  const mobileCloseBtn = document.getElementById("mobile-ficha-close");
+  const mobilePublishBtn = document.getElementById("mobile-ficha-publish");
+  const editorCard = document.getElementById("admin-editor-card");
 
+  if (autoplayBtn) {
+    autoplayBtn.addEventListener("click", () => {
+      activeDraftState.autoplayEnabled = !activeDraftState.autoplayEnabled;
+      renderGuideWorkspace();
+      showToast(activeDraftState.autoplayEnabled ? "Autoplay ativado nos takes visíveis." : "Autoplay pausado (modo hover/clique).");
+    });
+  }
   if (selectAllBtn) {
     selectAllBtn.addEventListener("click", () => {
       activeDraftState.takes.forEach((t) => activeDraftState.selectedSet.add(t.id));
@@ -606,18 +642,33 @@ function bindGuideToolbar() {
       activeDraftState.selectedSet.clear();
       activeDraftState.groups = [];
       activeDraftState.pendingGroupIds.clear();
-      renderGuideTakes();
+      renderGuideWorkspace();
     });
   }
   if (groupModeBtn) {
     groupModeBtn.addEventListener("click", () => {
       activeDraftState.groupMode = !activeDraftState.groupMode;
-      activeDraftState.pendingGroupIds.clear();
       renderGuideWorkspace();
     });
   }
   if (commitGroupBtn) {
     commitGroupBtn.addEventListener("click", commitPendingGroup);
+  }
+  if (mobileOpenBtn && editorCard) {
+    mobileOpenBtn.addEventListener("click", () => {
+      editorCard.classList.add("is-sheet-open");
+    });
+  }
+  if (mobileCloseBtn && editorCard) {
+    mobileCloseBtn.addEventListener("click", () => {
+      editorCard.classList.remove("is-sheet-open");
+    });
+  }
+  if (mobilePublishBtn) {
+    mobilePublishBtn.addEventListener("click", () => {
+      const pubBtn = document.getElementById("ed-publish-site");
+      if (pubBtn) pubBtn.click();
+    });
   }
 }
 
@@ -723,9 +774,33 @@ function renderGuideTakes() {
     if (btn) btn.textContent = "▶";
   };
 
+  if (takeAutoplayObserver) {
+    takeAutoplayObserver.disconnect();
+    takeAutoplayObserver = null;
+  }
+
+  if (d.autoplayEnabled && typeof IntersectionObserver !== "undefined") {
+    takeAutoplayObserver = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            startTakeHoverPreview(entry.target);
+          } else {
+            stopTakeHoverPreview(entry.target);
+          }
+        });
+      },
+      { threshold: 0.2 }
+    );
+  }
+
   gridEl.querySelectorAll("[data-take-id]").forEach((card) => {
-    card.addEventListener("mouseenter", () => startTakeHoverPreview(card));
-    card.addEventListener("mouseleave", () => stopTakeHoverPreview(card));
+    if (takeAutoplayObserver) {
+      takeAutoplayObserver.observe(card);
+    } else {
+      card.addEventListener("mouseenter", () => startTakeHoverPreview(card));
+      card.addEventListener("mouseleave", () => stopTakeHoverPreview(card));
+    }
     card.addEventListener("click", (e) => {
       if (e.target.closest("[data-preview-video]")) return;
       const tid = card.dataset.takeId;
