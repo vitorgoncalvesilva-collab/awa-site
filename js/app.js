@@ -986,7 +986,7 @@
 
         <div class="eyecandy-modal-meta">
           <div>
-            <h2 class="eyecandy-modal-title">${shot.title} <span style="opacity:0.55;font-weight:400;">(${project.year})</span></h2>
+            <h2 class="eyecandy-modal-title">${project.title} <span style="opacity:0.55;font-weight:400;">(${project.year})</span></h2>
             <div class="eyecandy-credit-list">
               <div><strong>Técnica / Enquadramento —</strong> <a href="portfolio.html?q=${encodeURIComponent(shot.enquadramento)}" class="eyecandy-credit-link">${shot.enquadramento}</a> · ${shot.movimento}</div>
               <div><strong>Obra —</strong> <a href="projeto.html?id=${encodeURIComponent(project.id)}" class="eyecandy-credit-link">${project.title}</a> (${project.category})</div>
@@ -1456,7 +1456,6 @@
       addSug(s.enquadramento, "Enquadramento");
       addSug(s.lente, "Lente");
       addSug(s.camera, "Câmera");
-      addSug(s.title, "Take");
       s.tags.forEach((t) => addSug(t, "Tag"));
     });
 
@@ -1954,7 +1953,7 @@
                   </div>
                 </div>
                 <div class="shot-card-body">
-                  <h3 class="shot-card-title">${shot.title}</h3>
+                  <h3 class="shot-card-title">${project.title}</h3>
                   <div class="shot-specs-line">${shot.lente} · ${shot.movimento}</div>
                   <p style="font-size:0.84rem;color:var(--fg-muted);">${shot.notes}</p>
                 </div>

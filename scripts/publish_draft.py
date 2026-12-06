@@ -288,11 +288,7 @@ def main() -> int:
                 cover_image = out_jpg_rel
                 cover_video = out_mp4_rel
 
-            title_text = (
-                f"{payload.get('title', proj_id)} · {item.get('label', 'Sequência')} ({len(tids)} takes)"
-                if item["kind"] == "seq"
-                else f"{payload.get('title', proj_id)} · Take {idx:02d}"
-            )
+            title_text = payload.get("title") or proj_id
             new_shots.append(
                 {
                     "id": f"{proj_id}-{idx:02d}",

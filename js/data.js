@@ -4713,7 +4713,7 @@ window.AWA_SHOTS = [
   {
     "id": "isb-j6",
     "projectId": "isb-2026-ep03",
-    "title": "ISB2026 - Mestre Negro / Andrea Ernest Dias Quarteto / Allan Abbadia / Vanille Goovaerts & Ricardo Herz / Forró das Minas",
+    "title": "ISB2026 - Mestre Negro",
     "timecode": "00:00:40:14",
     "category": "Show Ao Vivo",
     "enquadramento": "Plano Geral",
@@ -12163,7 +12163,7 @@ window.AWA_SHOTS = [
   {
     "id": "rdh-01",
     "projectId": "rio-dos-horizontes",
-    "title": "Copa da Mata Atlântica na Serra do Itapeti & Revelação de Mogi das Cruzes (#001+#002)",
+    "title": "Rio dos Horizontes",
     "timecode": "01:00:01:22",
     "category": "Documentário",
     "enquadramento": "Plano Geral",
@@ -12197,7 +12197,7 @@ window.AWA_SHOTS = [
   {
     "id": "rdh-02",
     "projectId": "rio-dos-horizontes",
-    "title": "Travessia Aérea — Avenida Cívica, Pérgola de Concreto & Eixo Urbano com a Serra (#003+#004+#005)",
+    "title": "Rio dos Horizontes",
     "timecode": "01:00:23:11",
     "category": "Documentário",
     "enquadramento": "Plano Geral",
@@ -12231,7 +12231,7 @@ window.AWA_SHOTS = [
   {
     "id": "rdh-03",
     "projectId": "rio-dos-horizontes",
-    "title": "Plongée Aéreo — Cruzamento Urbano e Edifício Laranja (#006)",
+    "title": "Rio dos Horizontes",
     "timecode": "01:00:30:12",
     "category": "Documentário",
     "enquadramento": "Plongée",
@@ -12265,7 +12265,7 @@ window.AWA_SHOTS = [
   {
     "id": "rdh-04",
     "projectId": "rio-dos-horizontes",
-    "title": "Ciro Pirondi (Arquiteto) — Depoimento no Jardim & Close-Up Lateral (#008+#009)",
+    "title": "Rio dos Horizontes",
     "timecode": "01:00:47:12",
     "category": "Documentário",
     "enquadramento": "Plano Médio",
@@ -12300,7 +12300,7 @@ window.AWA_SHOTS = [
   {
     "id": "rdh-05",
     "projectId": "rio-dos-horizontes",
-    "title": "Eliseu Pereira Piacentin (Biólogo) — Plano Médio & Close-Up no Parque (#013+#031)",
+    "title": "Rio dos Horizontes",
     "timecode": "01:01:31:06",
     "category": "Documentário",
     "enquadramento": "Plano Médio",
@@ -12335,7 +12335,7 @@ window.AWA_SHOTS = [
   {
     "id": "rdh-06",
     "projectId": "rio-dos-horizontes",
-    "title": "Lagoa do Parque Centenário em Voo Baixo & Espelho d'Água Entre Galhos (#014+#015)",
+    "title": "Rio dos Horizontes",
     "timecode": "01:02:02:19",
     "category": "Documentário",
     "enquadramento": "Plano Geral",
@@ -12369,7 +12369,7 @@ window.AWA_SHOTS = [
   {
     "id": "rdh-07",
     "projectId": "rio-dos-horizontes",
-    "title": "Caio Cunha (Prefeito) — Depoimento Diante de Painel Geométrico (#017+#060)",
+    "title": "Rio dos Horizontes",
     "timecode": "01:02:43:00",
     "category": "Documentário",
     "enquadramento": "Plano Médio",
@@ -12402,7 +12402,7 @@ window.AWA_SHOTS = [
   {
     "id": "rdh-08",
     "projectId": "rio-dos-horizontes",
-    "title": "Pedro Zappa (Arquiteto) — Diante de Lousa com Croquis (#022)",
+    "title": "Rio dos Horizontes",
     "timecode": "01:04:09:22",
     "category": "Documentário",
     "enquadramento": "Plano Médio",
@@ -12437,7 +12437,7 @@ window.AWA_SHOTS = [
   {
     "id": "rdh-09",
     "projectId": "rio-dos-horizontes",
-    "title": "Curso do Rio Tietê Entre Mata Ciliar & Zenital do Leito com Garça Branca (#023+#024)",
+    "title": "Rio dos Horizontes",
     "timecode": "01:04:21:15",
     "category": "Documentário",
     "enquadramento": "Zenital",
@@ -12471,7 +12471,7 @@ window.AWA_SHOTS = [
   {
     "id": "rdh-10",
     "projectId": "rio-dos-horizontes",
-    "title": "Borda de Fonte Coberta de Musgo & Folha Submersa na Correnteza Cristalina (#025+#032)",
+    "title": "Rio dos Horizontes",
     "timecode": "01:04:31:01",
     "category": "Documentário",
     "enquadramento": "Close-Up",
@@ -12506,7 +12506,7 @@ window.AWA_SHOTS = [
   {
     "id": "rdh-11",
     "projectId": "rio-dos-horizontes",
-    "title": "Pedro Luis Batista Tomasulo (Biólogo) — Junto à Fonte na Mata (#026)",
+    "title": "Rio dos Horizontes",
     "timecode": "01:04:33:13",
     "category": "Documentário",
     "enquadramento": "Plano Médio",
@@ -12540,7 +12540,7 @@ window.AWA_SHOTS = [
   {
     "id": "rdh-12",
     "projectId": "rio-dos-horizontes",
-    "title": "Parque Centenário Aéreo — Passarela sobre as Lagoas & Ilhas com a Serra ao Fundo (#027+#075)",
+    "title": "Rio dos Horizontes",
     "timecode": "01:04:46:18",
     "category": "Documentário",
     "enquadramento": "Plano Geral",
@@ -12575,7 +12575,7 @@ window.AWA_SHOTS = [
   {
     "id": "rdh-13",
     "projectId": "rio-dos-horizontes",
-    "title": "Voo Rasante Sobre o Espelho d'Água do Rio Tietê (#043)",
+    "title": "Rio dos Horizontes",
     "timecode": "01:12:05:22",
     "category": "Documentário",
     "enquadramento": "Plano Geral",
@@ -12609,7 +12609,7 @@ window.AWA_SHOTS = [
   {
     "id": "rdh-14",
     "projectId": "rio-dos-horizontes",
-    "title": "Reflexo Simétrico das Árvores e Céu Azul no Rio Tietê (#055)",
+    "title": "Rio dos Horizontes",
     "timecode": "01:14:17:15",
     "category": "Documentário",
     "enquadramento": "Plano Geral",
@@ -12643,7 +12643,7 @@ window.AWA_SHOTS = [
   {
     "id": "rdh-15",
     "projectId": "rio-dos-horizontes",
-    "title": "Panorama Urbano no Pé da Serra do Itapeti & Bairros na Encosta Verde (#069+#070)",
+    "title": "Rio dos Horizontes",
     "timecode": "01:15:16:16",
     "category": "Documentário",
     "enquadramento": "Plano Geral",
@@ -12676,7 +12676,7 @@ window.AWA_SHOTS = [
   {
     "id": "rdh-16",
     "projectId": "rio-dos-horizontes",
-    "title": "Trilha Íngreme na Mata & Clareira no Parque Municipal do Itapeti (#087+#088)",
+    "title": "Rio dos Horizontes",
     "timecode": "01:16:23:14",
     "category": "Documentário",
     "enquadramento": "Plongée",
@@ -12711,7 +12711,7 @@ window.AWA_SHOTS = [
   {
     "id": "rdh-17",
     "projectId": "rio-dos-horizontes",
-    "title": "Jato de Água Cristalina na Fonte & Fio d'Água em Slow Motion na Mata (#089+#090)",
+    "title": "Rio dos Horizontes",
     "timecode": "01:16:35:20",
     "category": "Documentário",
     "enquadramento": "Close-Up",
@@ -12746,7 +12746,7 @@ window.AWA_SHOTS = [
   {
     "id": "rdh-18",
     "projectId": "rio-dos-horizontes",
-    "title": "Embaúba e Dossel Florestal Contra o Céu Azul (#099)",
+    "title": "Rio dos Horizontes",
     "timecode": "01:17:25:16",
     "category": "Documentário",
     "enquadramento": "Contra-Plongée",
@@ -12779,7 +12779,7 @@ window.AWA_SHOTS = [
   {
     "id": "rdh-19",
     "projectId": "rio-dos-horizontes",
-    "title": "Travessia Lateral Entre Troncos & Horizonte Verde da Várzea do Tietê (#148+#149)",
+    "title": "Rio dos Horizontes",
     "timecode": "01:22:21:15",
     "category": "Documentário",
     "enquadramento": "Plano Geral",
@@ -12813,7 +12813,7 @@ window.AWA_SHOTS = [
   {
     "id": "rdh-20",
     "projectId": "rio-dos-horizontes",
-    "title": "Galhos Refletidos no Espelho d'Água & Foco Seletivo em Folhas na Trilha (#151+#152)",
+    "title": "Rio dos Horizontes",
     "timecode": "01:22:30:19",
     "category": "Documentário",
     "enquadramento": "Close-Up",
@@ -12847,7 +12847,7 @@ window.AWA_SHOTS = [
   {
     "id": "vzl-01",
     "projectId": "vizzela-as-brabas",
-    "title": "Abertura & Apresentação — Jogadora Amarrando a Chuteira (“& VIZZELA / AS BRABAS APRESENTAM”) (#01+#02)",
+    "title": "Vizzela + As Brabas — Lip Oil Frozen Grape",
     "timecode": "01:00:00:00",
     "category": "Publicidade",
     "enquadramento": "Plano Geral",
@@ -12877,7 +12877,7 @@ window.AWA_SHOTS = [
   {
     "id": "vzl-02",
     "projectId": "vizzela-as-brabas",
-    "title": "Sequência de Campo — Contra-Plongée no Gol & Tracking Baixo com Chuteira Rosa (#03+#04+#05)",
+    "title": "Vizzela + As Brabas — Lip Oil Frozen Grape",
     "timecode": "01:00:09:08",
     "category": "Publicidade",
     "enquadramento": "Contra-Plongée",
@@ -12907,7 +12907,7 @@ window.AWA_SHOTS = [
   {
     "id": "vzl-03",
     "projectId": "vizzela-as-brabas",
-    "title": "Chuteira Rosa na Bola & Embaixadinhas na Quadra (“Lip Oil Frozen Grape”) (#06+#07)",
+    "title": "Vizzela + As Brabas — Lip Oil Frozen Grape",
     "timecode": "01:00:13:13",
     "category": "Publicidade",
     "enquadramento": "Plano Geral",
@@ -12937,7 +12937,7 @@ window.AWA_SHOTS = [
   {
     "id": "vzl-04",
     "projectId": "vizzela-as-brabas",
-    "title": "Goleira Calçando a Luva, Packshot da Embalagem & “Efeito Cooling Refrescante” (#08+#12+#13)",
+    "title": "Vizzela + As Brabas — Lip Oil Frozen Grape",
     "timecode": "01:00:17:08",
     "category": "Publicidade",
     "enquadramento": "Plano Médio",
@@ -12967,7 +12967,7 @@ window.AWA_SHOTS = [
   {
     "id": "vzl-05",
     "projectId": "vizzela-as-brabas",
-    "title": "Batida de Luvas na Camisa do Corinthians & Goleira Erguendo as Mãos (“Edição Especial”) (#10+#11)",
+    "title": "Vizzela + As Brabas — Lip Oil Frozen Grape",
     "timecode": "01:00:20:14",
     "category": "Publicidade",
     "enquadramento": "Plano Médio",
@@ -12997,7 +12997,7 @@ window.AWA_SHOTS = [
   {
     "id": "vzl-06",
     "projectId": "vizzela-as-brabas",
-    "title": "Contra-Plongée Arquibancada — Embaixadinha de Cabeça com Collage Roxo (#14)",
+    "title": "Vizzela + As Brabas — Lip Oil Frozen Grape",
     "timecode": "01:00:28:19",
     "category": "Publicidade",
     "enquadramento": "Contra-Plongée",
@@ -13027,7 +13027,7 @@ window.AWA_SHOTS = [
   {
     "id": "vzl-07",
     "projectId": "vizzela-as-brabas",
-    "title": "Jogadora Dominando a Bola & Still Life Chuteira, Bola Penalty e Lip Oil (“Chaveiro Exclusivo”) (#16+#17)",
+    "title": "Vizzela + As Brabas — Lip Oil Frozen Grape",
     "timecode": "01:00:33:02",
     "category": "Publicidade",
     "enquadramento": "Plano Detalhe",
@@ -13057,7 +13057,7 @@ window.AWA_SHOTS = [
   {
     "id": "vzl-08",
     "projectId": "vizzela-as-brabas",
-    "title": "Contra-Plongée Abrindo o Frasco & Close-Up Exibindo o Lip Oil e Chaveiro As Brabas (#19+#20)",
+    "title": "Vizzela + As Brabas — Lip Oil Frozen Grape",
     "timecode": "01:00:38:03",
     "category": "Publicidade",
     "enquadramento": "Close-Up",
@@ -13087,7 +13087,7 @@ window.AWA_SHOTS = [
   {
     "id": "jc-01",
     "projectId": "junior-castro-sesc-mogi",
-    "title": "Banda Completa sob Feixes de Luz",
+    "title": "Junior Castro ao vivo no Sesc Mogi das Cruzes",
     "timecode": "01:04:00:22",
     "category": "Show Ao Vivo",
     "enquadramento": "Plano Geral",
@@ -13117,7 +13117,7 @@ window.AWA_SHOTS = [
   {
     "id": "jc-02",
     "projectId": "junior-castro-sesc-mogi",
-    "title": "Coxia Esquerda — Metais & Bateria",
+    "title": "Junior Castro ao vivo no Sesc Mogi das Cruzes",
     "timecode": "01:02:59:11",
     "category": "Show Ao Vivo",
     "enquadramento": "Plongée",
@@ -13146,7 +13146,7 @@ window.AWA_SHOTS = [
   {
     "id": "jc-03",
     "projectId": "junior-castro-sesc-mogi",
-    "title": "Braços Abertos para a Plateia",
+    "title": "Junior Castro ao vivo no Sesc Mogi das Cruzes",
     "timecode": "01:05:00:02",
     "category": "Show Ao Vivo",
     "enquadramento": "Plano Geral",
@@ -13175,7 +13175,7 @@ window.AWA_SHOTS = [
   {
     "id": "jc-04",
     "projectId": "junior-castro-sesc-mogi",
-    "title": "Trio Frontal — Vocal, Baixo & Teclado",
+    "title": "Junior Castro ao vivo no Sesc Mogi das Cruzes",
     "timecode": "01:00:44:01",
     "category": "Show Ao Vivo",
     "enquadramento": "Plano Médio",
@@ -13203,7 +13203,7 @@ window.AWA_SHOTS = [
   {
     "id": "jc-05",
     "projectId": "junior-castro-sesc-mogi",
-    "title": "Contraluz Dourada — Braço Erguido",
+    "title": "Junior Castro ao vivo no Sesc Mogi das Cruzes",
     "timecode": "01:04:48:16",
     "category": "Show Ao Vivo",
     "enquadramento": "Plano Médio",
@@ -13231,7 +13231,7 @@ window.AWA_SHOTS = [
   {
     "id": "jc-06",
     "projectId": "junior-castro-sesc-mogi",
-    "title": "Backing & Cavaco — Lens Flare Quente",
+    "title": "Junior Castro ao vivo no Sesc Mogi das Cruzes",
     "timecode": "01:01:34:11",
     "category": "Show Ao Vivo",
     "enquadramento": "Close-Up",
@@ -13259,7 +13259,7 @@ window.AWA_SHOTS = [
   {
     "id": "jc-07",
     "projectId": "junior-castro-sesc-mogi",
-    "title": "Over-the-Shoulder — Cavaco para o Vocal",
+    "title": "Junior Castro ao vivo no Sesc Mogi das Cruzes",
     "timecode": "01:00:51:05",
     "category": "Show Ao Vivo",
     "enquadramento": "Plano Médio",
@@ -13286,7 +13286,7 @@ window.AWA_SHOTS = [
   {
     "id": "jc-08",
     "projectId": "junior-castro-sesc-mogi",
-    "title": "Perfil Dramático — Fundo Escuro",
+    "title": "Junior Castro ao vivo no Sesc Mogi das Cruzes",
     "timecode": "01:03:04:08",
     "category": "Show Ao Vivo",
     "enquadramento": "Close-Up",
@@ -13313,7 +13313,7 @@ window.AWA_SHOTS = [
   {
     "id": "jc-09",
     "projectId": "junior-castro-sesc-mogi",
-    "title": "Close Frontal — Olhar Direto",
+    "title": "Junior Castro ao vivo no Sesc Mogi das Cruzes",
     "timecode": "01:03:52:14",
     "category": "Show Ao Vivo",
     "enquadramento": "Close-Up",
@@ -13340,7 +13340,7 @@ window.AWA_SHOTS = [
   {
     "id": "jc-10",
     "projectId": "junior-castro-sesc-mogi",
-    "title": "Baixista — Fundo Vermelho",
+    "title": "Junior Castro ao vivo no Sesc Mogi das Cruzes",
     "timecode": "01:01:09:10",
     "category": "Show Ao Vivo",
     "enquadramento": "Plano Médio",
@@ -13368,7 +13368,7 @@ window.AWA_SHOTS = [
   {
     "id": "jc-11",
     "projectId": "junior-castro-sesc-mogi",
-    "title": "Tecladista — Nord & Fones",
+    "title": "Junior Castro ao vivo no Sesc Mogi das Cruzes",
     "timecode": "01:02:06:20",
     "category": "Show Ao Vivo",
     "enquadramento": "Plano Médio",
@@ -13395,7 +13395,7 @@ window.AWA_SHOTS = [
   {
     "id": "jc-12",
     "projectId": "junior-castro-sesc-mogi",
-    "title": "Baixista & Metais — Flare Dourado",
+    "title": "Junior Castro ao vivo no Sesc Mogi das Cruzes",
     "timecode": "01:03:39:07",
     "category": "Show Ao Vivo",
     "enquadramento": "Plano Médio",
@@ -13423,7 +13423,7 @@ window.AWA_SHOTS = [
   {
     "id": "jc-13",
     "projectId": "junior-castro-sesc-mogi",
-    "title": "Detalhe — Mãos nas Cordas",
+    "title": "Junior Castro ao vivo no Sesc Mogi das Cruzes",
     "timecode": "01:03:43:17",
     "category": "Show Ao Vivo",
     "enquadramento": "Close-Up",
@@ -13451,7 +13451,7 @@ window.AWA_SHOTS = [
   {
     "id": "jc-14",
     "projectId": "junior-castro-sesc-mogi",
-    "title": "Metais em Primeiro Plano — Coxia",
+    "title": "Junior Castro ao vivo no Sesc Mogi das Cruzes",
     "timecode": "01:04:32:11",
     "category": "Show Ao Vivo",
     "enquadramento": "Plano Médio",
@@ -13480,7 +13480,7 @@ window.AWA_SHOTS = [
   {
     "id": "jc-15",
     "projectId": "junior-castro-sesc-mogi",
-    "title": "Transição Whip Pan / Desfoque",
+    "title": "Junior Castro ao vivo no Sesc Mogi das Cruzes",
     "timecode": "01:00:21:00",
     "category": "Show Ao Vivo",
     "enquadramento": "Plano Médio",
@@ -13507,7 +13507,7 @@ window.AWA_SHOTS = [
   {
     "id": "vb-01",
     "projectId": "vitao-baiao-nascimento",
-    "title": "Zenital — Cama de Feno & Flores (Abertura e Olhar Lateral)",
+    "title": "Vitão, Mariana Nolasco - Baião Nascimento",
     "timecode": "01:00:01:01",
     "category": "Videoclipe",
     "enquadramento": "Zenital",
@@ -13534,7 +13534,7 @@ window.AWA_SHOTS = [
   {
     "id": "vb-02",
     "projectId": "vitao-baiao-nascimento",
-    "title": "Close-up — Vitão Entre Flores (Gérbera)",
+    "title": "Vitão, Mariana Nolasco - Baião Nascimento",
     "timecode": "01:00:17:19",
     "category": "Videoclipe",
     "enquadramento": "Close-Up",
@@ -13561,7 +13561,7 @@ window.AWA_SHOTS = [
   {
     "id": "vb-03",
     "projectId": "vitao-baiao-nascimento",
-    "title": "Zenital — Cama de Feno & Flores II",
+    "title": "Vitão, Mariana Nolasco - Baião Nascimento",
     "timecode": "01:00:20:06",
     "category": "Videoclipe",
     "enquadramento": "Zenital",
@@ -13588,7 +13588,7 @@ window.AWA_SHOTS = [
   {
     "id": "vb-04",
     "projectId": "vitao-baiao-nascimento",
-    "title": "Close-up Cabeça Inclinada & Zenital nas Flores",
+    "title": "Vitão, Mariana Nolasco - Baião Nascimento",
     "timecode": "01:01:47:18",
     "category": "Videoclipe",
     "enquadramento": "Close-Up / Zenital",
@@ -13615,7 +13615,7 @@ window.AWA_SHOTS = [
   {
     "id": "vb-05",
     "projectId": "vitao-baiao-nascimento",
-    "title": "Contra-Plongée & Movimento — Chapéu de Palha no Feno",
+    "title": "Vitão, Mariana Nolasco - Baião Nascimento",
     "timecode": "01:00:04:01",
     "category": "Videoclipe",
     "enquadramento": "Contra-Plongée",
@@ -13642,7 +13642,7 @@ window.AWA_SHOTS = [
   {
     "id": "vb-06",
     "projectId": "vitao-baiao-nascimento",
-    "title": "Silhueta — Chapéu & Megafone Azul",
+    "title": "Vitão, Mariana Nolasco - Baião Nascimento",
     "timecode": "01:00:06:11",
     "category": "Videoclipe",
     "enquadramento": "Plano Médio",
@@ -13669,7 +13669,7 @@ window.AWA_SHOTS = [
   {
     "id": "vb-07",
     "projectId": "vitao-baiao-nascimento",
-    "title": "Silhueta — Perfil em Azul",
+    "title": "Vitão, Mariana Nolasco - Baião Nascimento",
     "timecode": "01:00:50:05",
     "category": "Videoclipe",
     "enquadramento": "Close-Up",
@@ -13696,7 +13696,7 @@ window.AWA_SHOTS = [
   {
     "id": "vb-08",
     "projectId": "vitao-baiao-nascimento",
-    "title": "Mariana Entre Flores em Contraluz & Close-up",
+    "title": "Vitão, Mariana Nolasco - Baião Nascimento",
     "timecode": "01:00:26:15",
     "category": "Videoclipe",
     "enquadramento": "Close-Up",
@@ -13723,7 +13723,7 @@ window.AWA_SHOTS = [
   {
     "id": "vb-09",
     "projectId": "vitao-baiao-nascimento",
-    "title": "Silhueta — Mariana Entre Flores",
+    "title": "Vitão, Mariana Nolasco - Baião Nascimento",
     "timecode": "01:00:53:16",
     "category": "Videoclipe",
     "enquadramento": "Plano Médio",
@@ -13750,7 +13750,7 @@ window.AWA_SHOTS = [
   {
     "id": "vb-10",
     "projectId": "vitao-baiao-nascimento",
-    "title": "Mariana Solo & Casal — Cumplicidade (Magenta)",
+    "title": "Vitão, Mariana Nolasco - Baião Nascimento",
     "timecode": "01:00:58:06",
     "category": "Videoclipe",
     "enquadramento": "Plano Médio",
@@ -13777,7 +13777,7 @@ window.AWA_SHOTS = [
   {
     "id": "vb-11",
     "projectId": "vitao-baiao-nascimento",
-    "title": "Mariana Cheirando Flor — Primeiro Plano",
+    "title": "Vitão, Mariana Nolasco - Baião Nascimento",
     "timecode": "01:01:25:13",
     "category": "Videoclipe",
     "enquadramento": "Close-Up",
@@ -13804,7 +13804,7 @@ window.AWA_SHOTS = [
   {
     "id": "vb-12",
     "projectId": "vitao-baiao-nascimento",
-    "title": "Casal — Chapéu no Peito (Magenta)",
+    "title": "Vitão, Mariana Nolasco - Baião Nascimento",
     "timecode": "01:01:54:12",
     "category": "Videoclipe",
     "enquadramento": "Plano Médio",
@@ -13831,7 +13831,7 @@ window.AWA_SHOTS = [
   {
     "id": "vb-13",
     "projectId": "vitao-baiao-nascimento",
-    "title": "Mariana Entre Flores Douradas & Casal (Magenta)",
+    "title": "Vitão, Mariana Nolasco - Baião Nascimento",
     "timecode": "01:02:07:00",
     "category": "Videoclipe",
     "enquadramento": "Close-Up / Médio",
@@ -13858,7 +13858,7 @@ window.AWA_SHOTS = [
   {
     "id": "vb-14",
     "projectId": "vitao-baiao-nascimento",
-    "title": "Detalhe — Maçã do Amor II",
+    "title": "Vitão, Mariana Nolasco - Baião Nascimento",
     "timecode": "01:02:18:09",
     "category": "Videoclipe",
     "enquadramento": "Close-Up",
@@ -13885,7 +13885,7 @@ window.AWA_SHOTS = [
   {
     "id": "vb-15",
     "projectId": "vitao-baiao-nascimento",
-    "title": "Perfil de Mariana — Fundo Magenta",
+    "title": "Vitão, Mariana Nolasco - Baião Nascimento",
     "timecode": "01:02:25:14",
     "category": "Videoclipe",
     "enquadramento": "Plano Médio",
@@ -13912,7 +13912,7 @@ window.AWA_SHOTS = [
   {
     "id": "vb-16",
     "projectId": "vitao-baiao-nascimento",
-    "title": "Mãos Dadas Entre Flores & Mariana Dourada",
+    "title": "Vitão, Mariana Nolasco - Baião Nascimento",
     "timecode": "01:02:45:01",
     "category": "Videoclipe",
     "enquadramento": "Close-Up",
@@ -13939,7 +13939,7 @@ window.AWA_SHOTS = [
   {
     "id": "vb-17",
     "projectId": "vitao-baiao-nascimento",
-    "title": "Barraca do Beijo — Luz Âmbar & Chapéu",
+    "title": "Vitão, Mariana Nolasco - Baião Nascimento",
     "timecode": "01:00:35:01",
     "category": "Videoclipe",
     "enquadramento": "Plano Médio",
@@ -13966,7 +13966,7 @@ window.AWA_SHOTS = [
   {
     "id": "vb-18",
     "projectId": "vitao-baiao-nascimento",
-    "title": "Plano Geral — Barraca do Beijo",
+    "title": "Vitão, Mariana Nolasco - Baião Nascimento",
     "timecode": "01:00:44:20",
     "category": "Videoclipe",
     "enquadramento": "Plano Geral",
@@ -13993,7 +13993,7 @@ window.AWA_SHOTS = [
   {
     "id": "vb-19",
     "projectId": "vitao-baiao-nascimento",
-    "title": "Vitão e Mariana na Barraca & Maçã do Amor",
+    "title": "Vitão, Mariana Nolasco - Baião Nascimento",
     "timecode": "01:00:48:15",
     "category": "Videoclipe",
     "enquadramento": "Plano Médio",
@@ -14020,7 +14020,7 @@ window.AWA_SHOTS = [
   {
     "id": "vb-20",
     "projectId": "vitao-baiao-nascimento",
-    "title": "Casal na Barraca & Detalhe com Maçã do Amor",
+    "title": "Vitão, Mariana Nolasco - Baião Nascimento",
     "timecode": "01:01:35:13",
     "category": "Videoclipe",
     "enquadramento": "Plano Médio / Close",
@@ -14047,7 +14047,7 @@ window.AWA_SHOTS = [
   {
     "id": "vb-21",
     "projectId": "vitao-baiao-nascimento",
-    "title": "Silhueta na Barraca do Beijo — Âmbar",
+    "title": "Vitão, Mariana Nolasco - Baião Nascimento",
     "timecode": "01:02:00:12",
     "category": "Videoclipe",
     "enquadramento": "Plano Médio",
@@ -14074,7 +14074,7 @@ window.AWA_SHOTS = [
   {
     "id": "vb-22",
     "projectId": "vitao-baiao-nascimento",
-    "title": "Plano Geral — Barraca com Bandeirinhas Iluminada",
+    "title": "Vitão, Mariana Nolasco - Baião Nascimento",
     "timecode": "01:02:24:08",
     "category": "Videoclipe",
     "enquadramento": "Plano Geral",
@@ -14101,7 +14101,7 @@ window.AWA_SHOTS = [
   {
     "id": "vb-23",
     "projectId": "vitao-baiao-nascimento",
-    "title": "Silhueta com Braço Erguido na Barraca",
+    "title": "Vitão, Mariana Nolasco - Baião Nascimento",
     "timecode": "01:02:43:05",
     "category": "Videoclipe",
     "enquadramento": "Plano Médio",
@@ -14128,7 +14128,7 @@ window.AWA_SHOTS = [
   {
     "id": "vb-24",
     "projectId": "vitao-baiao-nascimento",
-    "title": "Créditos Finais — Um Filme de Caio Luigi & Vitão",
+    "title": "Vitão, Mariana Nolasco - Baião Nascimento",
     "timecode": "01:03:02:05",
     "category": "Videoclipe",
     "enquadramento": "Cartela de Créditos",
@@ -14155,7 +14155,7 @@ window.AWA_SHOTS = [
   {
     "id": "ns-01",
     "projectId": "netshoes-vai-no-seu-ritmo",
-    "title": "Escritório — Pausa com Xícara",
+    "title": "Netshoes - Vai no Seu Ritmo",
     "timecode": "01:00:07:01",
     "category": "Publicidade",
     "enquadramento": "Plano Médio",
@@ -14184,7 +14184,7 @@ window.AWA_SHOTS = [
   {
     "id": "ns-02",
     "projectId": "netshoes-vai-no-seu-ritmo",
-    "title": "Academia — Plano Conjunto Azul & Âmbar",
+    "title": "Netshoes - Vai no Seu Ritmo",
     "timecode": "01:00:09:11",
     "category": "Publicidade",
     "enquadramento": "Plano Conjunto",
@@ -14213,7 +14213,7 @@ window.AWA_SHOTS = [
   {
     "id": "ns-03",
     "projectId": "netshoes-vai-no-seu-ritmo",
-    "title": "Detalhe Tênis — Grande Angular Baixa",
+    "title": "Netshoes - Vai no Seu Ritmo",
     "timecode": "01:00:13:01",
     "category": "Publicidade",
     "enquadramento": "Plano Detalhe",
@@ -14242,7 +14242,7 @@ window.AWA_SHOTS = [
   {
     "id": "ns-04",
     "projectId": "netshoes-vai-no-seu-ritmo",
-    "title": "Letreiro Neon — “VAI VAI VAI”",
+    "title": "Netshoes - Vai no Seu Ritmo",
     "timecode": "01:00:13:21",
     "category": "Publicidade",
     "enquadramento": "Plano Médio",
@@ -14271,7 +14271,7 @@ window.AWA_SHOTS = [
   {
     "id": "ns-05",
     "projectId": "netshoes-vai-no-seu-ritmo",
-    "title": "Mesa de Escritório — Computador & Luminária",
+    "title": "Netshoes - Vai no Seu Ritmo",
     "timecode": "01:00:21:05",
     "category": "Publicidade",
     "enquadramento": "Plano Detalhe",
@@ -14299,7 +14299,7 @@ window.AWA_SHOTS = [
   {
     "id": "ns-06",
     "projectId": "netshoes-vai-no-seu-ritmo",
-    "title": "Corrida na Calçada — Transição Calça Magenta",
+    "title": "Netshoes - Vai no Seu Ritmo",
     "timecode": "01:00:22:20",
     "category": "Publicidade",
     "enquadramento": "Plano Geral",
@@ -14328,7 +14328,7 @@ window.AWA_SHOTS = [
   {
     "id": "ns-07",
     "projectId": "netshoes-vai-no-seu-ritmo",
-    "title": "Close Escritório — Olhar para Cima",
+    "title": "Netshoes - Vai no Seu Ritmo",
     "timecode": "01:00:26:06",
     "category": "Publicidade",
     "enquadramento": "Close",
@@ -14356,7 +14356,7 @@ window.AWA_SHOTS = [
   {
     "id": "ns-08",
     "projectId": "netshoes-vai-no-seu-ritmo",
-    "title": "Sala de Reunião — Quadro Tático",
+    "title": "Netshoes - Vai no Seu Ritmo",
     "timecode": "01:00:29:06",
     "category": "Publicidade",
     "enquadramento": "Plano Conjunto",
@@ -14384,7 +14384,7 @@ window.AWA_SHOTS = [
   {
     "id": "ns-09",
     "projectId": "netshoes-vai-no-seu-ritmo",
-    "title": "Bola de Futebol — Impacto no Vidro",
+    "title": "Netshoes - Vai no Seu Ritmo",
     "timecode": "01:00:35:09",
     "category": "Publicidade",
     "enquadramento": "Plano Detalhe",
@@ -14413,7 +14413,7 @@ window.AWA_SHOTS = [
   {
     "id": "ns-10",
     "projectId": "netshoes-vai-no-seu-ritmo",
-    "title": "Corrida entre Carros — Avenida",
+    "title": "Netshoes - Vai no Seu Ritmo",
     "timecode": "01:00:44:01",
     "category": "Publicidade",
     "enquadramento": "Plano Médio",
@@ -14441,7 +14441,7 @@ window.AWA_SHOTS = [
   {
     "id": "ns-11",
     "projectId": "netshoes-vai-no-seu-ritmo",
-    "title": "Perfil no Carro, Salto no Capô & Prédios — Transição Aérea",
+    "title": "Netshoes - Vai no Seu Ritmo",
     "timecode": "01:00:42:06",
     "category": "Publicidade",
     "enquadramento": "Contra-Plongée",
@@ -14472,7 +14472,7 @@ window.AWA_SHOTS = [
   {
     "id": "ns-12",
     "projectId": "netshoes-vai-no-seu-ritmo",
-    "title": "Senhora no Carro & Entregador na Kombi — Transição",
+    "title": "Netshoes - Vai no Seu Ritmo",
     "timecode": "01:00:51:13",
     "category": "Publicidade",
     "enquadramento": "Close",
@@ -14502,7 +14502,7 @@ window.AWA_SHOTS = [
   {
     "id": "ns-13",
     "projectId": "netshoes-vai-no-seu-ritmo",
-    "title": "Corrida no Escritório — Transição de Mesas",
+    "title": "Netshoes - Vai no Seu Ritmo",
     "timecode": "01:00:52:08",
     "category": "Publicidade",
     "enquadramento": "Plano Médio",
@@ -14531,7 +14531,7 @@ window.AWA_SHOTS = [
   {
     "id": "ns-14",
     "projectId": "netshoes-vai-no-seu-ritmo",
-    "title": "Escritório para Voleio no Ar — Transição Final",
+    "title": "Netshoes - Vai no Seu Ritmo",
     "timecode": "01:00:56:08",
     "category": "Publicidade",
     "enquadramento": "Contra-Plongée",
@@ -14560,7 +14560,7 @@ window.AWA_SHOTS = [
   {
     "id": "qn-01",
     "projectId": "quintais-negros-vila-industrial",
-    "title": "Horizonte da Vila Industrial ao Entardecer",
+    "title": "Quintais Negros: Histórias da Vila Industrial - Sesc Mogi",
     "timecode": "01:00:11:05",
     "category": "Documentário",
     "enquadramento": "Plano Geral Aéreo",
@@ -14591,7 +14591,7 @@ window.AWA_SHOTS = [
   {
     "id": "qn-02",
     "projectId": "quintais-negros-vila-industrial",
-    "title": "Avenida Central — Vista Aérea",
+    "title": "Quintais Negros: Histórias da Vila Industrial - Sesc Mogi",
     "timecode": "01:00:13:01",
     "category": "Documentário",
     "enquadramento": "Plongée Aéreo",
@@ -14620,7 +14620,7 @@ window.AWA_SHOTS = [
   {
     "id": "qn-03",
     "projectId": "quintais-negros-vila-industrial",
-    "title": "Cruzamento de Telhados — Zenital",
+    "title": "Quintais Negros: Histórias da Vila Industrial - Sesc Mogi",
     "timecode": "01:04:57:14",
     "category": "Documentário",
     "enquadramento": "Zenital (Top-Down)",
@@ -14650,7 +14650,7 @@ window.AWA_SHOTS = [
   {
     "id": "qn-04",
     "projectId": "quintais-negros-vila-industrial",
-    "title": "Cruz da Igreja contra o Pôr do Sol",
+    "title": "Quintais Negros: Histórias da Vila Industrial - Sesc Mogi",
     "timecode": "01:00:35:06",
     "category": "Documentário",
     "enquadramento": "Plano Médio Aéreo",
@@ -14682,7 +14682,7 @@ window.AWA_SHOTS = [
   {
     "id": "qn-05",
     "projectId": "quintais-negros-vila-industrial",
-    "title": "Torre da Paróquia — Aéreo Alto",
+    "title": "Quintais Negros: Histórias da Vila Industrial - Sesc Mogi",
     "timecode": "01:05:03:10",
     "category": "Documentário",
     "enquadramento": "Plongée Aéreo",
@@ -14712,7 +14712,7 @@ window.AWA_SHOTS = [
   {
     "id": "qn-06",
     "projectId": "quintais-negros-vila-industrial",
-    "title": "Estádio Nogueirão — Aéreo Diagonal",
+    "title": "Quintais Negros: Histórias da Vila Industrial - Sesc Mogi",
     "timecode": "01:09:22:13",
     "category": "Documentário",
     "enquadramento": "Plano Geral Aéreo",
@@ -14743,7 +14743,7 @@ window.AWA_SHOTS = [
   {
     "id": "qn-07",
     "projectId": "quintais-negros-vila-industrial",
-    "title": "Gramado do Nogueirão — Zenital",
+    "title": "Quintais Negros: Histórias da Vila Industrial - Sesc Mogi",
     "timecode": "01:09:51:21",
     "category": "Documentário",
     "enquadramento": "Zenital (Top-Down)",
@@ -14774,7 +14774,7 @@ window.AWA_SHOTS = [
   {
     "id": "qn-08",
     "projectId": "quintais-negros-vila-industrial",
-    "title": "Fachadas da Vila Industrial — Sequência (4 planos)",
+    "title": "Quintais Negros: Histórias da Vila Industrial - Sesc Mogi",
     "timecode": "01:00:47:20",
     "category": "Documentário",
     "enquadramento": "Plano Geral / Detalhe",
@@ -14804,7 +14804,7 @@ window.AWA_SHOTS = [
   {
     "id": "qn-09",
     "projectId": "quintais-negros-vila-industrial",
-    "title": "Viela com Varal e Muro Grafite",
+    "title": "Quintais Negros: Histórias da Vila Industrial - Sesc Mogi",
     "timecode": "01:01:18:14",
     "category": "Documentário",
     "enquadramento": "Plano Geral",
@@ -14833,7 +14833,7 @@ window.AWA_SHOTS = [
   {
     "id": "qn-10",
     "projectId": "quintais-negros-vila-industrial",
-    "title": "Xavier Filho ao Violão — Plano Médio",
+    "title": "Quintais Negros: Histórias da Vila Industrial - Sesc Mogi",
     "timecode": "01:01:09:23",
     "category": "Documentário",
     "enquadramento": "Plano Médio",
@@ -14862,7 +14862,7 @@ window.AWA_SHOTS = [
   {
     "id": "qn-11",
     "projectId": "quintais-negros-vila-industrial",
-    "title": "Xavier Apontando na Caminhada",
+    "title": "Quintais Negros: Histórias da Vila Industrial - Sesc Mogi",
     "timecode": "01:01:17:15",
     "category": "Documentário",
     "enquadramento": "Plano Médio",
@@ -14891,7 +14891,7 @@ window.AWA_SHOTS = [
   {
     "id": "qn-12",
     "projectId": "quintais-negros-vila-industrial",
-    "title": "Sesc Mogi à Noite — Abertura da Roda",
+    "title": "Quintais Negros: Histórias da Vila Industrial - Sesc Mogi",
     "timecode": "01:01:28:21",
     "category": "Documentário",
     "enquadramento": "Plano Geral",
@@ -14920,7 +14920,7 @@ window.AWA_SHOTS = [
   {
     "id": "qn-13",
     "projectId": "quintais-negros-vila-industrial",
-    "title": "Roda de Conversa — Grande Angular",
+    "title": "Quintais Negros: Histórias da Vila Industrial - Sesc Mogi",
     "timecode": "01:01:47:11",
     "category": "Documentário",
     "enquadramento": "Plano Geral",
@@ -14948,7 +14948,7 @@ window.AWA_SHOTS = [
   {
     "id": "qn-14",
     "projectId": "quintais-negros-vila-industrial",
-    "title": "Escuta Atenta — Close com Lenço",
+    "title": "Quintais Negros: Histórias da Vila Industrial - Sesc Mogi",
     "timecode": "01:01:50:17",
     "category": "Documentário",
     "enquadramento": "Close-up",
@@ -14977,7 +14977,7 @@ window.AWA_SHOTS = [
   {
     "id": "qn-15",
     "projectId": "quintais-negros-vila-industrial",
-    "title": "Paróquia Nossa Sra. do Rosário — Fachada",
+    "title": "Quintais Negros: Histórias da Vila Industrial - Sesc Mogi",
     "timecode": "01:05:08:10",
     "category": "Documentário",
     "enquadramento": "Plano Médio",
@@ -15007,7 +15007,7 @@ window.AWA_SHOTS = [
   {
     "id": "qn-16",
     "projectId": "quintais-negros-vila-industrial",
-    "title": "Chegada Noturna à Paróquia",
+    "title": "Quintais Negros: Histórias da Vila Industrial - Sesc Mogi",
     "timecode": "01:05:14:19",
     "category": "Documentário",
     "enquadramento": "Plano Geral",
@@ -15037,7 +15037,7 @@ window.AWA_SHOTS = [
   {
     "id": "qn-17",
     "projectId": "quintais-negros-vila-industrial",
-    "title": "Mara Vidal na Rua da Vila — Close",
+    "title": "Quintais Negros: Histórias da Vila Industrial - Sesc Mogi",
     "timecode": "01:08:05:19",
     "category": "Documentário",
     "enquadramento": "Close-up",
@@ -15066,7 +15066,7 @@ window.AWA_SHOTS = [
   {
     "id": "qn-18",
     "projectId": "quintais-negros-vila-industrial",
-    "title": "Estádio Municipal Nogueirão — Placa",
+    "title": "Quintais Negros: Histórias da Vila Industrial - Sesc Mogi",
     "timecode": "01:08:56:14",
     "category": "Documentário",
     "enquadramento": "Plano Médio",
@@ -15095,7 +15095,7 @@ window.AWA_SHOTS = [
   {
     "id": "qn-19",
     "projectId": "quintais-negros-vila-industrial",
-    "title": "Passos no Gramado à Noite",
+    "title": "Quintais Negros: Histórias da Vila Industrial - Sesc Mogi",
     "timecode": "01:09:06:13",
     "category": "Documentário",
     "enquadramento": "Plano Detalhe",
@@ -15125,7 +15125,7 @@ window.AWA_SHOTS = [
   {
     "id": "qn-20",
     "projectId": "quintais-negros-vila-industrial",
-    "title": "Xavier Filho na Arquibancada — Médio",
+    "title": "Quintais Negros: Histórias da Vila Industrial - Sesc Mogi",
     "timecode": "01:09:15:21",
     "category": "Documentário",
     "enquadramento": "Plano Médio",
@@ -15155,7 +15155,7 @@ window.AWA_SHOTS = [
   {
     "id": "qn-21",
     "projectId": "quintais-negros-vila-industrial",
-    "title": "Xavier Apontando para o Campo",
+    "title": "Quintais Negros: Histórias da Vila Industrial - Sesc Mogi",
     "timecode": "01:11:39:02",
     "category": "Documentário",
     "enquadramento": "Plano Médio",
@@ -15184,7 +15184,7 @@ window.AWA_SHOTS = [
   {
     "id": "qn-22",
     "projectId": "quintais-negros-vila-industrial",
-    "title": "Xavier de Costas na Grade do Campo",
+    "title": "Quintais Negros: Histórias da Vila Industrial - Sesc Mogi",
     "timecode": "01:09:42:19",
     "category": "Documentário",
     "enquadramento": "Plano Médio",
@@ -15213,7 +15213,7 @@ window.AWA_SHOTS = [
   {
     "id": "qn-23",
     "projectId": "quintais-negros-vila-industrial",
-    "title": "G.R.E.S. Unidos da Vila Industrial",
+    "title": "Quintais Negros: Histórias da Vila Industrial - Sesc Mogi",
     "timecode": "01:12:27:12",
     "category": "Documentário",
     "enquadramento": "Plano Médio",
@@ -15243,7 +15243,7 @@ window.AWA_SHOTS = [
   {
     "id": "qn-24",
     "projectId": "quintais-negros-vila-industrial",
-    "title": "Barracão de Carnaval — Plongée Geral",
+    "title": "Quintais Negros: Histórias da Vila Industrial - Sesc Mogi",
     "timecode": "01:12:39:22",
     "category": "Documentário",
     "enquadramento": "Plongée",
@@ -15273,7 +15273,7 @@ window.AWA_SHOTS = [
   {
     "id": "qn-25",
     "projectId": "quintais-negros-vila-industrial",
-    "title": "Depoimento no Barracão — Casaco Amarelo",
+    "title": "Quintais Negros: Histórias da Vila Industrial - Sesc Mogi",
     "timecode": "01:13:33:13",
     "category": "Documentário",
     "enquadramento": "Plano Médio",
@@ -15302,7 +15302,7 @@ window.AWA_SHOTS = [
   {
     "id": "qn-26",
     "projectId": "quintais-negros-vila-industrial",
-    "title": "Esculturas Alegóricas (Verde & Dourada) — Sequência",
+    "title": "Quintais Negros: Histórias da Vila Industrial - Sesc Mogi",
     "timecode": "01:14:48:20",
     "category": "Documentário",
     "enquadramento": "Close-up",
@@ -15335,7 +15335,7 @@ window.AWA_SHOTS = [
   {
     "id": "qn-27",
     "projectId": "quintais-negros-vila-industrial",
-    "title": "Grupo no Estacionamento — Vista Alta",
+    "title": "Quintais Negros: Histórias da Vila Industrial - Sesc Mogi",
     "timecode": "01:15:02:09",
     "category": "Documentário",
     "enquadramento": "Plongée",
@@ -15365,7 +15365,7 @@ window.AWA_SHOTS = [
   {
     "id": "qn-28",
     "projectId": "quintais-negros-vila-industrial",
-    "title": "Caminhada Noturna pela Vila — Sequência (2 planos)",
+    "title": "Quintais Negros: Histórias da Vila Industrial - Sesc Mogi",
     "timecode": "01:15:09:20",
     "category": "Documentário",
     "enquadramento": "Plano Geral",
@@ -15395,7 +15395,7 @@ window.AWA_SHOTS = [
   {
     "id": "qn-29",
     "projectId": "quintais-negros-vila-industrial",
-    "title": "Xavier Conduzindo o Grupo à Noite",
+    "title": "Quintais Negros: Histórias da Vila Industrial - Sesc Mogi",
     "timecode": "01:15:37:18",
     "category": "Documentário",
     "enquadramento": "Plano Médio",
@@ -15425,7 +15425,7 @@ window.AWA_SHOTS = [
   {
     "id": "qn-30",
     "projectId": "quintais-negros-vila-industrial",
-    "title": "Ciclista em Silhueta Noturna",
+    "title": "Quintais Negros: Histórias da Vila Industrial - Sesc Mogi",
     "timecode": "01:15:34:01",
     "category": "Documentário",
     "enquadramento": "Plano Médio",
@@ -15454,7 +15454,7 @@ window.AWA_SHOTS = [
   {
     "id": "qn-31",
     "projectId": "quintais-negros-vila-industrial",
-    "title": "Esquina da Casa Branca à Noite",
+    "title": "Quintais Negros: Histórias da Vila Industrial - Sesc Mogi",
     "timecode": "01:16:05:08",
     "category": "Documentário",
     "enquadramento": "Plano Geral",
@@ -15484,7 +15484,7 @@ window.AWA_SHOTS = [
   {
     "id": "vt-01",
     "projectId": "vitao-toda-manha",
-    "title": "Vitão no Beco Grafiteado com Fumaça",
+    "title": "Vitão - Toda Manhã",
     "timecode": "01:00:01:12",
     "category": "Videoclipe",
     "enquadramento": "Plano Médio",
@@ -15512,7 +15512,7 @@ window.AWA_SHOTS = [
   {
     "id": "vt-02",
     "projectId": "vitao-toda-manha",
-    "title": "Carro Clássico sob Faróis na Névoa",
+    "title": "Vitão - Toda Manhã",
     "timecode": "01:00:09:17",
     "category": "Videoclipe",
     "enquadramento": "Plano Geral",
@@ -15540,7 +15540,7 @@ window.AWA_SHOTS = [
   {
     "id": "vt-03",
     "projectId": "vitao-toda-manha",
-    "title": "Detalhe da Mão e Jaqueta na Luz Azul",
+    "title": "Vitão - Toda Manhã",
     "timecode": "01:00:19:13",
     "category": "Videoclipe",
     "enquadramento": "Plano Detalhe",
@@ -15568,7 +15568,7 @@ window.AWA_SHOTS = [
   {
     "id": "vt-04",
     "projectId": "vitao-toda-manha",
-    "title": "Close-up de Day e Over-the-Shoulder na Névoa",
+    "title": "Vitão - Toda Manhã",
     "timecode": "01:00:32:11",
     "category": "Videoclipe",
     "enquadramento": "Close-up / OTS",
@@ -15596,7 +15596,7 @@ window.AWA_SHOTS = [
   {
     "id": "vt-05",
     "projectId": "vitao-toda-manha",
-    "title": "Vitão e Dançarino na Fumaça Azul",
+    "title": "Vitão - Toda Manhã",
     "timecode": "01:00:50:09",
     "category": "Videoclipe",
     "enquadramento": "Plano Médio",
@@ -15624,7 +15624,7 @@ window.AWA_SHOTS = [
   {
     "id": "vt-06",
     "projectId": "vitao-toda-manha",
-    "title": "Duo Dançando Diante do Mural",
+    "title": "Vitão - Toda Manhã",
     "timecode": "01:01:03:19",
     "category": "Videoclipe",
     "enquadramento": "Plano Conjunto",
@@ -15652,7 +15652,7 @@ window.AWA_SHOTS = [
   {
     "id": "vt-07",
     "projectId": "vitao-toda-manha",
-    "title": "Vitão de Smoking e Luva Brilhante Olhando Acima",
+    "title": "Vitão - Toda Manhã",
     "timecode": "01:01:08:04",
     "category": "Videoclipe",
     "enquadramento": "Primeiro Plano",
@@ -15680,7 +15680,7 @@ window.AWA_SHOTS = [
   {
     "id": "vt-08",
     "projectId": "vitao-toda-manha",
-    "title": "Close-up com Luva de Cristais",
+    "title": "Vitão - Toda Manhã",
     "timecode": "01:01:44:10",
     "category": "Videoclipe",
     "enquadramento": "Close-up",
@@ -15708,7 +15708,7 @@ window.AWA_SHOTS = [
   {
     "id": "vt-09",
     "projectId": "vitao-toda-manha",
-    "title": "Plano Geral no Estúdio Preto",
+    "title": "Vitão - Toda Manhã",
     "timecode": "01:01:46:19",
     "category": "Videoclipe",
     "enquadramento": "Plano Geral",
@@ -15736,7 +15736,7 @@ window.AWA_SHOTS = [
   {
     "id": "vt-10",
     "projectId": "vitao-toda-manha",
-    "title": "Close-up Inclinado no Estúdio Preto",
+    "title": "Vitão - Toda Manhã",
     "timecode": "01:02:37:04",
     "category": "Videoclipe",
     "enquadramento": "Close-up",
@@ -15764,7 +15764,7 @@ window.AWA_SHOTS = [
   {
     "id": "vt-11",
     "projectId": "vitao-toda-manha",
-    "title": "Silhueta Frontal em Backlight Frio",
+    "title": "Vitão - Toda Manhã",
     "timecode": "01:01:41:17",
     "category": "Videoclipe",
     "enquadramento": "Silhueta",
@@ -15792,7 +15792,7 @@ window.AWA_SHOTS = [
   {
     "id": "vt-12",
     "projectId": "vitao-toda-manha",
-    "title": "Grupo Diante do Carro — Faróis Intensos",
+    "title": "Vitão - Toda Manhã",
     "timecode": "01:01:54:02",
     "category": "Videoclipe",
     "enquadramento": "Plano Geral",
@@ -15820,7 +15820,7 @@ window.AWA_SHOTS = [
   {
     "id": "vt-13",
     "projectId": "vitao-toda-manha",
-    "title": "Dança em Grupo sob Luz Quente",
+    "title": "Vitão - Toda Manhã",
     "timecode": "01:01:57:00",
     "category": "Videoclipe",
     "enquadramento": "Plano Conjunto",
@@ -15848,7 +15848,7 @@ window.AWA_SHOTS = [
   {
     "id": "vt-14",
     "projectId": "vitao-toda-manha",
-    "title": "Carro com Faróis Verdes e Azuis",
+    "title": "Vitão - Toda Manhã",
     "timecode": "01:02:12:20",
     "category": "Videoclipe",
     "enquadramento": "Plano Geral",
@@ -15876,7 +15876,7 @@ window.AWA_SHOTS = [
   {
     "id": "vt-15",
     "projectId": "vitao-toda-manha",
-    "title": "Plano Geral da Coreografia no Beco",
+    "title": "Vitão - Toda Manhã",
     "timecode": "01:02:39:22",
     "category": "Videoclipe",
     "enquadramento": "Plano Geral",
@@ -15904,7 +15904,7 @@ window.AWA_SHOTS = [
   {
     "id": "vt-16",
     "projectId": "vitao-toda-manha",
-    "title": "Clímax — Vitão Estendendo a Mão na Luz Azul",
+    "title": "Vitão - Toda Manhã",
     "timecode": "01:02:44:18",
     "category": "Videoclipe",
     "enquadramento": "Primeiro Plano",
@@ -15932,7 +15932,7 @@ window.AWA_SHOTS = [
   {
     "id": "vt-17",
     "projectId": "vitao-toda-manha",
-    "title": "Créditos Finais — Um Filme de Caio Luigi & Vitão",
+    "title": "Vitão - Toda Manhã",
     "timecode": "01:03:05:23",
     "category": "Videoclipe",
     "enquadramento": "Cartela de Créditos",
@@ -15960,7 +15960,7 @@ window.AWA_SHOTS = [
   {
     "id": "rito-01",
     "projectId": "rito-passos-para-quem-partiu",
-    "title": "Panela no Fogo — Preparo Antes da Partida",
+    "title": "Rito — Passos para Quem Partiu",
     "timecode": "01:02:41:16",
     "category": "Documentário",
     "enquadramento": "Plano Médio",
@@ -15996,7 +15996,7 @@ window.AWA_SHOTS = [
   {
     "id": "rito-02",
     "projectId": "rito-passos-para-quem-partiu",
-    "title": "Alvorada na Várzea — Céu Róseo & Figura Solitária",
+    "title": "Rito — Passos para Quem Partiu",
     "timecode": "01:07:18:01",
     "category": "Documentário",
     "enquadramento": "Plano Geral",
@@ -16033,7 +16033,7 @@ window.AWA_SHOTS = [
   {
     "id": "rito-03",
     "projectId": "rito-passos-para-quem-partiu",
-    "title": "Silhueta Ajoelhada & Peregrinos na Aurora",
+    "title": "Rito — Passos para Quem Partiu",
     "timecode": "01:07:50:13",
     "category": "Documentário",
     "enquadramento": "Plano Geral",
@@ -16071,7 +16071,7 @@ window.AWA_SHOTS = [
   {
     "id": "rito-04",
     "projectId": "rito-passos-para-quem-partiu",
-    "title": "Passarela ao Amanhecer — Perspectiva Geométrica",
+    "title": "Rito — Passos para Quem Partiu",
     "timecode": "01:08:40:04",
     "category": "Documentário",
     "enquadramento": "Plano Geral",
@@ -16108,7 +16108,7 @@ window.AWA_SHOTS = [
   {
     "id": "rito-05",
     "projectId": "rito-passos-para-quem-partiu",
-    "title": "Engrenagem Verde Industrial em Oficina",
+    "title": "Rito — Passos para Quem Partiu",
     "timecode": "01:12:39:16",
     "category": "Documentário",
     "enquadramento": "Plano Médio",
@@ -16144,7 +16144,7 @@ window.AWA_SHOTS = [
   {
     "id": "rito-06",
     "projectId": "rito-passos-para-quem-partiu",
-    "title": "Estrada Santa Catarina — Recolhimento no Caminho",
+    "title": "Rito — Passos para Quem Partiu",
     "timecode": "01:15:03:05",
     "category": "Documentário",
     "enquadramento": "Plano Geral",
@@ -16181,7 +16181,7 @@ window.AWA_SHOTS = [
   {
     "id": "rito-07",
     "projectId": "rito-passos-para-quem-partiu",
-    "title": "Marcação no Barranco com Carro ao Fundo",
+    "title": "Rito — Passos para Quem Partiu",
     "timecode": "01:16:15:01",
     "category": "Documentário",
     "enquadramento": "Plano Médio",
@@ -16217,7 +16217,7 @@ window.AWA_SHOTS = [
   {
     "id": "rito-08",
     "projectId": "rito-passos-para-quem-partiu",
-    "title": "Estrada Rural — Drone em Voo Baixo & Caminhada",
+    "title": "Rito — Passos para Quem Partiu",
     "timecode": "01:17:31:23",
     "category": "Documentário",
     "enquadramento": "Plano Geral",
@@ -16252,7 +16252,7 @@ window.AWA_SHOTS = [
   {
     "id": "rito-09",
     "projectId": "rito-passos-para-quem-partiu",
-    "title": "Altar de Santos e Imagens na Pedra",
+    "title": "Rito — Passos para Quem Partiu",
     "timecode": "01:18:46:16",
     "category": "Documentário",
     "enquadramento": "Plano Médio",
@@ -16289,7 +16289,7 @@ window.AWA_SHOTS = [
   {
     "id": "rito-10",
     "projectId": "rito-passos-para-quem-partiu",
-    "title": "Queimada e Fumaça Subindo na Encosta — Aéreo",
+    "title": "Rito — Passos para Quem Partiu",
     "timecode": "01:21:13:02",
     "category": "Documentário",
     "enquadramento": "Plano Geral",
@@ -16323,7 +16323,7 @@ window.AWA_SHOTS = [
   {
     "id": "rito-11",
     "projectId": "rito-passos-para-quem-partiu",
-    "title": "Trio de Retratos — Máscara, Sol Amarelo & Bandana",
+    "title": "Rito — Passos para Quem Partiu",
     "timecode": "01:21:32:10",
     "category": "Documentário",
     "enquadramento": "Close-Up",
@@ -16359,7 +16359,7 @@ window.AWA_SHOTS = [
   {
     "id": "rito-12",
     "projectId": "rito-passos-para-quem-partiu",
-    "title": "Lagoa ao Entardecer & Palmeiras em Contraluz",
+    "title": "Rito — Passos para Quem Partiu",
     "timecode": "01:22:27:14",
     "category": "Documentário",
     "enquadramento": "Contra-Plongée",
@@ -16396,7 +16396,7 @@ window.AWA_SHOTS = [
   {
     "id": "rito-13",
     "projectId": "rito-passos-para-quem-partiu",
-    "title": "Pouso da Manhã — Chaminé, Varanda & Domo Zenital",
+    "title": "Rito — Passos para Quem Partiu",
     "timecode": "01:26:07:13",
     "category": "Documentário",
     "enquadramento": "Zenital",
@@ -16431,7 +16431,7 @@ window.AWA_SHOTS = [
   {
     "id": "rito-14",
     "projectId": "rito-passos-para-quem-partiu",
-    "title": "Sino e Placa na Entrada da Casa",
+    "title": "Rito — Passos para Quem Partiu",
     "timecode": "01:26:42:13",
     "category": "Documentário",
     "enquadramento": "Plano Médio",
@@ -16467,7 +16467,7 @@ window.AWA_SHOTS = [
   {
     "id": "rito-15",
     "projectId": "rito-passos-para-quem-partiu",
-    "title": "Perfil Sorridente sob Chapéu de Palha",
+    "title": "Rito — Passos para Quem Partiu",
     "timecode": "01:27:34:00",
     "category": "Documentário",
     "enquadramento": "Close-Up",
@@ -16502,7 +16502,7 @@ window.AWA_SHOTS = [
   {
     "id": "rito-16",
     "projectId": "rito-passos-para-quem-partiu",
-    "title": "Água Despejada em Garrafa para a Caminhada",
+    "title": "Rito — Passos para Quem Partiu",
     "timecode": "01:28:13:04",
     "category": "Documentário",
     "enquadramento": "Plano Médio",
@@ -16538,7 +16538,7 @@ window.AWA_SHOTS = [
   {
     "id": "rito-17",
     "projectId": "rito-passos-para-quem-partiu",
-    "title": "Rodovia & Cruzamento — Ônibus Azul e Zenital",
+    "title": "Rito — Passos para Quem Partiu",
     "timecode": "01:30:17:11",
     "category": "Documentário",
     "enquadramento": "Zenital",
@@ -16573,7 +16573,7 @@ window.AWA_SHOTS = [
   {
     "id": "rito-18",
     "projectId": "rito-passos-para-quem-partiu",
-    "title": "Mar de Couves na Plantação Rural",
+    "title": "Rito — Passos para Quem Partiu",
     "timecode": "01:34:09:01",
     "category": "Documentário",
     "enquadramento": "Plano Geral",
@@ -16609,7 +16609,7 @@ window.AWA_SHOTS = [
   {
     "id": "rito-19",
     "projectId": "rito-passos-para-quem-partiu",
-    "title": "Cruz Fincada com Fitas e QR Code na Estrada",
+    "title": "Rito — Passos para Quem Partiu",
     "timecode": "01:34:46:01",
     "category": "Documentário",
     "enquadramento": "Plano Médio",
@@ -16646,7 +16646,7 @@ window.AWA_SHOTS = [
   {
     "id": "rito-20",
     "projectId": "rito-passos-para-quem-partiu",
-    "title": "Curva Sinuosa & Reta da Rodovia Entre Lavouras",
+    "title": "Rito — Passos para Quem Partiu",
     "timecode": "01:36:47:20",
     "category": "Documentário",
     "enquadramento": "Plano Geral",
@@ -16679,7 +16679,7 @@ window.AWA_SHOTS = [
   {
     "id": "rito-21",
     "projectId": "rito-passos-para-quem-partiu",
-    "title": "Rodovia Vista por Trás de Folhagem em Contraluz",
+    "title": "Rito — Passos para Quem Partiu",
     "timecode": "01:37:37:18",
     "category": "Documentário",
     "enquadramento": "Plano Geral",
@@ -16715,7 +16715,7 @@ window.AWA_SHOTS = [
   {
     "id": "rito-22",
     "projectId": "rito-passos-para-quem-partiu",
-    "title": "Mãos Tocando Girassol na Palha Seca",
+    "title": "Rito — Passos para Quem Partiu",
     "timecode": "01:38:45:20",
     "category": "Documentário",
     "enquadramento": "Close-Up",
@@ -16752,7 +16752,7 @@ window.AWA_SHOTS = [
   {
     "id": "rito-23",
     "projectId": "rito-passos-para-quem-partiu",
-    "title": "Pequenos Vultos Cruzando Vale Árido",
+    "title": "Rito — Passos para Quem Partiu",
     "timecode": "01:39:31:15",
     "category": "Documentário",
     "enquadramento": "Plano Geral",
@@ -16787,7 +16787,7 @@ window.AWA_SHOTS = [
   {
     "id": "rito-24",
     "projectId": "rito-passos-para-quem-partiu",
-    "title": "Represa Seca — Leito Aéreo & Figura na Várzea",
+    "title": "Rito — Passos para Quem Partiu",
     "timecode": "01:39:40:09",
     "category": "Documentário",
     "enquadramento": "Plano Geral",
@@ -16823,7 +16823,7 @@ window.AWA_SHOTS = [
   {
     "id": "rito-25",
     "projectId": "rito-passos-para-quem-partiu",
-    "title": "Chegada ao Pórtico 'Salesópolis — Nascente do Tietê'",
+    "title": "Rito — Passos para Quem Partiu",
     "timecode": "01:44:11:21",
     "category": "Documentário",
     "enquadramento": "Plano Geral",
@@ -16860,7 +16860,7 @@ window.AWA_SHOTS = [
   {
     "id": "rito-26",
     "projectId": "rito-passos-para-quem-partiu",
-    "title": "Peregrino de Manto Azul Subindo Estrada da Serra",
+    "title": "Rito — Passos para Quem Partiu",
     "timecode": "01:47:17:10",
     "category": "Documentário",
     "enquadramento": "Plano Geral",
@@ -16897,7 +16897,7 @@ window.AWA_SHOTS = [
   {
     "id": "rito-27",
     "projectId": "rito-passos-para-quem-partiu",
-    "title": "Passos na Grama, Botas no Asfalto & Cajado",
+    "title": "Rito — Passos para Quem Partiu",
     "timecode": "01:47:53:02",
     "category": "Documentário",
     "enquadramento": "Plano Médio",
@@ -16935,7 +16935,7 @@ window.AWA_SHOTS = [
   {
     "id": "rito-28",
     "projectId": "rito-passos-para-quem-partiu",
-    "title": "Imersão na Corredeira da Cachoeira em Contraluz",
+    "title": "Rito — Passos para Quem Partiu",
     "timecode": "01:50:36:18",
     "category": "Documentário",
     "enquadramento": "Plano Geral",
@@ -16972,7 +16972,7 @@ window.AWA_SHOTS = [
   {
     "id": "rito-29",
     "projectId": "rito-passos-para-quem-partiu",
-    "title": "Silhueta Entre Capim & Braços Abertos na Pedra",
+    "title": "Rito — Passos para Quem Partiu",
     "timecode": "01:51:53:19",
     "category": "Documentário",
     "enquadramento": "Plano Geral",
@@ -17010,7 +17010,7 @@ window.AWA_SHOTS = [
   {
     "id": "rito-30",
     "projectId": "rito-passos-para-quem-partiu",
-    "title": "Cachoeira na Mata & Travessia Sobre as Pedras",
+    "title": "Rito — Passos para Quem Partiu",
     "timecode": "01:52:11:04",
     "category": "Documentário",
     "enquadramento": "Plano Geral",
@@ -17048,7 +17048,7 @@ window.AWA_SHOTS = [
   {
     "id": "rito-31",
     "projectId": "rito-passos-para-quem-partiu",
-    "title": "Movimento das Mãos Sobre a Corredeira Espumante",
+    "title": "Rito — Passos para Quem Partiu",
     "timecode": "01:55:15:18",
     "category": "Documentário",
     "enquadramento": "Plano Médio",
@@ -17086,7 +17086,7 @@ window.AWA_SHOTS = [
   {
     "id": "rito-32",
     "projectId": "rito-passos-para-quem-partiu",
-    "title": "Duas Velas Acesas com Corredeira Desfocada",
+    "title": "Rito — Passos para Quem Partiu",
     "timecode": "01:55:43:23",
     "category": "Documentário",
     "enquadramento": "Close-Up",
@@ -17123,7 +17123,7 @@ window.AWA_SHOTS = [
   {
     "id": "rito-33",
     "projectId": "rito-passos-para-quem-partiu",
-    "title": "Rosto Marcado sob Chapéu de Couro & Bota na Terra",
+    "title": "Rito — Passos para Quem Partiu",
     "timecode": "01:58:22:17",
     "category": "Documentário",
     "enquadramento": "Close-Up",
@@ -17160,7 +17160,7 @@ window.AWA_SHOTS = [
   {
     "id": "rito-34",
     "projectId": "rito-passos-para-quem-partiu",
-    "title": "Estrada de Terra Escondida Entre Árvores — Aéreo",
+    "title": "Rito — Passos para Quem Partiu",
     "timecode": "02:00:44:02",
     "category": "Documentário",
     "enquadramento": "Plano Geral",
@@ -17192,7 +17192,7 @@ window.AWA_SHOTS = [
   {
     "id": "rito-35",
     "projectId": "rito-passos-para-quem-partiu",
-    "title": "Performance de Movimento no Chão da Estrada",
+    "title": "Rito — Passos para Quem Partiu",
     "timecode": "02:01:07:14",
     "category": "Documentário",
     "enquadramento": "Plano Geral",
@@ -17228,7 +17228,7 @@ window.AWA_SHOTS = [
   {
     "id": "rito-36",
     "projectId": "rito-passos-para-quem-partiu",
-    "title": "Tambor Tocado Entre Poeira e Folhagem",
+    "title": "Rito — Passos para Quem Partiu",
     "timecode": "02:02:06:16",
     "category": "Documentário",
     "enquadramento": "Plano Médio",
@@ -17265,7 +17265,7 @@ window.AWA_SHOTS = [
   {
     "id": "rito-37",
     "projectId": "rito-passos-para-quem-partiu",
-    "title": "Testas Unidas em Silêncio e Comunhão na Estrada",
+    "title": "Rito — Passos para Quem Partiu",
     "timecode": "02:04:27:05",
     "category": "Documentário",
     "enquadramento": "Plano Médio",
@@ -17301,7 +17301,7 @@ window.AWA_SHOTS = [
   {
     "id": "rito-38",
     "projectId": "rito-passos-para-quem-partiu",
-    "title": "Cruz no Barranco & Cruz Decorada com Fitas e Flores",
+    "title": "Rito — Passos para Quem Partiu",
     "timecode": "02:06:06:09",
     "category": "Documentário",
     "enquadramento": "Plano Médio",
@@ -17339,7 +17339,7 @@ window.AWA_SHOTS = [
   {
     "id": "rito-39",
     "projectId": "rito-passos-para-quem-partiu",
-    "title": "Troca de Olhares & Abraço Emocionado na Estrada",
+    "title": "Rito — Passos para Quem Partiu",
     "timecode": "02:07:04:04",
     "category": "Documentário",
     "enquadramento": "Close-Up",
@@ -17375,7 +17375,7 @@ window.AWA_SHOTS = [
   {
     "id": "rito-40",
     "projectId": "rito-passos-para-quem-partiu",
-    "title": "Trilha Vermelha Zenital & Cortejo na Estrada Rural",
+    "title": "Rito — Passos para Quem Partiu",
     "timecode": "02:11:39:16",
     "category": "Documentário",
     "enquadramento": "Zenital",
@@ -17408,7 +17408,7 @@ window.AWA_SHOTS = [
   {
     "id": "rito-41",
     "projectId": "rito-passos-para-quem-partiu",
-    "title": "Marco 'Parque Nascentes do Tietê' & Água na Bica",
+    "title": "Rito — Passos para Quem Partiu",
     "timecode": "02:15:19:16",
     "category": "Documentário",
     "enquadramento": "Plano Médio",
@@ -17446,7 +17446,7 @@ window.AWA_SHOTS = [
   {
     "id": "rito-42",
     "projectId": "rito-passos-para-quem-partiu",
-    "title": "Mão Recebendo Fio d'Água Cristalina da Nascente",
+    "title": "Rito — Passos para Quem Partiu",
     "timecode": "02:17:10:10",
     "category": "Documentário",
     "enquadramento": "Close-Up",
@@ -17483,7 +17483,7 @@ window.AWA_SHOTS = [
   {
     "id": "rito-43",
     "projectId": "rito-passos-para-quem-partiu",
-    "title": "Vista Zenital Final — Olho d'Água da Nascente do Tietê",
+    "title": "Rito — Passos para Quem Partiu",
     "timecode": "02:17:52:21",
     "category": "Documentário",
     "enquadramento": "Zenital",
@@ -17516,7 +17516,7 @@ window.AWA_SHOTS = [
   {
     "id": "opl-01",
     "projectId": "vitao-olhar-pro-lado",
-    "title": "Skatepark ao Pôr do Sol & Detalhe dos Pés no Skate",
+    "title": "Vitão - Olhar Pro Lado",
     "timecode": "01:00:00:12",
     "category": "Videoclipe",
     "enquadramento": "Plano Geral / Detalhe",
@@ -17544,7 +17544,7 @@ window.AWA_SHOTS = [
   {
     "id": "opl-02",
     "projectId": "vitao-olhar-pro-lado",
-    "title": "Silhueta sob Luz Azul & Água Cintilante",
+    "title": "Vitão - Olhar Pro Lado",
     "timecode": "01:00:11:08",
     "category": "Videoclipe",
     "enquadramento": "Silhueta / Médio",
@@ -17572,7 +17572,7 @@ window.AWA_SHOTS = [
   {
     "id": "opl-03",
     "projectId": "vitao-olhar-pro-lado",
-    "title": "Vitão com Guitarra Dourada & Cartela Oficial",
+    "title": "Vitão - Olhar Pro Lado",
     "timecode": "01:00:14:04",
     "category": "Videoclipe",
     "enquadramento": "Plano Médio / Cartela",
@@ -17600,7 +17600,7 @@ window.AWA_SHOTS = [
   {
     "id": "opl-04",
     "projectId": "vitao-olhar-pro-lado",
-    "title": "Horizonte Dourado & Skatepark com Palmeiras à Noite",
+    "title": "Vitão - Olhar Pro Lado",
     "timecode": "01:00:37:23",
     "category": "Videoclipe",
     "enquadramento": "Plano Geral",
@@ -17628,7 +17628,7 @@ window.AWA_SHOTS = [
   {
     "id": "opl-05",
     "projectId": "vitao-olhar-pro-lado",
-    "title": "Vitão sob Holofote Noturno na Pista",
+    "title": "Vitão - Olhar Pro Lado",
     "timecode": "01:00:50:12",
     "category": "Videoclipe",
     "enquadramento": "Plano Médio",
@@ -17656,7 +17656,7 @@ window.AWA_SHOTS = [
   {
     "id": "opl-06",
     "projectId": "vitao-olhar-pro-lado",
-    "title": "Rampa em Movimento ao Pôr do Sol",
+    "title": "Vitão - Olhar Pro Lado",
     "timecode": "01:01:00:23",
     "category": "Videoclipe",
     "enquadramento": "Plano Geral",
@@ -17684,7 +17684,7 @@ window.AWA_SHOTS = [
   {
     "id": "opl-07",
     "projectId": "vitao-olhar-pro-lado",
-    "title": "Vitão com Flare Laranja & Braço da Guitarra",
+    "title": "Vitão - Olhar Pro Lado",
     "timecode": "01:01:05:01",
     "category": "Videoclipe",
     "enquadramento": "Primeiro Plano / Detalhe",
@@ -17712,7 +17712,7 @@ window.AWA_SHOTS = [
   {
     "id": "opl-08",
     "projectId": "vitao-olhar-pro-lado",
-    "title": "Manobra Aérea na Borda — Céu Laranja",
+    "title": "Vitão - Olhar Pro Lado",
     "timecode": "01:01:21:21",
     "category": "Videoclipe",
     "enquadramento": "Contra-Plongée",
@@ -17740,7 +17740,7 @@ window.AWA_SHOTS = [
   {
     "id": "opl-09",
     "projectId": "vitao-olhar-pro-lado",
-    "title": "Vitão Sentado e Deitado com Guitarra ao Pôr do Sol",
+    "title": "Vitão - Olhar Pro Lado",
     "timecode": "01:02:22:12",
     "category": "Videoclipe",
     "enquadramento": "Plano Médio",
@@ -17768,7 +17768,7 @@ window.AWA_SHOTS = [
   {
     "id": "opl-10",
     "projectId": "vitao-olhar-pro-lado",
-    "title": "Banda e Bateria no Palco Azul",
+    "title": "Vitão - Olhar Pro Lado",
     "timecode": "01:01:01:22",
     "category": "Videoclipe",
     "enquadramento": "Plano Conjunto",
@@ -17796,7 +17796,7 @@ window.AWA_SHOTS = [
   {
     "id": "opl-11",
     "projectId": "vitao-olhar-pro-lado",
-    "title": "Vitão Tocando Guitarra Diante da Bateria",
+    "title": "Vitão - Olhar Pro Lado",
     "timecode": "01:01:24:22",
     "category": "Videoclipe",
     "enquadramento": "Plano Médio",
@@ -17824,7 +17824,7 @@ window.AWA_SHOTS = [
   {
     "id": "opl-12",
     "projectId": "vitao-olhar-pro-lado",
-    "title": "P&B — Vitão Inclinado com Guitarra",
+    "title": "Vitão - Olhar Pro Lado",
     "timecode": "01:01:50:09",
     "category": "Videoclipe",
     "enquadramento": "Plano Geral",
@@ -17852,7 +17852,7 @@ window.AWA_SHOTS = [
   {
     "id": "opl-13",
     "projectId": "vitao-olhar-pro-lado",
-    "title": "Banda Completa em Alta Energia no Palco Azul",
+    "title": "Vitão - Olhar Pro Lado",
     "timecode": "01:01:58:09",
     "category": "Videoclipe",
     "enquadramento": "Plano Conjunto",
@@ -17880,7 +17880,7 @@ window.AWA_SHOTS = [
   {
     "id": "opl-14",
     "projectId": "vitao-olhar-pro-lado",
-    "title": "Grande Angular — Vitão Sentado na Pista",
+    "title": "Vitão - Olhar Pro Lado",
     "timecode": "01:02:19:20",
     "category": "Videoclipe",
     "enquadramento": "Plano Geral",
@@ -17908,7 +17908,7 @@ window.AWA_SHOTS = [
   {
     "id": "opl-15",
     "projectId": "vitao-olhar-pro-lado",
-    "title": "Ângulo Invertido — Vitão no Microfone",
+    "title": "Vitão - Olhar Pro Lado",
     "timecode": "01:01:31:14",
     "category": "Videoclipe",
     "enquadramento": "Plano Médio",
@@ -17936,7 +17936,7 @@ window.AWA_SHOTS = [
   {
     "id": "opl-16",
     "projectId": "vitao-olhar-pro-lado",
-    "title": "Dueto no Microfone — Luz Vermelha",
+    "title": "Vitão - Olhar Pro Lado",
     "timecode": "01:02:31:06",
     "category": "Videoclipe",
     "enquadramento": "Plano Médio",
@@ -17964,7 +17964,7 @@ window.AWA_SHOTS = [
   {
     "id": "opl-17",
     "projectId": "vitao-olhar-pro-lado",
-    "title": "Silhueta Caminhando na Sala Escura",
+    "title": "Vitão - Olhar Pro Lado",
     "timecode": "01:03:47:23",
     "category": "Videoclipe",
     "enquadramento": "Plano Médio",
@@ -17992,7 +17992,7 @@ window.AWA_SHOTS = [
   {
     "id": "opl-18",
     "projectId": "vitao-olhar-pro-lado",
-    "title": "Close-up no Microfone em Penumbra",
+    "title": "Vitão - Olhar Pro Lado",
     "timecode": "01:04:02:07",
     "category": "Videoclipe",
     "enquadramento": "Primeiro Plano",
@@ -18020,7 +18020,7 @@ window.AWA_SHOTS = [
   {
     "id": "opl-19",
     "projectId": "vitao-olhar-pro-lado",
-    "title": "Detalhe da Mão na Água Rasa",
+    "title": "Vitão - Olhar Pro Lado",
     "timecode": "01:02:00:00",
     "category": "Videoclipe",
     "enquadramento": "Plano Detalhe",
@@ -18048,7 +18048,7 @@ window.AWA_SHOTS = [
   {
     "id": "opl-20",
     "projectId": "vitao-olhar-pro-lado",
-    "title": "Mão na Areia & Vitão Apoiado na Água Rasa",
+    "title": "Vitão - Olhar Pro Lado",
     "timecode": "01:02:10:01",
     "category": "Videoclipe",
     "enquadramento": "Plano Detalhe / Primeiro Plano",
@@ -18076,7 +18076,7 @@ window.AWA_SHOTS = [
   {
     "id": "opl-21",
     "projectId": "vitao-olhar-pro-lado",
-    "title": "Sequência na Lagoa Espelhada (Túnica Branca)",
+    "title": "Vitão - Olhar Pro Lado",
     "timecode": "01:02:36:23",
     "category": "Videoclipe",
     "enquadramento": "Plano Geral",
@@ -18104,7 +18104,7 @@ window.AWA_SHOTS = [
   {
     "id": "opl-22",
     "projectId": "vitao-olhar-pro-lado",
-    "title": "Vitão Olhando para o Lado — Céu Azul",
+    "title": "Vitão - Olhar Pro Lado",
     "timecode": "01:03:01:07",
     "category": "Videoclipe",
     "enquadramento": "Plano Médio",
@@ -18132,7 +18132,7 @@ window.AWA_SHOTS = [
   {
     "id": "opl-23",
     "projectId": "vitao-olhar-pro-lado",
-    "title": "Vitão Agachado nas Pedras — Gesto com a Mão",
+    "title": "Vitão - Olhar Pro Lado",
     "timecode": "01:03:10:05",
     "category": "Videoclipe",
     "enquadramento": "Plano Médio",
@@ -18160,7 +18160,7 @@ window.AWA_SHOTS = [
   {
     "id": "opl-24",
     "projectId": "vitao-olhar-pro-lado",
-    "title": "Vitão Entre Folhagens ao Sol & Sorriso",
+    "title": "Vitão - Olhar Pro Lado",
     "timecode": "01:03:12:16",
     "category": "Videoclipe",
     "enquadramento": "Primeiro Plano",
@@ -18188,7 +18188,7 @@ window.AWA_SHOTS = [
   {
     "id": "opl-25",
     "projectId": "vitao-olhar-pro-lado",
-    "title": "Perfil Recortado pelo Sol",
+    "title": "Vitão - Olhar Pro Lado",
     "timecode": "01:03:32:02",
     "category": "Videoclipe",
     "enquadramento": "Plano Médio",
@@ -18216,7 +18216,7 @@ window.AWA_SHOTS = [
   {
     "id": "opl-26",
     "projectId": "vitao-olhar-pro-lado",
-    "title": "Close-up de Vitão Cantando na Areia",
+    "title": "Vitão - Olhar Pro Lado",
     "timecode": "01:03:43:14",
     "category": "Videoclipe",
     "enquadramento": "Close-up",
@@ -18244,7 +18244,7 @@ window.AWA_SHOTS = [
   {
     "id": "opl-27",
     "projectId": "vitao-olhar-pro-lado",
-    "title": "Close-up Frontal Olhando para a Câmera",
+    "title": "Vitão - Olhar Pro Lado",
     "timecode": "01:03:53:13",
     "category": "Videoclipe",
     "enquadramento": "Close-up",
@@ -18272,7 +18272,7 @@ window.AWA_SHOTS = [
   {
     "id": "opl-28",
     "projectId": "vitao-olhar-pro-lado",
-    "title": "Simetria Perfeita na Lagoa Espelhada",
+    "title": "Vitão - Olhar Pro Lado",
     "timecode": "01:03:59:14",
     "category": "Videoclipe",
     "enquadramento": "Plano Geral",
@@ -18300,7 +18300,7 @@ window.AWA_SHOTS = [
   {
     "id": "opl-29",
     "projectId": "vitao-olhar-pro-lado",
-    "title": "Caminhando de Costas na Lagoa & Close Sorrindo",
+    "title": "Vitão - Olhar Pro Lado",
     "timecode": "01:04:07:18",
     "category": "Videoclipe",
     "enquadramento": "Plano Médio / Close-up",
@@ -18328,7 +18328,7 @@ window.AWA_SHOTS = [
   {
     "id": "opl-30",
     "projectId": "vitao-olhar-pro-lado",
-    "title": "Créditos Finais — Um Filme de Caio Luigi & Vitão",
+    "title": "Vitão - Olhar Pro Lado",
     "timecode": "01:04:31:06",
     "category": "Videoclipe",
     "enquadramento": "Cartela de Créditos",
@@ -18356,7 +18356,7 @@ window.AWA_SHOTS = [
   {
     "id": "asc-01",
     "projectId": "assucena-casa-de-francisca",
-    "title": "Cartela Oficial — ASSUCENA & Palco Casa de Francisca (Valerie)",
+    "title": "Assucena ao vivo no Casa de Francisca",
     "timecode": "01:00:02:15",
     "category": "Show Ao Vivo",
     "enquadramento": "Plano Médio / Plano Geral",
@@ -18398,7 +18398,7 @@ window.AWA_SHOTS = [
   {
     "id": "asc-02",
     "projectId": "assucena-casa-de-francisca",
-    "title": "Close-Up — Olhar Direto e Presença",
+    "title": "Assucena ao vivo no Casa de Francisca",
     "timecode": "01:00:35:05",
     "category": "Show Ao Vivo",
     "enquadramento": "Close-Up",
@@ -18440,7 +18440,7 @@ window.AWA_SHOTS = [
   {
     "id": "asc-03",
     "projectId": "assucena-casa-de-francisca",
-    "title": "Plano Geral — Gestual Aberto no Banco",
+    "title": "Assucena ao vivo no Casa de Francisca",
     "timecode": "01:00:56:20",
     "category": "Show Ao Vivo",
     "enquadramento": "Plano Geral",
@@ -18482,7 +18482,7 @@ window.AWA_SHOTS = [
   {
     "id": "asc-04",
     "projectId": "assucena-casa-de-francisca",
-    "title": "Plano Médio — Rafael Acerbi na Telecaster",
+    "title": "Assucena ao vivo no Casa de Francisca",
     "timecode": "01:01:17:01",
     "category": "Show Ao Vivo",
     "enquadramento": "Plano Médio",
@@ -18523,7 +18523,7 @@ window.AWA_SHOTS = [
   {
     "id": "asc-05",
     "projectId": "assucena-casa-de-francisca",
-    "title": "Contra-Plongée — Entrega Vocal Intensa",
+    "title": "Assucena ao vivo no Casa de Francisca",
     "timecode": "01:01:54:20",
     "category": "Show Ao Vivo",
     "enquadramento": "Contra-Plongée",
@@ -18564,7 +18564,7 @@ window.AWA_SHOTS = [
   {
     "id": "asc-06",
     "projectId": "assucena-casa-de-francisca",
-    "title": "Plano Médio Frontal — Pausa e Respiração",
+    "title": "Assucena ao vivo no Casa de Francisca",
     "timecode": "01:02:46:22",
     "category": "Show Ao Vivo",
     "enquadramento": "Plano Médio",
@@ -18606,7 +18606,7 @@ window.AWA_SHOTS = [
   {
     "id": "asc-07",
     "projectId": "assucena-casa-de-francisca",
-    "title": "Close-Up — Ataque Intenso",
+    "title": "Assucena ao vivo no Casa de Francisca",
     "timecode": "01:03:19:00",
     "category": "Show Ao Vivo",
     "enquadramento": "Close-Up",
@@ -18647,7 +18647,7 @@ window.AWA_SHOTS = [
   {
     "id": "asc-08",
     "projectId": "assucena-casa-de-francisca",
-    "title": "Contra-Plongée Perfil & Close-Up — Mãos Diante do Rosto",
+    "title": "Assucena ao vivo no Casa de Francisca",
     "timecode": "01:03:22:23",
     "category": "Show Ao Vivo",
     "enquadramento": "Contra-Plongée / Close-Up",
@@ -18688,7 +18688,7 @@ window.AWA_SHOTS = [
   {
     "id": "asc-09",
     "projectId": "assucena-casa-de-francisca",
-    "title": "Contra-Plongée — Braços Largos para a Câmera",
+    "title": "Assucena ao vivo no Casa de Francisca",
     "timecode": "01:03:31:19",
     "category": "Show Ao Vivo",
     "enquadramento": "Contra-Plongée",
@@ -18730,7 +18730,7 @@ window.AWA_SHOTS = [
   {
     "id": "asc-10",
     "projectId": "assucena-casa-de-francisca",
-    "title": "Plano Conjunto — Gesto Amplo na Reta Final",
+    "title": "Assucena ao vivo no Casa de Francisca",
     "timecode": "01:04:10:02",
     "category": "Show Ao Vivo",
     "enquadramento": "Plano Conjunto",
@@ -18771,7 +18771,7 @@ window.AWA_SHOTS = [
   {
     "id": "asc-11",
     "projectId": "assucena-casa-de-francisca",
-    "title": "Plano Médio Frontal — Desfecho Suave da Canção",
+    "title": "Assucena ao vivo no Casa de Francisca",
     "timecode": "01:04:21:16",
     "category": "Show Ao Vivo",
     "enquadramento": "Plano Médio",
@@ -18813,7 +18813,7 @@ window.AWA_SHOTS = [
   {
     "id": "asc-12",
     "projectId": "assucena-casa-de-francisca",
-    "title": "Créditos Finais — Assucena: Valerie (Amy Winehouse)",
+    "title": "Assucena ao vivo no Casa de Francisca",
     "timecode": "01:04:36:00",
     "category": "Show Ao Vivo",
     "enquadramento": "Cartela de Créditos",
@@ -18855,7 +18855,7 @@ window.AWA_SHOTS = [
   {
     "id": "lns-01",
     "projectId": "lonnmar-chf-sereno",
-    "title": "Caminhada Noturna na Rua & Créditos de Abertura na Avenida (#01+#05)",
+    "title": "LONNMAR, CHF — “SERENO”",
     "timecode": "01:00:00:00",
     "category": "Videoclipe",
     "enquadramento": "Plano Geral",
@@ -18899,7 +18899,7 @@ window.AWA_SHOTS = [
   {
     "id": "lns-02",
     "projectId": "lonnmar-chf-sereno",
-    "title": "Viaduto Noturno P&B & Cartela Oficial “SERENO” no Carro (#02+#04)",
+    "title": "LONNMAR, CHF — “SERENO”",
     "timecode": "01:00:00:23",
     "category": "Videoclipe",
     "enquadramento": "Plano Geral",
@@ -18943,7 +18943,7 @@ window.AWA_SHOTS = [
   {
     "id": "lns-03",
     "projectId": "lonnmar-chf-sereno",
-    "title": "Perfil na Janela ao Anoitecer (#03)",
+    "title": "LONNMAR, CHF — “SERENO”",
     "timecode": "01:00:01:22",
     "category": "Videoclipe",
     "enquadramento": "Close-Up",
@@ -18985,7 +18985,7 @@ window.AWA_SHOTS = [
   {
     "id": "lns-04",
     "projectId": "lonnmar-chf-sereno",
-    "title": "Zenital P&B na Faixa de Pedestres & Plongée Aéreo com Logo LONNMAR (#08+#06)",
+    "title": "LONNMAR, CHF — “SERENO”",
     "timecode": "01:00:09:16",
     "category": "Videoclipe",
     "enquadramento": "Zenital",
@@ -19030,7 +19030,7 @@ window.AWA_SHOTS = [
   {
     "id": "lns-05",
     "projectId": "lonnmar-chf-sereno",
-    "title": "LONNMAR com Celular no Muro Grafiteado & Rua Histórica à Noite (#10+#09)",
+    "title": "LONNMAR, CHF — “SERENO”",
     "timecode": "01:00:11:14",
     "category": "Videoclipe",
     "enquadramento": "Plano Médio",
@@ -19075,7 +19075,7 @@ window.AWA_SHOTS = [
   {
     "id": "lns-06",
     "projectId": "lonnmar-chf-sereno",
-    "title": "Sentado na Escadaria à Beira-Mar & Perfil Olhando para o Céu (#11+#16)",
+    "title": "LONNMAR, CHF — “SERENO”",
     "timecode": "01:00:12:13",
     "category": "Videoclipe",
     "enquadramento": "Plano Médio",
@@ -19119,7 +19119,7 @@ window.AWA_SHOTS = [
   {
     "id": "lns-07",
     "projectId": "lonnmar-chf-sereno",
-    "title": "Costas na Escadaria Diante da Baía & Plano Geral com Tênis Amarelo (#12+#15)",
+    "title": "LONNMAR, CHF — “SERENO”",
     "timecode": "01:00:14:06",
     "category": "Videoclipe",
     "enquadramento": "Plano Geral",
@@ -19163,7 +19163,7 @@ window.AWA_SHOTS = [
   {
     "id": "lns-08",
     "projectId": "lonnmar-chf-sereno",
-    "title": "Detalhe das Mãos com Anel & Close-Up Desfocado Diante da Água (#17+#13)",
+    "title": "LONNMAR, CHF — “SERENO”",
     "timecode": "01:00:26:03",
     "category": "Videoclipe",
     "enquadramento": "Plano Detalhe",
@@ -19208,7 +19208,7 @@ window.AWA_SHOTS = [
   {
     "id": "lns-09",
     "projectId": "lonnmar-chf-sereno",
-    "title": "Close-Up Lateral com Tatuagem & Plano Conjunto Pensativo na Pedra (#18+#19)",
+    "title": "LONNMAR, CHF — “SERENO”",
     "timecode": "01:00:27:01",
     "category": "Videoclipe",
     "enquadramento": "Close-Up",
@@ -19252,7 +19252,7 @@ window.AWA_SHOTS = [
   {
     "id": "lns-10",
     "projectId": "lonnmar-chf-sereno",
-    "title": "Plongée — Costas na Escadaria Sobre Ondas (#20)",
+    "title": "LONNMAR, CHF — “SERENO”",
     "timecode": "01:00:29:23",
     "category": "Videoclipe",
     "enquadramento": "Plongée",
@@ -19294,7 +19294,7 @@ window.AWA_SHOTS = [
   {
     "id": "lns-11",
     "projectId": "lonnmar-chf-sereno",
-    "title": "Perfil Sorrindo de Boné Diante da Grade & Rua do Centro entre Prédios (#22+#21)",
+    "title": "LONNMAR, CHF — “SERENO”",
     "timecode": "01:00:32:21",
     "category": "Videoclipe",
     "enquadramento": "Primeiro Plano",
@@ -19338,7 +19338,7 @@ window.AWA_SHOTS = [
   {
     "id": "lns-12",
     "projectId": "lonnmar-chf-sereno",
-    "title": "Sebo de Vinil — Mãos Segurando Capa de Disco (Gato Preto) (#23)",
+    "title": "LONNMAR, CHF — “SERENO”",
     "timecode": "01:00:33:20",
     "category": "Videoclipe",
     "enquadramento": "Plano Detalhe",
@@ -19382,7 +19382,7 @@ window.AWA_SHOTS = [
   {
     "id": "lns-13",
     "projectId": "lonnmar-chf-sereno",
-    "title": "Grande Angular — Gestual e Sorriso para Câmera (#24)",
+    "title": "LONNMAR, CHF — “SERENO”",
     "timecode": "01:00:34:19",
     "category": "Videoclipe",
     "enquadramento": "Primeiro Plano",
@@ -19424,7 +19424,7 @@ window.AWA_SHOTS = [
   {
     "id": "lns-14",
     "projectId": "lonnmar-chf-sereno",
-    "title": "Contra-Plongée Extremo P&B — Entre Edifícios & Silhueta Urbana (#27+#29)",
+    "title": "LONNMAR, CHF — “SERENO”",
     "timecode": "01:00:37:17",
     "category": "Videoclipe",
     "enquadramento": "Contra-Plongée",
@@ -19468,7 +19468,7 @@ window.AWA_SHOTS = [
   {
     "id": "lns-15",
     "projectId": "lonnmar-chf-sereno",
-    "title": "Close-Up Frontal na Rua & Plano Médio Apontando para a Esquerda (#30+#28)",
+    "title": "LONNMAR, CHF — “SERENO”",
     "timecode": "01:00:44:09",
     "category": "Videoclipe",
     "enquadramento": "Primeiro Plano",
@@ -19512,7 +19512,7 @@ window.AWA_SHOTS = [
   {
     "id": "lns-16",
     "projectId": "lonnmar-chf-sereno",
-    "title": "Interior Noturno — Regata Branca e Acendendo Cigarro na Janela (#31)",
+    "title": "LONNMAR, CHF — “SERENO”",
     "timecode": "01:00:48:07",
     "category": "Videoclipe",
     "enquadramento": "Plano Médio",
@@ -19556,7 +19556,7 @@ window.AWA_SHOTS = [
   {
     "id": "lns-17",
     "projectId": "lonnmar-chf-sereno",
-    "title": "Drones Noturnos — Táxis Amarelos, Avenida Iluminada & Zenital no Cruzamento (#34+#32+#36)",
+    "title": "LONNMAR, CHF — “SERENO”",
     "timecode": "01:00:58:00",
     "category": "Videoclipe",
     "enquadramento": "Plongée Aéreo",
@@ -19602,7 +19602,7 @@ window.AWA_SHOTS = [
   {
     "id": "lns-18",
     "projectId": "lonnmar-chf-sereno",
-    "title": "Janela Noturna — Fumaça e Brasa na Luz Azul (#33)",
+    "title": "LONNMAR, CHF — “SERENO”",
     "timecode": "01:00:56:01",
     "category": "Videoclipe",
     "enquadramento": "Plano Médio",
@@ -19644,7 +19644,7 @@ window.AWA_SHOTS = [
   {
     "id": "lns-19",
     "projectId": "lonnmar-chf-sereno",
-    "title": "Aéreos Noturnos P&B — Edifício Iluminado & Panorama com Morro (#35+#37)",
+    "title": "LONNMAR, CHF — “SERENO”",
     "timecode": "01:00:59:22",
     "category": "Videoclipe",
     "enquadramento": "Plano Geral",
@@ -19689,7 +19689,7 @@ window.AWA_SHOTS = [
   {
     "id": "lns-20",
     "projectId": "lonnmar-chf-sereno",
-    "title": "Close-Up Soltando Fumaça & Contra-Plongée Diante de LEDs Azuis (#41+#38)",
+    "title": "LONNMAR, CHF — “SERENO”",
     "timecode": "01:01:14:10",
     "category": "Videoclipe",
     "enquadramento": "Close-Up",
@@ -19733,7 +19733,7 @@ window.AWA_SHOTS = [
   {
     "id": "lns-21",
     "projectId": "lonnmar-chf-sereno",
-    "title": "Interior do Carro na Chuva & Drone Noturno Sobre Viaduto Grafiteado (#42+#39)",
+    "title": "LONNMAR, CHF — “SERENO”",
     "timecode": "01:01:17:09",
     "category": "Videoclipe",
     "enquadramento": "Over-the-Shoulder",
@@ -19778,7 +19778,7 @@ window.AWA_SHOTS = [
   {
     "id": "lns-22",
     "projectId": "lonnmar-chf-sereno",
-    "title": "Porta Grafiteada com Táxi Amarelo & LONNMAR Encostado na Porta Pichada (#43+#07)",
+    "title": "LONNMAR, CHF — “SERENO”",
     "timecode": "01:01:18:07",
     "category": "Videoclipe",
     "enquadramento": "Plano Geral",
@@ -19821,7 +19821,7 @@ window.AWA_SHOTS = [
   {
     "id": "lns-23",
     "projectId": "lonnmar-chf-sereno",
-    "title": "Esquina do Centro com Transeuntes & Perfil Diante de Casarões Históricos (#40+#26)",
+    "title": "LONNMAR, CHF — “SERENO”",
     "timecode": "01:01:09:14",
     "category": "Videoclipe",
     "enquadramento": "Plano Médio",
@@ -19864,7 +19864,7 @@ window.AWA_SHOTS = [
   {
     "id": "lns-24",
     "projectId": "lonnmar-chf-sereno",
-    "title": "Sob Toldo Vermelho — LONNMAR na Calçada ao Entardecer (#45)",
+    "title": "LONNMAR, CHF — “SERENO”",
     "timecode": "01:01:21:20",
     "category": "Videoclipe",
     "enquadramento": "Plano Médio",
@@ -19906,7 +19906,7 @@ window.AWA_SHOTS = [
   {
     "id": "lns-25",
     "projectId": "lonnmar-chf-sereno",
-    "title": "Interior P&B — Silhueta na Janela com Quadro na Parede (#46)",
+    "title": "LONNMAR, CHF — “SERENO”",
     "timecode": "01:01:23:20",
     "category": "Videoclipe",
     "enquadramento": "Plano Geral",
@@ -19949,7 +19949,7 @@ window.AWA_SHOTS = [
   {
     "id": "lns-26",
     "projectId": "lonnmar-chf-sereno",
-    "title": "Contra-Plongée — LONNMAR Diante de Igreja Histórica (#48)",
+    "title": "LONNMAR, CHF — “SERENO”",
     "timecode": "01:01:29:20",
     "category": "Videoclipe",
     "enquadramento": "Contra-Plongée",
@@ -19990,7 +19990,7 @@ window.AWA_SHOTS = [
   {
     "id": "lns-27",
     "projectId": "lonnmar-chf-sereno",
-    "title": "Plano Sequência no Beco — Muro Grafiteado, Motos e Toldo (#51)",
+    "title": "LONNMAR, CHF — “SERENO”",
     "timecode": "01:01:48:09",
     "category": "Videoclipe",
     "enquadramento": "Plano Sequência",
@@ -20034,7 +20034,7 @@ window.AWA_SHOTS = [
   {
     "id": "lns-28",
     "projectId": "lonnmar-chf-sereno",
-    "title": "Perfil na Janela Clara — Olhar Contemplativo para Fora (#52)",
+    "title": "LONNMAR, CHF — “SERENO”",
     "timecode": "01:02:09:22",
     "category": "Videoclipe",
     "enquadramento": "Primeiro Plano",
@@ -20076,7 +20076,7 @@ window.AWA_SHOTS = [
   {
     "id": "lns-29",
     "projectId": "lonnmar-chf-sereno",
-    "title": "Montagem Rítmica em Moldura — Flash Cuts P&B, Mar & Rua (#65→#53)",
+    "title": "LONNMAR, CHF — “SERENO”",
     "timecode": "01:02:23:02",
     "category": "Videoclipe",
     "enquadramento": "Moldura · Flash Cut",
@@ -20122,7 +20122,7 @@ window.AWA_SHOTS = [
   {
     "id": "lns-30",
     "projectId": "lonnmar-chf-sereno",
-    "title": "Fachada “XEROX” com Ciclista & Mão na Lente Sorrindo na Rua (#67+#66)",
+    "title": "LONNMAR, CHF — “SERENO”",
     "timecode": "01:02:26:23",
     "category": "Videoclipe",
     "enquadramento": "Plano Geral",
@@ -20166,7 +20166,7 @@ window.AWA_SHOTS = [
   {
     "id": "lns-31",
     "projectId": "lonnmar-chf-sereno",
-    "title": "VLT Vermelho Passando Diante de Caminhão na Avenida (#69)",
+    "title": "LONNMAR, CHF — “SERENO”",
     "timecode": "01:02:30:19",
     "category": "Videoclipe",
     "enquadramento": "Plano Geral",
@@ -20209,7 +20209,7 @@ window.AWA_SHOTS = [
   {
     "id": "lns-32",
     "projectId": "lonnmar-chf-sereno",
-    "title": "Esquina ao Entardecer com Táxi Amarelo & Rua Noturna com Faróis (#70+#68)",
+    "title": "LONNMAR, CHF — “SERENO”",
     "timecode": "01:02:32:18",
     "category": "Videoclipe",
     "enquadramento": "Plano Médio",
@@ -20253,7 +20253,7 @@ window.AWA_SHOTS = [
   {
     "id": "lns-33",
     "projectId": "lonnmar-chf-sereno",
-    "title": "Retrato Final na Janela — Regata Branca com Cigarro nos Lábios (#71)",
+    "title": "LONNMAR, CHF — “SERENO”",
     "timecode": "01:02:34:16",
     "category": "Videoclipe",
     "enquadramento": "Plano Médio",
@@ -20297,7 +20297,7 @@ window.AWA_SHOTS = [
   {
     "id": "ids-01",
     "projectId": "irmas-de-sangue",
-    "title": "Jovem de Chapéu Claro e Tranças Apoiada no Interior (#010)",
+    "title": "Irmãs de Sangue",
     "timecode": "01:00:16:06",
     "category": "Ficção",
     "enquadramento": "Plano Médio",
@@ -20344,7 +20344,7 @@ window.AWA_SHOTS = [
   {
     "id": "ids-02",
     "projectId": "irmas-de-sangue",
-    "title": "Rosto Assustado em Primeiro Plano na Frente da Casa (#032)",
+    "title": "Irmãs de Sangue",
     "timecode": "01:00:54:04",
     "category": "Ficção",
     "enquadramento": "Close-Up",
@@ -20391,7 +20391,7 @@ window.AWA_SHOTS = [
   {
     "id": "ids-03",
     "projectId": "irmas-de-sangue",
-    "title": "Cavalos Avistados Por Entre a Folhagem da Mata (#045)",
+    "title": "Irmãs de Sangue",
     "timecode": "01:01:15:18",
     "category": "Ficção",
     "enquadramento": "Plano Geral",
@@ -20438,7 +20438,7 @@ window.AWA_SHOTS = [
   {
     "id": "ids-04",
     "projectId": "irmas-de-sangue",
-    "title": "Entrada na Capela Pelos Bancos de Madeira (#048)",
+    "title": "Irmãs de Sangue",
     "timecode": "01:01:22:01",
     "category": "Ficção",
     "enquadramento": "Plano Geral",
@@ -20484,7 +20484,7 @@ window.AWA_SHOTS = [
   {
     "id": "ids-05",
     "projectId": "irmas-de-sangue",
-    "title": "Mulher Confrontando com Olhar Firme na Noite (#068)",
+    "title": "Irmãs de Sangue",
     "timecode": "01:02:09:23",
     "category": "Ficção",
     "enquadramento": "Close-Up",
@@ -20531,7 +20531,7 @@ window.AWA_SHOTS = [
   {
     "id": "ids-06",
     "projectId": "irmas-de-sangue",
-    "title": "Sombras de Chapéus no Balcão da Taverna (#078)",
+    "title": "Irmãs de Sangue",
     "timecode": "01:02:26:02",
     "category": "Ficção",
     "enquadramento": "Plano Médio",
@@ -20576,7 +20576,7 @@ window.AWA_SHOTS = [
   {
     "id": "ids-07",
     "projectId": "irmas-de-sangue",
-    "title": "Jovem Cobrindo um Olho com a Mão em Retrato Frontal (#081)",
+    "title": "Irmãs de Sangue",
     "timecode": "01:02:31:19",
     "category": "Ficção",
     "enquadramento": "Close-Up",
@@ -20624,7 +20624,7 @@ window.AWA_SHOTS = [
   {
     "id": "ids-08",
     "projectId": "irmas-de-sangue",
-    "title": "Mulher Observando o Salão Escuro ao Lado do Balcão (#098)",
+    "title": "Irmãs de Sangue",
     "timecode": "01:02:52:06",
     "category": "Ficção",
     "enquadramento": "Plano Médio",
@@ -20671,7 +20671,7 @@ window.AWA_SHOTS = [
   {
     "id": "ids-09",
     "projectId": "irmas-de-sangue",
-    "title": "Luta em Desfoque de Movimento na Taverna (#099)",
+    "title": "Irmãs de Sangue",
     "timecode": "01:02:53:18",
     "category": "Ficção",
     "enquadramento": "Plano Médio",
@@ -20716,7 +20716,7 @@ window.AWA_SHOTS = [
   {
     "id": "ids-10",
     "projectId": "irmas-de-sangue",
-    "title": "Rostos na Penumbra Avermelhada Atrás das Grades (#127)",
+    "title": "Irmãs de Sangue",
     "timecode": "01:03:45:16",
     "category": "Ficção",
     "enquadramento": "Close-Up",
@@ -20763,7 +20763,7 @@ window.AWA_SHOTS = [
   {
     "id": "ids-11",
     "projectId": "irmas-de-sangue",
-    "title": "Duas Meninas Montadas Juntas em Cavalo Castanho (#132)",
+    "title": "Irmãs de Sangue",
     "timecode": "01:03:55:12",
     "category": "Ficção",
     "enquadramento": "Plano Geral",
@@ -20810,7 +20810,7 @@ window.AWA_SHOTS = [
   {
     "id": "ids-12",
     "projectId": "irmas-de-sangue",
-    "title": "Flare Anamórfico Solar Cortando as Copas das Árvores (#145)",
+    "title": "Irmãs de Sangue",
     "timecode": "01:04:14:09",
     "category": "Ficção",
     "enquadramento": "Plano Geral",
@@ -20858,7 +20858,7 @@ window.AWA_SHOTS = [
   {
     "id": "ids-13",
     "projectId": "irmas-de-sangue",
-    "title": "Mulher Emergindo na Água Escura da Noite (#148)",
+    "title": "Irmãs de Sangue",
     "timecode": "01:04:17:14",
     "category": "Ficção",
     "enquadramento": "Plano Geral",
@@ -20904,7 +20904,7 @@ window.AWA_SHOTS = [
   {
     "id": "ids-14",
     "projectId": "irmas-de-sangue",
-    "title": "Vulto com Lenço Vermelho Correndo Pela Varanda (#152)",
+    "title": "Irmãs de Sangue",
     "timecode": "01:04:31:12",
     "category": "Ficção",
     "enquadramento": "Plano Médio",
@@ -20952,7 +20952,7 @@ window.AWA_SHOTS = [
   {
     "id": "ids-15",
     "projectId": "irmas-de-sangue",
-    "title": "Plano Geral Espelhado do Lago na Floresta (#153)",
+    "title": "Irmãs de Sangue",
     "timecode": "01:04:35:16",
     "category": "Ficção",
     "enquadramento": "Plano Geral",
@@ -20998,7 +20998,7 @@ window.AWA_SHOTS = [
   {
     "id": "ids-16",
     "projectId": "irmas-de-sangue",
-    "title": "Mulheres Escondidas Atrás de Muro de Pedra com Bando ao Fundo (#172)",
+    "title": "Irmãs de Sangue",
     "timecode": "01:05:06:07",
     "category": "Ficção",
     "enquadramento": "Plano Geral",
@@ -21047,7 +21047,7 @@ window.AWA_SHOTS = [
   {
     "id": "ids-17",
     "projectId": "irmas-de-sangue",
-    "title": "Três Irmãs Sorrindo Atrás das Grades da Janela Azul (#208)",
+    "title": "Irmãs de Sangue",
     "timecode": "01:05:52:20",
     "category": "Ficção",
     "enquadramento": "Plano Médio",
@@ -21096,7 +21096,7 @@ window.AWA_SHOTS = [
   {
     "id": "ids-18",
     "projectId": "irmas-de-sangue",
-    "title": "Trio em Impasse Noturno sob Luz Azul na Varanda (#214)",
+    "title": "Irmãs de Sangue",
     "timecode": "01:06:02:03",
     "category": "Ficção",
     "enquadramento": "Plano Médio",
@@ -21144,7 +21144,7 @@ window.AWA_SHOTS = [
   {
     "id": "ids-19",
     "projectId": "irmas-de-sangue",
-    "title": "Padre Mascarado em Bênção Diante das Irmãs no Funeral (#003+#004)",
+    "title": "Irmãs de Sangue",
     "timecode": "01:00:05:07",
     "category": "Ficção",
     "enquadramento": "Plano Geral",
@@ -21191,7 +21191,7 @@ window.AWA_SHOTS = [
   {
     "id": "ids-20",
     "projectId": "irmas-de-sangue",
-    "title": "Luto e Choro no Cortejo Entre as Irmãs (#005+#006)",
+    "title": "Irmãs de Sangue",
     "timecode": "01:00:07:20",
     "category": "Ficção",
     "enquadramento": "Plano Médio",
@@ -21238,7 +21238,7 @@ window.AWA_SHOTS = [
   {
     "id": "ids-21",
     "projectId": "irmas-de-sangue",
-    "title": "Abraço de Consolo na Penumbra & Cruz de Madeira na Sepultura (#008+#009)",
+    "title": "Irmãs de Sangue",
     "timecode": "01:00:12:05",
     "category": "Ficção",
     "enquadramento": "Plano Geral",
@@ -21285,7 +21285,7 @@ window.AWA_SHOTS = [
   {
     "id": "ids-22",
     "projectId": "irmas-de-sangue",
-    "title": "Grupo Pela Estrada & Jovens Armadas Reagindo na Entrada (#013+#015)",
+    "title": "Irmãs de Sangue",
     "timecode": "01:00:26:02",
     "category": "Ficção",
     "enquadramento": "Plano Médio",
@@ -21332,7 +21332,7 @@ window.AWA_SHOTS = [
   {
     "id": "ids-23",
     "projectId": "irmas-de-sangue",
-    "title": "Cavaleira Chegando Entre os Pilares & Amazona no Campo (#014+#020)",
+    "title": "Irmãs de Sangue",
     "timecode": "01:00:27:14",
     "category": "Ficção",
     "enquadramento": "Plano Geral",
@@ -21379,7 +21379,7 @@ window.AWA_SHOTS = [
   {
     "id": "ids-24",
     "projectId": "irmas-de-sangue",
-    "title": "Observação Pela Porta & Mira de Espingarda do Casarão (#018+#019)",
+    "title": "Irmãs de Sangue",
     "timecode": "01:00:31:16",
     "category": "Ficção",
     "enquadramento": "Plano Médio",
@@ -21426,7 +21426,7 @@ window.AWA_SHOTS = [
   {
     "id": "ids-25",
     "projectId": "irmas-de-sangue",
-    "title": "Saída Pela Porta de Madeira & Três Irmãs Armadas na Varanda (#026+#027)",
+    "title": "Irmãs de Sangue",
     "timecode": "01:00:43:19",
     "category": "Ficção",
     "enquadramento": "Plano Geral",
@@ -21473,7 +21473,7 @@ window.AWA_SHOTS = [
   {
     "id": "ids-26",
     "projectId": "irmas-de-sangue",
-    "title": "Olhar Assustado & Conversa em Segredo Junto ao Cavalo (#028+#029)",
+    "title": "Irmãs de Sangue",
     "timecode": "01:00:48:11",
     "category": "Ficção",
     "enquadramento": "Plano Médio",
@@ -21520,7 +21520,7 @@ window.AWA_SHOTS = [
   {
     "id": "ids-27",
     "projectId": "irmas-de-sangue",
-    "title": "Rendição na Sala Vermelha & Bandoleiro Mascarado na Porta (#033+#034)",
+    "title": "Irmãs de Sangue",
     "timecode": "01:00:56:04",
     "category": "Ficção",
     "enquadramento": "Plano Médio",
@@ -21567,7 +21567,7 @@ window.AWA_SHOTS = [
   {
     "id": "ids-28",
     "projectId": "irmas-de-sangue",
-    "title": "Mulheres Rendidas à Mesa & Alerta Diante do Retrato Antigo (#036+#037)",
+    "title": "Irmãs de Sangue",
     "timecode": "01:01:01:03",
     "category": "Ficção",
     "enquadramento": "Plano Médio",
@@ -21614,7 +21614,7 @@ window.AWA_SHOTS = [
   {
     "id": "ids-29",
     "projectId": "irmas-de-sangue",
-    "title": "Preparação dos Cavalos, Montaria na Sela & Pasto Verde (#039+#038+#040)",
+    "title": "Irmãs de Sangue",
     "timecode": "01:01:06:03",
     "category": "Ficção",
     "enquadramento": "Plano Geral",
@@ -21661,7 +21661,7 @@ window.AWA_SHOTS = [
   {
     "id": "ids-30",
     "projectId": "irmas-de-sangue",
-    "title": "Invasão Armada na Sala & Fuga em Galope Pela Estrada (#041+#043)",
+    "title": "Irmãs de Sangue",
     "timecode": "01:01:07:21",
     "category": "Ficção",
     "enquadramento": "Plano Geral",
@@ -21708,7 +21708,7 @@ window.AWA_SHOTS = [
   {
     "id": "ids-31",
     "projectId": "irmas-de-sangue",
-    "title": "Batida Forte na Porta de Madeira & Jovem Espantada na Manhã (#046+#047)",
+    "title": "Irmãs de Sangue",
     "timecode": "01:01:19:05",
     "category": "Ficção",
     "enquadramento": "Close-Up",
@@ -21755,7 +21755,7 @@ window.AWA_SHOTS = [
   {
     "id": "ids-32",
     "projectId": "irmas-de-sangue",
-    "title": "Passagem Diante do Vitral & Irmãs com o Padre na Pia Batismal (#049+#052)",
+    "title": "Irmãs de Sangue",
     "timecode": "01:01:24:11",
     "category": "Ficção",
     "enquadramento": "Plano Geral",
@@ -21802,7 +21802,7 @@ window.AWA_SHOTS = [
   {
     "id": "ids-33",
     "projectId": "irmas-de-sangue",
-    "title": "Padre Contra a Luz Dourada do Altar & Sermão no Púlpito (#054+#055)",
+    "title": "Irmãs de Sangue",
     "timecode": "01:01:35:19",
     "category": "Ficção",
     "enquadramento": "Plano Médio",
@@ -21849,7 +21849,7 @@ window.AWA_SHOTS = [
   {
     "id": "ids-34",
     "projectId": "irmas-de-sangue",
-    "title": "Confronto na Capela com Bíblia & Jovem Encarando na Porta (#058+#062)",
+    "title": "Irmãs de Sangue",
     "timecode": "01:01:45:09",
     "category": "Ficção",
     "enquadramento": "Plano Médio",
@@ -21896,7 +21896,7 @@ window.AWA_SHOTS = [
   {
     "id": "ids-35",
     "projectId": "irmas-de-sangue",
-    "title": "Lágrimas nos Bancos da Igreja & Mãos Dadas Diante do Altar (#057+#060)",
+    "title": "Irmãs de Sangue",
     "timecode": "01:01:44:15",
     "category": "Ficção",
     "enquadramento": "Detalhe",
@@ -21943,7 +21943,7 @@ window.AWA_SHOTS = [
   {
     "id": "ids-36",
     "projectId": "irmas-de-sangue",
-    "title": "Capanga no Portão & Cavaleiros na Mata Noturna Azul (#063+#064)",
+    "title": "Irmãs de Sangue",
     "timecode": "01:01:54:18",
     "category": "Ficção",
     "enquadramento": "Plano Geral",
@@ -21990,7 +21990,7 @@ window.AWA_SHOTS = [
   {
     "id": "ids-37",
     "projectId": "irmas-de-sangue",
-    "title": "Diálogo Tenso Diante da Janela & Grito de Fúria na Sala Escura (#065+#067)",
+    "title": "Irmãs de Sangue",
     "timecode": "01:02:00:11",
     "category": "Ficção",
     "enquadramento": "Plano Médio",
@@ -22037,7 +22037,7 @@ window.AWA_SHOTS = [
   {
     "id": "ids-38",
     "projectId": "irmas-de-sangue",
-    "title": "Silhuetas na Sala, Observação no Balcão & Olhares Tensos (#069+#070+#071)",
+    "title": "Irmãs de Sangue",
     "timecode": "01:02:13:12",
     "category": "Ficção",
     "enquadramento": "Plano Médio",
@@ -22084,7 +22084,7 @@ window.AWA_SHOTS = [
   {
     "id": "ids-39",
     "projectId": "irmas-de-sangue",
-    "title": "Encontro na Ponte de Madeira & Conversa no Corrimão (#072+#073)",
+    "title": "Irmãs de Sangue",
     "timecode": "01:02:15:16",
     "category": "Ficção",
     "enquadramento": "Plano Geral",
@@ -22131,7 +22131,7 @@ window.AWA_SHOTS = [
   {
     "id": "ids-40",
     "projectId": "irmas-de-sangue",
-    "title": "Diálogo Sob Persianas & Mulheres Alinhadas Armadas na Taverna (#075+#077)",
+    "title": "Irmãs de Sangue",
     "timecode": "01:02:19:08",
     "category": "Ficção",
     "enquadramento": "Plano Geral",
@@ -22178,7 +22178,7 @@ window.AWA_SHOTS = [
   {
     "id": "ids-41",
     "projectId": "irmas-de-sangue",
-    "title": "Cartas Antigas Sobre a Toalha Rendada & Carta em Luz Azul (#079+#080)",
+    "title": "Irmãs de Sangue",
     "timecode": "01:02:29:09",
     "category": "Ficção",
     "enquadramento": "Detalhe",
@@ -22225,7 +22225,7 @@ window.AWA_SHOTS = [
   {
     "id": "ids-42",
     "projectId": "irmas-de-sangue",
-    "title": "Mulher Comandando Ataque & Frente a Frente Armado na Taverna (#084+#085)",
+    "title": "Irmãs de Sangue",
     "timecode": "01:02:35:05",
     "category": "Ficção",
     "enquadramento": "Plano Médio",
@@ -22272,7 +22272,7 @@ window.AWA_SHOTS = [
   {
     "id": "ids-43",
     "projectId": "irmas-de-sangue",
-    "title": "Mascarado na Luz Quente, Roda de Revólveres & Comando Armado (#086+#087+#088)",
+    "title": "Irmãs de Sangue",
     "timecode": "01:02:39:14",
     "category": "Ficção",
     "enquadramento": "Plano Médio",
@@ -22319,7 +22319,7 @@ window.AWA_SHOTS = [
   {
     "id": "ids-44",
     "projectId": "irmas-de-sangue",
-    "title": "Bandoleiro de Chapéu Branco Confrontando o Mascarado (#089+#090)",
+    "title": "Irmãs de Sangue",
     "timecode": "01:02:43:19",
     "category": "Ficção",
     "enquadramento": "Plano Médio",
@@ -22365,7 +22365,7 @@ window.AWA_SHOTS = [
   {
     "id": "ids-45",
     "projectId": "irmas-de-sangue",
-    "title": "Troca de Golpes no Salão da Taverna (#091)",
+    "title": "Irmãs de Sangue",
     "timecode": "01:02:44:19",
     "category": "Ficção",
     "enquadramento": "Plano Médio",
@@ -22411,7 +22411,7 @@ window.AWA_SHOTS = [
   {
     "id": "ids-46",
     "projectId": "irmas-de-sangue",
-    "title": "Saque de Arma, Balcão Verde & Pancadaria Sobre as Mesas (#092+#093+#094+#095)",
+    "title": "Irmãs de Sangue",
     "timecode": "01:02:45:09",
     "category": "Ficção",
     "enquadramento": "Plano Médio",
@@ -22458,7 +22458,7 @@ window.AWA_SHOTS = [
   {
     "id": "ids-47",
     "projectId": "irmas-de-sangue",
-    "title": "Mulher Rendida na Penumbra & Arma Erguida na Confusão (#096+#097)",
+    "title": "Irmãs de Sangue",
     "timecode": "01:02:47:15",
     "category": "Ficção",
     "enquadramento": "Plano Médio",
@@ -22504,7 +22504,7 @@ window.AWA_SHOTS = [
   {
     "id": "ids-48",
     "projectId": "irmas-de-sangue",
-    "title": "Silhuetas na Janela Iluminada & Confronto Fechado no Salão (#100+#101)",
+    "title": "Irmãs de Sangue",
     "timecode": "01:02:55:07",
     "category": "Ficção",
     "enquadramento": "Plano Geral",
@@ -22551,7 +22551,7 @@ window.AWA_SHOTS = [
   {
     "id": "ids-49",
     "projectId": "irmas-de-sangue",
-    "title": "Espreita Pelo Portão & Pistoleiro Mascarado Cavalgando (#102+#103+#104)",
+    "title": "Irmãs de Sangue",
     "timecode": "01:03:01:01",
     "category": "Ficção",
     "enquadramento": "Plano Geral",
@@ -22598,7 +22598,7 @@ window.AWA_SHOTS = [
   {
     "id": "ids-50",
     "projectId": "irmas-de-sangue",
-    "title": "Trio de Mulheres Encarando Capanga de Máscara Cravejada (#107+#106)",
+    "title": "Irmãs de Sangue",
     "timecode": "01:03:08:11",
     "category": "Ficção",
     "enquadramento": "Plano Médio",
@@ -22645,7 +22645,7 @@ window.AWA_SHOTS = [
   {
     "id": "ids-51",
     "projectId": "irmas-de-sangue",
-    "title": "Jovem de Chapéu Claro & Diálogo de Costas com o Pistoleiro (#114+#109)",
+    "title": "Irmãs de Sangue",
     "timecode": "01:03:21:05",
     "category": "Ficção",
     "enquadramento": "Close-Up",
@@ -22691,7 +22691,7 @@ window.AWA_SHOTS = [
   {
     "id": "ids-52",
     "projectId": "irmas-de-sangue",
-    "title": "Homem na Luz Dourada & Jovem Espiando Atrás do Pinheiro (#116+#117)",
+    "title": "Irmãs de Sangue",
     "timecode": "01:03:23:21",
     "category": "Ficção",
     "enquadramento": "Plano Médio",
@@ -22737,7 +22737,7 @@ window.AWA_SHOTS = [
   {
     "id": "ids-53",
     "projectId": "irmas-de-sangue",
-    "title": "Pinheiral Dourado & Padre Rendendo Mulher no Solo da Mata (#118+#119+#120+#121)",
+    "title": "Irmãs de Sangue",
     "timecode": "01:03:25:22",
     "category": "Ficção",
     "enquadramento": "Plano Geral",
@@ -22784,7 +22784,7 @@ window.AWA_SHOTS = [
   {
     "id": "ids-54",
     "projectId": "irmas-de-sangue",
-    "title": "Cavaleira no Cavalo Branco & Amazona Avançando no Bosque (#122+#123)",
+    "title": "Irmãs de Sangue",
     "timecode": "01:03:30:16",
     "category": "Ficção",
     "enquadramento": "Plano Geral",
@@ -22830,7 +22830,7 @@ window.AWA_SHOTS = [
   {
     "id": "ids-55",
     "projectId": "irmas-de-sangue",
-    "title": "Ritual Noturno com Tochas Acesas & Encapuzado Diante do Fogo (#124+#125)",
+    "title": "Irmãs de Sangue",
     "timecode": "01:03:34:19",
     "category": "Ficção",
     "enquadramento": "Plano Geral",
@@ -22877,7 +22877,7 @@ window.AWA_SHOTS = [
   {
     "id": "ids-56",
     "projectId": "irmas-de-sangue",
-    "title": "Memória da Menina no Jardim & Confronto Entre Árvores (#130+#134)",
+    "title": "Irmãs de Sangue",
     "timecode": "01:03:54:02",
     "category": "Ficção",
     "enquadramento": "Plano Médio",
@@ -22924,7 +22924,7 @@ window.AWA_SHOTS = [
   {
     "id": "ids-57",
     "projectId": "irmas-de-sangue",
-    "title": "Homem de Chapéu Branco Investindo Contra Parede Terracota e Porta (#135+#136+#137+#138)",
+    "title": "Irmãs de Sangue",
     "timecode": "01:04:01:21",
     "category": "Ficção",
     "enquadramento": "Plano Geral",
@@ -22971,7 +22971,7 @@ window.AWA_SHOTS = [
   {
     "id": "ids-58",
     "projectId": "irmas-de-sangue",
-    "title": "Homem Caindo em Plano Holandês & Menina nos Azulejos (#141+#139)",
+    "title": "Irmãs de Sangue",
     "timecode": "01:04:06:08",
     "category": "Ficção",
     "enquadramento": "Plano Médio",
@@ -23017,7 +23017,7 @@ window.AWA_SHOTS = [
   {
     "id": "ids-59",
     "projectId": "irmas-de-sangue",
-    "title": "Caminhada Entre Troncos, Perfil no Lago & Pano Sobre o Rio (#147+#156+#154)",
+    "title": "Irmãs de Sangue",
     "timecode": "01:04:15:18",
     "category": "Ficção",
     "enquadramento": "Plano Médio",
@@ -23064,7 +23064,7 @@ window.AWA_SHOTS = [
   {
     "id": "ids-60",
     "projectId": "irmas-de-sangue",
-    "title": "Pano Ensanguentado Recolhido & Lavado na Água do Rio (#155+#157)",
+    "title": "Irmãs de Sangue",
     "timecode": "01:04:45:20",
     "category": "Ficção",
     "enquadramento": "Detalhe",
@@ -23111,7 +23111,7 @@ window.AWA_SHOTS = [
   {
     "id": "ids-61",
     "projectId": "irmas-de-sangue",
-    "title": "Emboscada à Beira do Lago & Jovem de Véu com Espingarda (#158+#159)",
+    "title": "Irmãs de Sangue",
     "timecode": "01:04:53:04",
     "category": "Ficção",
     "enquadramento": "Plano Geral",
@@ -23158,7 +23158,7 @@ window.AWA_SHOTS = [
   {
     "id": "ids-62",
     "projectId": "irmas-de-sangue",
-    "title": "Correria Atrás da Lagoa & Luta Corpo a Corpo na Margem (#161+#162)",
+    "title": "Irmãs de Sangue",
     "timecode": "01:04:55:20",
     "category": "Ficção",
     "enquadramento": "Plano Geral",
@@ -23205,7 +23205,7 @@ window.AWA_SHOTS = [
   {
     "id": "ids-63",
     "projectId": "irmas-de-sangue",
-    "title": "Revólver nas Hortênsias, Espingarda na Mata & Luta Corporal (#160+#165+#166)",
+    "title": "Irmãs de Sangue",
     "timecode": "01:04:54:22",
     "category": "Ficção",
     "enquadramento": "Plano Médio",
@@ -23252,7 +23252,7 @@ window.AWA_SHOTS = [
   {
     "id": "ids-64",
     "projectId": "irmas-de-sangue",
-    "title": "Duas Mulheres Mirando Espingardas & Grupo Escondido no Tronco (#163+#164)",
+    "title": "Irmãs de Sangue",
     "timecode": "01:04:57:10",
     "category": "Ficção",
     "enquadramento": "Plano Médio",
@@ -23299,7 +23299,7 @@ window.AWA_SHOTS = [
   {
     "id": "ids-65",
     "projectId": "irmas-de-sangue",
-    "title": "Tensão de Olhos Fechados & Mulheres Junto ao Fogo Noturno (#170+#151)",
+    "title": "Irmãs de Sangue",
     "timecode": "01:05:03:10",
     "category": "Ficção",
     "enquadramento": "Close-Up",
@@ -23346,7 +23346,7 @@ window.AWA_SHOTS = [
   {
     "id": "ids-66",
     "projectId": "irmas-de-sangue",
-    "title": "Homens Armados em Contraluz & Tiroteio em Campo Aberto (#171+#174)",
+    "title": "Irmãs de Sangue",
     "timecode": "01:05:05:04",
     "category": "Ficção",
     "enquadramento": "Plano Geral",
@@ -23393,7 +23393,7 @@ window.AWA_SHOTS = [
   {
     "id": "ids-67",
     "projectId": "irmas-de-sangue",
-    "title": "Invasão Pelo Portão com Tiros & Cavaleiro em Galope no Gramado (#173+#176)",
+    "title": "Irmãs de Sangue",
     "timecode": "01:05:07:10",
     "category": "Ficção",
     "enquadramento": "Plano Geral",
@@ -23440,7 +23440,7 @@ window.AWA_SHOTS = [
   {
     "id": "ids-68",
     "projectId": "irmas-de-sangue",
-    "title": "Enfrentamento na Balaustrada & Mascarado Brandindo Facão (#177+#178+#179)",
+    "title": "Irmãs de Sangue",
     "timecode": "01:05:12:23",
     "category": "Ficção",
     "enquadramento": "Plano Médio",
@@ -23487,7 +23487,7 @@ window.AWA_SHOTS = [
   {
     "id": "ids-69",
     "projectId": "irmas-de-sangue",
-    "title": "Corrida, Queda e Embate Físico Entre Mulheres no Gramado (#180+#181+#182+#183)",
+    "title": "Irmãs de Sangue",
     "timecode": "01:05:17:03",
     "category": "Ficção",
     "enquadramento": "Plano Médio",
@@ -23534,7 +23534,7 @@ window.AWA_SHOTS = [
   {
     "id": "ids-70",
     "projectId": "irmas-de-sangue",
-    "title": "Luta Corporal de Homens na Grama & Queda na Encosta do Riacho (#184+#188+#189)",
+    "title": "Irmãs de Sangue",
     "timecode": "01:05:20:05",
     "category": "Ficção",
     "enquadramento": "Plano Geral",
@@ -23581,7 +23581,7 @@ window.AWA_SHOTS = [
   {
     "id": "ids-71",
     "projectId": "irmas-de-sangue",
-    "title": "Combatente Despencando na Pedra & Queda na Água com Splash (#190+#191)",
+    "title": "Irmãs de Sangue",
     "timecode": "01:05:25:16",
     "category": "Ficção",
     "enquadramento": "Plano Geral",
@@ -23628,7 +23628,7 @@ window.AWA_SHOTS = [
   {
     "id": "ids-72",
     "projectId": "irmas-de-sangue",
-    "title": "Duelo de Facões com Lâminas Cruzadas em Contraluz Dourada (#185+#186+#187)",
+    "title": "Irmãs de Sangue",
     "timecode": "01:05:20:21",
     "category": "Ficção",
     "enquadramento": "Plano Médio",
@@ -23675,7 +23675,7 @@ window.AWA_SHOTS = [
   {
     "id": "ids-73",
     "projectId": "irmas-de-sangue",
-    "title": "Golpe de Facão na Sombra, Corpos no Gramado & Silhueta (#192+#193+#194)",
+    "title": "Irmãs de Sangue",
     "timecode": "01:05:27:23",
     "category": "Ficção",
     "enquadramento": "Plano Geral",
@@ -23722,7 +23722,7 @@ window.AWA_SHOTS = [
   {
     "id": "ids-74",
     "projectId": "irmas-de-sangue",
-    "title": "Confusão no Chão com Cães & Jovem Ferida em Contra-Plongée (#195+#196+#197)",
+    "title": "Irmãs de Sangue",
     "timecode": "01:05:31:04",
     "category": "Ficção",
     "enquadramento": "Close-Up",
@@ -23769,7 +23769,7 @@ window.AWA_SHOTS = [
   {
     "id": "ids-75",
     "projectId": "irmas-de-sangue",
-    "title": "Socorro na Grama & Corpos Caídos Diante da Balaustrada (#198+#201)",
+    "title": "Irmãs de Sangue",
     "timecode": "01:05:34:23",
     "category": "Ficção",
     "enquadramento": "Plano Geral",
@@ -23816,7 +23816,7 @@ window.AWA_SHOTS = [
   {
     "id": "ids-76",
     "projectId": "irmas-de-sangue",
-    "title": "Grito de Dor no Gramado & Rosto Ensanguentado em Contraluz (#199+#200)",
+    "title": "Irmãs de Sangue",
     "timecode": "01:05:37:16",
     "category": "Ficção",
     "enquadramento": "Close-Up",
@@ -23863,7 +23863,7 @@ window.AWA_SHOTS = [
   {
     "id": "ids-77",
     "projectId": "irmas-de-sangue",
-    "title": "Caminhada de Costas Pelo Pátio & Três Irmãs Diante do Bando (#204+#203)",
+    "title": "Irmãs de Sangue",
     "timecode": "01:05:46:21",
     "category": "Ficção",
     "enquadramento": "Plano Médio",
@@ -23909,7 +23909,7 @@ window.AWA_SHOTS = [
   {
     "id": "ids-78",
     "projectId": "irmas-de-sangue",
-    "title": "Encapuzado Segurando Mulher & Jovem Ruiva Amarrada Gritando (#206+#207)",
+    "title": "Irmãs de Sangue",
     "timecode": "01:05:50:20",
     "category": "Ficção",
     "enquadramento": "Plano Médio",
@@ -23956,7 +23956,7 @@ window.AWA_SHOTS = [
   {
     "id": "ids-79",
     "projectId": "irmas-de-sangue",
-    "title": "Cerco de Armas Apontadas, Grito no Centro & Impasse Mexicano (#209+#210+#211)",
+    "title": "Irmãs de Sangue",
     "timecode": "01:05:56:06",
     "category": "Ficção",
     "enquadramento": "Plano Geral",
@@ -24003,7 +24003,7 @@ window.AWA_SHOTS = [
   {
     "id": "ids-80",
     "projectId": "irmas-de-sangue",
-    "title": "Jovens Chorando Abraçadas & Roda Armada em Tensão Máxima (#212+#213)",
+    "title": "Irmãs de Sangue",
     "timecode": "01:05:59:18",
     "category": "Ficção",
     "enquadramento": "Plano Geral",
@@ -24049,7 +24049,7 @@ window.AWA_SHOTS = [
   {
     "id": "ids-81",
     "projectId": "irmas-de-sangue",
-    "title": "Confronto Noturno Cercado por Tochas & Fúria Diante das Chamas (#215+#216)",
+    "title": "Irmãs de Sangue",
     "timecode": "01:06:05:17",
     "category": "Ficção",
     "enquadramento": "Close-Up",
@@ -24096,7 +24096,7 @@ window.AWA_SHOTS = [
   {
     "id": "vzl02-01",
     "projectId": "vizzela-bb-cream",
-    "title": "Vizzela — BB Cream · Take #0040",
+    "title": "Vizzela — BB Cream",
     "timecode": "00:00:00:00",
     "category": "Publicidade",
     "enquadramento": "Plano Selecionado",
@@ -24126,7 +24126,7 @@ window.AWA_SHOTS = [
   {
     "id": "vzl02-02",
     "projectId": "vizzela-bb-cream",
-    "title": "Vizzela — BB Cream · Take #0045",
+    "title": "Vizzela — BB Cream",
     "timecode": "00:00:00:00",
     "category": "Publicidade",
     "enquadramento": "Plano Selecionado",
@@ -24156,7 +24156,7 @@ window.AWA_SHOTS = [
   {
     "id": "vzl02-03",
     "projectId": "vizzela-bb-cream",
-    "title": "Vizzela — BB Cream · Sequência J1 (6 takes)",
+    "title": "Vizzela — BB Cream",
     "timecode": "00:00:00:00",
     "category": "Publicidade",
     "enquadramento": "Sequência Montada",
@@ -24186,7 +24186,7 @@ window.AWA_SHOTS = [
   {
     "id": "vzl02-04",
     "projectId": "vizzela-bb-cream",
-    "title": "Vizzela — BB Cream · Sequência J2 (2 takes)",
+    "title": "Vizzela — BB Cream",
     "timecode": "00:00:00:00",
     "category": "Publicidade",
     "enquadramento": "Sequência Montada",
@@ -24216,7 +24216,7 @@ window.AWA_SHOTS = [
   {
     "id": "vzl02-05",
     "projectId": "vizzela-bb-cream",
-    "title": "Vizzela — BB Cream · Sequência J3 (3 takes)",
+    "title": "Vizzela — BB Cream",
     "timecode": "00:00:00:00",
     "category": "Publicidade",
     "enquadramento": "Sequência Montada",
@@ -24246,7 +24246,7 @@ window.AWA_SHOTS = [
   {
     "id": "vzl02-06",
     "projectId": "vizzela-bb-cream",
-    "title": "Vizzela — BB Cream · Sequência J4 (2 takes)",
+    "title": "Vizzela — BB Cream",
     "timecode": "00:00:00:00",
     "category": "Publicidade",
     "enquadramento": "Sequência Montada",
@@ -24276,7 +24276,7 @@ window.AWA_SHOTS = [
   {
     "id": "vzl02-07",
     "projectId": "vizzela-bb-cream",
-    "title": "Vizzela — BB Cream · Sequência J5 (2 takes)",
+    "title": "Vizzela — BB Cream",
     "timecode": "00:00:00:00",
     "category": "Publicidade",
     "enquadramento": "Sequência Montada",
@@ -24306,7 +24306,7 @@ window.AWA_SHOTS = [
   {
     "id": "vzl02-08",
     "projectId": "vizzela-bb-cream",
-    "title": "Vizzela — BB Cream · Sequência J6 (3 takes)",
+    "title": "Vizzela — BB Cream",
     "timecode": "00:00:00:00",
     "category": "Publicidade",
     "enquadramento": "Sequência Montada",
@@ -24336,7 +24336,7 @@ window.AWA_SHOTS = [
   {
     "id": "vzl02-09",
     "projectId": "vizzela-bb-cream",
-    "title": "Vizzela — BB Cream · Sequência J7 (2 takes)",
+    "title": "Vizzela — BB Cream",
     "timecode": "00:00:00:00",
     "category": "Publicidade",
     "enquadramento": "Sequência Montada",
@@ -24366,7 +24366,7 @@ window.AWA_SHOTS = [
   {
     "id": "vzl02-10",
     "projectId": "vizzela-bb-cream",
-    "title": "Vizzela — BB Cream · Sequência J8 (3 takes)",
+    "title": "Vizzela — BB Cream",
     "timecode": "00:00:00:00",
     "category": "Publicidade",
     "enquadramento": "Sequência Montada",
@@ -24396,7 +24396,7 @@ window.AWA_SHOTS = [
   {
     "id": "vzl02-11",
     "projectId": "vizzela-bb-cream",
-    "title": "Vizzela — BB Cream · Sequência J9 (3 takes)",
+    "title": "Vizzela — BB Cream",
     "timecode": "00:00:00:00",
     "category": "Publicidade",
     "enquadramento": "Sequência Montada",
@@ -24426,7 +24426,7 @@ window.AWA_SHOTS = [
   {
     "id": "vzl03-01",
     "projectId": "vizzela-beauty-blush-cinnamon",
-    "title": "Vizzela — Beauty Blush Cinnamon · Sequência J10 (2 takes)",
+    "title": "Vizzela — Beauty Blush Cinnamon",
     "timecode": "00:00:00:00",
     "category": "Publicidade",
     "enquadramento": "Sequência Montada",
@@ -24456,7 +24456,7 @@ window.AWA_SHOTS = [
   {
     "id": "vzl03-02",
     "projectId": "vizzela-beauty-blush-cinnamon",
-    "title": "Vizzela — Beauty Blush Cinnamon · Sequência J11 (2 takes)",
+    "title": "Vizzela — Beauty Blush Cinnamon",
     "timecode": "00:00:00:00",
     "category": "Publicidade",
     "enquadramento": "Sequência Montada",
@@ -24486,7 +24486,7 @@ window.AWA_SHOTS = [
   {
     "id": "vzl03-03",
     "projectId": "vizzela-beauty-blush-cinnamon",
-    "title": "Vizzela — Beauty Blush Cinnamon · Sequência J12 (2 takes)",
+    "title": "Vizzela — Beauty Blush Cinnamon",
     "timecode": "00:00:00:00",
     "category": "Publicidade",
     "enquadramento": "Sequência Montada",
@@ -24516,7 +24516,7 @@ window.AWA_SHOTS = [
   {
     "id": "vzl03-04",
     "projectId": "vizzela-beauty-blush-cinnamon",
-    "title": "Vizzela — Beauty Blush Cinnamon · Sequência J13 (5 takes)",
+    "title": "Vizzela — Beauty Blush Cinnamon",
     "timecode": "00:00:00:00",
     "category": "Publicidade",
     "enquadramento": "Sequência Montada",
@@ -24546,7 +24546,7 @@ window.AWA_SHOTS = [
   {
     "id": "vzl03-05",
     "projectId": "vizzela-beauty-blush-cinnamon",
-    "title": "Vizzela — Beauty Blush Cinnamon · Sequência J14 (2 takes)",
+    "title": "Vizzela — Beauty Blush Cinnamon",
     "timecode": "00:00:00:00",
     "category": "Publicidade",
     "enquadramento": "Sequência Montada",
@@ -24576,7 +24576,7 @@ window.AWA_SHOTS = [
   {
     "id": "vzl03-06",
     "projectId": "vizzela-beauty-blush-cinnamon",
-    "title": "Vizzela — Beauty Blush Cinnamon · Sequência J15 (2 takes)",
+    "title": "Vizzela — Beauty Blush Cinnamon",
     "timecode": "00:00:00:00",
     "category": "Publicidade",
     "enquadramento": "Sequência Montada",
@@ -24606,7 +24606,7 @@ window.AWA_SHOTS = [
   {
     "id": "vzl03-07",
     "projectId": "vizzela-beauty-blush-cinnamon",
-    "title": "Vizzela — Beauty Blush Cinnamon · Sequência J16 (2 takes)",
+    "title": "Vizzela — Beauty Blush Cinnamon",
     "timecode": "00:00:00:00",
     "category": "Publicidade",
     "enquadramento": "Sequência Montada",
@@ -24636,7 +24636,7 @@ window.AWA_SHOTS = [
   {
     "id": "vzl04-01",
     "projectId": "vizzela-big-no-panda-cherry",
-    "title": "Vizzela — BIG NO Panda Cherry · Sequência J17 (2 takes)",
+    "title": "Vizzela — BIG NO Panda Cherry",
     "timecode": "00:00:00:00",
     "category": "Publicidade",
     "enquadramento": "Sequência Montada",
@@ -24666,7 +24666,7 @@ window.AWA_SHOTS = [
   {
     "id": "vzl04-02",
     "projectId": "vizzela-big-no-panda-cherry",
-    "title": "Vizzela — BIG NO Panda Cherry · Sequência J18 (2 takes)",
+    "title": "Vizzela — BIG NO Panda Cherry",
     "timecode": "00:00:00:00",
     "category": "Publicidade",
     "enquadramento": "Sequência Montada",
@@ -24696,7 +24696,7 @@ window.AWA_SHOTS = [
   {
     "id": "vzl04-03",
     "projectId": "vizzela-big-no-panda-cherry",
-    "title": "Vizzela — BIG NO Panda Cherry · Sequência J19 (2 takes)",
+    "title": "Vizzela — BIG NO Panda Cherry",
     "timecode": "00:00:00:00",
     "category": "Publicidade",
     "enquadramento": "Sequência Montada",
@@ -24726,7 +24726,7 @@ window.AWA_SHOTS = [
   {
     "id": "vzl04-04",
     "projectId": "vizzela-big-no-panda-cherry",
-    "title": "Vizzela — BIG NO Panda Cherry · Sequência J20 (3 takes)",
+    "title": "Vizzela — BIG NO Panda Cherry",
     "timecode": "00:00:00:00",
     "category": "Publicidade",
     "enquadramento": "Sequência Montada",
@@ -24756,7 +24756,7 @@ window.AWA_SHOTS = [
   {
     "id": "vzl05-01",
     "projectId": "vizzela-base-satin",
-    "title": "Vizzela — Base Satin · Take #0096",
+    "title": "Vizzela — Base Satin",
     "timecode": "00:00:00:00",
     "category": "Publicidade",
     "enquadramento": "Plano Selecionado",
@@ -24786,7 +24786,7 @@ window.AWA_SHOTS = [
   {
     "id": "vzl05-02",
     "projectId": "vizzela-base-satin",
-    "title": "Vizzela — Base Satin · Take #0114",
+    "title": "Vizzela — Base Satin",
     "timecode": "00:00:00:00",
     "category": "Publicidade",
     "enquadramento": "Plano Selecionado",
@@ -24816,7 +24816,7 @@ window.AWA_SHOTS = [
   {
     "id": "vzl05-03",
     "projectId": "vizzela-base-satin",
-    "title": "Vizzela — Base Satin · Sequência J21 (2 takes)",
+    "title": "Vizzela — Base Satin",
     "timecode": "00:00:00:00",
     "category": "Publicidade",
     "enquadramento": "Sequência Montada",
@@ -24846,7 +24846,7 @@ window.AWA_SHOTS = [
   {
     "id": "vzl05-04",
     "projectId": "vizzela-base-satin",
-    "title": "Vizzela — Base Satin · Sequência J22 (2 takes)",
+    "title": "Vizzela — Base Satin",
     "timecode": "00:00:00:00",
     "category": "Publicidade",
     "enquadramento": "Sequência Montada",
@@ -24876,7 +24876,7 @@ window.AWA_SHOTS = [
   {
     "id": "vzl05-05",
     "projectId": "vizzela-base-satin",
-    "title": "Vizzela — Base Satin · Sequência J23 (2 takes)",
+    "title": "Vizzela — Base Satin",
     "timecode": "00:00:00:00",
     "category": "Publicidade",
     "enquadramento": "Sequência Montada",
@@ -24906,7 +24906,7 @@ window.AWA_SHOTS = [
   {
     "id": "vzl05-06",
     "projectId": "vizzela-base-satin",
-    "title": "Vizzela — Base Satin · Sequência J24 (2 takes)",
+    "title": "Vizzela — Base Satin",
     "timecode": "00:00:00:00",
     "category": "Publicidade",
     "enquadramento": "Sequência Montada",
@@ -24936,7 +24936,7 @@ window.AWA_SHOTS = [
   {
     "id": "vzl05-07",
     "projectId": "vizzela-base-satin",
-    "title": "Vizzela — Base Satin · Sequência J25 (3 takes)",
+    "title": "Vizzela — Base Satin",
     "timecode": "00:00:00:00",
     "category": "Publicidade",
     "enquadramento": "Sequência Montada",
@@ -24966,7 +24966,7 @@ window.AWA_SHOTS = [
   {
     "id": "vzl06-01",
     "projectId": "vizzela-blushstick-las",
-    "title": "Vizzela — BlushStick LAS · Take #0116",
+    "title": "Vizzela — BlushStick LAS",
     "timecode": "00:00:00:00",
     "category": "Publicidade",
     "enquadramento": "Plano Selecionado",
@@ -24996,7 +24996,7 @@ window.AWA_SHOTS = [
   {
     "id": "vzl06-02",
     "projectId": "vizzela-blushstick-las",
-    "title": "Vizzela — BlushStick LAS · Take #0125",
+    "title": "Vizzela — BlushStick LAS",
     "timecode": "00:00:00:00",
     "category": "Publicidade",
     "enquadramento": "Plano Selecionado",
@@ -25026,7 +25026,7 @@ window.AWA_SHOTS = [
   {
     "id": "vzl06-03",
     "projectId": "vizzela-blushstick-las",
-    "title": "Vizzela — BlushStick LAS · Sequência J26 (2 takes)",
+    "title": "Vizzela — BlushStick LAS",
     "timecode": "00:00:00:00",
     "category": "Publicidade",
     "enquadramento": "Sequência Montada",
@@ -25056,7 +25056,7 @@ window.AWA_SHOTS = [
   {
     "id": "vzl07-01",
     "projectId": "vizzela-bodysplash-pink-vanilla",
-    "title": "Vizzela — BodySplash Pink Vanilla · Take #0137",
+    "title": "Vizzela — BodySplash Pink Vanilla",
     "timecode": "00:00:00:00",
     "category": "Publicidade",
     "enquadramento": "Plano Selecionado",
@@ -25086,7 +25086,7 @@ window.AWA_SHOTS = [
   {
     "id": "vzl07-02",
     "projectId": "vizzela-bodysplash-pink-vanilla",
-    "title": "Vizzela — BodySplash Pink Vanilla · Sequência J27 (3 takes)",
+    "title": "Vizzela — BodySplash Pink Vanilla",
     "timecode": "00:00:00:00",
     "category": "Publicidade",
     "enquadramento": "Sequência Montada",
@@ -25116,7 +25116,7 @@ window.AWA_SHOTS = [
   {
     "id": "vzl07-03",
     "projectId": "vizzela-bodysplash-pink-vanilla",
-    "title": "Vizzela — BodySplash Pink Vanilla · Sequência J28 (2 takes)",
+    "title": "Vizzela — BodySplash Pink Vanilla",
     "timecode": "00:00:00:00",
     "category": "Publicidade",
     "enquadramento": "Sequência Montada",
@@ -25146,7 +25146,7 @@ window.AWA_SHOTS = [
   {
     "id": "vzl07-04",
     "projectId": "vizzela-bodysplash-pink-vanilla",
-    "title": "Vizzela — BodySplash Pink Vanilla · Sequência J29 (2 takes)",
+    "title": "Vizzela — BodySplash Pink Vanilla",
     "timecode": "00:00:00:00",
     "category": "Publicidade",
     "enquadramento": "Sequência Montada",
@@ -25176,7 +25176,7 @@ window.AWA_SHOTS = [
   {
     "id": "vzl07-05",
     "projectId": "vizzela-bodysplash-pink-vanilla",
-    "title": "Vizzela — BodySplash Pink Vanilla · Sequência J30 (2 takes)",
+    "title": "Vizzela — BodySplash Pink Vanilla",
     "timecode": "00:00:00:00",
     "category": "Publicidade",
     "enquadramento": "Sequência Montada",
@@ -25206,7 +25206,7 @@ window.AWA_SHOTS = [
   {
     "id": "vzl07-06",
     "projectId": "vizzela-bodysplash-pink-vanilla",
-    "title": "Vizzela — BodySplash Pink Vanilla · Sequência J31 (2 takes)",
+    "title": "Vizzela — BodySplash Pink Vanilla",
     "timecode": "00:00:00:00",
     "category": "Publicidade",
     "enquadramento": "Sequência Montada",
@@ -25236,7 +25236,7 @@ window.AWA_SHOTS = [
   {
     "id": "vzl07-07",
     "projectId": "vizzela-bodysplash-pink-vanilla",
-    "title": "Vizzela — BodySplash Pink Vanilla · Sequência J32 (2 takes)",
+    "title": "Vizzela — BodySplash Pink Vanilla",
     "timecode": "00:00:00:00",
     "category": "Publicidade",
     "enquadramento": "Sequência Montada",
@@ -25266,7 +25266,7 @@ window.AWA_SHOTS = [
   {
     "id": "vzl07-08",
     "projectId": "vizzela-bodysplash-pink-vanilla",
-    "title": "Vizzela — BodySplash Pink Vanilla · Sequência J33 (2 takes)",
+    "title": "Vizzela — BodySplash Pink Vanilla",
     "timecode": "00:00:00:00",
     "category": "Publicidade",
     "enquadramento": "Sequência Montada",
@@ -25296,7 +25296,7 @@ window.AWA_SHOTS = [
   {
     "id": "vzl08-01",
     "projectId": "vizzela-carnaval",
-    "title": "Vizzela — Carnaval · Sequência J34 (2 takes)",
+    "title": "Vizzela — Carnaval",
     "timecode": "00:00:00:00",
     "category": "Publicidade",
     "enquadramento": "Sequência Montada",
@@ -25326,7 +25326,7 @@ window.AWA_SHOTS = [
   {
     "id": "vzl08-02",
     "projectId": "vizzela-carnaval",
-    "title": "Vizzela — Carnaval · Sequência J35 (2 takes)",
+    "title": "Vizzela — Carnaval",
     "timecode": "00:00:00:00",
     "category": "Publicidade",
     "enquadramento": "Sequência Montada",
@@ -25356,7 +25356,7 @@ window.AWA_SHOTS = [
   {
     "id": "vzl08-03",
     "projectId": "vizzela-carnaval",
-    "title": "Vizzela — Carnaval · Sequência J36 (2 takes)",
+    "title": "Vizzela — Carnaval",
     "timecode": "00:00:00:00",
     "category": "Publicidade",
     "enquadramento": "Sequência Montada",
@@ -25386,7 +25386,7 @@ window.AWA_SHOTS = [
   {
     "id": "vzl09-01",
     "projectId": "vizzela-cream-contour",
-    "title": "Vizzela — Cream Contour · Take #0182",
+    "title": "Vizzela — Cream Contour",
     "timecode": "00:00:00:00",
     "category": "Publicidade",
     "enquadramento": "Plano Selecionado",
@@ -25416,7 +25416,7 @@ window.AWA_SHOTS = [
   {
     "id": "vzl09-02",
     "projectId": "vizzela-cream-contour",
-    "title": "Vizzela — Cream Contour · Take #0192",
+    "title": "Vizzela — Cream Contour",
     "timecode": "00:00:00:00",
     "category": "Publicidade",
     "enquadramento": "Plano Selecionado",
@@ -25446,7 +25446,7 @@ window.AWA_SHOTS = [
   {
     "id": "vzl09-03",
     "projectId": "vizzela-cream-contour",
-    "title": "Vizzela — Cream Contour · Sequência J37 (3 takes)",
+    "title": "Vizzela — Cream Contour",
     "timecode": "00:00:00:00",
     "category": "Publicidade",
     "enquadramento": "Sequência Montada",
@@ -25476,7 +25476,7 @@ window.AWA_SHOTS = [
   {
     "id": "vzl09-04",
     "projectId": "vizzela-cream-contour",
-    "title": "Vizzela — Cream Contour · Sequência J38 (2 takes)",
+    "title": "Vizzela — Cream Contour",
     "timecode": "00:00:00:00",
     "category": "Publicidade",
     "enquadramento": "Sequência Montada",
@@ -25506,7 +25506,7 @@ window.AWA_SHOTS = [
   {
     "id": "vzl09-05",
     "projectId": "vizzela-cream-contour",
-    "title": "Vizzela — Cream Contour · Sequência J39 (2 takes)",
+    "title": "Vizzela — Cream Contour",
     "timecode": "00:00:00:00",
     "category": "Publicidade",
     "enquadramento": "Sequência Montada",
@@ -25536,7 +25536,7 @@ window.AWA_SHOTS = [
   {
     "id": "vzl09-06",
     "projectId": "vizzela-cream-contour",
-    "title": "Vizzela — Cream Contour · Sequência J40 (2 takes)",
+    "title": "Vizzela — Cream Contour",
     "timecode": "00:00:00:00",
     "category": "Publicidade",
     "enquadramento": "Sequência Montada",
@@ -25566,7 +25566,7 @@ window.AWA_SHOTS = [
   {
     "id": "vzl09-07",
     "projectId": "vizzela-cream-contour",
-    "title": "Vizzela — Cream Contour · Sequência J41 (2 takes)",
+    "title": "Vizzela — Cream Contour",
     "timecode": "00:00:00:00",
     "category": "Publicidade",
     "enquadramento": "Sequência Montada",
@@ -25596,7 +25596,7 @@ window.AWA_SHOTS = [
   {
     "id": "vzl10-01",
     "projectId": "vizzela-ela-e-batom-lapiseira",
-    "title": "Vizzela — Ela É (Batom e Lapiseira Labial) · Take #0203",
+    "title": "Vizzela — Ela É (Batom e Lapiseira Labial)",
     "timecode": "00:00:00:00",
     "category": "Publicidade",
     "enquadramento": "Plano Selecionado",
@@ -25626,7 +25626,7 @@ window.AWA_SHOTS = [
   {
     "id": "vzl10-02",
     "projectId": "vizzela-ela-e-batom-lapiseira",
-    "title": "Vizzela — Ela É (Batom e Lapiseira Labial) · Take #0234",
+    "title": "Vizzela — Ela É (Batom e Lapiseira Labial)",
     "timecode": "00:00:00:00",
     "category": "Publicidade",
     "enquadramento": "Plano Selecionado",
@@ -25656,7 +25656,7 @@ window.AWA_SHOTS = [
   {
     "id": "vzl10-03",
     "projectId": "vizzela-ela-e-batom-lapiseira",
-    "title": "Vizzela — Ela É (Batom e Lapiseira Labial) · Sequência J42 (3 takes)",
+    "title": "Vizzela — Ela É (Batom e Lapiseira Labial)",
     "timecode": "00:00:00:00",
     "category": "Publicidade",
     "enquadramento": "Sequência Montada",
@@ -25686,7 +25686,7 @@ window.AWA_SHOTS = [
   {
     "id": "vzl10-04",
     "projectId": "vizzela-ela-e-batom-lapiseira",
-    "title": "Vizzela — Ela É (Batom e Lapiseira Labial) · Sequência J43 (2 takes)",
+    "title": "Vizzela — Ela É (Batom e Lapiseira Labial)",
     "timecode": "00:00:00:00",
     "category": "Publicidade",
     "enquadramento": "Sequência Montada",
@@ -25716,7 +25716,7 @@ window.AWA_SHOTS = [
   {
     "id": "vzl10-05",
     "projectId": "vizzela-ela-e-batom-lapiseira",
-    "title": "Vizzela — Ela É (Batom e Lapiseira Labial) · Sequência J44 (3 takes)",
+    "title": "Vizzela — Ela É (Batom e Lapiseira Labial)",
     "timecode": "00:00:00:00",
     "category": "Publicidade",
     "enquadramento": "Sequência Montada",
@@ -25746,7 +25746,7 @@ window.AWA_SHOTS = [
   {
     "id": "vzl10-06",
     "projectId": "vizzela-ela-e-batom-lapiseira",
-    "title": "Vizzela — Ela É (Batom e Lapiseira Labial) · Sequência J45 (4 takes)",
+    "title": "Vizzela — Ela É (Batom e Lapiseira Labial)",
     "timecode": "00:00:00:00",
     "category": "Publicidade",
     "enquadramento": "Sequência Montada",
@@ -25776,7 +25776,7 @@ window.AWA_SHOTS = [
   {
     "id": "vzl11-01",
     "projectId": "vizzela-fix-pro-sealer",
-    "title": "Vizzela — FIX Pro Sealer · Take #0236",
+    "title": "Vizzela — FIX Pro Sealer",
     "timecode": "00:00:00:00",
     "category": "Publicidade",
     "enquadramento": "Plano Selecionado",
@@ -25806,7 +25806,7 @@ window.AWA_SHOTS = [
   {
     "id": "vzl11-02",
     "projectId": "vizzela-fix-pro-sealer",
-    "title": "Vizzela — FIX Pro Sealer · Take #0248",
+    "title": "Vizzela — FIX Pro Sealer",
     "timecode": "00:00:00:00",
     "category": "Publicidade",
     "enquadramento": "Plano Selecionado",
@@ -25836,7 +25836,7 @@ window.AWA_SHOTS = [
   {
     "id": "vzl11-03",
     "projectId": "vizzela-fix-pro-sealer",
-    "title": "Vizzela — FIX Pro Sealer · Sequência J46 (5 takes)",
+    "title": "Vizzela — FIX Pro Sealer",
     "timecode": "00:00:00:00",
     "category": "Publicidade",
     "enquadramento": "Sequência Montada",
@@ -25866,7 +25866,7 @@ window.AWA_SHOTS = [
   {
     "id": "vzl11-04",
     "projectId": "vizzela-fix-pro-sealer",
-    "title": "Vizzela — FIX Pro Sealer · Sequência J47 (3 takes)",
+    "title": "Vizzela — FIX Pro Sealer",
     "timecode": "00:00:00:00",
     "category": "Publicidade",
     "enquadramento": "Sequência Montada",
@@ -25896,7 +25896,7 @@ window.AWA_SHOTS = [
   {
     "id": "vzl12-01",
     "projectId": "vizzela-lapiseiras-fix",
-    "title": "Vizzela — Lapiseiras FIX · Take #0275",
+    "title": "Vizzela — Lapiseiras FIX",
     "timecode": "00:00:00:00",
     "category": "Publicidade",
     "enquadramento": "Plano Selecionado",
@@ -25926,7 +25926,7 @@ window.AWA_SHOTS = [
   {
     "id": "vzl12-02",
     "projectId": "vizzela-lapiseiras-fix",
-    "title": "Vizzela — Lapiseiras FIX · Sequência J48 (2 takes)",
+    "title": "Vizzela — Lapiseiras FIX",
     "timecode": "00:00:00:00",
     "category": "Publicidade",
     "enquadramento": "Sequência Montada",
@@ -25956,7 +25956,7 @@ window.AWA_SHOTS = [
   {
     "id": "vzl12-03",
     "projectId": "vizzela-lapiseiras-fix",
-    "title": "Vizzela — Lapiseiras FIX · Sequência J49 (4 takes)",
+    "title": "Vizzela — Lapiseiras FIX",
     "timecode": "00:00:00:00",
     "category": "Publicidade",
     "enquadramento": "Sequência Montada",
@@ -25986,7 +25986,7 @@ window.AWA_SHOTS = [
   {
     "id": "vzl13-01",
     "projectId": "vizzela-linha-sense",
-    "title": "Vizzela — Linha Sense · Sequência J50 (3 takes)",
+    "title": "Vizzela — Linha Sense",
     "timecode": "00:00:00:00",
     "category": "Publicidade",
     "enquadramento": "Sequência Montada",
@@ -26016,7 +26016,7 @@ window.AWA_SHOTS = [
   {
     "id": "vzl13-02",
     "projectId": "vizzela-linha-sense",
-    "title": "Vizzela — Linha Sense · Sequência J51 (3 takes)",
+    "title": "Vizzela — Linha Sense",
     "timecode": "00:00:00:00",
     "category": "Publicidade",
     "enquadramento": "Sequência Montada",
@@ -26046,7 +26046,7 @@ window.AWA_SHOTS = [
   {
     "id": "vzl13-03",
     "projectId": "vizzela-linha-sense",
-    "title": "Vizzela — Linha Sense · Sequência J52 (2 takes)",
+    "title": "Vizzela — Linha Sense",
     "timecode": "00:00:00:00",
     "category": "Publicidade",
     "enquadramento": "Sequência Montada",
@@ -26076,7 +26076,7 @@ window.AWA_SHOTS = [
   {
     "id": "vzl13-04",
     "projectId": "vizzela-linha-sense",
-    "title": "Vizzela — Linha Sense · Sequência J53 (2 takes)",
+    "title": "Vizzela — Linha Sense",
     "timecode": "00:00:00:00",
     "category": "Publicidade",
     "enquadramento": "Sequência Montada",
@@ -26106,7 +26106,7 @@ window.AWA_SHOTS = [
   {
     "id": "vzl13-05",
     "projectId": "vizzela-linha-sense",
-    "title": "Vizzela — Linha Sense · Sequência J54 (2 takes)",
+    "title": "Vizzela — Linha Sense",
     "timecode": "00:00:00:00",
     "category": "Publicidade",
     "enquadramento": "Sequência Montada",
@@ -26136,7 +26136,7 @@ window.AWA_SHOTS = [
   {
     "id": "vzl13-06",
     "projectId": "vizzela-linha-sense",
-    "title": "Vizzela — Linha Sense · Sequência J55 (2 takes)",
+    "title": "Vizzela — Linha Sense",
     "timecode": "00:00:00:00",
     "category": "Publicidade",
     "enquadramento": "Sequência Montada",
@@ -26166,7 +26166,7 @@ window.AWA_SHOTS = [
   {
     "id": "vzl13-07",
     "projectId": "vizzela-linha-sense",
-    "title": "Vizzela — Linha Sense · Sequência J56 (3 takes)",
+    "title": "Vizzela — Linha Sense",
     "timecode": "00:00:00:00",
     "category": "Publicidade",
     "enquadramento": "Sequência Montada",
@@ -26196,7 +26196,7 @@ window.AWA_SHOTS = [
   {
     "id": "vzl13-08",
     "projectId": "vizzela-linha-sense",
-    "title": "Vizzela — Linha Sense · Sequência J57 (2 takes)",
+    "title": "Vizzela — Linha Sense",
     "timecode": "00:00:00:00",
     "category": "Publicidade",
     "enquadramento": "Sequência Montada",
@@ -26226,7 +26226,7 @@ window.AWA_SHOTS = [
   {
     "id": "vzl13-09",
     "projectId": "vizzela-linha-sense",
-    "title": "Vizzela — Linha Sense · Sequência J58 (2 takes)",
+    "title": "Vizzela — Linha Sense",
     "timecode": "00:00:00:00",
     "category": "Publicidade",
     "enquadramento": "Sequência Montada",
@@ -26256,7 +26256,7 @@ window.AWA_SHOTS = [
   {
     "id": "vzl13-10",
     "projectId": "vizzela-linha-sense",
-    "title": "Vizzela — Linha Sense · Sequência J59 (3 takes)",
+    "title": "Vizzela — Linha Sense",
     "timecode": "00:00:00:00",
     "category": "Publicidade",
     "enquadramento": "Sequência Montada",
@@ -26286,7 +26286,7 @@ window.AWA_SHOTS = [
   {
     "id": "vzl13-11",
     "projectId": "vizzela-linha-sense",
-    "title": "Vizzela — Linha Sense · Sequência J60 (3 takes)",
+    "title": "Vizzela — Linha Sense",
     "timecode": "00:00:00:00",
     "category": "Publicidade",
     "enquadramento": "Sequência Montada",
@@ -26316,7 +26316,7 @@ window.AWA_SHOTS = [
   {
     "id": "vzl15-01",
     "projectId": "vizzela-mascara-lapiseira-olive-green",
-    "title": "Vizzela — Máscara e Lapiseira Olive Green · Sequência J61 (4 takes)",
+    "title": "Vizzela — Máscara e Lapiseira Olive Green",
     "timecode": "00:00:00:00",
     "category": "Publicidade",
     "enquadramento": "Sequência Montada",
@@ -26346,7 +26346,7 @@ window.AWA_SHOTS = [
   {
     "id": "vzl15-02",
     "projectId": "vizzela-mascara-lapiseira-olive-green",
-    "title": "Vizzela — Máscara e Lapiseira Olive Green · Sequência J62 (2 takes)",
+    "title": "Vizzela — Máscara e Lapiseira Olive Green",
     "timecode": "00:00:00:00",
     "category": "Publicidade",
     "enquadramento": "Sequência Montada",
@@ -26376,7 +26376,7 @@ window.AWA_SHOTS = [
   {
     "id": "vzl15-03",
     "projectId": "vizzela-mascara-lapiseira-olive-green",
-    "title": "Vizzela — Máscara e Lapiseira Olive Green · Sequência J63 (2 takes)",
+    "title": "Vizzela — Máscara e Lapiseira Olive Green",
     "timecode": "00:00:00:00",
     "category": "Publicidade",
     "enquadramento": "Sequência Montada",
@@ -26406,7 +26406,7 @@ window.AWA_SHOTS = [
   {
     "id": "vzl15-04",
     "projectId": "vizzela-mascara-lapiseira-olive-green",
-    "title": "Vizzela — Máscara e Lapiseira Olive Green · Sequência J64 (2 takes)",
+    "title": "Vizzela — Máscara e Lapiseira Olive Green",
     "timecode": "00:00:00:00",
     "category": "Publicidade",
     "enquadramento": "Sequência Montada",
@@ -26436,7 +26436,7 @@ window.AWA_SHOTS = [
   {
     "id": "vzl15-05",
     "projectId": "vizzela-mascara-lapiseira-olive-green",
-    "title": "Vizzela — Máscara e Lapiseira Olive Green · Sequência J65 (3 takes)",
+    "title": "Vizzela — Máscara e Lapiseira Olive Green",
     "timecode": "00:00:00:00",
     "category": "Publicidade",
     "enquadramento": "Sequência Montada",
@@ -26466,7 +26466,7 @@ window.AWA_SHOTS = [
   {
     "id": "vzl15-06",
     "projectId": "vizzela-mascara-lapiseira-olive-green",
-    "title": "Vizzela — Máscara e Lapiseira Olive Green · Sequência J66 (4 takes)",
+    "title": "Vizzela — Máscara e Lapiseira Olive Green",
     "timecode": "00:00:00:00",
     "category": "Publicidade",
     "enquadramento": "Sequência Montada",
@@ -26496,7 +26496,7 @@ window.AWA_SHOTS = [
   {
     "id": "vzl15-07",
     "projectId": "vizzela-mascara-lapiseira-olive-green",
-    "title": "Vizzela — Máscara e Lapiseira Olive Green · Sequência J67 (5 takes)",
+    "title": "Vizzela — Máscara e Lapiseira Olive Green",
     "timecode": "00:00:00:00",
     "category": "Publicidade",
     "enquadramento": "Sequência Montada",
@@ -26526,7 +26526,7 @@ window.AWA_SHOTS = [
   {
     "id": "vzl15-08",
     "projectId": "vizzela-mascara-lapiseira-olive-green",
-    "title": "Vizzela — Máscara e Lapiseira Olive Green · Sequência J68 (5 takes)",
+    "title": "Vizzela — Máscara e Lapiseira Olive Green",
     "timecode": "00:00:00:00",
     "category": "Publicidade",
     "enquadramento": "Sequência Montada",
@@ -26556,7 +26556,7 @@ window.AWA_SHOTS = [
   {
     "id": "vzl15-09",
     "projectId": "vizzela-mascara-lapiseira-olive-green",
-    "title": "Vizzela — Máscara e Lapiseira Olive Green · Sequência J69 (3 takes)",
+    "title": "Vizzela — Máscara e Lapiseira Olive Green",
     "timecode": "00:00:00:00",
     "category": "Publicidade",
     "enquadramento": "Sequência Montada",
@@ -26586,7 +26586,7 @@ window.AWA_SHOTS = [
   {
     "id": "vzl15-10",
     "projectId": "vizzela-mascara-lapiseira-olive-green",
-    "title": "Vizzela — Máscara e Lapiseira Olive Green · Sequência J70 (3 takes)",
+    "title": "Vizzela — Máscara e Lapiseira Olive Green",
     "timecode": "00:00:00:00",
     "category": "Publicidade",
     "enquadramento": "Sequência Montada",
@@ -26616,7 +26616,7 @@ window.AWA_SHOTS = [
   {
     "id": "vzl15-11",
     "projectId": "vizzela-mascara-lapiseira-olive-green",
-    "title": "Vizzela — Máscara e Lapiseira Olive Green · Sequência J71 (4 takes)",
+    "title": "Vizzela — Máscara e Lapiseira Olive Green",
     "timecode": "00:00:00:00",
     "category": "Publicidade",
     "enquadramento": "Sequência Montada",
@@ -26646,7 +26646,7 @@ window.AWA_SHOTS = [
   {
     "id": "vzl15-12",
     "projectId": "vizzela-mascara-lapiseira-olive-green",
-    "title": "Vizzela — Máscara e Lapiseira Olive Green · Sequência J72 (3 takes)",
+    "title": "Vizzela — Máscara e Lapiseira Olive Green",
     "timecode": "00:00:00:00",
     "category": "Publicidade",
     "enquadramento": "Sequência Montada",
@@ -26676,7 +26676,7 @@ window.AWA_SHOTS = [
   {
     "id": "vzl15-13",
     "projectId": "vizzela-mascara-lapiseira-olive-green",
-    "title": "Vizzela — Máscara e Lapiseira Olive Green · Sequência J73 (5 takes)",
+    "title": "Vizzela — Máscara e Lapiseira Olive Green",
     "timecode": "00:00:00:00",
     "category": "Publicidade",
     "enquadramento": "Sequência Montada",
@@ -26706,7 +26706,7 @@ window.AWA_SHOTS = [
   {
     "id": "vzl16-01",
     "projectId": "vizzela-mascara-lapiseira-cherry",
-    "title": "Vizzela — Máscara e Lapiseira Cherry · Take #0390",
+    "title": "Vizzela — Máscara e Lapiseira Cherry",
     "timecode": "00:00:00:00",
     "category": "Publicidade",
     "enquadramento": "Plano Selecionado",
@@ -26736,7 +26736,7 @@ window.AWA_SHOTS = [
   {
     "id": "vzl16-02",
     "projectId": "vizzela-mascara-lapiseira-cherry",
-    "title": "Vizzela — Máscara e Lapiseira Cherry · Sequência J74 (4 takes)",
+    "title": "Vizzela — Máscara e Lapiseira Cherry",
     "timecode": "00:00:00:00",
     "category": "Publicidade",
     "enquadramento": "Sequência Montada",
@@ -26766,7 +26766,7 @@ window.AWA_SHOTS = [
   {
     "id": "vzl16-03",
     "projectId": "vizzela-mascara-lapiseira-cherry",
-    "title": "Vizzela — Máscara e Lapiseira Cherry · Sequência J75 (2 takes)",
+    "title": "Vizzela — Máscara e Lapiseira Cherry",
     "timecode": "00:00:00:00",
     "category": "Publicidade",
     "enquadramento": "Sequência Montada",
@@ -26796,7 +26796,7 @@ window.AWA_SHOTS = [
   {
     "id": "vzl16-04",
     "projectId": "vizzela-mascara-lapiseira-cherry",
-    "title": "Vizzela — Máscara e Lapiseira Cherry · Sequência J76 (2 takes)",
+    "title": "Vizzela — Máscara e Lapiseira Cherry",
     "timecode": "00:00:00:00",
     "category": "Publicidade",
     "enquadramento": "Sequência Montada",
@@ -26826,7 +26826,7 @@ window.AWA_SHOTS = [
   {
     "id": "vzl16-05",
     "projectId": "vizzela-mascara-lapiseira-cherry",
-    "title": "Vizzela — Máscara e Lapiseira Cherry · Sequência J77 (2 takes)",
+    "title": "Vizzela — Máscara e Lapiseira Cherry",
     "timecode": "00:00:00:00",
     "category": "Publicidade",
     "enquadramento": "Sequência Montada",
@@ -26856,7 +26856,7 @@ window.AWA_SHOTS = [
   {
     "id": "vzl16-06",
     "projectId": "vizzela-mascara-lapiseira-cherry",
-    "title": "Vizzela — Máscara e Lapiseira Cherry · Sequência J78 (2 takes)",
+    "title": "Vizzela — Máscara e Lapiseira Cherry",
     "timecode": "00:00:00:00",
     "category": "Publicidade",
     "enquadramento": "Sequência Montada",
@@ -26886,7 +26886,7 @@ window.AWA_SHOTS = [
   {
     "id": "vzl16-07",
     "projectId": "vizzela-mascara-lapiseira-cherry",
-    "title": "Vizzela — Máscara e Lapiseira Cherry · Sequência J79 (2 takes)",
+    "title": "Vizzela — Máscara e Lapiseira Cherry",
     "timecode": "00:00:00:00",
     "category": "Publicidade",
     "enquadramento": "Sequência Montada",
@@ -26916,7 +26916,7 @@ window.AWA_SHOTS = [
   {
     "id": "vzl16-08",
     "projectId": "vizzela-mascara-lapiseira-cherry",
-    "title": "Vizzela — Máscara e Lapiseira Cherry · Sequência J80 (2 takes)",
+    "title": "Vizzela — Máscara e Lapiseira Cherry",
     "timecode": "00:00:00:00",
     "category": "Publicidade",
     "enquadramento": "Sequência Montada",
@@ -26946,7 +26946,7 @@ window.AWA_SHOTS = [
   {
     "id": "vzl17-01",
     "projectId": "vizzela-po-compacto-fix-hd",
-    "title": "Vizzela — Pó Compacto FIX HD · Take #0421",
+    "title": "Vizzela — Pó Compacto FIX HD",
     "timecode": "00:00:00:00",
     "category": "Publicidade",
     "enquadramento": "Plano Selecionado",
@@ -26976,7 +26976,7 @@ window.AWA_SHOTS = [
   {
     "id": "vzl17-02",
     "projectId": "vizzela-po-compacto-fix-hd",
-    "title": "Vizzela — Pó Compacto FIX HD · Sequência J81 (3 takes)",
+    "title": "Vizzela — Pó Compacto FIX HD",
     "timecode": "00:00:00:00",
     "category": "Publicidade",
     "enquadramento": "Sequência Montada",
@@ -27006,7 +27006,7 @@ window.AWA_SHOTS = [
   {
     "id": "vzl17-03",
     "projectId": "vizzela-po-compacto-fix-hd",
-    "title": "Vizzela — Pó Compacto FIX HD · Sequência J82 (2 takes)",
+    "title": "Vizzela — Pó Compacto FIX HD",
     "timecode": "00:00:00:00",
     "category": "Publicidade",
     "enquadramento": "Sequência Montada",
@@ -27036,7 +27036,7 @@ window.AWA_SHOTS = [
   {
     "id": "vzl18-01",
     "projectId": "vizzela-sombras-liquidas-velvet-fix",
-    "title": "Vizzela — Sombras Líquidas Velvet FIX · Take #0431",
+    "title": "Vizzela — Sombras Líquidas Velvet FIX",
     "timecode": "00:00:00:00",
     "category": "Publicidade",
     "enquadramento": "Plano Selecionado",
@@ -27066,7 +27066,7 @@ window.AWA_SHOTS = [
   {
     "id": "vzl18-02",
     "projectId": "vizzela-sombras-liquidas-velvet-fix",
-    "title": "Vizzela — Sombras Líquidas Velvet FIX · Take #0451",
+    "title": "Vizzela — Sombras Líquidas Velvet FIX",
     "timecode": "00:00:00:00",
     "category": "Publicidade",
     "enquadramento": "Plano Selecionado",
@@ -27096,7 +27096,7 @@ window.AWA_SHOTS = [
   {
     "id": "vzl18-03",
     "projectId": "vizzela-sombras-liquidas-velvet-fix",
-    "title": "Vizzela — Sombras Líquidas Velvet FIX · Sequência J83 (4 takes)",
+    "title": "Vizzela — Sombras Líquidas Velvet FIX",
     "timecode": "00:00:00:00",
     "category": "Publicidade",
     "enquadramento": "Sequência Montada",
@@ -27126,7 +27126,7 @@ window.AWA_SHOTS = [
   {
     "id": "vzl18-04",
     "projectId": "vizzela-sombras-liquidas-velvet-fix",
-    "title": "Vizzela — Sombras Líquidas Velvet FIX · Sequência J84 (2 takes)",
+    "title": "Vizzela — Sombras Líquidas Velvet FIX",
     "timecode": "00:00:00:00",
     "category": "Publicidade",
     "enquadramento": "Sequência Montada",
@@ -27156,7 +27156,7 @@ window.AWA_SHOTS = [
   {
     "id": "vzl18-05",
     "projectId": "vizzela-sombras-liquidas-velvet-fix",
-    "title": "Vizzela — Sombras Líquidas Velvet FIX · Sequência J85 (2 takes)",
+    "title": "Vizzela — Sombras Líquidas Velvet FIX",
     "timecode": "00:00:00:00",
     "category": "Publicidade",
     "enquadramento": "Sequência Montada",
@@ -27186,7 +27186,7 @@ window.AWA_SHOTS = [
   {
     "id": "vzl18-06",
     "projectId": "vizzela-sombras-liquidas-velvet-fix",
-    "title": "Vizzela — Sombras Líquidas Velvet FIX · Sequência J86 (5 takes)",
+    "title": "Vizzela — Sombras Líquidas Velvet FIX",
     "timecode": "00:00:00:00",
     "category": "Publicidade",
     "enquadramento": "Sequência Montada",
@@ -27216,7 +27216,7 @@ window.AWA_SHOTS = [
   {
     "id": "vzl18-07",
     "projectId": "vizzela-sombras-liquidas-velvet-fix",
-    "title": "Vizzela — Sombras Líquidas Velvet FIX · Sequência J87 (3 takes)",
+    "title": "Vizzela — Sombras Líquidas Velvet FIX",
     "timecode": "00:00:00:00",
     "category": "Publicidade",
     "enquadramento": "Sequência Montada",
@@ -27246,7 +27246,7 @@ window.AWA_SHOTS = [
   {
     "id": "vzl18-08",
     "projectId": "vizzela-sombras-liquidas-velvet-fix",
-    "title": "Vizzela — Sombras Líquidas Velvet FIX · Sequência J88 (3 takes)",
+    "title": "Vizzela — Sombras Líquidas Velvet FIX",
     "timecode": "00:00:00:00",
     "category": "Publicidade",
     "enquadramento": "Sequência Montada",
@@ -27276,7 +27276,7 @@ window.AWA_SHOTS = [
   {
     "id": "vzl18-09",
     "projectId": "vizzela-sombras-liquidas-velvet-fix",
-    "title": "Vizzela — Sombras Líquidas Velvet FIX · Sequência J89 (7 takes)",
+    "title": "Vizzela — Sombras Líquidas Velvet FIX",
     "timecode": "00:00:00:00",
     "category": "Publicidade",
     "enquadramento": "Sequência Montada",
@@ -27306,7 +27306,7 @@ window.AWA_SHOTS = [
   {
     "id": "vzl18-10",
     "projectId": "vizzela-sombras-liquidas-velvet-fix",
-    "title": "Vizzela — Sombras Líquidas Velvet FIX · Sequência J90 (4 takes)",
+    "title": "Vizzela — Sombras Líquidas Velvet FIX",
     "timecode": "00:00:00:00",
     "category": "Publicidade",
     "enquadramento": "Sequência Montada",
@@ -27336,7 +27336,7 @@ window.AWA_SHOTS = [
   {
     "id": "vzl18-11",
     "projectId": "vizzela-sombras-liquidas-velvet-fix",
-    "title": "Vizzela — Sombras Líquidas Velvet FIX · Sequência J91 (4 takes)",
+    "title": "Vizzela — Sombras Líquidas Velvet FIX",
     "timecode": "00:00:00:00",
     "category": "Publicidade",
     "enquadramento": "Sequência Montada",
@@ -27366,7 +27366,7 @@ window.AWA_SHOTS = [
   {
     "id": "vzl18-12",
     "projectId": "vizzela-sombras-liquidas-velvet-fix",
-    "title": "Vizzela — Sombras Líquidas Velvet FIX · Sequência J92 (3 takes)",
+    "title": "Vizzela — Sombras Líquidas Velvet FIX",
     "timecode": "00:00:00:00",
     "category": "Publicidade",
     "enquadramento": "Sequência Montada",
@@ -27396,7 +27396,7 @@ window.AWA_SHOTS = [
   {
     "id": "vzl18-13",
     "projectId": "vizzela-sombras-liquidas-velvet-fix",
-    "title": "Vizzela — Sombras Líquidas Velvet FIX · Sequência J93 (4 takes)",
+    "title": "Vizzela — Sombras Líquidas Velvet FIX",
     "timecode": "00:00:00:00",
     "category": "Publicidade",
     "enquadramento": "Sequência Montada",
@@ -27426,7 +27426,7 @@ window.AWA_SHOTS = [
   {
     "id": "vzl18-14",
     "projectId": "vizzela-sombras-liquidas-velvet-fix",
-    "title": "Vizzela — Sombras Líquidas Velvet FIX · Sequência J94 (5 takes)",
+    "title": "Vizzela — Sombras Líquidas Velvet FIX",
     "timecode": "00:00:00:00",
     "category": "Publicidade",
     "enquadramento": "Sequência Montada",
@@ -27456,7 +27456,7 @@ window.AWA_SHOTS = [
   {
     "id": "vzl19-01",
     "projectId": "vizzela-stick-iluminador-fashion-film",
-    "title": "Vizzela — Stick Iluminador (Fashion Film) · Take #0524",
+    "title": "Vizzela — Stick Iluminador (Fashion Film)",
     "timecode": "00:00:00:00",
     "category": "Publicidade",
     "enquadramento": "Plano Selecionado",
@@ -27486,7 +27486,7 @@ window.AWA_SHOTS = [
   {
     "id": "vzl19-02",
     "projectId": "vizzela-stick-iluminador-fashion-film",
-    "title": "Vizzela — Stick Iluminador (Fashion Film) · Sequência J95 (2 takes)",
+    "title": "Vizzela — Stick Iluminador (Fashion Film)",
     "timecode": "00:00:00:00",
     "category": "Publicidade",
     "enquadramento": "Sequência Montada",
@@ -27516,7 +27516,7 @@ window.AWA_SHOTS = [
   {
     "id": "vzl19-03",
     "projectId": "vizzela-stick-iluminador-fashion-film",
-    "title": "Vizzela — Stick Iluminador (Fashion Film) · Sequência J96 (2 takes)",
+    "title": "Vizzela — Stick Iluminador (Fashion Film)",
     "timecode": "00:00:00:00",
     "category": "Publicidade",
     "enquadramento": "Sequência Montada",
@@ -27546,7 +27546,7 @@ window.AWA_SHOTS = [
   {
     "id": "vzl19-04",
     "projectId": "vizzela-stick-iluminador-fashion-film",
-    "title": "Vizzela — Stick Iluminador (Fashion Film) · Sequência J97 (2 takes)",
+    "title": "Vizzela — Stick Iluminador (Fashion Film)",
     "timecode": "00:00:00:00",
     "category": "Publicidade",
     "enquadramento": "Sequência Montada",
@@ -27576,7 +27576,7 @@ window.AWA_SHOTS = [
   {
     "id": "vzl19-05",
     "projectId": "vizzela-stick-iluminador-fashion-film",
-    "title": "Vizzela — Stick Iluminador (Fashion Film) · Sequência J98 (3 takes)",
+    "title": "Vizzela — Stick Iluminador (Fashion Film)",
     "timecode": "00:00:00:00",
     "category": "Publicidade",
     "enquadramento": "Sequência Montada",
@@ -27606,7 +27606,7 @@ window.AWA_SHOTS = [
   {
     "id": "vzl19-06",
     "projectId": "vizzela-stick-iluminador-fashion-film",
-    "title": "Vizzela — Stick Iluminador (Fashion Film) · Sequência J99 (3 takes)",
+    "title": "Vizzela — Stick Iluminador (Fashion Film)",
     "timecode": "00:00:00:00",
     "category": "Publicidade",
     "enquadramento": "Sequência Montada",
@@ -27636,7 +27636,7 @@ window.AWA_SHOTS = [
   {
     "id": "vzl19-07",
     "projectId": "vizzela-stick-iluminador-fashion-film",
-    "title": "Vizzela — Stick Iluminador (Fashion Film) · Sequência J100 (5 takes)",
+    "title": "Vizzela — Stick Iluminador (Fashion Film)",
     "timecode": "00:00:00:00",
     "category": "Publicidade",
     "enquadramento": "Sequência Montada",
@@ -27666,7 +27666,7 @@ window.AWA_SHOTS = [
   {
     "id": "vzl19-08",
     "projectId": "vizzela-stick-iluminador-fashion-film",
-    "title": "Vizzela — Stick Iluminador (Fashion Film) · Sequência J101 (6 takes)",
+    "title": "Vizzela — Stick Iluminador (Fashion Film)",
     "timecode": "00:00:00:00",
     "category": "Publicidade",
     "enquadramento": "Sequência Montada",
@@ -27696,7 +27696,7 @@ window.AWA_SHOTS = [
   {
     "id": "vzl19-09",
     "projectId": "vizzela-stick-iluminador-fashion-film",
-    "title": "Vizzela — Stick Iluminador (Fashion Film) · Sequência J102 (4 takes)",
+    "title": "Vizzela — Stick Iluminador (Fashion Film)",
     "timecode": "00:00:00:00",
     "category": "Publicidade",
     "enquadramento": "Sequência Montada",
@@ -27726,7 +27726,7 @@ window.AWA_SHOTS = [
   {
     "id": "vzl19-10",
     "projectId": "vizzela-stick-iluminador-fashion-film",
-    "title": "Vizzela — Stick Iluminador (Fashion Film) · Sequência J103 (4 takes)",
+    "title": "Vizzela — Stick Iluminador (Fashion Film)",
     "timecode": "00:00:00:00",
     "category": "Publicidade",
     "enquadramento": "Sequência Montada",
@@ -27756,7 +27756,7 @@ window.AWA_SHOTS = [
   {
     "id": "vzl20-01",
     "projectId": "vizzela-stick-iluminador-video-full",
-    "title": "Vizzela — Stick Iluminador (Video Full) · Sequência J104 (5 takes)",
+    "title": "Vizzela — Stick Iluminador (Video Full)",
     "timecode": "00:00:00:00",
     "category": "Publicidade",
     "enquadramento": "Sequência Montada",
@@ -27786,7 +27786,7 @@ window.AWA_SHOTS = [
   {
     "id": "vzl20-02",
     "projectId": "vizzela-stick-iluminador-video-full",
-    "title": "Vizzela — Stick Iluminador (Video Full) · Sequência J105 (3 takes)",
+    "title": "Vizzela — Stick Iluminador (Video Full)",
     "timecode": "00:00:00:00",
     "category": "Publicidade",
     "enquadramento": "Sequência Montada",
@@ -27816,7 +27816,7 @@ window.AWA_SHOTS = [
   {
     "id": "vzl21-01",
     "projectId": "vizzela-haskell-hair-lip-oil",
-    "title": "Vizzela + Haskell — Hair & Lip Oil · Take #0541",
+    "title": "Vizzela + Haskell — Hair & Lip Oil",
     "timecode": "00:00:00:00",
     "category": "Publicidade",
     "enquadramento": "Plano Selecionado",
@@ -27847,7 +27847,7 @@ window.AWA_SHOTS = [
   {
     "id": "vzl21-02",
     "projectId": "vizzela-haskell-hair-lip-oil",
-    "title": "Vizzela + Haskell — Hair & Lip Oil · Take #0558",
+    "title": "Vizzela + Haskell — Hair & Lip Oil",
     "timecode": "00:00:00:00",
     "category": "Publicidade",
     "enquadramento": "Plano Selecionado",
@@ -27878,7 +27878,7 @@ window.AWA_SHOTS = [
   {
     "id": "vzl21-03",
     "projectId": "vizzela-haskell-hair-lip-oil",
-    "title": "Vizzela + Haskell — Hair & Lip Oil · Take #0563",
+    "title": "Vizzela + Haskell — Hair & Lip Oil",
     "timecode": "00:00:00:00",
     "category": "Publicidade",
     "enquadramento": "Plano Selecionado",
@@ -27909,7 +27909,7 @@ window.AWA_SHOTS = [
   {
     "id": "vzl21-04",
     "projectId": "vizzela-haskell-hair-lip-oil",
-    "title": "Vizzela + Haskell — Hair & Lip Oil · Sequência J106 (2 takes)",
+    "title": "Vizzela + Haskell — Hair & Lip Oil",
     "timecode": "00:00:00:00",
     "category": "Publicidade",
     "enquadramento": "Sequência Montada",
@@ -27940,7 +27940,7 @@ window.AWA_SHOTS = [
   {
     "id": "vzl21-05",
     "projectId": "vizzela-haskell-hair-lip-oil",
-    "title": "Vizzela + Haskell — Hair & Lip Oil · Sequência J107 (3 takes)",
+    "title": "Vizzela + Haskell — Hair & Lip Oil",
     "timecode": "00:00:00:00",
     "category": "Publicidade",
     "enquadramento": "Sequência Montada",
@@ -27971,7 +27971,7 @@ window.AWA_SHOTS = [
   {
     "id": "vzl21-06",
     "projectId": "vizzela-haskell-hair-lip-oil",
-    "title": "Vizzela + Haskell — Hair & Lip Oil · Sequência J108 (2 takes)",
+    "title": "Vizzela + Haskell — Hair & Lip Oil",
     "timecode": "00:00:00:00",
     "category": "Publicidade",
     "enquadramento": "Sequência Montada",
@@ -28002,7 +28002,7 @@ window.AWA_SHOTS = [
   {
     "id": "vzl21-07",
     "projectId": "vizzela-haskell-hair-lip-oil",
-    "title": "Vizzela + Haskell — Hair & Lip Oil · Sequência J109 (3 takes)",
+    "title": "Vizzela + Haskell — Hair & Lip Oil",
     "timecode": "00:00:00:00",
     "category": "Publicidade",
     "enquadramento": "Sequência Montada",
@@ -28033,7 +28033,7 @@ window.AWA_SHOTS = [
   {
     "id": "vzl21-08",
     "projectId": "vizzela-haskell-hair-lip-oil",
-    "title": "Vizzela + Haskell — Hair & Lip Oil · Sequência J110 (2 takes)",
+    "title": "Vizzela + Haskell — Hair & Lip Oil",
     "timecode": "00:00:00:00",
     "category": "Publicidade",
     "enquadramento": "Sequência Montada",
@@ -28064,7 +28064,7 @@ window.AWA_SHOTS = [
   {
     "id": "vzl21-09",
     "projectId": "vizzela-haskell-hair-lip-oil",
-    "title": "Vizzela + Haskell — Hair & Lip Oil · Sequência J111 (2 takes)",
+    "title": "Vizzela + Haskell — Hair & Lip Oil",
     "timecode": "00:00:00:00",
     "category": "Publicidade",
     "enquadramento": "Sequência Montada",
@@ -28095,7 +28095,7 @@ window.AWA_SHOTS = [
   {
     "id": "vzl22-01",
     "projectId": "vizzela-video-principal",
-    "title": "Vizzela — Grip Fix · Sequência J112 (4 takes)",
+    "title": "Vizzela — Grip Fix",
     "timecode": "00:00:00:00",
     "category": "Publicidade",
     "enquadramento": "Sequência Montada",
@@ -28126,7 +28126,7 @@ window.AWA_SHOTS = [
   {
     "id": "vzl22-02",
     "projectId": "vizzela-video-principal",
-    "title": "Vizzela — Grip Fix · Sequência J113 (4 takes)",
+    "title": "Vizzela — Grip Fix",
     "timecode": "00:00:00:00",
     "category": "Publicidade",
     "enquadramento": "Sequência Montada",
@@ -30494,7 +30494,7 @@ window.AWA_SHOTS = [
   {
     "id": "formare-suzano-01",
     "projectId": "formare-suzano",
-    "title": "e-Formare / Cia Suzano · SEQ 02 (2 takes)",
+    "title": "e-Formare / Cia Suzano",
     "timecode": "00:00:11:00",
     "category": "Publicidade",
     "enquadramento": "Plano Médio",
@@ -30522,7 +30522,7 @@ window.AWA_SHOTS = [
   {
     "id": "formare-suzano-02",
     "projectId": "formare-suzano",
-    "title": "e-Formare / Cia Suzano · SEQ 03 (2 takes)",
+    "title": "e-Formare / Cia Suzano",
     "timecode": "00:00:17:00",
     "category": "Publicidade",
     "enquadramento": "Plano Médio",
@@ -30550,7 +30550,7 @@ window.AWA_SHOTS = [
   {
     "id": "formare-suzano-03",
     "projectId": "formare-suzano",
-    "title": "e-Formare / Cia Suzano · SEQ 04 (3 takes)",
+    "title": "e-Formare / Cia Suzano",
     "timecode": "00:00:20:00",
     "category": "Publicidade",
     "enquadramento": "Plano Médio",
@@ -30578,7 +30578,7 @@ window.AWA_SHOTS = [
   {
     "id": "formare-suzano-04",
     "projectId": "formare-suzano",
-    "title": "e-Formare / Cia Suzano · SEQ 05 (3 takes)",
+    "title": "e-Formare / Cia Suzano",
     "timecode": "00:00:24:00",
     "category": "Publicidade",
     "enquadramento": "Plano Médio",
@@ -30606,7 +30606,7 @@ window.AWA_SHOTS = [
   {
     "id": "formare-suzano-05",
     "projectId": "formare-suzano",
-    "title": "e-Formare / Cia Suzano · SEQ 06 (3 takes)",
+    "title": "e-Formare / Cia Suzano",
     "timecode": "00:00:30:00",
     "category": "Publicidade",
     "enquadramento": "Plano Médio",
@@ -30634,7 +30634,7 @@ window.AWA_SHOTS = [
   {
     "id": "formare-suzano-06",
     "projectId": "formare-suzano",
-    "title": "e-Formare / Cia Suzano · SEQ 07 (2 takes)",
+    "title": "e-Formare / Cia Suzano",
     "timecode": "00:00:38:00",
     "category": "Publicidade",
     "enquadramento": "Plano Médio",
@@ -30662,7 +30662,7 @@ window.AWA_SHOTS = [
   {
     "id": "formare-suzano-07",
     "projectId": "formare-suzano",
-    "title": "e-Formare / Cia Suzano · SEQ 08 (2 takes)",
+    "title": "e-Formare / Cia Suzano",
     "timecode": "00:00:41:00",
     "category": "Publicidade",
     "enquadramento": "Plano Médio",
@@ -30690,7 +30690,7 @@ window.AWA_SHOTS = [
   {
     "id": "formare-suzano-08",
     "projectId": "formare-suzano",
-    "title": "e-Formare / Cia Suzano · SEQ 09 (3 takes)",
+    "title": "e-Formare / Cia Suzano",
     "timecode": "00:00:57:00",
     "category": "Publicidade",
     "enquadramento": "Plano Médio",
@@ -30718,7 +30718,7 @@ window.AWA_SHOTS = [
   {
     "id": "formare-suzano-09",
     "projectId": "formare-suzano",
-    "title": "e-Formare / Cia Suzano · SEQ 09 (4 takes)",
+    "title": "e-Formare / Cia Suzano",
     "timecode": "00:01:06:00",
     "category": "Publicidade",
     "enquadramento": "Plano Médio",
@@ -30746,7 +30746,7 @@ window.AWA_SHOTS = [
   {
     "id": "formare-suzano-10",
     "projectId": "formare-suzano",
-    "title": "e-Formare / Cia Suzano · SEQ 10 (2 takes)",
+    "title": "e-Formare / Cia Suzano",
     "timecode": "00:01:15:00",
     "category": "Publicidade",
     "enquadramento": "Plano Médio",
@@ -30774,7 +30774,7 @@ window.AWA_SHOTS = [
   {
     "id": "formare-suzano-11",
     "projectId": "formare-suzano",
-    "title": "e-Formare / Cia Suzano · SEQ 11 (3 takes)",
+    "title": "e-Formare / Cia Suzano",
     "timecode": "00:01:37:00",
     "category": "Publicidade",
     "enquadramento": "Plano Médio",
@@ -30802,7 +30802,7 @@ window.AWA_SHOTS = [
   {
     "id": "formare-suzano-12",
     "projectId": "formare-suzano",
-    "title": "e-Formare / Cia Suzano · SEQ 12 (2 takes)",
+    "title": "e-Formare / Cia Suzano",
     "timecode": "00:01:54:00",
     "category": "Publicidade",
     "enquadramento": "Plano Médio",
@@ -30830,7 +30830,7 @@ window.AWA_SHOTS = [
   {
     "id": "formare-suzano-13",
     "projectId": "formare-suzano",
-    "title": "e-Formare / Cia Suzano · SEQ 13 (2 takes)",
+    "title": "e-Formare / Cia Suzano",
     "timecode": "00:02:26:00",
     "category": "Publicidade",
     "enquadramento": "Plano Médio",
@@ -30858,7 +30858,7 @@ window.AWA_SHOTS = [
   {
     "id": "formare-suzano-14",
     "projectId": "formare-suzano",
-    "title": "e-Formare / Cia Suzano · SEQ 14 (2 takes)",
+    "title": "e-Formare / Cia Suzano",
     "timecode": "00:02:29:00",
     "category": "Publicidade",
     "enquadramento": "Plano Médio",
@@ -30886,7 +30886,7 @@ window.AWA_SHOTS = [
   {
     "id": "formare-suzano-15",
     "projectId": "formare-suzano",
-    "title": "e-Formare / Cia Suzano · Take 15",
+    "title": "e-Formare / Cia Suzano",
     "timecode": "00:01:42:00",
     "category": "Publicidade",
     "enquadramento": "Plano Médio",
@@ -30914,7 +30914,7 @@ window.AWA_SHOTS = [
   {
     "id": "georgia-radio-01",
     "projectId": "georgia-radio",
-    "title": "coisas que eu só diria para ela(s) — Georgia Castro · SEQ 01 (2 takes)",
+    "title": "coisas que eu só diria para ela(s) — Georgia Castro",
     "timecode": "00:00:00:00",
     "category": "Videoclipe",
     "enquadramento": "Plano Médio",
@@ -30942,7 +30942,7 @@ window.AWA_SHOTS = [
   {
     "id": "georgia-radio-02",
     "projectId": "georgia-radio",
-    "title": "coisas que eu só diria para ela(s) — Georgia Castro · SEQ 02 (3 takes)",
+    "title": "coisas que eu só diria para ela(s) — Georgia Castro",
     "timecode": "00:00:46:00",
     "category": "Videoclipe",
     "enquadramento": "Plano Médio",
@@ -30970,7 +30970,7 @@ window.AWA_SHOTS = [
   {
     "id": "georgia-radio-03",
     "projectId": "georgia-radio",
-    "title": "coisas que eu só diria para ela(s) — Georgia Castro · SEQ 03 (2 takes)",
+    "title": "coisas que eu só diria para ela(s) — Georgia Castro",
     "timecode": "00:00:00:00",
     "category": "Videoclipe",
     "enquadramento": "Plano Médio",
@@ -30998,7 +30998,7 @@ window.AWA_SHOTS = [
   {
     "id": "georgia-radio-04",
     "projectId": "georgia-radio",
-    "title": "coisas que eu só diria para ela(s) — Georgia Castro · SEQ 04 (2 takes)",
+    "title": "coisas que eu só diria para ela(s) — Georgia Castro",
     "timecode": "00:02:39:00",
     "category": "Videoclipe",
     "enquadramento": "Plano Médio",
@@ -31026,7 +31026,7 @@ window.AWA_SHOTS = [
   {
     "id": "georgia-radio-05",
     "projectId": "georgia-radio",
-    "title": "coisas que eu só diria para ela(s) — Georgia Castro · SEQ 05 (2 takes)",
+    "title": "coisas que eu só diria para ela(s) — Georgia Castro",
     "timecode": "00:00:01:00",
     "category": "Videoclipe",
     "enquadramento": "Plano Médio",
@@ -31054,7 +31054,7 @@ window.AWA_SHOTS = [
   {
     "id": "georgia-radio-06",
     "projectId": "georgia-radio",
-    "title": "coisas que eu só diria para ela(s) — Georgia Castro · SEQ 06 (2 takes)",
+    "title": "coisas que eu só diria para ela(s) — Georgia Castro",
     "timecode": "00:00:07:00",
     "category": "Videoclipe",
     "enquadramento": "Plano Médio",
@@ -31082,7 +31082,7 @@ window.AWA_SHOTS = [
   {
     "id": "georgia-radio-07",
     "projectId": "georgia-radio",
-    "title": "coisas que eu só diria para ela(s) — Georgia Castro · SEQ 07 (3 takes)",
+    "title": "coisas que eu só diria para ela(s) — Georgia Castro",
     "timecode": "00:00:01:00",
     "category": "Videoclipe",
     "enquadramento": "Plano Médio",
@@ -31110,7 +31110,7 @@ window.AWA_SHOTS = [
   {
     "id": "georgia-radio-08",
     "projectId": "georgia-radio",
-    "title": "coisas que eu só diria para ela(s) — Georgia Castro · Take 08",
+    "title": "coisas que eu só diria para ela(s) — Georgia Castro",
     "timecode": "00:01:32:00",
     "category": "Videoclipe",
     "enquadramento": "Plano Médio",
@@ -31138,7 +31138,7 @@ window.AWA_SHOTS = [
   {
     "id": "georgia-radio-09",
     "projectId": "georgia-radio",
-    "title": "coisas que eu só diria para ela(s) — Georgia Castro · Take 09",
+    "title": "coisas que eu só diria para ela(s) — Georgia Castro",
     "timecode": "00:00:06:00",
     "category": "Videoclipe",
     "enquadramento": "Plano Médio",
@@ -31166,7 +31166,7 @@ window.AWA_SHOTS = [
   {
     "id": "georgia-radio-10",
     "projectId": "georgia-radio",
-    "title": "coisas que eu só diria para ela(s) — Georgia Castro · Take 10",
+    "title": "coisas que eu só diria para ela(s) — Georgia Castro",
     "timecode": "00:01:40:00",
     "category": "Videoclipe",
     "enquadramento": "Plano Médio",
@@ -31194,7 +31194,7 @@ window.AWA_SHOTS = [
   {
     "id": "georgia-fragmentos-01",
     "projectId": "georgia-fragmentos",
-    "title": "frenesi - Georgia Castro · SEQ 01 (2 takes)",
+    "title": "frenesi - Georgia Castro",
     "timecode": "00:02:43:00",
     "category": "Videoclipe",
     "enquadramento": "Plano Médio",
@@ -31227,7 +31227,7 @@ window.AWA_SHOTS = [
   {
     "id": "georgia-fragmentos-02",
     "projectId": "georgia-fragmentos",
-    "title": "frenesi - Georgia Castro · SEQ 02 (2 takes)",
+    "title": "frenesi - Georgia Castro",
     "timecode": "00:00:50:00",
     "category": "Videoclipe",
     "enquadramento": "Plano Médio",
@@ -31260,7 +31260,7 @@ window.AWA_SHOTS = [
   {
     "id": "georgia-fragmentos-03",
     "projectId": "georgia-fragmentos",
-    "title": "frenesi - Georgia Castro · SEQ 03 (2 takes)",
+    "title": "frenesi - Georgia Castro",
     "timecode": "00:00:13:00",
     "category": "Videoclipe",
     "enquadramento": "Plano Médio",
@@ -31293,7 +31293,7 @@ window.AWA_SHOTS = [
   {
     "id": "georgia-fragmentos-04",
     "projectId": "georgia-fragmentos",
-    "title": "frenesi - Georgia Castro · SEQ 04 (2 takes)",
+    "title": "frenesi - Georgia Castro",
     "timecode": "00:03:01:00",
     "category": "Videoclipe",
     "enquadramento": "Plano Médio",
@@ -31326,7 +31326,7 @@ window.AWA_SHOTS = [
   {
     "id": "georgia-fragmentos-05",
     "projectId": "georgia-fragmentos",
-    "title": "frenesi - Georgia Castro · SEQ 05 (3 takes)",
+    "title": "frenesi - Georgia Castro",
     "timecode": "00:00:27:00",
     "category": "Videoclipe",
     "enquadramento": "Plano Médio",
@@ -31359,7 +31359,7 @@ window.AWA_SHOTS = [
   {
     "id": "georgia-fragmentos-06",
     "projectId": "georgia-fragmentos",
-    "title": "frenesi - Georgia Castro · SEQ 06 (2 takes)",
+    "title": "frenesi - Georgia Castro",
     "timecode": "00:00:20:00",
     "category": "Videoclipe",
     "enquadramento": "Plano Médio",
@@ -31392,7 +31392,7 @@ window.AWA_SHOTS = [
   {
     "id": "georgia-fragmentos-07",
     "projectId": "georgia-fragmentos",
-    "title": "frenesi - Georgia Castro · SEQ 07 (2 takes)",
+    "title": "frenesi - Georgia Castro",
     "timecode": "00:02:27:00",
     "category": "Videoclipe",
     "enquadramento": "Plano Médio",
@@ -31425,7 +31425,7 @@ window.AWA_SHOTS = [
   {
     "id": "georgia-fragmentos-08",
     "projectId": "georgia-fragmentos",
-    "title": "frenesi - Georgia Castro · SEQ 08 (2 takes)",
+    "title": "frenesi - Georgia Castro",
     "timecode": "00:01:48:00",
     "category": "Videoclipe",
     "enquadramento": "Plano Médio",
@@ -31458,7 +31458,7 @@ window.AWA_SHOTS = [
   {
     "id": "georgia-fragmentos-09",
     "projectId": "georgia-fragmentos",
-    "title": "frenesi - Georgia Castro · Take 09",
+    "title": "frenesi - Georgia Castro",
     "timecode": "00:00:00:00",
     "category": "Videoclipe",
     "enquadramento": "Plano Médio",
@@ -31491,7 +31491,7 @@ window.AWA_SHOTS = [
   {
     "id": "georgia-fragmentos-10",
     "projectId": "georgia-fragmentos",
-    "title": "frenesi - Georgia Castro · Take 10",
+    "title": "frenesi - Georgia Castro",
     "timecode": "00:00:01:00",
     "category": "Videoclipe",
     "enquadramento": "Plano Médio",
@@ -31524,7 +31524,7 @@ window.AWA_SHOTS = [
   {
     "id": "georgia-fragmentos-11",
     "projectId": "georgia-fragmentos",
-    "title": "frenesi - Georgia Castro · Take 11",
+    "title": "frenesi - Georgia Castro",
     "timecode": "00:00:01:00",
     "category": "Videoclipe",
     "enquadramento": "Plano Médio",
@@ -31557,7 +31557,7 @@ window.AWA_SHOTS = [
   {
     "id": "georgia-fragmentos-12",
     "projectId": "georgia-fragmentos",
-    "title": "frenesi - Georgia Castro · Take 12",
+    "title": "frenesi - Georgia Castro",
     "timecode": "00:00:01:00",
     "category": "Videoclipe",
     "enquadramento": "Plano Médio",
@@ -31590,7 +31590,7 @@ window.AWA_SHOTS = [
   {
     "id": "georgia-fragmentos-13",
     "projectId": "georgia-fragmentos",
-    "title": "frenesi - Georgia Castro · Take 13",
+    "title": "frenesi - Georgia Castro",
     "timecode": "00:00:01:00",
     "category": "Videoclipe",
     "enquadramento": "Plano Médio",
@@ -31623,7 +31623,7 @@ window.AWA_SHOTS = [
   {
     "id": "georgia-fragmentos-14",
     "projectId": "georgia-fragmentos",
-    "title": "frenesi - Georgia Castro · Take 14",
+    "title": "frenesi - Georgia Castro",
     "timecode": "00:00:01:00",
     "category": "Videoclipe",
     "enquadramento": "Plano Médio",
@@ -31656,7 +31656,7 @@ window.AWA_SHOTS = [
   {
     "id": "georgia-fragmentos-15",
     "projectId": "georgia-fragmentos",
-    "title": "frenesi - Georgia Castro · Take 15",
+    "title": "frenesi - Georgia Castro",
     "timecode": "00:00:01:00",
     "category": "Videoclipe",
     "enquadramento": "Plano Médio",
@@ -31689,7 +31689,7 @@ window.AWA_SHOTS = [
   {
     "id": "georgia-fragmentos-16",
     "projectId": "georgia-fragmentos",
-    "title": "frenesi - Georgia Castro · Take 16",
+    "title": "frenesi - Georgia Castro",
     "timecode": "00:00:01:00",
     "category": "Videoclipe",
     "enquadramento": "Plano Médio",
@@ -31722,7 +31722,7 @@ window.AWA_SHOTS = [
   {
     "id": "georgia-fragmentos-17",
     "projectId": "georgia-fragmentos",
-    "title": "frenesi - Georgia Castro · Take 17",
+    "title": "frenesi - Georgia Castro",
     "timecode": "00:00:00:00",
     "category": "Videoclipe",
     "enquadramento": "Plano Médio",
@@ -31755,7 +31755,7 @@ window.AWA_SHOTS = [
   {
     "id": "georgia-fragmentos-18",
     "projectId": "georgia-fragmentos",
-    "title": "frenesi - Georgia Castro · Take 18",
+    "title": "frenesi - Georgia Castro",
     "timecode": "00:01:08:00",
     "category": "Videoclipe",
     "enquadramento": "Plano Médio",
@@ -31788,7 +31788,7 @@ window.AWA_SHOTS = [
   {
     "id": "georgia-fragmentos-19",
     "projectId": "georgia-fragmentos",
-    "title": "frenesi - Georgia Castro · Take 19",
+    "title": "frenesi - Georgia Castro",
     "timecode": "00:00:30:00",
     "category": "Videoclipe",
     "enquadramento": "Plano Médio",
@@ -31821,7 +31821,7 @@ window.AWA_SHOTS = [
   {
     "id": "georgia-fragmentos-20",
     "projectId": "georgia-fragmentos",
-    "title": "frenesi - Georgia Castro · Take 20",
+    "title": "frenesi - Georgia Castro",
     "timecode": "00:02:28:00",
     "category": "Videoclipe",
     "enquadramento": "Plano Médio",
@@ -31854,7 +31854,7 @@ window.AWA_SHOTS = [
   {
     "id": "georgia-fragmentos-21",
     "projectId": "georgia-fragmentos",
-    "title": "frenesi - Georgia Castro · Take 21",
+    "title": "frenesi - Georgia Castro",
     "timecode": "00:00:20:00",
     "category": "Videoclipe",
     "enquadramento": "Plano Médio",
@@ -31887,7 +31887,7 @@ window.AWA_SHOTS = [
   {
     "id": "georgia-fragmentos-22",
     "projectId": "georgia-fragmentos",
-    "title": "frenesi - Georgia Castro · Take 22",
+    "title": "frenesi - Georgia Castro",
     "timecode": "00:02:40:00",
     "category": "Videoclipe",
     "enquadramento": "Plano Médio",
@@ -31920,7 +31920,7 @@ window.AWA_SHOTS = [
   {
     "id": "georgia-fragmentos-23",
     "projectId": "georgia-fragmentos",
-    "title": "frenesi - Georgia Castro · Take 23",
+    "title": "frenesi - Georgia Castro",
     "timecode": "00:00:07:00",
     "category": "Videoclipe",
     "enquadramento": "Plano Médio",
@@ -31953,7 +31953,7 @@ window.AWA_SHOTS = [
   {
     "id": "georgia-fragmentos-24",
     "projectId": "georgia-fragmentos",
-    "title": "frenesi - Georgia Castro · Take 24",
+    "title": "frenesi - Georgia Castro",
     "timecode": "00:03:22:00",
     "category": "Videoclipe",
     "enquadramento": "Plano Médio",
