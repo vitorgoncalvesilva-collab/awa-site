@@ -1,14 +1,23 @@
 {
-  "updatedAt": "2026-12-06T20:14:33.865380+00:00",
+  "updatedAt": "2026-12-06T21:59:21.810362+00:00",
   "currency": "USD",
   "usdToBrl": 5.8,
   "monthlyBudgetUsd": 10.0,
   "model": "gemini-3.5-flash-lite",
-  "totalRequests": 12,
-  "totalInputTokens": 2485,
-  "totalOutputTokens": 1517,
-  "totalCostUsd": 0.001282,
+  "totalRequests": 13,
+  "totalInputTokens": 2677,
+  "totalOutputTokens": 1618,
+  "totalCostUsd": 0.001371,
   "entries": [
+    {
+      "date": "2026-12-06",
+      "project": "alessandra leao",
+      "model": "gemini-3.5-flash-lite",
+      "inputTokens": 192,
+      "outputTokens": 101,
+      "tokens": 293,
+      "costUsd": 8.9e-05
+    },
     {
       "date": "2026-12-06",
       "project": "antonio nobrega",
