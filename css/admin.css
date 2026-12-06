@@ -555,6 +555,39 @@
   accent-color: #ffffff;
 }
 
+.admin-categories-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.admin-cat-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 10px;
+  border: 1px solid var(--border);
+  background: #000000;
+  color: var(--fg-muted);
+  font-size: 0.78rem;
+  cursor: pointer;
+  user-select: none;
+  transition: border-color 0.15s ease, color 0.15s ease, background 0.15s ease;
+}
+
+.admin-cat-pill:has(input:checked) {
+  border-color: #ffffff;
+  background: rgba(255, 255, 255, 0.1);
+  color: #ffffff;
+}
+
+.admin-cat-pill input {
+  width: 14px;
+  height: 14px;
+  accent-color: #ffffff;
+  margin: 0;
+}
+
 .admin-credits-list {
   display: flex;
   flex-direction: column;

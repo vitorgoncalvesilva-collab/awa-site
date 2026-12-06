@@ -222,11 +222,33 @@ def send_publish_email(project: dict[str, Any], shot_count: int) -> None:
         print(f"[warn] Gmail publish notice skipped ({exc})")
 
 
+def resolve_categories(payload: dict[str, Any], fallback_proj: dict[str, Any] | None = None) -> list[str]:
+    raw: list[Any] = []
+    if isinstance(payload.get("categories"), list):
+        raw.extend(payload["categories"])
+    if payload.get("category"):
+        raw.append(payload["category"])
+    if not raw and fallback_proj:
+        if isinstance(fallback_proj.get("categories"), list):
+            raw.extend(fallback_proj["categories"])
+        if fallback_proj.get("category"):
+            raw.append(fallback_proj["category"])
+    out: list[str] = []
+    seen: set[str] = set()
+    for item in raw:
+        clean = str(item or "").strip()
+        key = clean.lower()
+        if clean and key not in seen:
+            seen.add(key)
+            out.append(clean)
+    return out or ["Publicidade"]
+
+
 def build_tags(payload: dict[str, Any], extra_tags: list[str]) -> list[str]:
     tags: list[str] = []
     seen = set()
     candidates = [
-        payload.get("category", ""),
+        *resolve_categories(payload),
         payload.get("title", ""),
         payload.get("client", ""),
         *extra_tags,
@@ -318,7 +340,8 @@ def main() -> int:
                     "projectId": proj_id,
                     "title": title_text,
                     "timecode": first_take.get("timecode") or "00:00:00:00",
-                    "category": payload.get("category") or "Publicidade",
+                    "category": resolve_categories(payload, existing_proj)[0],
+                    "categories": resolve_categories(payload, existing_proj),
                     "enquadramento": "Plano Médio",
                     "movimento": "Estático / Movimento",
                     "iluminacao": "Natural / Estúdio",
@@ -342,7 +365,8 @@ def main() -> int:
         {
             "id": proj_id,
             "title": payload.get("title") or proj_obj.get("title") or proj_id,
-            "category": payload.get("category") or proj_obj.get("category") or "Publicidade",
+            "category": resolve_categories(payload, proj_obj)[0],
+            "categories": resolve_categories(payload, proj_obj),
             "year": payload.get("year") or proj_obj.get("year") or str(datetime.now(timezone.utc).year),
             "client": payload.get("client") or proj_obj.get("client") or "",
             "aspectRatio": payload.get("aspectRatio") or proj_obj.get("aspectRatio") or "16:9 (1920×1080)",

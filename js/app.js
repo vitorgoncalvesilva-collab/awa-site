@@ -44,6 +44,42 @@
     return (window.AWA_PROJECTS || []).filter((p) => !p.hidden);
   }
 
+  function getCategories(item) {
+    if (!item) return [];
+    const raw = [];
+    if (Array.isArray(item.categories)) raw.push(...item.categories);
+    if (Array.isArray(item.category)) raw.push(...item.category);
+    else if (typeof item.category === "string" && item.category.trim()) raw.push(item.category);
+    const seen = new Set();
+    const out = [];
+    raw.forEach((c) => {
+      const clean = String(c || "").trim();
+      const key = norm(clean);
+      if (clean && key && !seen.has(key)) {
+        seen.add(key);
+        out.push(clean);
+      }
+    });
+    return out;
+  }
+
+  function getShotCategories(shot, project) {
+    const seen = new Set();
+    const out = [];
+    [...getCategories(shot), ...getCategories(project)].forEach((c) => {
+      const key = norm(c);
+      if (c && key && !seen.has(key)) {
+        seen.add(key);
+        out.push(c);
+      }
+    });
+    return out;
+  }
+
+  function formatCategories(cats, sep = " · ") {
+    return (Array.isArray(cats) ? cats : []).filter(Boolean).join(sep);
+  }
+
   /**
    * Extracts individual person/crew/partner names from a project's technical credits.
    */
@@ -994,7 +1030,7 @@
             <h2 class="eyecandy-modal-title">${project.title} <span style="opacity:0.55;font-weight:400;">(${project.year})</span></h2>
             <div class="eyecandy-credit-list">
               <div><strong>Técnica / Enquadramento —</strong> <a href="portfolio.html?q=${encodeURIComponent(shot.enquadramento)}" class="eyecandy-credit-link">${shot.enquadramento}</a> · ${shot.movimento}</div>
-              <div><strong>Obra —</strong> <a href="projeto.html?id=${encodeURIComponent(project.id)}" class="eyecandy-credit-link">${project.title}</a> (${project.category})</div>
+              <div><strong>Obra —</strong> <a href="projeto.html?id=${encodeURIComponent(project.id)}" class="eyecandy-credit-link">${project.title}</a> (${formatCategories(getCategories(project))})</div>
               <div><strong>Óptica & Câmera —</strong> ${shot.lente} · ${shot.camera} · ${shot.iluminacao}</div>
               <div><strong>Timecode —</strong> <span class="mono">${shot.timecode}</span></div>
               ${project.creditNote ? `<div><strong>Participação —</strong> ${project.creditNote}</div>` : ""}
@@ -1057,7 +1093,7 @@
       item = {
         id: projectMatch.id,
         projectId: projectMatch.id,
-        tag: (projectMatch.category || "PROJETO").toUpperCase(),
+        tag: (formatCategories(getCategories(projectMatch)) || "PROJETO").toUpperCase(),
         date: projectMatch.year,
         title: projectMatch.title,
         fullText: projectMatch.synopsis || projectMatch.logline || "",
@@ -1143,7 +1179,7 @@
         return {
           modalKey: newsMatch ? newsMatch.id : proj.id,
           projectId: proj.id,
-          tag: newsMatch ? newsMatch.tag : proj.category,
+          tag: newsMatch ? newsMatch.tag : formatCategories(getCategories(proj)),
           date: proj.year,
           title: newsMatch ? newsMatch.title : proj.title,
           excerpt: newsMatch ? newsMatch.excerpt : proj.logline,
@@ -1284,7 +1320,7 @@
 
     (window.AWA_SHOTS || []).forEach((s) => {
       if (isProjectHidden(s.projectId)) return;
-      addFilterTag(s.category);
+      getShotCategories(s, getProjectById(s.projectId)).forEach(addFilterTag);
       addFilterTag(s.enquadramento);
       (s.tags || []).forEach(addFilterTag);
     });
@@ -1297,7 +1333,8 @@
     function shotMatchesTag(shot, tag) {
       if (tag === "Todos") return true;
       const target = norm(tag);
-      if (norm(shot.category) === target || norm(shot.enquadramento) === target) return true;
+      const proj = getProjectById(shot.projectId);
+      if (getShotCategories(shot, proj).some((c) => norm(c) === target) || norm(shot.enquadramento) === target) return true;
       return (shot.tags || []).some((t) => norm(t) === target);
     }
 
@@ -1436,7 +1473,7 @@
     };
     (window.AWA_SHOTS || []).forEach((s) => {
       if (isProjectHidden(s.projectId)) return;
-      addCloudTerm(s.category);
+      getShotCategories(s, getProjectById(s.projectId)).forEach(addCloudTerm);
       addCloudTerm(s.enquadramento);
       (s.tags || []).forEach(addCloudTerm);
     });
@@ -1453,7 +1490,7 @@
     }
     getPublicProjects().forEach((p) => {
       addSug(p.title, "Projeto");
-      addSug(p.category, "Formato");
+      getCategories(p).forEach((c) => addSug(c, "Formato"));
       extractCreditNames(p).forEach((name) => addSug(name, "Ficha Técnica"));
     });
     window.AWA_SHOTS.forEach((s) => {
@@ -1548,6 +1585,7 @@
           window.AWA_SHOTS.filter((shot) => {
             const proj = getProjectById(shot.projectId);
             if (!hasSearch && proj && proj.hidden) return false;
+            const shotCats = getShotCategories(shot, proj);
             const searchBlob = [
               shot.title,
               shot.enquadramento,
@@ -1557,7 +1595,7 @@
               shot.camera,
               shot.cor,
               shot.notes,
-              shot.category,
+              ...shotCats,
               proj.title,
               proj.client,
               ...shot.tags
@@ -1565,7 +1603,7 @@
 
             if (!matchQuery(searchBlob, state.query)) return false;
             if (state.framing !== "all" && norm(shot.enquadramento) !== norm(state.framing)) return false;
-            if (state.category !== "all" && norm(shot.category) !== norm(state.category)) return false;
+            if (state.category !== "all" && !shotCats.some((c) => norm(c) === norm(state.category))) return false;
             if (state.camera !== "all" && !norm(shot.camera).includes(norm(state.camera))) return false;
             return true;
           })
@@ -1683,9 +1721,10 @@
         resultsGridEl.className = "shotdeck-grid";
         const filteredProjects = getPublicProjects().filter((proj) => {
           const projShots = window.AWA_SHOTS.filter((s) => s.projectId === proj.id);
+          const projCats = getCategories(proj);
           const blob = [
             proj.title,
-            proj.category,
+            ...projCats,
             proj.client,
             proj.year,
             proj.camera,
@@ -1696,7 +1735,7 @@
             ...projShots.flatMap((s) => [s.enquadramento, ...s.tags])
           ].join(" ");
           if (!matchQuery(blob, state.query)) return false;
-          if (state.category !== "all" && norm(proj.category) !== norm(state.category)) return false;
+          if (state.category !== "all" && !projCats.some((c) => norm(c) === norm(state.category))) return false;
           if (state.camera !== "all" && !norm(proj.camera).includes(norm(state.camera))) return false;
           return true;
         });
@@ -1716,7 +1755,7 @@
                   : `<img src="${proj.coverImage}" alt="${proj.title}" loading="lazy" />`
               }
               <div class="shot-card-badges">
-                <span class="shot-chip">${proj.category}</span>
+                ${getCategories(proj).map((c) => `<span class="shot-chip">${c}</span>`).join("")}
                 <span class="shot-chip">${proj.year}</span>
               </div>
             </div>
@@ -1848,7 +1887,7 @@
           </div>
 
           <div class="project-hero-copy">
-            <div class="eyebrow" style="margin-bottom:14px;">${project.category} · ${project.year} · ${project.status}</div>
+            <div class="eyebrow" style="margin-bottom:14px;">${formatCategories(getCategories(project))} · ${project.year} · ${project.status}</div>
             <h1 class="project-title-xl">${project.title}</h1>
             <p class="project-hero-logline">${project.logline}</p>
             ${
@@ -2107,7 +2146,7 @@
       const filtered =
         activeFilter === "Todos"
           ? publicProjects
-          : publicProjects.filter((p) => p.category === activeFilter);
+          : publicProjects.filter((p) => getCategories(p).includes(activeFilter));
 
       const isbGroup = [];
       const list = [];
@@ -2124,6 +2163,7 @@
               aspectRatio: p.aspectRatio,
               client: p.client || "Sesc / Recheio",
               category: p.category || "Show Ao Vivo",
+              categories: getCategories(p),
               status: "39 Episódios · Publicado no YouTube",
               href: "portfolio.html?q=ISB2026"
             });
@@ -2153,7 +2193,7 @@
             <div class="mono" style="font-size:0.68rem;color:var(--fg-dim);margin-top:3px;">${p.camera} · ${p.aspectRatio}</div>
           </td>
           <td class="hide-mobile" style="color:var(--fg-soft);font-size:0.92rem;">${p.client}</td>
-          <td><span class="news-tag">${p.category}</span></td>
+          <td><div style="display:flex;flex-wrap:wrap;gap:4px;">${getCategories(p).map((c) => `<span class="news-tag">${c}</span>`).join("")}</div></td>
           <td class="hide-mobile" style="color:var(--fg-muted);font-size:0.86rem;">${p.status}</td>
           <td class="mono" style="text-align:right;font-size:0.78rem;">Ver →</td>
         </tr>`

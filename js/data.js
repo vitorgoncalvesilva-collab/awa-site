@@ -1111,6 +1111,10 @@ window.AWA_PROJECTS = [
         "role": "Gestor Redes Sociais (YouTube)",
         "name": "Gabriel Sartore"
       }
+    ],
+    "categories": [
+      "Show Ao Vivo",
+      "Documentário"
     ]
   },
   {
@@ -1157,6 +1161,10 @@ window.AWA_PROJECTS = [
         "role": "Gestor Redes Sociais (YouTube)",
         "name": "Gabriel Sartore"
       }
+    ],
+    "categories": [
+      "Show Ao Vivo",
+      "Documentário"
     ]
   },
   {
@@ -1203,6 +1211,10 @@ window.AWA_PROJECTS = [
         "role": "Gestor Redes Sociais (YouTube)",
         "name": "Gabriel Sartore"
       }
+    ],
+    "categories": [
+      "Show Ao Vivo",
+      "Documentário"
     ]
   },
   {
@@ -1249,6 +1261,10 @@ window.AWA_PROJECTS = [
         "role": "Gestor Redes Sociais (YouTube)",
         "name": "Gabriel Sartore"
       }
+    ],
+    "categories": [
+      "Show Ao Vivo",
+      "Documentário"
     ]
   },
   {
@@ -1295,6 +1311,10 @@ window.AWA_PROJECTS = [
         "role": "Gestor Redes Sociais (YouTube)",
         "name": "Gabriel Sartore"
       }
+    ],
+    "categories": [
+      "Show Ao Vivo",
+      "Documentário"
     ]
   },
   {
@@ -1341,6 +1361,10 @@ window.AWA_PROJECTS = [
         "role": "Gestor Redes Sociais (YouTube)",
         "name": "Gabriel Sartore"
       }
+    ],
+    "categories": [
+      "Show Ao Vivo",
+      "Documentário"
     ]
   },
   {
@@ -1387,6 +1411,10 @@ window.AWA_PROJECTS = [
         "role": "Gestor Redes Sociais (YouTube)",
         "name": "Gabriel Sartore"
       }
+    ],
+    "categories": [
+      "Show Ao Vivo",
+      "Documentário"
     ]
   },
   {
@@ -1433,6 +1461,10 @@ window.AWA_PROJECTS = [
         "role": "Gestor Redes Sociais (YouTube)",
         "name": "Gabriel Sartore"
       }
+    ],
+    "categories": [
+      "Show Ao Vivo",
+      "Documentário"
     ]
   },
   {
@@ -1479,6 +1511,10 @@ window.AWA_PROJECTS = [
         "role": "Gestor Redes Sociais (YouTube)",
         "name": "Gabriel Sartore"
       }
+    ],
+    "categories": [
+      "Show Ao Vivo",
+      "Documentário"
     ]
   },
   {
@@ -1525,6 +1561,10 @@ window.AWA_PROJECTS = [
         "role": "Gestor Redes Sociais (YouTube)",
         "name": "Gabriel Sartore"
       }
+    ],
+    "categories": [
+      "Show Ao Vivo",
+      "Documentário"
     ]
   },
   {
@@ -1571,6 +1611,10 @@ window.AWA_PROJECTS = [
         "role": "Gestor Redes Sociais (YouTube)",
         "name": "Gabriel Sartore"
       }
+    ],
+    "categories": [
+      "Show Ao Vivo",
+      "Documentário"
     ]
   },
   {
@@ -1617,6 +1661,10 @@ window.AWA_PROJECTS = [
         "role": "Gestor Redes Sociais (YouTube)",
         "name": "Gabriel Sartore"
       }
+    ],
+    "categories": [
+      "Show Ao Vivo",
+      "Documentário"
     ]
   },
   {
@@ -1663,6 +1711,10 @@ window.AWA_PROJECTS = [
         "role": "Gestor Redes Sociais (YouTube)",
         "name": "Gabriel Sartore"
       }
+    ],
+    "categories": [
+      "Show Ao Vivo",
+      "Documentário"
     ]
   },
   {
@@ -1709,6 +1761,10 @@ window.AWA_PROJECTS = [
         "role": "Gestor Redes Sociais (YouTube)",
         "name": "Gabriel Sartore"
       }
+    ],
+    "categories": [
+      "Show Ao Vivo",
+      "Documentário"
     ]
   },
   {
@@ -1755,6 +1811,10 @@ window.AWA_PROJECTS = [
         "role": "Gestor Redes Sociais (YouTube)",
         "name": "Gabriel Sartore"
       }
+    ],
+    "categories": [
+      "Show Ao Vivo",
+      "Documentário"
     ]
   },
   {
@@ -1801,6 +1861,10 @@ window.AWA_PROJECTS = [
         "role": "Gestor Redes Sociais (YouTube)",
         "name": "Gabriel Sartore"
       }
+    ],
+    "categories": [
+      "Show Ao Vivo",
+      "Documentário"
     ]
   },
   {
@@ -1847,6 +1911,10 @@ window.AWA_PROJECTS = [
         "role": "Gestor Redes Sociais (YouTube)",
         "name": "Gabriel Sartore"
       }
+    ],
+    "categories": [
+      "Show Ao Vivo",
+      "Documentário"
     ]
   },
   {
@@ -1893,6 +1961,10 @@ window.AWA_PROJECTS = [
         "role": "Gestor Redes Sociais (YouTube)",
         "name": "Gabriel Sartore"
       }
+    ],
+    "categories": [
+      "Show Ao Vivo",
+      "Documentário"
     ]
   },
   {
@@ -1939,6 +2011,10 @@ window.AWA_PROJECTS = [
         "role": "Gestor Redes Sociais (YouTube)",
         "name": "Gabriel Sartore"
       }
+    ],
+    "categories": [
+      "Show Ao Vivo",
+      "Documentário"
     ]
   },
   {
@@ -1985,6 +2061,10 @@ window.AWA_PROJECTS = [
         "role": "Gestor Redes Sociais (YouTube)",
         "name": "Gabriel Sartore"
       }
+    ],
+    "categories": [
+      "Show Ao Vivo",
+      "Documentário"
     ]
   },
   {
@@ -2031,6 +2111,10 @@ window.AWA_PROJECTS = [
         "role": "Gestor Redes Sociais (YouTube)",
         "name": "Gabriel Sartore"
       }
+    ],
+    "categories": [
+      "Show Ao Vivo",
+      "Documentário"
     ]
   },
   {
@@ -2077,6 +2161,10 @@ window.AWA_PROJECTS = [
         "role": "Gestor Redes Sociais (YouTube)",
         "name": "Gabriel Sartore"
       }
+    ],
+    "categories": [
+      "Show Ao Vivo",
+      "Documentário"
     ]
   },
   {
@@ -2123,6 +2211,10 @@ window.AWA_PROJECTS = [
         "role": "Gestor Redes Sociais (YouTube)",
         "name": "Gabriel Sartore"
       }
+    ],
+    "categories": [
+      "Show Ao Vivo",
+      "Documentário"
     ]
   },
   {
@@ -2169,6 +2261,10 @@ window.AWA_PROJECTS = [
         "role": "Gestor Redes Sociais (YouTube)",
         "name": "Gabriel Sartore"
       }
+    ],
+    "categories": [
+      "Show Ao Vivo",
+      "Documentário"
     ]
   },
   {
@@ -2215,6 +2311,10 @@ window.AWA_PROJECTS = [
         "role": "Gestor Redes Sociais (YouTube)",
         "name": "Gabriel Sartore"
       }
+    ],
+    "categories": [
+      "Show Ao Vivo",
+      "Documentário"
     ]
   },
   {
@@ -2261,6 +2361,10 @@ window.AWA_PROJECTS = [
         "role": "Gestor Redes Sociais (YouTube)",
         "name": "Gabriel Sartore"
       }
+    ],
+    "categories": [
+      "Show Ao Vivo",
+      "Documentário"
     ]
   },
   {
@@ -2307,6 +2411,10 @@ window.AWA_PROJECTS = [
         "role": "Gestor Redes Sociais (YouTube)",
         "name": "Gabriel Sartore"
       }
+    ],
+    "categories": [
+      "Show Ao Vivo",
+      "Documentário"
     ]
   },
   {
@@ -2353,6 +2461,10 @@ window.AWA_PROJECTS = [
         "role": "Gestor Redes Sociais (YouTube)",
         "name": "Gabriel Sartore"
       }
+    ],
+    "categories": [
+      "Show Ao Vivo",
+      "Documentário"
     ]
   },
   {
@@ -2399,6 +2511,10 @@ window.AWA_PROJECTS = [
         "role": "Gestor Redes Sociais (YouTube)",
         "name": "Gabriel Sartore"
       }
+    ],
+    "categories": [
+      "Show Ao Vivo",
+      "Documentário"
     ]
   },
   {
@@ -2445,6 +2561,10 @@ window.AWA_PROJECTS = [
         "role": "Gestor Redes Sociais (YouTube)",
         "name": "Gabriel Sartore"
       }
+    ],
+    "categories": [
+      "Show Ao Vivo",
+      "Documentário"
     ]
   },
   {
@@ -2491,6 +2611,10 @@ window.AWA_PROJECTS = [
         "role": "Gestor Redes Sociais (YouTube)",
         "name": "Gabriel Sartore"
       }
+    ],
+    "categories": [
+      "Show Ao Vivo",
+      "Documentário"
     ]
   },
   {
@@ -2537,6 +2661,10 @@ window.AWA_PROJECTS = [
         "role": "Gestor Redes Sociais (YouTube)",
         "name": "Gabriel Sartore"
       }
+    ],
+    "categories": [
+      "Show Ao Vivo",
+      "Documentário"
     ]
   },
   {
@@ -2583,6 +2711,10 @@ window.AWA_PROJECTS = [
         "role": "Gestor Redes Sociais (YouTube)",
         "name": "Gabriel Sartore"
       }
+    ],
+    "categories": [
+      "Show Ao Vivo",
+      "Documentário"
     ]
   },
   {
@@ -2629,6 +2761,10 @@ window.AWA_PROJECTS = [
         "role": "Gestor Redes Sociais (YouTube)",
         "name": "Gabriel Sartore"
       }
+    ],
+    "categories": [
+      "Show Ao Vivo",
+      "Documentário"
     ]
   },
   {
@@ -2675,6 +2811,10 @@ window.AWA_PROJECTS = [
         "role": "Gestor Redes Sociais (YouTube)",
         "name": "Gabriel Sartore"
       }
+    ],
+    "categories": [
+      "Show Ao Vivo",
+      "Documentário"
     ]
   },
   {
@@ -2721,6 +2861,10 @@ window.AWA_PROJECTS = [
         "role": "Gestor Redes Sociais (YouTube)",
         "name": "Gabriel Sartore"
       }
+    ],
+    "categories": [
+      "Show Ao Vivo",
+      "Documentário"
     ]
   },
   {
@@ -2767,6 +2911,10 @@ window.AWA_PROJECTS = [
         "role": "Gestor Redes Sociais (YouTube)",
         "name": "Gabriel Sartore"
       }
+    ],
+    "categories": [
+      "Show Ao Vivo",
+      "Documentário"
     ]
   },
   {
@@ -2813,6 +2961,10 @@ window.AWA_PROJECTS = [
         "role": "Gestor Redes Sociais (YouTube)",
         "name": "Gabriel Sartore"
       }
+    ],
+    "categories": [
+      "Show Ao Vivo",
+      "Documentário"
     ]
   },
   {
@@ -2859,6 +3011,10 @@ window.AWA_PROJECTS = [
         "role": "Gestor Redes Sociais (YouTube)",
         "name": "Gabriel Sartore"
       }
+    ],
+    "categories": [
+      "Show Ao Vivo",
+      "Documentário"
     ]
   },
   {

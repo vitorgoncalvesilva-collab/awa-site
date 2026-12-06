@@ -305,11 +305,18 @@ function buildDraftFromProject(project, takes, { isDemo = false } = {}) {
     });
   }
 
+  const cats = Array.isArray(project.categories) && project.categories.length
+    ? project.categories
+    : project.category
+      ? [project.category]
+      : ["Publicidade"];
+
   return {
     id: project.id,
     sourceMode: isDemo ? "demo" : "published",
     title: project.title || "",
-    category: project.category || "Publicidade",
+    category: cats[0] || "Publicidade",
+    categories: [...cats],
     year: project.year || String(new Date().getFullYear()),
     client: project.client || "",
     aspectRatio: project.aspectRatio || "16:9 (1920×1080)",
@@ -444,31 +451,33 @@ function renderGuideWorkspace() {
           <input type="text" id="ed-title" value="${escapeHtml(d.title)}" />
         </label>
 
-        <div class="admin-editor-grid-2">
-          <label class="admin-field">
-            <span>Categoria</span>
-            <select id="ed-category">
-              ${categories
-                .map((c) => `<option value="${escapeHtml(c)}" ${d.category === c ? "selected" : ""}>${escapeHtml(c)}</option>`)
-                .join("")}
-            </select>
-          </label>
-          <label class="admin-field">
-            <span>Ano</span>
-            <input type="text" id="ed-year" value="${escapeHtml(d.year)}" />
-          </label>
+        <div class="admin-field">
+          <span>Categorias (1 ou mais)</span>
+          <div class="admin-categories-pills" id="ed-categories-group">
+            ${categories
+              .map((c) => {
+                const checked = Array.isArray(d.categories) ? d.categories.includes(c) : d.category === c;
+                return `<label class="admin-cat-pill"><input type="checkbox" class="ed-cat-checkbox" value="${escapeHtml(c)}" ${checked ? "checked" : ""} /><span>${escapeHtml(c)}</span></label>`;
+              })
+              .join("")}
+          </div>
         </div>
 
         <div class="admin-editor-grid-2">
           <label class="admin-field">
-            <span>Cliente / Produção</span>
-            <input type="text" id="ed-client" value="${escapeHtml(d.client)}" />
+            <span>Ano</span>
+            <input type="text" id="ed-year" value="${escapeHtml(d.year)}" />
           </label>
           <label class="admin-field">
             <span>Aspect Ratio</span>
             <input type="text" id="ed-aspect" value="${escapeHtml(d.aspectRatio)}" />
           </label>
         </div>
+
+        <label class="admin-field">
+          <span>Cliente / Produção</span>
+          <input type="text" id="ed-client" value="${escapeHtml(d.client)}" />
+        </label>
 
         <label class="admin-field">
           <span>Câmeras</span>
@@ -565,7 +574,7 @@ function renderGuideWorkspace() {
     <div class="mobile-ficha-bar" id="mobile-ficha-bar">
       <div class="mobile-ficha-bar-info">
         <div class="mobile-ficha-bar-title">${escapeHtml(d.title || d.id)}</div>
-        <div class="mobile-ficha-bar-sub">${escapeHtml(d.category || "")} · ${escapeHtml(d.year || "")}</div>
+        <div class="mobile-ficha-bar-sub">${escapeHtml((d.categories || [d.category]).filter(Boolean).join(" · "))} · ${escapeHtml(d.year || "")}</div>
       </div>
       <button type="button" class="btn btn-ghost btn-sm" id="mobile-ficha-open">Ficha</button>
       <button type="button" class="btn btn-primary btn-sm" id="mobile-ficha-publish">Publicar ↑</button>
@@ -907,7 +916,11 @@ function syncFormToState() {
     return el ? el.value.trim() : "";
   };
   activeDraftState.title = val("ed-title");
-  activeDraftState.category = val("ed-category");
+  const checkedCats = Array.from(document.querySelectorAll("#ed-categories-group .ed-cat-checkbox:checked"))
+    .map((el) => el.value.trim())
+    .filter(Boolean);
+  activeDraftState.categories = checkedCats.length ? checkedCats : ["Publicidade"];
+  activeDraftState.category = activeDraftState.categories[0];
   activeDraftState.year = val("ed-year");
   activeDraftState.client = val("ed-client");
   activeDraftState.aspectRatio = val("ed-aspect");
@@ -956,6 +969,7 @@ function buildExportPayload() {
     id: d.id,
     title: d.title,
     category: d.category,
+    categories: Array.isArray(d.categories) && d.categories.length ? d.categories : [d.category].filter(Boolean),
     year: d.year,
     client: d.client,
     aspectRatio: d.aspectRatio,
@@ -1224,7 +1238,8 @@ function renderPublishedProjects() {
     if (vis === "public" && p.hidden) return false;
     if (vis === "hidden" && !p.hidden) return false;
     if (!q) return true;
-    return [p.title, p.client, p.year, p.category, p.id].join(" ").toLowerCase().includes(q);
+    const cats = Array.isArray(p.categories) && p.categories.length ? p.categories : [p.category].filter(Boolean);
+    return [p.title, p.client, p.year, ...cats, p.id].join(" ").toLowerCase().includes(q);
   });
 
   if (countEl) countEl.textContent = String(filtered.length);
@@ -1232,6 +1247,7 @@ function renderPublishedProjects() {
   listEl.innerHTML = filtered
     .map((p) => {
       const takeCount = shots.filter((s) => s.projectId === p.id).length;
+      const catsLabel = (Array.isArray(p.categories) && p.categories.length ? p.categories : [p.category].filter(Boolean)).join(" · ");
       return `
         <article class="admin-proj-item">
           <div class="admin-proj-item-head">
@@ -1239,7 +1255,7 @@ function renderPublishedProjects() {
             <span class="news-tag">${p.hidden ? "OCULTO" : "PÚBLICO"}</span>
           </div>
           <div class="mono" style="font-size:0.7rem;color:var(--fg-muted);">
-            ${escapeHtml(p.year)} · ${escapeHtml(p.category)} · ${takeCount} takes
+            ${escapeHtml(p.year)} · ${escapeHtml(catsLabel)} · ${takeCount} takes
           </div>
           <div class="admin-proj-item-foot">
             <a href="projeto.html?id=${encodeURIComponent(p.id)}" target="_blank" rel="noopener noreferrer" class="mono" style="font-size:0.72rem;text-decoration:underline;">Abrir página ↗</a>
