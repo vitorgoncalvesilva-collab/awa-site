@@ -1,14 +1,41 @@
 {
-  "updatedAt": "2026-12-06T03:46:43.763899+00:00",
+  "updatedAt": "2026-12-06T17:55:42.332564+00:00",
   "currency": "USD",
   "usdToBrl": 5.8,
   "monthlyBudgetUsd": 10.0,
   "model": "gemini-3.5-flash-lite",
-  "totalRequests": 4,
-  "totalInputTokens": 962,
-  "totalOutputTokens": 702,
-  "totalCostUsd": 0.000565,
+  "totalRequests": 7,
+  "totalInputTokens": 1534,
+  "totalOutputTokens": 1013,
+  "totalCostUsd": 0.000837,
   "entries": [
+    {
+      "date": "2026-12-06",
+      "project": "formare",
+      "model": "gemini-3.5-flash-lite",
+      "inputTokens": 189,
+      "outputTokens": 101,
+      "tokens": 290,
+      "costUsd": 8.9e-05
+    },
+    {
+      "date": "2026-12-06",
+      "project": "a musica salvou",
+      "model": "gemini-3.5-flash-lite",
+      "inputTokens": 191,
+      "outputTokens": 103,
+      "tokens": 294,
+      "costUsd": 9e-05
+    },
+    {
+      "date": "2026-12-06",
+      "project": "doc sesc mogi",
+      "model": "gemini-3.5-flash-lite",
+      "inputTokens": 192,
+      "outputTokens": 107,
+      "tokens": 299,
+      "costUsd": 9.3e-05
+    },
     {
       "date": "2026-12-06",
       "project": "Barco Ilhas",
