@@ -1,0 +1,44 @@
+{
+  "id": "mari",
+  "status": "AGUARDANDO CURADORIA",
+  "driveFolder": "00_inbox_processar/mari",
+  "driveFolderId": "1VQhgO49_AP7hDJBzxLfEYgiOm_8Px6mO",
+  "createdAt": "2026-12-06T18:10:53.339407+00:00",
+  "title": "mari",
+  "category": "Ficção",
+  "year": "2026",
+  "client": "",
+  "aspectRatio": "16:9 (2160×1620)",
+  "camera": "",
+  "lenses": "",
+  "logline": "",
+  "synopsis": "",
+  "directorNote": "",
+  "youtubeUrl": "",
+  "makingOf": [],
+  "credits": [],
+  "takes": [
+    {
+      "id": "mari-001",
+      "index": 1,
+      "title": "Take 001",
+      "timecode": "00:00:00:00",
+      "startSeconds": 0.0,
+      "endSeconds": 143.226,
+      "image": "admin/drafts/mari/takes/take_001.jpg",
+      "video": "admin/drafts/mari/takes/take_001.mp4",
+      "aspect": "2160 / 1620"
+    },
+    {
+      "id": "mari-002",
+      "index": 2,
+      "title": "Take 002",
+      "timecode": "00:02:23:00",
+      "startSeconds": 143.226,
+      "endSeconds": 144.061,
+      "image": "admin/drafts/mari/takes/take_002.jpg",
+      "video": "admin/drafts/mari/takes/take_002.mp4",
+      "aspect": "2160 / 1620"
+    }
+  ]
+}

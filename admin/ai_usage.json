@@ -1,14 +1,41 @@
 {
-  "updatedAt": "2026-12-06T17:55:42.332564+00:00",
+  "updatedAt": "2026-12-06T18:13:09.697932+00:00",
   "currency": "USD",
   "usdToBrl": 5.8,
   "monthlyBudgetUsd": 10.0,
   "model": "gemini-3.5-flash-lite",
-  "totalRequests": 7,
-  "totalInputTokens": 1534,
-  "totalOutputTokens": 1013,
-  "totalCostUsd": 0.000837,
+  "totalRequests": 10,
+  "totalInputTokens": 2102,
+  "totalOutputTokens": 1313,
+  "totalCostUsd": 0.001102,
   "entries": [
+    {
+      "date": "2026-12-06",
+      "project": "escola da cidade",
+      "model": "gemini-3.5-flash-lite",
+      "inputTokens": 190,
+      "outputTokens": 103,
+      "tokens": 293,
+      "costUsd": 9e-05
+    },
+    {
+      "date": "2026-12-06",
+      "project": "gui bandeira",
+      "model": "gemini-3.5-flash-lite",
+      "inputTokens": 190,
+      "outputTokens": 99,
+      "tokens": 289,
+      "costUsd": 8.8e-05
+    },
+    {
+      "date": "2026-12-06",
+      "project": "mari",
+      "model": "gemini-3.5-flash-lite",
+      "inputTokens": 188,
+      "outputTokens": 98,
+      "tokens": 286,
+      "costUsd": 8.7e-05
+    },
     {
       "date": "2026-12-06",
       "project": "formare",
