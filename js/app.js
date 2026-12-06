@@ -2104,15 +2104,49 @@
 
     function renderTable() {
       const publicProjects = getPublicProjects();
-      const list =
+      const filtered =
         activeFilter === "Todos"
           ? publicProjects
           : publicProjects.filter((p) => p.category === activeFilter);
 
+      const isbGroup = [];
+      const list = [];
+      filtered.forEach((p) => {
+        if (/^isb-2026-/i.test(p.id || "")) {
+          isbGroup.push(p);
+          if (isbGroup.length === 1) {
+            list.push({
+              id: "isb-2026",
+              isIsbGroup: true,
+              year: p.year || "2026",
+              title: "ISB 2026",
+              camera: p.camera,
+              aspectRatio: p.aspectRatio,
+              client: p.client || "Sesc / Recheio",
+              category: p.category || "Show Ao Vivo",
+              status: "39 Episódios · Publicado no YouTube",
+              href: "portfolio.html?q=ISB2026"
+            });
+          }
+        } else {
+          list.push({
+            ...p,
+            href: `projeto.html?id=${encodeURIComponent(p.id)}`
+          });
+        }
+      });
+
+      if (isbGroup.length) {
+        const isbRow = list.find((item) => item.isIsbGroup);
+        if (isbRow) {
+          isbRow.status = `${isbGroup.length} Episódios · Publicado no YouTube`;
+        }
+      }
+
       projectsTableBody.innerHTML = list
         .map(
           (p) => `
-        <tr class="projects-index-row" onclick="window.location.href='projeto.html?id=${encodeURIComponent(p.id)}'">
+        <tr class="projects-index-row" onclick="window.location.href='${p.href}'">
           <td class="mono" style="font-size:0.8rem;color:var(--fg-muted);">${p.year}</td>
           <td>
             <div style="font-family:var(--font-display);font-size:1.1rem;font-weight:500;">${p.title}</div>
