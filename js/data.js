@@ -239,10 +239,10 @@ window.AWA_PROJECTS = [
   },
   {
     "id": "oriente-layback",
-    "title": "Oriente - Layback",
+    "title": "Oriente ao vivo no Mirante Layback",
     "category": "Videoclipe",
     "year": "2026",
-    "client": "",
+    "client": "Mirante Layback",
     "aspectRatio": "16:9 (1920×1080)",
     "camera": "Sony a6500",
     "lenses": "Sony FE 50mm f1.8, Newyi 25mm f1.8, Makinon 135mm f2.8",
@@ -261,7 +261,8 @@ window.AWA_PROJECTS = [
         "name": "Vitor Gonc"
       }
     ],
-    "duration": "9 Takes & Sequências"
+    "duration": "9 Takes & Sequências",
+    "liveUrl": "https://vitorgoncalvesilva-collab.github.io/awa-site/projeto.html?id=oriente-layback"
   },
   {
     "id": "deslatando",
