@@ -436,15 +436,15 @@ main {
 .hero-latest-grid {
   display: flex;
   flex-wrap: wrap;
-  align-items: center;
+  align-items: stretch;
   justify-content: center;
   gap: 16px;
 }
 
 .hero-latest-grid .hero-featured-card {
-  flex: var(--card-weight, 1.333) 1 calc(var(--card-weight, 1.333) * 235px);
+  flex: var(--card-weight, 1.333) 1 calc(var(--card-weight, 1.333) * 240px);
   min-width: 0;
-  max-width: 100%;
+  max-width: min(100%, calc(var(--card-weight, 1.333) * 355px));
 }
 
 .hero-latest-grid .hero-featured-card.is-vertical {
@@ -453,8 +453,8 @@ main {
 
 @media (max-width: 1024px) {
   .hero-latest-grid .hero-featured-card {
-    flex: var(--card-weight, 1.333) 1 calc(var(--card-weight, 1.333) * 175px);
-    max-width: 100%;
+    flex: var(--card-weight, 1.333) 1 calc(var(--card-weight, 1.333) * 185px);
+    max-width: min(100%, calc(var(--card-weight, 1.333) * 310px));
   }
 
   .hero-latest-grid .hero-featured-card.is-vertical {
@@ -470,6 +470,7 @@ main {
 
   .hero-latest-grid .hero-featured-card {
     flex: 1 1 100%;
+    max-width: 100%;
   }
 
   .hero-latest-grid .hero-featured-card.is-vertical {
