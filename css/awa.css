@@ -464,18 +464,49 @@ main {
 
 @media (max-width: 640px) {
   .hero-latest-grid {
-    align-items: flex-start;
-    gap: 14px;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    align-items: stretch;
+    gap: 8px;
   }
 
-  .hero-latest-grid .hero-featured-card {
-    flex: 1 1 100%;
+  .hero-latest-grid .hero-featured-card,
+  .hero-latest-grid .hero-featured-card.is-vertical {
+    flex: none;
+    width: 100%;
     max-width: 100%;
   }
 
-  .hero-latest-grid .hero-featured-card.is-vertical {
-    flex: 1 1 calc(50% - 8px);
-    max-width: 260px;
+  .hero-latest-grid .hero-featured-media {
+    aspect-ratio: 4 / 3;
+    max-height: 145px;
+  }
+
+  .hero-latest-grid .hero-featured-body,
+  .hero-latest-grid .hero-featured-card.is-vertical .hero-featured-body {
+    padding: 7px 8px;
+    gap: 4px;
+  }
+
+  .hero-latest-grid .hero-featured-title {
+    font-size: 0.78rem;
+    line-height: 1.22;
+  }
+
+  .hero-latest-grid .hero-featured-excerpt,
+  .hero-latest-grid .hero-featured-cta {
+    display: none;
+  }
+
+  .hero-latest-grid .news-meta-row {
+    font-size: 0.54rem;
+    gap: 4px;
+  }
+
+  .hero-latest-footer {
+    margin-top: 14px;
+    padding-top: 12px;
+    gap: 8px;
   }
 }
 
