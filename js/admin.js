@@ -228,19 +228,27 @@ function renderDraftsQueue() {
       const isCurrent = activeDraftState && activeDraftState.id === d.id;
       const takesCount = Array.isArray(d.takes) ? d.takes.length : 0;
       return `
-        <article class="admin-draft-card ${isCurrent ? "is-active" : ""}">
+        <article class="admin-draft-card ${isCurrent ? "is-active" : ""}" data-draft-card="${escapeHtml(d.id)}">
           <div class="news-meta-row">
             <span class="news-tag">${escapeHtml(d.status || "RASCUNHO")}</span>
             <span>${takesCount} takes</span>
           </div>
           <h3 style="font-family:var(--font-display);font-size:1.1rem;font-weight:500;">${escapeHtml(d.title || d.id)}</h3>
-          <p style="font-size:0.82rem;color:var(--fg-muted);">${escapeHtml(d.driveFolder || "00_inbox_processar")}</p>
+          <p class="admin-draft-folder" style="font-size:0.82rem;color:var(--fg-muted);">${escapeHtml(d.driveFolder || "00_inbox_processar")}</p>
           <button type="button" class="btn btn-primary btn-sm" data-open-draft="${escapeHtml(d.id)}" style="margin-top:auto;">
             Abrir Guide
           </button>
         </article>`;
     })
     .join("");
+
+  queueEl.querySelectorAll("[data-draft-card]").forEach((card) => {
+    card.addEventListener("click", (e) => {
+      if (e.target.closest("button")) return;
+      const found = loadedDrafts.find((d) => d.id === card.dataset.draftCard);
+      if (found) openGuideForDraft(found);
+    });
+  });
 
   queueEl.querySelectorAll("[data-open-draft]").forEach((btn) => {
     btn.addEventListener("click", () => {
@@ -681,7 +689,7 @@ function renderGuideTakes() {
   const d = activeDraftState;
   const groupedCount = d.groups.reduce((acc, g) => acc + g.takeIds.length, 0);
   if (statsEl) {
-    statsEl.innerHTML = `${d.takes.length} takes · ${d.selectedSet.size} individuais · ${d.groups.length} sequências (${groupedCount} takes) <span style="opacity:0.6;">· Segure ⌘/Ctrl + clique para agrupar</span>`;
+    statsEl.innerHTML = `${d.takes.length} takes · ${d.selectedSet.size} sel. · ${d.groups.length} seq. (${groupedCount}) <span class="guide-desktop-hint" style="opacity:0.6;">· Segure ⌘/Ctrl + clique para agrupar</span>`;
   }
 
   if (groupsBar) {
@@ -744,19 +752,33 @@ function renderGuideTakes() {
     const btn = card.querySelector("[data-preview-video]");
     if (!src || !mediaEl || mediaEl.querySelector("video")) return;
     const vid = document.createElement("video");
-    vid.src = src;
-    vid.preload = "auto";
+    vid.preload = "metadata";
     vid.autoplay = true;
     vid.loop = true;
     vid.muted = true;
     vid.defaultMuted = true;
     vid.playsInline = true;
     vid.setAttribute("muted", "");
+    vid.setAttribute("autoplay", "");
+    vid.setAttribute("loop", "");
     vid.setAttribute("playsinline", "");
+    vid.setAttribute("webkit-playsinline", "");
+    vid.src = src;
+
+    vid.addEventListener("playing", () => {
+      if (btn) btn.textContent = "■";
+    });
+    vid.addEventListener("error", () => {
+      stopTakeHoverPreview(card);
+    });
+
     mediaEl.appendChild(vid);
     const p = vid.play();
-    if (p && typeof p.catch === "function") p.catch(() => {});
-    if (btn) btn.textContent = "■";
+    if (p && typeof p.catch === "function") {
+      p.catch(() => {
+        stopTakeHoverPreview(card);
+      });
+    }
   };
 
   const stopTakeHoverPreview = (card) => {
@@ -780,15 +802,34 @@ function renderGuideTakes() {
   }
 
   if (d.autoplayEnabled && typeof IntersectionObserver !== "undefined") {
+    const visibleCards = new Set();
+    const maxConcurrent = window.innerWidth <= 768 ? 4 : 8;
+
+    const syncVisibleAutoplay = () => {
+      const vpCenter = window.innerHeight * 0.5;
+      const ranked = Array.from(visibleCards)
+        .filter((c) => c.isConnected)
+        .map((c) => {
+          const r = c.getBoundingClientRect();
+          const dist = Math.abs(r.top + r.height * 0.5 - vpCenter);
+          return { card: c, dist };
+        })
+        .sort((a, b) => a.dist - b.dist);
+
+      const allowed = new Set(ranked.slice(0, maxConcurrent).map((x) => x.card));
+      gridEl.querySelectorAll("[data-take-id]").forEach((c) => {
+        if (allowed.has(c)) startTakeHoverPreview(c);
+        else stopTakeHoverPreview(c);
+      });
+    };
+
     takeAutoplayObserver = new IntersectionObserver(
       (entries) => {
         entries.forEach((entry) => {
-          if (entry.isIntersecting) {
-            startTakeHoverPreview(entry.target);
-          } else {
-            stopTakeHoverPreview(entry.target);
-          }
+          if (entry.isIntersecting) visibleCards.add(entry.target);
+          else visibleCards.delete(entry.target);
         });
+        syncVisibleAutoplay();
       },
       { threshold: 0.2 }
     );
@@ -1007,7 +1048,8 @@ function updateGitHubTokenButtonLabel() {
   const btn = document.getElementById("admin-gh-token-btn");
   if (!btn) return;
   const hasToken = Boolean(getStoredGhToken());
-  btn.textContent = hasToken ? "GitHub ✓" : "Configurar GitHub";
+  const isMobile = window.innerWidth <= 768;
+  btn.textContent = hasToken ? (isMobile ? "GH ✓" : "GitHub ✓") : (isMobile ? "GH" : "Configurar GitHub");
 }
 
 function promptForGitHubToken() {
@@ -1275,7 +1317,10 @@ function renderAiUsage(usage) {
   const remainingBrl = (remainingUsd * rate).toFixed(2).replace(".", ",");
 
   if (pillEl) {
-    pillEl.textContent = `IA · $${spentUsd.toFixed(2)} / $${budgetUsd.toFixed(2)}`;
+    pillEl.textContent =
+      window.innerWidth <= 768
+        ? `IA · $${spentUsd.toFixed(2)}`
+        : `IA · $${spentUsd.toFixed(2)} / $${budgetUsd.toFixed(2)}`;
   }
 
   if (budgetInput) {

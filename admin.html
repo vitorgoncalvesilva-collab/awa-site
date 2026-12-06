@@ -10,7 +10,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@300;400;500;600&family=Space+Grotesk:wght@400;500;600&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="css/awa.css?v=20261201d" />
-  <link rel="stylesheet" href="css/admin.css?v=20261206a" />
+  <link rel="stylesheet" href="css/admin.css?v=20261206b" />
 </head>
 <body class="admin-body">
   <!-- TELA DE LOGIN -->
@@ -59,12 +59,6 @@
           <span class="news-tag">ADMIN</span>
         </div>
 
-        <nav class="admin-tabs" role="tablist" aria-label="Seções do Portal">
-          <button type="button" class="admin-tab active" data-admin-tab="drafts" role="tab">Guides do Drive</button>
-          <button type="button" class="admin-tab" data-admin-tab="projects" role="tab">Projetos Publicados</button>
-          <button type="button" class="admin-tab" data-admin-tab="pipeline" role="tab">Fluxo Drive & Automação</button>
-        </nav>
-
         <div class="admin-topbar-user">
           <button type="button" class="admin-ai-pill" id="admin-gh-token-btn" title="Configurar Token GitHub para publicação automática">
             GitHub
@@ -73,10 +67,16 @@
             IA · —
           </button>
           <span class="mono admin-user-email" id="admin-user-email"></span>
-          <a href="index.html" class="btn btn-ghost btn-sm">Ver Site</a>
+          <a href="index.html" class="btn btn-ghost btn-sm admin-view-site-btn">Ver Site</a>
           <button type="button" class="btn btn-ghost btn-sm" id="admin-logout-btn">Sair</button>
         </div>
       </div>
+
+      <nav class="admin-tabs" role="tablist" aria-label="Seções do Portal">
+        <button type="button" class="admin-tab active" data-admin-tab="drafts" role="tab">Guides do Drive</button>
+        <button type="button" class="admin-tab" data-admin-tab="projects" role="tab">Projetos Publicados</button>
+        <button type="button" class="admin-tab" data-admin-tab="pipeline" role="tab">Fluxo Drive & Automação</button>
+      </nav>
     </header>
 
     <main class="container admin-main">
@@ -190,6 +190,6 @@
   <div class="admin-toast" id="admin-toast" role="status" aria-live="polite"></div>
 
   <script src="js/data.js?v=20261206151229"></script>
-  <script type="module" src="js/admin.js?v=20261206a"></script>
+  <script type="module" src="js/admin.js?v=20261206b"></script>
 </body>
 </html>
