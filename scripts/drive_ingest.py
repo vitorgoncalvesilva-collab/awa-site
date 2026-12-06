@@ -48,10 +48,17 @@ IMAGE_EXTS = {".jpg", ".jpeg", ".png", ".webp"}
 TEXT_EXTS = {".txt", ".md", ".csv", ".json"}
 DOC_EXTS = {".pdf", ".docx"}
 
-GEMINI_MODEL = "gemini-2.5-flash"
-# Pricing per 1M tokens (USD) for Gemini 2.5 Flash
-GEMINI_INPUT_USD_PER_M = 0.30
-GEMINI_OUTPUT_USD_PER_M = 2.50
+GEMINI_MODELS = ("gemini-2.0-flash", "gemini-2.5-flash", "gemini-1.5-flash")
+# Pricing per 1M tokens (USD)
+GEMINI_INPUT_USD_PER_M = 0.15
+GEMINI_OUTPUT_USD_PER_M = 0.60
+
+NON_DOWNLOADABLE_MIMES = {
+    "application/vnd.google-apps.folder",
+    "application/vnd.google-apps.shortcut",
+    "application/vnd.google-apps.form",
+    "application/vnd.google-apps.map",
+}
 
 
 def slugify(text: str) -> str:
@@ -108,8 +115,13 @@ def list_drive_children(service: Any, folder_id: str) -> list[dict[str, Any]]:
     return items
 
 
-def download_drive_file(service: Any, file_item: dict[str, Any], dest_dir: Path) -> Path:
+def download_drive_file(service: Any, file_item: dict[str, Any], dest_dir: Path) -> Path | None:
     mime = file_item.get("mimeType", "")
+    if mime in NON_DOWNLOADABLE_MIMES or (
+        mime.startswith("application/vnd.google-apps.")
+        and mime not in {"application/vnd.google-apps.document", "application/vnd.google-apps.spreadsheet"}
+    ):
+        return None
     name = file_item["name"]
     file_id = file_item["id"]
 
@@ -123,12 +135,11 @@ def download_drive_file(service: Any, file_item: dict[str, Any], dest_dir: Path)
         out_path = dest_dir / name
         request = service.files().get_media(fileId=file_id, supportsAllDrives=True)
 
-    fh = io.FileIO(out_path, "wb")
-    downloader = MediaIoBaseDownload(fh, request)
-    done = False
-    while not done:
-        _, done = downloader.next_chunk()
-    fh.close()
+    with io.FileIO(out_path, "wb") as fh:
+        downloader = MediaIoBaseDownload(fh, request, chunksize=32 * 1024 * 1024)
+        done = False
+        while not done:
+            _, done = downloader.next_chunk(num_retries=3)
     return out_path
 
 
@@ -182,24 +193,33 @@ def probe_video(video_path: Path) -> dict[str, Any]:
 
 
 def detect_all_scenes(video_path: Path, duration: float) -> list[tuple[float, float]]:
-    """Detects 100% of cuts with PySceneDetect without discarding any take."""
+    """Detects cuts with PySceneDetect and drops ultra-short flash/dissolve slivers (< 0.45s)."""
     video = open_video(str(video_path))
     scene_manager = SceneManager()
-    scene_manager.add_detector(AdaptiveDetector(adaptive_threshold=2.2, min_scene_len=8))
+    scene_manager.add_detector(AdaptiveDetector(adaptive_threshold=2.3, min_scene_len=12))
     scene_manager.detect_scenes(video)
     scenes = scene_manager.get_scene_list()
 
     if not scenes:
         video = open_video(str(video_path))
         scene_manager = SceneManager()
-        scene_manager.add_detector(ContentDetector(threshold=22.0, min_scene_len=8))
+        scene_manager.add_detector(ContentDetector(threshold=24.0, min_scene_len=12))
         scene_manager.detect_scenes(video)
         scenes = scene_manager.get_scene_list()
 
     if not scenes:
         return [(0.0, max(duration, 1.0))]
 
-    return [(s[0].get_seconds(), s[1].get_seconds()) for s in scenes]
+    cleaned: list[tuple[float, float]] = []
+    for s in scenes:
+        st = float(getattr(s[0], "seconds", s[0].get_seconds()))
+        en = float(getattr(s[1], "seconds", s[1].get_seconds()))
+        if duration > 0:
+            en = min(en, duration)
+        if (en - st) >= 0.45:
+            cleaned.append((st, en))
+
+    return cleaned or [(0.0, max(duration, 1.0))]
 
 
 def encode_take_preview(
@@ -210,47 +230,32 @@ def encode_take_preview(
     out_jpg: Path,
     is_vertical: bool,
     fps: float = 24.0,
-) -> None:
-    raw_dur = max(0.4, end_s - start_s)
+    total_duration: float = 0.0,
+) -> bool:
+    if total_duration > 0:
+        end_s = min(end_s, max(0.0, total_duration - 0.05))
+    raw_dur = end_s - start_s
+    if raw_dur < 0.40:
+        return False
+
     frame_sec = 1.0 / max(fps, 12.0)
-    # Trim 2 frames from both boundaries so adjacent shot frames never bleed in
-    inset = min(2.0 * frame_sec, raw_dur * 0.14)
+    # Trim 4 frames (~0.17s at 24fps) from BOTH cut boundaries so adjacent takes NEVER bleed in
+    inset = min(4.0 * frame_sec, raw_dur * 0.18)
     safe_start = start_s + inset
-    safe_end = max(safe_start + 0.35, end_s - inset)
-    clip_dur = safe_end - safe_start
-    mid_s = safe_start + min(clip_dur * 0.45, 1.5)
+    safe_end = end_s - inset
+    if safe_end - safe_start < 0.28:
+        return False
+
+    # Cap individual gallery/guide loop preview at 10s so uncut 2-minute shots stay lightweight
+    clip_dur = min(10.0, safe_end - safe_start)
     scale_filter = "scale=720:-2" if is_vertical else "scale=-2:720"
 
-    jpg_pre = max(0.0, mid_s - 1.5)
-    jpg_fine = mid_s - jpg_pre
-    subprocess.run(
-        [
-            "ffmpeg",
-            "-y",
-            "-ss",
-            f"{jpg_pre:.3f}",
-            "-i",
-            str(video_path),
-            "-ss",
-            f"{jpg_fine:.3f}",
-            "-frames:v",
-            "1",
-            "-vf",
-            scale_filter,
-            "-q:v",
-            "2",
-            str(out_jpg),
-        ],
-        stdout=subprocess.DEVNULL,
-        stderr=subprocess.DEVNULL,
-        check=True,
-    )
-
-    # Hybrid accurate seek: fast jump before -i, frame-accurate decode after -i
-    pre_seek = max(0.0, safe_start - 2.5)
+    # Encode clean 720p MP4 first using generous pre-seek + exact post-input decode (zero B-frame drift)
+    pre_seek = max(0.0, safe_start - 5.0)
     fine_seek = safe_start - pre_seek
-    for crf in ("22", "25", "28"):
-        subprocess.run(
+    encoded_ok = False
+    for crf in ("22", "25", "28", "31"):
+        proc = subprocess.run(
             [
                 "ffmpeg",
                 "-y",
@@ -279,10 +284,58 @@ def encode_take_preview(
             ],
             stdout=subprocess.DEVNULL,
             stderr=subprocess.DEVNULL,
-            check=True,
         )
-        if out_mp4.stat().st_size <= 750_000:
-            break
+        if proc.returncode == 0 and out_mp4.exists() and out_mp4.stat().st_size > 1024:
+            encoded_ok = True
+            if out_mp4.stat().st_size <= 750_000:
+                break
+
+    if not encoded_ok:
+        out_mp4.unlink(missing_ok=True)
+        return False
+
+    # Extract poster directly from the already-trimmed MP4 so poster NEVER bleeds or seeks past EOF!
+    poster_offset = min(clip_dur * 0.40, 1.2)
+    jpg_proc = subprocess.run(
+        [
+            "ffmpeg",
+            "-y",
+            "-ss",
+            f"{poster_offset:.3f}",
+            "-i",
+            str(out_mp4),
+            "-frames:v",
+            "1",
+            "-q:v",
+            "2",
+            str(out_jpg),
+        ],
+        stdout=subprocess.DEVNULL,
+        stderr=subprocess.DEVNULL,
+    )
+    if jpg_proc.returncode != 0 or not out_jpg.exists() or out_jpg.stat().st_size == 0:
+        subprocess.run(
+            [
+                "ffmpeg",
+                "-y",
+                "-i",
+                str(out_mp4),
+                "-frames:v",
+                "1",
+                "-q:v",
+                "2",
+                str(out_jpg),
+            ],
+            stdout=subprocess.DEVNULL,
+            stderr=subprocess.DEVNULL,
+        )
+
+    if not out_jpg.exists() or out_jpg.stat().st_size == 0:
+        out_mp4.unlink(missing_ok=True)
+        out_jpg.unlink(missing_ok=True)
+        return False
+
+    return True
 
 
 def format_tc(seconds: float) -> str:
@@ -294,43 +347,127 @@ def format_tc(seconds: float) -> str:
 
 
 def parse_text_metadata_fallback(text_blobs: list[str]) -> dict[str, Any]:
-    """Extracts basic credits, cameras, and lenses from plain text if Gemini is unavailable."""
+    """Extracts credits, cameras, and lenses from plain text fichas (colon, inline, or multi-line)."""
     joined = "\n".join(text_blobs)
-    lines = [ln.strip().lstrip("\ufeff") for ln in joined.splitlines() if ln.strip() and not ln.strip().startswith("[")]
+    lines = [
+        ln.strip().lstrip("\ufeff")
+        for ln in joined.splitlines()
+        if ln.strip() and not ln.strip().startswith("[")
+    ]
     credits: list[dict[str, str]] = []
     cameras: list[str] = []
     lenses: list[str] = []
-    role_keywords = ("direção", "direcao", "fotografia", "operação", "operacao", "câmera", "camera", "produção", "producao", "edição", "edicao", "color", "som", "áudio", "audio", "assist", "foquista", "gaffer", "arte", "still")
 
+    inline_role_prefixes = (
+        "direção de fotografia",
+        "direcao de fotografia",
+        "operação de câmera",
+        "operacao de camera",
+        "assistente de câmera",
+        "assistênte de câmera",
+        "assistente de camera",
+        "filmmaker e editor",
+        "direção e edição",
+        "direcao e edicao",
+        "direção",
+        "direcao",
+        "fotografia",
+        "produção executiva",
+        "produção",
+        "producao",
+        "edição e finalização",
+        "edição",
+        "edicao",
+        "montagem",
+        "color grading",
+        "colorista",
+        "color",
+        "filmmaker",
+        "som direto",
+        "áudio",
+        "audio",
+        "gaffer",
+        "foquista",
+        "still",
+        "arte",
+    )
+
+    section: str | None = None
     i = 0
     while i < len(lines):
         ln = lines[i]
-        low = ln.lower()
-        if any(k in low for k in ("cameras", "câmeras")):
-            j = i + 1
-            while j < len(lines) and not any(k in lines[j].lower() for k in role_keywords) and "sirui" not in lines[j].lower() and "mm" not in lines[j].lower():
-                cameras.append(lines[j])
-                j += 1
-            i = j
+        low = ln.lower().rstrip(":")
+
+        if low in {"camera", "câmera", "cameras", "câmeras"}:
+            section = "camera"
+            i += 1
             continue
-        if "mm" in low or "lente" in low or "sirui" in low or "zeiss" in low or "sigma" in low:
-            if "lente" in low and ":" not in ln and i + 1 < len(lines):
+        if low in {"lente", "lentes", "objetivas"}:
+            section = "lenses"
+            i += 1
+            continue
+        if low in {"ficha técnica", "ficha tecnica", "créditos", "creditos"}:
+            section = None
+            i += 1
+            continue
+
+        if ":" in ln and not ln.startswith("http"):
+            role, val = ln.split(":", 1)
+            r_clean, v_clean = role.strip(), val.strip()
+            if r_clean.lower() in {"camera", "câmera", "cameras", "câmeras"} and v_clean:
+                cameras.append(v_clean)
+                section = None
                 i += 1
                 continue
-            lenses.append(ln)
-        elif ":" in ln and not ln.startswith("http"):
-            role, val = ln.split(":", 1)
-            if role.strip() and val.strip():
-                credits.append({"role": role.strip().title(), "name": val.strip()})
-        elif any(k in low for k in role_keywords) and i + 1 < len(lines):
-            credits.append({"role": ln.strip().title(), "name": lines[i + 1].strip()})
-            i += 2
+            if r_clean.lower() in {"lente", "lentes"} and v_clean:
+                lenses.append(v_clean)
+                section = None
+                i += 1
+                continue
+            if r_clean and v_clean:
+                credits.append({"role": r_clean, "name": v_clean})
+                section = None
+                i += 1
+                continue
+
+        matched_prefix = next(
+            (p for p in inline_role_prefixes if low.startswith(p + " ") or low == p),
+            None,
+        )
+        if matched_prefix:
+            section = None
+            remainder = ln[len(matched_prefix) :].strip(" -–—:\t")
+            role_label = ln[: len(matched_prefix)].strip()
+            if role_label.lower() == "assistênte de câmera":
+                role_label = "Assistente de Câmera"
+            if remainder:
+                credits.append({"role": role_label, "name": remainder})
+                i += 1
+                continue
+            elif i + 1 < len(lines):
+                credits.append({"role": role_label, "name": lines[i + 1].strip()})
+                i += 2
+                continue
+
+        if section == "camera":
+            cameras.append(ln)
+            i += 1
             continue
+        if section == "lenses":
+            lenses.append(ln)
+            i += 1
+            continue
+
+        if any(tok in low for tok in ("mm", "sirui", "zeiss", "sigma", "zuiko", "rokinon", "makinon", "newyi")):
+            lenses.append(ln)
+        elif any(tok in low for tok in ("sony a", "bmpcc", "blackmagic", "bmcc", "lumix", "olympus", "fx3", "fx6", "red ")):
+            cameras.append(ln)
+
         i += 1
 
     return {
-        "camera": ", ".join(cameras),
-        "lenses": ", ".join(lenses),
+        "camera": ", ".join(dict.fromkeys(cameras)),
+        "lenses": ", ".join(dict.fromkeys(lenses)),
         "credits": credits,
     }
 
@@ -353,7 +490,7 @@ def call_gemini_for_metadata(
                 f"Pasta do projeto: {project_name}\n"
                 f"Aspect ratio detectado no vídeo: {aspect_label}\n\n"
                 "Leia os arquivos anexos (textos, PDFs ou imagens de ficha técnica) e devolva "
-                "APENAS um JSON válido com as chaves:\n"
+                "APENAS um JSON válido (objeto, nunca lista) com as chaves:\n"
                 '{"title": "", "category": "Publicidade|Ficção|Documentário|Videoclipe|Show Ao Vivo|Bastidores", '
                 '"year": "2026", "client": "", "camera": "", "lenses": "", "status": "", '
                 '"logline": "", "synopsis": "", "directorNote": "", "youtubeUrl": "", '
@@ -371,18 +508,32 @@ def call_gemini_for_metadata(
             b64 = base64.b64encode(mf.read_bytes()).decode("ascii")
             parts.append({"inline_data": {"mime_type": mime, "data": b64}})
 
-    url = f"https://generativelanguage.googleapis.com/v1beta/models/{GEMINI_MODEL}:generateContent?key={api_key}"
-    resp = requests.post(
-        url,
-        json={
-            "contents": [{"parts": parts}],
-            "generationConfig": {"responseMimeType": "application/json", "temperature": 0.2},
-        },
-        timeout=90,
+    models_to_try = (
+        ("gemini-2.0-flash", "gemini-2.5-flash", "gemini-3.5-flash-lite", "gemini-flash-latest")
+        if "GEMINI_MODELS" not in globals()
+        else ("gemini-2.0-flash", "gemini-3.5-flash-lite", "gemini-2.5-flash", "gemini-flash-latest")
     )
-    if not resp.ok:
-        raise RuntimeError(f"Gemini HTTP {resp.status_code}: {resp.text[:300]}")
-    payload = resp.json()
+    payload: dict[str, Any] | None = None
+    used_model = models_to_try[0]
+    last_err = ""
+    for model_name in models_to_try:
+        url = f"https://generativelanguage.googleapis.com/v1beta/models/{model_name}:generateContent?key={api_key}"
+        resp = requests.post(
+            url,
+            json={
+                "contents": [{"parts": parts}],
+                "generationConfig": {"responseMimeType": "application/json", "temperature": 0.2},
+            },
+            timeout=90,
+        )
+        if resp.ok:
+            payload = resp.json()
+            used_model = model_name
+            break
+        last_err = f"{model_name} HTTP {resp.status_code}: {resp.text[:220]}"
+
+    if payload is None:
+        raise RuntimeError(f"Gemini failed across models ({last_err})")
 
     usage_meta = payload.get("usageMetadata") or {}
     in_tok = int(usage_meta.get("promptTokenCount") or 0)
@@ -391,6 +542,7 @@ def call_gemini_for_metadata(
     usage_record = {
         "date": datetime.now(timezone.utc).strftime("%Y-%m-%d"),
         "project": project_name,
+        "model": used_model,
         "inputTokens": in_tok,
         "outputTokens": out_tok,
         "tokens": in_tok + out_tok,
@@ -407,6 +559,10 @@ def call_gemini_for_metadata(
         parsed = json.loads(raw_text)
     except json.JSONDecodeError:
         parsed = {}
+    if isinstance(parsed, list):
+        parsed = parsed[0] if parsed and isinstance(parsed[0], dict) else {}
+    if not isinstance(parsed, dict):
+        parsed = {}
     return parsed, usage_record
 
 
@@ -420,7 +576,7 @@ def record_ai_usage(usage_record: dict[str, Any] | None) -> None:
             "currency": "USD",
             "usdToBrl": 5.8,
             "monthlyBudgetUsd": 10.0,
-            "model": GEMINI_MODEL,
+            "model": usage_record.get("model", "gemini-2.0-flash"),
             "totalRequests": 0,
             "totalInputTokens": 0,
             "totalOutputTokens": 0,
@@ -429,6 +585,7 @@ def record_ai_usage(usage_record: dict[str, Any] | None) -> None:
         },
     )
     data["updatedAt"] = datetime.now(timezone.utc).isoformat()
+    data["model"] = usage_record.get("model", data.get("model", "gemini-2.0-flash"))
     data["totalRequests"] = int(data.get("totalRequests", 0)) + 1
     data["totalInputTokens"] = int(data.get("totalInputTokens", 0)) + usage_record["inputTokens"]
     data["totalOutputTokens"] = int(data.get("totalOutputTokens", 0)) + usage_record["outputTokens"]
@@ -499,7 +656,9 @@ def process_project_folder(service: Any, folder: dict[str, Any]) -> dict[str, An
 
     with tempfile.TemporaryDirectory() as tmp:
         tmp_dir = Path(tmp)
-        local_files = [download_drive_file(service, item, tmp_dir) for item in children]
+        local_files = [
+            f for f in (download_drive_file(service, item, tmp_dir) for item in children) if f is not None
+        ]
 
         video_files = [f for f in local_files if f.suffix.lower() in VIDEO_EXTS]
         if not video_files:
@@ -535,8 +694,14 @@ def process_project_folder(service: Any, folder: dict[str, Any]) -> dict[str, An
             print(f"[warn] Gemini metadata extraction failed ({exc})")
             ai_meta = {}
 
-        if not ai_meta and text_blobs:
-            ai_meta = parse_text_metadata_fallback(text_blobs)
+        if not isinstance(ai_meta, dict):
+            ai_meta = {}
+
+        if text_blobs:
+            fallback_meta = parse_text_metadata_fallback(text_blobs)
+            for k in ("camera", "lenses", "credits"):
+                if not ai_meta.get(k) and fallback_meta.get(k):
+                    ai_meta[k] = fallback_meta[k]
 
         takes_dir = DRAFTS_DIR / slug / "takes"
         if takes_dir.exists():
@@ -545,17 +710,31 @@ def process_project_folder(service: Any, folder: dict[str, Any]) -> dict[str, An
 
         scenes = detect_all_scenes(master_video, dur)
         takes: list[dict[str, Any]] = []
-        for idx, (start_s, end_s) in enumerate(scenes, start=1):
+        take_num = 0
+        for start_s, end_s in scenes:
+            idx = take_num + 1
             mp4_name = f"take_{idx:03d}.mp4"
             jpg_name = f"take_{idx:03d}.jpg"
             out_mp4 = takes_dir / mp4_name
             out_jpg = takes_dir / jpg_name
-            encode_take_preview(master_video, start_s, end_s, out_mp4, out_jpg, is_vertical, fps=info["fps"])
+            ok = encode_take_preview(
+                master_video,
+                start_s,
+                end_s,
+                out_mp4,
+                out_jpg,
+                is_vertical,
+                fps=info["fps"],
+                total_duration=dur,
+            )
+            if not ok:
+                continue
+            take_num += 1
             takes.append(
                 {
-                    "id": f"{slug}-{idx:03d}",
-                    "index": idx,
-                    "title": f"Take {idx:03d}",
+                    "id": f"{slug}-{take_num:03d}",
+                    "index": take_num,
+                    "title": f"Take {take_num:03d}",
                     "timecode": format_tc(start_s),
                     "startSeconds": round(start_s, 3),
                     "endSeconds": round(end_s, 3),
@@ -564,6 +743,10 @@ def process_project_folder(service: Any, folder: dict[str, Any]) -> dict[str, An
                     "aspect": aspect_css,
                 }
             )
+
+        if not takes:
+            print(f"[warn] {folder_name}: 0 valid takes encoded")
+            return None
 
         making_of = ai_meta.get("makingOf") or []
         if isinstance(making_of, str):
@@ -610,24 +793,34 @@ def main() -> int:
     folders = [c for c in children if c.get("mimeType") == "application/vnd.google-apps.folder"]
 
     new_drafts: list[dict[str, Any]] = []
+    failed_folders: list[str] = []
     for folder in folders:
         if not force and folder["id"] in existing_ids:
             print(f"[skip] already indexed: {folder['name']}")
             continue
         print(f"[ingest] processing {folder['name']}...")
-        draft = process_project_folder(service, folder)
+        try:
+            draft = process_project_folder(service, folder)
+        except Exception as exc:
+            print(f"[error] failed to process '{folder['name']}': {exc}")
+            failed_folders.append(folder["name"])
+            continue
         if draft:
             index_data["drafts"] = [d for d in index_data.get("drafts", []) if d["id"] != draft["id"]]
             index_data["drafts"].insert(0, draft)
+            index_data["updatedAt"] = datetime.now(timezone.utc).isoformat()
+            save_json(DRAFTS_INDEX_PATH, index_data)
             new_drafts.append(draft)
 
     if new_drafts:
-        index_data["updatedAt"] = datetime.now(timezone.utc).isoformat()
-        save_json(DRAFTS_INDEX_PATH, index_data)
         send_gmail_notification(new_drafts)
         print(f"[done] added {len(new_drafts)} draft(s).")
     else:
         print("[done] no new folders to ingest.")
+
+    if failed_folders and not new_drafts:
+        print(f"[error] all attempted folders failed: {failed_folders}")
+        return 1
     return 0
 
 

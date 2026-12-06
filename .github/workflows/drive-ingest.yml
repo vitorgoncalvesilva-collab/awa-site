@@ -17,6 +17,7 @@ permissions:
 jobs:
   ingest:
     runs-on: ubuntu-latest
+    timeout-minutes: 90
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
@@ -49,7 +50,8 @@ jobs:
             git config user.email "bot@awa.cinema"
             git add admin/
             git commit -m "chore(ingest): add generated guides and AI usage from Drive"
-            git push
+            git pull --rebase --autostash origin main
+            git push origin HEAD:main
           else
             echo "No new guides generated."
           fi
