@@ -1,12 +1,49 @@
 {
-  "updatedAt": null,
+  "updatedAt": "2026-12-06T03:46:43.763899+00:00",
   "currency": "USD",
   "usdToBrl": 5.8,
   "monthlyBudgetUsd": 10.0,
-  "model": "gemini-2.5-flash",
-  "totalRequests": 0,
-  "totalInputTokens": 0,
-  "totalOutputTokens": 0,
-  "totalCostUsd": 0.0,
-  "entries": []
+  "model": "gemini-3.5-flash-lite",
+  "totalRequests": 4,
+  "totalInputTokens": 962,
+  "totalOutputTokens": 702,
+  "totalCostUsd": 0.000565,
+  "entries": [
+    {
+      "date": "2026-12-06",
+      "project": "Barco Ilhas",
+      "model": "gemini-3.5-flash-lite",
+      "inputTokens": 263,
+      "outputTokens": 203,
+      "tokens": 466,
+      "costUsd": 0.000161
+    },
+    {
+      "date": "2026-12-06",
+      "project": "Mato Seco - Mirante Layback",
+      "model": "gemini-3.5-flash-lite",
+      "inputTokens": 259,
+      "outputTokens": 221,
+      "tokens": 480,
+      "costUsd": 0.000171
+    },
+    {
+      "date": "2026-12-06",
+      "project": "Oriente - Layback",
+      "model": "gemini-3.5-flash-lite",
+      "inputTokens": 250,
+      "outputTokens": 176,
+      "tokens": 426,
+      "costUsd": 0.000143
+    },
+    {
+      "date": "2026-12-06",
+      "project": "Deslatando",
+      "model": "gemini-3.5-flash-lite",
+      "inputTokens": 190,
+      "outputTokens": 102,
+      "tokens": 292,
+      "costUsd": 9e-05
+    }
+  ]
 }
