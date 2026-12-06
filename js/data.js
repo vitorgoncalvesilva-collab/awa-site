@@ -427,7 +427,7 @@ window.AWA_PROJECTS = [
   {
     "id": "barco-ilhas",
     "title": "Barco Ilhas",
-    "category": "Documentário",
+    "category": "Publicidade",
     "year": "2026",
     "client": "",
     "aspectRatio": "16:9 (1920×1080)",
@@ -456,7 +456,8 @@ window.AWA_PROJECTS = [
         "name": "Madson Bessa"
       }
     ],
-    "duration": "9 Takes & Sequências"
+    "duration": "9 Takes & Sequências",
+    "liveUrl": "https://vitorgoncalvesilva-collab.github.io/awa-site/projeto.html?id=barco-ilhas"
   },
   {
     "id": "ig-session",
