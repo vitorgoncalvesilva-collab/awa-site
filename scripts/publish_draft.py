@@ -349,7 +349,7 @@ def main() -> int:
             "camera": payload.get("camera") or proj_obj.get("camera") or "",
             "lenses": payload.get("lenses") or proj_obj.get("lenses") or "",
             "format": proj_obj.get("format") or "Full HD / 4K · Cor",
-            "status": payload.get("status") or proj_obj.get("status") or "Publicado",
+            "status": ("Publicado" if str(payload.get("status") or "").strip().upper() in {"", "AGUARDANDO CURADORIA"} else payload.get("status")),
             "hidden": bool(payload.get("hidden", False)),
             "youtubeUrl": payload.get("youtubeUrl") or "",
             "logline": payload.get("logline") or "",
