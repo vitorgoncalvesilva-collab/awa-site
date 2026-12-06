@@ -47,6 +47,7 @@ jobs:
         run: |
           git config user.name "awa-publish-bot"
           git config user.email "bot@awa.cinema"
-          git add js/data.js assets/ admin/drafts/
+          git add js/data.js *.html assets/ admin/drafts/
           git commit -m "feat(publish): publish curated project from Admin Portal"
-          git push
+          git pull --rebase --autostash origin main
+          git push origin HEAD:main
