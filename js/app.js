@@ -191,28 +191,33 @@
     });
   }
 
-  function buildMasonryCardHtml(shot) {
+  function buildMasonryCardHtml(shot, { hideProjectName = false, focusShotId = null } = {}) {
     const proj = getProjectById(shot.projectId);
     const ratio = parseShotAspect(shot.aspect);
     const isVert = ratio < 1;
+    const isFocused = focusShotId && focusShotId === shot.id;
     return `
-        <article class="video-masonry-card ${isVert ? "is-vertical" : ""}" data-shot-id="${shot.id}" data-aspect-ratio="${ratio}" style="--shot-aspect: ${ratio};" tabindex="0" aria-label="${shot.title} — ${proj ? proj.title : ""}">
+        <article class="video-masonry-card ${isVert ? "is-vertical" : ""} ${isFocused ? "shot-highlight" : ""}" id="take-${shot.id}" data-shot-id="${shot.id}" data-aspect-ratio="${ratio}" style="--shot-aspect: ${ratio};" tabindex="0" aria-label="${shot.title}${!hideProjectName && proj ? ` — ${proj.title}` : ""}">
           <img class="video-masonry-poster" src="${shot.image}" alt="${shot.title}" loading="lazy" decoding="async" />
           ${
             shot.video
               ? `<video data-src="${shot.video}" preload="none" autoplay loop muted playsinline webkit-playsinline></video>`
               : ""
           }
-          <div class="video-masonry-hover">
+          ${
+            hideProjectName
+              ? ""
+              : `<div class="video-masonry-hover">
             ${renderHoverMeta(proj)}
-          </div>
+          </div>`
+          }
         </article>`;
   }
 
-  function renderMasonryGrid(gridEl, shots, { append = false } = {}) {
+  function renderMasonryGrid(gridEl, shots, { append = false, hideProjectName = false, focusShotId = null } = {}) {
     if (!gridEl) return [];
     gridEl.className = "eyecandy-masonry";
-    const html = shots.map(buildMasonryCardHtml).join("");
+    const html = shots.map((shot) => buildMasonryCardHtml(shot, { hideProjectName, focusShotId })).join("");
     let newCards = [];
     if (append) {
       const prevCount = gridEl.children.length;
@@ -1936,31 +1941,7 @@
             <a href="portfolio.html?q=${encodeURIComponent(project.title)}" class="btn btn-ghost btn-sm">Galeria</a>
           </div>
 
-          <div class="shotdeck-grid" id="project-shots-grid">
-            ${projectShots
-              .map(
-                (shot) => `
-              <article class="shot-card ${focusShotId === shot.id ? "shot-highlight" : ""}" data-shot-id="${shot.id}" id="take-${shot.id}">
-                <div class="shot-card-media">
-                  ${
-                    shot.video
-                      ? `<video data-src="${shot.video}" poster="${shot.image}" style="background:#000 url('${shot.image}') center/cover no-repeat;" autoplay loop muted playsinline webkit-playsinline preload="metadata"></video>`
-                      : `<img src="${shot.image}" alt="${shot.title}" />`
-                  }
-                  <div class="shot-card-badges">
-                    <span class="shot-chip">${shot.enquadramento}</span>
-                    <span class="shot-chip">${shot.timecode}</span>
-                  </div>
-                </div>
-                <div class="shot-card-body">
-                  <h3 class="shot-card-title">${project.title}</h3>
-                  <div class="shot-specs-line">${shot.lente} · ${shot.movimento}</div>
-                  <p style="font-size:0.84rem;color:var(--fg-muted);">${shot.notes}</p>
-                </div>
-              </article>`
-              )
-              .join("")}
-          </div>
+          <div class="eyecandy-masonry" id="project-shots-grid" style="margin-bottom:48px;"></div>
 
           <div style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:16px;padding-top:32px;border-top:1px solid var(--border);">
             <a href="projeto.html?id=${encodeURIComponent(prevProject.id)}" class="btn btn-ghost">← Anterior</a>
@@ -2011,9 +1992,30 @@
       }
     }
 
-    container.querySelectorAll("[data-shot-id]").forEach((card) => {
-      card.addEventListener("click", () => openShotModal(card.dataset.shotId, projectShots));
-    });
+    const projectShotsGrid = document.getElementById("project-shots-grid");
+    if (projectShotsGrid) {
+      if (projectShots.length) {
+        const cards = renderMasonryGrid(projectShotsGrid, projectShots, {
+          hideProjectName: true,
+          focusShotId
+        });
+        cards.forEach((card) => {
+          card.addEventListener("click", () => openShotModal(card.dataset.shotId, projectShots));
+          card.addEventListener("keydown", (e) => {
+            if (e.key === "Enter" || e.key === " ") {
+              e.preventDefault();
+              openShotModal(card.dataset.shotId, projectShots);
+            }
+          });
+        });
+      } else {
+        projectShotsGrid.className = "shotdeck-grid";
+        projectShotsGrid.innerHTML = `
+          <div class="empty-state" style="grid-column: 1 / -1;">
+            <p style="color:var(--fg-muted);">Nenhum take indexado para este projeto ainda.</p>
+          </div>`;
+      }
+    }
     attachViewportVideoObserver(container);
 
     if (focusShotId) {
