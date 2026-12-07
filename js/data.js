@@ -849,7 +849,7 @@ window.AWA_PROJECTS = [
   },
   {
     "id": "formare-suzano",
-    "title": "e-Formare / Cia Suzano",
+    "title": "formare_suzano",
     "category": "Publicidade",
     "year": "2026",
     "client": "Formare / Cia Suzano",
@@ -858,7 +858,7 @@ window.AWA_PROJECTS = [
     "lenses": "Sirui Nightwalker 16mm T1.2, Sirui Nightwalker 24mm T1.2, Sirui Nightwalker 35mm T1.2, Sirui Nightwalker 55mm T1.2, Sirui Nightwalker 75mm T1.2",
     "format": "Full HD / 4K · Cor",
     "status": "Publicado",
-    "hidden": true,
+    "hidden": false,
     "youtubeUrl": "",
     "logline": "",
     "synopsis": "",
@@ -880,7 +880,10 @@ window.AWA_PROJECTS = [
       }
     ],
     "duration": "15 Takes & Sequências",
-    "liveUrl": "https://vitorgoncalvesilva-collab.github.io/awa-site/projeto.html?id=formare-suzano"
+    "liveUrl": "https://vitorgoncalvesilva-collab.github.io/awa-site/projeto.html?id=formare-suzano",
+    "categories": [
+      "Publicidade"
+    ]
   },
   {
     "id": "baka-dia-de-paz",
