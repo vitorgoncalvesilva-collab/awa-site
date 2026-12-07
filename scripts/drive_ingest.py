@@ -660,17 +660,18 @@ def process_project_folder(service: Any, folder: dict[str, Any]) -> dict[str, An
             f for f in (download_drive_file(service, item, tmp_dir) for item in children) if f is not None
         ]
 
-        video_files = [f for f in local_files if f.suffix.lower() in VIDEO_EXTS]
+        video_files = sorted(
+            [f for f in local_files if f.suffix.lower() in VIDEO_EXTS],
+            key=lambda p: p.name.lower(),
+        )
         if not video_files:
             print(f"[skip] {folder_name}: no video file found")
             return None
 
-        master_video = max(video_files, key=lambda p: p.stat().st_size)
-        info = probe_video(master_video)
-        w, h, dur = info["width"], info["height"], info["duration"]
-        is_vertical = h > w
-        aspect_css = f"{w} / {h}" if w and h else ("9 / 16" if is_vertical else "16 / 9")
-        aspect_label = f"{'9:16' if is_vertical else '16:9'} ({w}×{h})"
+        primary_info = probe_video(video_files[0])
+        pw, ph = primary_info["width"], primary_info["height"]
+        primary_is_vertical = ph > pw
+        aspect_label = f"{'9:16' if primary_is_vertical else '16:9'} ({pw}×{ph})"
 
         text_blobs: list[str] = []
         media_for_ai: list[Path] = []
@@ -708,41 +709,46 @@ def process_project_folder(service: Any, folder: dict[str, Any]) -> dict[str, An
             shutil.rmtree(takes_dir)
         takes_dir.mkdir(parents=True, exist_ok=True)
 
-        scenes = detect_all_scenes(master_video, dur)
         takes: list[dict[str, Any]] = []
         take_num = 0
-        for start_s, end_s in scenes:
-            idx = take_num + 1
-            mp4_name = f"take_{idx:03d}.mp4"
-            jpg_name = f"take_{idx:03d}.jpg"
-            out_mp4 = takes_dir / mp4_name
-            out_jpg = takes_dir / jpg_name
-            ok = encode_take_preview(
-                master_video,
-                start_s,
-                end_s,
-                out_mp4,
-                out_jpg,
-                is_vertical,
-                fps=info["fps"],
-                total_duration=dur,
-            )
-            if not ok:
-                continue
-            take_num += 1
-            takes.append(
-                {
-                    "id": f"{slug}-{take_num:03d}",
-                    "index": take_num,
-                    "title": f"Take {take_num:03d}",
-                    "timecode": format_tc(start_s),
-                    "startSeconds": round(start_s, 3),
-                    "endSeconds": round(end_s, 3),
-                    "image": f"admin/drafts/{slug}/takes/{jpg_name}",
-                    "video": f"admin/drafts/{slug}/takes/{mp4_name}",
-                    "aspect": aspect_css,
-                }
-            )
+        for video_path in video_files:
+            v_info = probe_video(video_path)
+            vw, vh, vdur = v_info["width"], v_info["height"], v_info["duration"]
+            v_is_vertical = vh > vw
+            v_aspect_css = f"{vw} / {vh}" if vw and vh else ("9 / 16" if v_is_vertical else "16 / 9")
+            scenes = detect_all_scenes(video_path, vdur)
+            for start_s, end_s in scenes:
+                idx = take_num + 1
+                mp4_name = f"take_{idx:03d}.mp4"
+                jpg_name = f"take_{idx:03d}.jpg"
+                out_mp4 = takes_dir / mp4_name
+                out_jpg = takes_dir / jpg_name
+                ok = encode_take_preview(
+                    video_path,
+                    start_s,
+                    end_s,
+                    out_mp4,
+                    out_jpg,
+                    v_is_vertical,
+                    fps=v_info["fps"],
+                    total_duration=vdur,
+                )
+                if not ok:
+                    continue
+                take_num += 1
+                takes.append(
+                    {
+                        "id": f"{slug}-{take_num:03d}",
+                        "index": take_num,
+                        "title": f"Take {take_num:03d}",
+                        "timecode": format_tc(start_s),
+                        "startSeconds": round(start_s, 3),
+                        "endSeconds": round(end_s, 3),
+                        "image": f"admin/drafts/{slug}/takes/{jpg_name}",
+                        "video": f"admin/drafts/{slug}/takes/{mp4_name}",
+                        "aspect": v_aspect_css,
+                    }
+                )
 
         if not takes:
             print(f"[warn] {folder_name}: 0 valid takes encoded")
