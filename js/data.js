@@ -204,6 +204,35 @@ window.AWA_NEWS = [
 
 window.AWA_PROJECTS = [
   {
+    "id": "sessao-a2",
+    "title": "Sessão A2 - AfroPedro",
+    "category": "Videoclipe",
+    "categories": [
+      "Videoclipe"
+    ],
+    "year": "2024",
+    "client": "",
+    "aspectRatio": "16:9 (1920×1080)",
+    "camera": "BMCC 2.5k, Blackmagic Pocket 4k",
+    "lenses": "Olympus Zuiko 12-50mm f3.5, Sigma EX 17-35mm f2.8",
+    "format": "Full HD / 4K · Cor",
+    "status": "Publicado",
+    "hidden": false,
+    "youtubeUrl": "",
+    "logline": "",
+    "synopsis": "",
+    "directorNote": "",
+    "coverImage": "assets/shots/sessao_a2/01_sessao_a2.jpg",
+    "coverVideo": "assets/videos/sessao_a2/01_sessao_a2.mp4",
+    "credits": [
+      {
+        "role": "Filmmaker e Editor",
+        "name": "Vitor Gonc"
+      }
+    ],
+    "duration": "6 Takes & Sequências"
+  },
+  {
     "id": "doc-sesc-mogi",
     "title": "Sesc Mogi - No Imaginário do Rio das Cobras",
     "category": "Documentário",
@@ -41235,6 +41264,174 @@ window.AWA_SHOTS = [
       "vitor gonc",
       "xand klein",
       "benê"
+    ]
+  },
+  {
+    "id": "sessao-a2-01",
+    "projectId": "sessao-a2",
+    "title": "Sessão A2 - AfroPedro",
+    "timecode": "00:00:00:00",
+    "category": "Videoclipe",
+    "categories": [
+      "Videoclipe"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "Olympus Zuiko 12-50mm f3.5, Sigma EX 17-35mm f2.8",
+    "camera": "BMCC 2.5k, Blackmagic Pocket 4k",
+    "cor": "Colorido",
+    "image": "assets/shots/sessao_a2/01_sessao_a2.jpg",
+    "video": "assets/videos/sessao_a2/01_sessao_a2.mp4",
+    "aspect": "1920 / 1080",
+    "popularity": 90,
+    "addedOrder": 1788,
+    "youtubeUrl": "",
+    "notes": "Take selecionado de Sessão A2 - AfroPedro.",
+    "tags": [
+      "videoclipe",
+      "sessão a2 - afropedro",
+      "vitor gonc"
+    ]
+  },
+  {
+    "id": "sessao-a2-02",
+    "projectId": "sessao-a2",
+    "title": "Sessão A2 - AfroPedro",
+    "timecode": "00:02:56:00",
+    "category": "Videoclipe",
+    "categories": [
+      "Videoclipe"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "Olympus Zuiko 12-50mm f3.5, Sigma EX 17-35mm f2.8",
+    "camera": "BMCC 2.5k, Blackmagic Pocket 4k",
+    "cor": "Colorido",
+    "image": "assets/shots/sessao_a2/02_sessao_a2.jpg",
+    "video": "assets/videos/sessao_a2/02_sessao_a2.mp4",
+    "aspect": "1920 / 1080",
+    "popularity": 90,
+    "addedOrder": 1789,
+    "youtubeUrl": "",
+    "notes": "Take selecionado de Sessão A2 - AfroPedro.",
+    "tags": [
+      "videoclipe",
+      "sessão a2 - afropedro",
+      "vitor gonc"
+    ]
+  },
+  {
+    "id": "sessao-a2-03",
+    "projectId": "sessao-a2",
+    "title": "Sessão A2 - AfroPedro",
+    "timecode": "00:03:12:00",
+    "category": "Videoclipe",
+    "categories": [
+      "Videoclipe"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "Olympus Zuiko 12-50mm f3.5, Sigma EX 17-35mm f2.8",
+    "camera": "BMCC 2.5k, Blackmagic Pocket 4k",
+    "cor": "Colorido",
+    "image": "assets/shots/sessao_a2/03_sessao_a2.jpg",
+    "video": "assets/videos/sessao_a2/03_sessao_a2.mp4",
+    "aspect": "1920 / 1080",
+    "popularity": 90,
+    "addedOrder": 1790,
+    "youtubeUrl": "",
+    "notes": "Take selecionado de Sessão A2 - AfroPedro.",
+    "tags": [
+      "videoclipe",
+      "sessão a2 - afropedro",
+      "vitor gonc"
+    ]
+  },
+  {
+    "id": "sessao-a2-04",
+    "projectId": "sessao-a2",
+    "title": "Sessão A2 - AfroPedro",
+    "timecode": "00:04:18:00",
+    "category": "Videoclipe",
+    "categories": [
+      "Videoclipe"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "Olympus Zuiko 12-50mm f3.5, Sigma EX 17-35mm f2.8",
+    "camera": "BMCC 2.5k, Blackmagic Pocket 4k",
+    "cor": "Colorido",
+    "image": "assets/shots/sessao_a2/04_sessao_a2.jpg",
+    "video": "assets/videos/sessao_a2/04_sessao_a2.mp4",
+    "aspect": "1920 / 1080",
+    "popularity": 90,
+    "addedOrder": 1791,
+    "youtubeUrl": "",
+    "notes": "Take selecionado de Sessão A2 - AfroPedro.",
+    "tags": [
+      "videoclipe",
+      "sessão a2 - afropedro",
+      "vitor gonc"
+    ]
+  },
+  {
+    "id": "sessao-a2-05",
+    "projectId": "sessao-a2",
+    "title": "Sessão A2 - AfroPedro",
+    "timecode": "00:08:28:00",
+    "category": "Videoclipe",
+    "categories": [
+      "Videoclipe"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "Olympus Zuiko 12-50mm f3.5, Sigma EX 17-35mm f2.8",
+    "camera": "BMCC 2.5k, Blackmagic Pocket 4k",
+    "cor": "Colorido",
+    "image": "assets/shots/sessao_a2/05_sessao_a2.jpg",
+    "video": "assets/videos/sessao_a2/05_sessao_a2.mp4",
+    "aspect": "1920 / 1080",
+    "popularity": 90,
+    "addedOrder": 1792,
+    "youtubeUrl": "",
+    "notes": "Take selecionado de Sessão A2 - AfroPedro.",
+    "tags": [
+      "videoclipe",
+      "sessão a2 - afropedro",
+      "vitor gonc"
+    ]
+  },
+  {
+    "id": "sessao-a2-06",
+    "projectId": "sessao-a2",
+    "title": "Sessão A2 - AfroPedro",
+    "timecode": "00:08:39:00",
+    "category": "Videoclipe",
+    "categories": [
+      "Videoclipe"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "Olympus Zuiko 12-50mm f3.5, Sigma EX 17-35mm f2.8",
+    "camera": "BMCC 2.5k, Blackmagic Pocket 4k",
+    "cor": "Colorido",
+    "image": "assets/shots/sessao_a2/06_sessao_a2.jpg",
+    "video": "assets/videos/sessao_a2/06_sessao_a2.mp4",
+    "aspect": "1920 / 1080",
+    "popularity": 90,
+    "addedOrder": 1793,
+    "youtubeUrl": "",
+    "notes": "Take selecionado de Sessão A2 - AfroPedro.",
+    "tags": [
+      "videoclipe",
+      "sessão a2 - afropedro",
+      "vitor gonc"
     ]
   }
 ];
