@@ -251,6 +251,8 @@
 /* Guide Workspace */
 .guide-workspace-root {
   margin-top: 12px;
+  min-width: 0;
+  max-width: 100%;
 }
 
 .admin-guide-layout {
@@ -258,6 +260,11 @@
   grid-template-columns: minmax(0, 1.35fr) minmax(320px, 0.9fr);
   gap: 28px;
   align-items: start;
+}
+
+.admin-guide-layout > * {
+  min-width: 0;
+  max-width: 100%;
 }
 
 @media (max-width: 1080px) {
@@ -871,26 +878,23 @@
   }
 
   .admin-tabs {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
     border-top: 1px solid var(--border);
     background: rgba(9, 9, 9, 0.98);
-    padding: 5px 12px;
+    padding: 5px 10px;
     width: 100%;
-    flex-wrap: nowrap;
-    overflow-x: auto;
     gap: 4px;
-    scrollbar-width: none;
-  }
-
-  .admin-tabs::-webkit-scrollbar {
-    display: none;
   }
 
   .admin-tab {
-    font-size: 0.62rem;
-    letter-spacing: 0.08em;
-    padding: 5px 9px;
+    font-size: 0.56rem;
+    letter-spacing: 0.03em;
+    padding: 5px 4px;
     white-space: nowrap;
-    flex-shrink: 0;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    text-align: center;
   }
 
   .admin-topbar-user {
@@ -951,25 +955,17 @@
   }
 
   .admin-drafts-grid {
-    display: flex;
-    flex-wrap: nowrap;
-    overflow-x: auto;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 6px;
     margin-bottom: 10px;
-    padding-bottom: 2px;
-    scrollbar-width: none;
-  }
-
-  .admin-drafts-grid::-webkit-scrollbar {
-    display: none;
   }
 
   .admin-draft-card {
-    min-width: 155px;
-    max-width: 195px;
+    min-width: 0;
+    max-width: none;
     padding: 8px 10px;
     gap: 4px;
-    flex-shrink: 0;
     cursor: pointer;
   }
 
@@ -1012,35 +1008,39 @@
 
   .guide-toolbar-actions {
     width: 100%;
-    flex-wrap: nowrap;
-    overflow-x: auto;
+    flex-wrap: wrap;
     gap: 5px;
-    scrollbar-width: none;
-  }
-
-  .guide-toolbar-actions::-webkit-scrollbar {
-    display: none;
   }
 
   .guide-toolbar-actions .btn-sm,
   .guide-autoplay-btn {
     padding: 4px 8px;
-    font-size: 0.62rem;
+    font-size: 0.6rem;
     white-space: nowrap;
-    flex-shrink: 0;
   }
 
   .guide-takes-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 6px;
+    width: 100%;
+    min-width: 0;
   }
 
   .guide-take-card {
     border-width: 1.5px;
+    min-width: 0;
   }
 
   .guide-take-card.is-vertical .guide-take-media {
-    max-height: 170px;
+    width: 100%;
+    aspect-ratio: 9 / 16;
+    max-height: 220px;
+  }
+
+  .admin-pipeline-card .spec-row {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 2px;
   }
 
   .guide-take-meta {
