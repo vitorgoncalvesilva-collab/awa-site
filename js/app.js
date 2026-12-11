@@ -285,16 +285,33 @@
     return copy;
   }
 
-  // Lazy-play videos when visible in viewport + unload offscreen decoders to save RAM
+  // Lazy-play videos when visible in viewport + keep a generous warm buffer cache for smooth scrolling
   let _videoObserver = null;
   let _visibleVideos = new Set();
+  let _cachedGridVideos = new Set();
+  let _gridSyncRaf = 0;
+  let _gridScrollBound = false;
 
   function getMaxActiveGridVideos() {
-    return window.innerWidth >= 900 ? 40 : 18;
+    return window.innerWidth >= 900 ? 72 : 28;
+  }
+
+  function getMaxCachedGridVideos() {
+    return window.innerWidth >= 900 ? 160 : 56;
+  }
+
+  function pauseGridVideo(vid) {
+    if (!vid || !vid.dataset.src) return;
+    if (!vid.paused) {
+      try {
+        vid.pause();
+      } catch (_) {}
+    }
   }
 
   function unloadGridVideo(vid) {
     if (!vid || !vid.dataset.src) return;
+    _cachedGridVideos.delete(vid);
     try {
       vid.pause();
     } catch (_) {}
@@ -305,7 +322,33 @@
     }
   }
 
+  function evictExcessGridCache(activeSet, vh) {
+    const maxCache = getMaxCachedGridVideos();
+    _cachedGridVideos.forEach((vid) => {
+      if (!document.body.contains(vid)) {
+        _cachedGridVideos.delete(vid);
+      }
+    });
+    if (_cachedGridVideos.size <= maxCache) return;
+
+    const center = vh / 2;
+    const evictable = [];
+    _cachedGridVideos.forEach((vid) => {
+      if (activeSet.has(vid)) return;
+      const rect = vid.getBoundingClientRect();
+      const dist = Math.abs((rect.top + rect.bottom) / 2 - center);
+      evictable.push({ vid, dist });
+    });
+    evictable.sort((a, b) => b.dist - a.dist);
+
+    const excess = _cachedGridVideos.size - maxCache;
+    for (let i = 0; i < excess && i < evictable.length; i++) {
+      unloadGridVideo(evictable[i].vid);
+    }
+  }
+
   function syncVisibleGridVideos() {
+    _gridSyncRaf = 0;
     const vh = window.innerHeight || 900;
     const center = vh / 2;
     const candidates = [];
@@ -313,6 +356,7 @@
     _visibleVideos.forEach((vid) => {
       if (!document.body.contains(vid)) {
         _visibleVideos.delete(vid);
+        _cachedGridVideos.delete(vid);
         return;
       }
       if (!vid.dataset.src) return; // Reels are managed by mountProjectTakeReel
@@ -328,15 +372,41 @@
     });
 
     const limit = getMaxActiveGridVideos();
+    const activeSet = new Set();
     candidates.forEach(({ vid }, idx) => {
       if (idx < limit) {
+        activeSet.add(vid);
         if (!vid.getAttribute("src") || vid.paused) {
           safePlayVideo(vid);
         }
       } else {
-        unloadGridVideo(vid);
+        // Keep warm in cache (just pause) instead of destroying src immediately
+        if (!vid.getAttribute("src") && idx < getMaxCachedGridVideos()) {
+          vid.preload = "auto";
+          vid.setAttribute("src", vid.dataset.src);
+          _cachedGridVideos.add(vid);
+        } else {
+          pauseGridVideo(vid);
+        }
       }
     });
+
+    _cachedGridVideos.forEach((vid) => {
+      if (!activeSet.has(vid) && !vid.paused) {
+        const card = vid.closest(".video-masonry-card");
+        if (!card || !card.matches(":hover")) {
+          pauseGridVideo(vid);
+        }
+      }
+    });
+
+    evictExcessGridCache(activeSet, vh);
+  }
+
+  function scheduleVisibleGridSync() {
+    if (!_gridSyncRaf) {
+      _gridSyncRaf = requestAnimationFrame(syncVisibleGridVideos);
+    }
   }
 
   function prepareMobileVideoAttrs(vid) {
@@ -357,6 +427,9 @@
 
   function safePlayVideo(vid) {
     prepareMobileVideoAttrs(vid);
+    if (vid.dataset.src) {
+      _cachedGridVideos.add(vid);
+    }
     if (!vid.getAttribute("src") && vid.dataset.src) {
       vid.preload = "auto";
       vid.setAttribute("src", vid.dataset.src);
@@ -385,7 +458,7 @@
         _visibleVideos.forEach((vid) => {
           if (!vid.dataset.src && vid.paused) safePlayVideo(vid);
         });
-        syncVisibleGridVideos();
+        scheduleVisibleGridSync();
       },
       { passive: true }
     );
@@ -395,7 +468,24 @@
     if (!rootEl) return;
     const videos = nodes ? Array.from(nodes) : Array.from(rootEl.querySelectorAll("video[data-src]"));
     if (!videos.length) return;
-    videos.forEach(prepareMobileVideoAttrs);
+    videos.forEach((vid) => {
+      prepareMobileVideoAttrs(vid);
+      const card = vid.closest(".video-masonry-card");
+      if (card && !card._hoverPlayBound) {
+        card._hoverPlayBound = true;
+        card.addEventListener("mouseenter", () => {
+          if (vid.paused || !vid.getAttribute("src")) {
+            safePlayVideo(vid);
+          }
+        });
+      }
+    });
+
+    if (!_gridScrollBound) {
+      _gridScrollBound = true;
+      window.addEventListener("scroll", scheduleVisibleGridSync, { passive: true });
+      window.addEventListener("resize", scheduleVisibleGridSync, { passive: true });
+    }
 
     if (!("IntersectionObserver" in window)) {
       videos.slice(0, getMaxActiveGridVideos()).forEach((v) => {
@@ -413,6 +503,9 @@
           _visibleVideos.delete(v);
         }
       });
+      _cachedGridVideos.forEach((v) => unloadGridVideo(v));
+      _cachedGridVideos.clear();
+
       _videoObserver = new IntersectionObserver(
         (entries) => {
           entries.forEach((entry) => {
@@ -421,12 +514,12 @@
               _visibleVideos.add(vid);
             } else {
               _visibleVideos.delete(vid);
-              unloadGridVideo(vid);
+              pauseGridVideo(vid);
             }
           });
-          syncVisibleGridVideos();
+          scheduleVisibleGridSync();
         },
-        { rootMargin: "400px 0px", threshold: 0.01 }
+        { rootMargin: "900px 0px", threshold: 0.01 }
       );
     }
     videos.forEach((v) => _videoObserver.observe(v));
@@ -1645,7 +1738,7 @@
           return;
         }
 
-        const PAGE_SIZE = 60;
+        const PAGE_SIZE = 96;
         let renderedCount = 0;
 
         let sentinelEl = document.getElementById("gallery-scroll-sentinel");
@@ -1706,7 +1799,7 @@
                 }
               }
             },
-            { rootMargin: "900px 0px" }
+            { rootMargin: "1400px 0px" }
           );
           resultsGridEl._sentinelObs.observe(sentinelEl);
         }
