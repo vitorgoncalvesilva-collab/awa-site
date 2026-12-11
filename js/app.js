@@ -702,10 +702,10 @@
   // 1. HEADER & FOOTER COMPARTILHADOS
   // =========================================================================
   function renderLayoutChrome() {
-    const currentPage = document.body.dataset.page || "home";
+    const currentPage = document.body.dataset.page || "portfolio";
     const navItems = [
-      { id: "home", label: "Início", href: "index.html" },
-      { id: "portfolio", label: "Galeria", href: "portfolio.html" },
+      // { id: "home", label: "Início", href: "index.html" },
+      { id: "portfolio", label: "Galeria", href: "index.html" },
       // { id: "time", label: "Time & Parceiros", href: "time.html" },
       { id: "clientes", label: "Clientes & Projetos", href: "clientes.html" }
     ];
@@ -782,7 +782,7 @@
             <div>
               <div class="footer-heading">Setores</div>
               <div class="footer-links">
-                <a href="portfolio.html">Galeria</a>
+                <a href="index.html">Galeria</a>
                 <a href="clientes.html">Clientes & Projetos</a>
                 <a href="contato.html">Contato Direto</a>
               </div>
