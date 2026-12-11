@@ -204,6 +204,35 @@ window.AWA_NEWS = [
 
 window.AWA_PROJECTS = [
   {
+    "id": "gui-bandeira",
+    "title": "Dezembro - Gui Bandeira",
+    "category": "Videoclipe",
+    "categories": [
+      "Videoclipe"
+    ],
+    "year": "2020",
+    "client": "",
+    "aspectRatio": "16:9 (3840×2160)",
+    "camera": "BMCC 2.5k",
+    "lenses": "Canon FD 24mm f2.8",
+    "format": "Full HD / 4K · Cor",
+    "status": "Publicado",
+    "hidden": false,
+    "youtubeUrl": "",
+    "logline": "",
+    "synopsis": "",
+    "directorNote": "",
+    "coverImage": "assets/shots/gui_bandeira/01_gui_bandeira.jpg",
+    "coverVideo": "assets/videos/gui_bandeira/01_gui_bandeira.mp4",
+    "credits": [
+      {
+        "role": "Cinegrafista e Editor",
+        "name": "Vitor Gonc"
+      }
+    ],
+    "duration": "1 Takes & Sequências"
+  },
+  {
     "id": "sessao-a2",
     "title": "Sessão A2 - AfroPedro",
     "category": "Videoclipe",
@@ -41431,6 +41460,34 @@ window.AWA_SHOTS = [
     "tags": [
       "videoclipe",
       "sessão a2 - afropedro",
+      "vitor gonc"
+    ]
+  },
+  {
+    "id": "gui-bandeira-01",
+    "projectId": "gui-bandeira",
+    "title": "Dezembro - Gui Bandeira",
+    "timecode": "00:00:13:00",
+    "category": "Videoclipe",
+    "categories": [
+      "Videoclipe"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "Canon FD 24mm f2.8",
+    "camera": "BMCC 2.5k",
+    "cor": "Colorido",
+    "image": "assets/shots/gui_bandeira/01_gui_bandeira.jpg",
+    "video": "assets/videos/gui_bandeira/01_gui_bandeira.mp4",
+    "aspect": "3840 / 2160",
+    "popularity": 90,
+    "addedOrder": 1794,
+    "youtubeUrl": "",
+    "notes": "Take selecionado de Dezembro - Gui Bandeira.",
+    "tags": [
+      "videoclipe",
+      "dezembro - gui bandeira",
       "vitor gonc"
     ]
   }

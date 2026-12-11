@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T01:23:34.710123+00:00",
+  "updatedAt": "2026-12-11T23:55:47.943770+00:00",
   "drafts": [
     {
       "id": "plena",
@@ -7660,116 +7660,6 @@
           "image": "admin/drafts/escola-da-cidade/takes/take_099.jpg",
           "video": "admin/drafts/escola-da-cidade/takes/take_099.mp4",
           "aspect": "3840 / 1744"
-        }
-      ]
-    },
-    {
-      "id": "gui-bandeira",
-      "status": "AGUARDANDO CURADORIA",
-      "driveFolder": "00_inbox_processar/gui bandeira",
-      "driveFolderId": "1uZcFA8-yl292pPg4Z0DjU0HvlYbGTxmL",
-      "createdAt": "2026-12-06T18:12:21.066021+00:00",
-      "title": "Gui Bandeira",
-      "category": "Publicidade",
-      "year": "2026",
-      "client": "",
-      "aspectRatio": "16:9 (3840×2160)",
-      "camera": "",
-      "lenses": "",
-      "logline": "",
-      "synopsis": "",
-      "directorNote": "",
-      "youtubeUrl": "",
-      "makingOf": [],
-      "credits": [],
-      "takes": [
-        {
-          "id": "gui-bandeira-001",
-          "index": 1,
-          "title": "Take 001",
-          "timecode": "00:00:00:00",
-          "startSeconds": 0.0,
-          "endSeconds": 0.875,
-          "image": "admin/drafts/gui-bandeira/takes/take_001.jpg",
-          "video": "admin/drafts/gui-bandeira/takes/take_001.mp4",
-          "aspect": "3840 / 2160"
-        },
-        {
-          "id": "gui-bandeira-002",
-          "index": 2,
-          "title": "Take 002",
-          "timecode": "00:00:00:00",
-          "startSeconds": 0.875,
-          "endSeconds": 1.625,
-          "image": "admin/drafts/gui-bandeira/takes/take_002.jpg",
-          "video": "admin/drafts/gui-bandeira/takes/take_002.mp4",
-          "aspect": "3840 / 2160"
-        },
-        {
-          "id": "gui-bandeira-003",
-          "index": 3,
-          "title": "Take 003",
-          "timecode": "00:00:01:00",
-          "startSeconds": 1.625,
-          "endSeconds": 2.625,
-          "image": "admin/drafts/gui-bandeira/takes/take_003.jpg",
-          "video": "admin/drafts/gui-bandeira/takes/take_003.mp4",
-          "aspect": "3840 / 2160"
-        },
-        {
-          "id": "gui-bandeira-004",
-          "index": 4,
-          "title": "Take 004",
-          "timecode": "00:00:02:00",
-          "startSeconds": 2.625,
-          "endSeconds": 4.0,
-          "image": "admin/drafts/gui-bandeira/takes/take_004.jpg",
-          "video": "admin/drafts/gui-bandeira/takes/take_004.mp4",
-          "aspect": "3840 / 2160"
-        },
-        {
-          "id": "gui-bandeira-005",
-          "index": 5,
-          "title": "Take 005",
-          "timecode": "00:00:04:00",
-          "startSeconds": 4.0,
-          "endSeconds": 5.708,
-          "image": "admin/drafts/gui-bandeira/takes/take_005.jpg",
-          "video": "admin/drafts/gui-bandeira/takes/take_005.mp4",
-          "aspect": "3840 / 2160"
-        },
-        {
-          "id": "gui-bandeira-006",
-          "index": 6,
-          "title": "Take 006",
-          "timecode": "00:00:05:00",
-          "startSeconds": 5.708,
-          "endSeconds": 11.708,
-          "image": "admin/drafts/gui-bandeira/takes/take_006.jpg",
-          "video": "admin/drafts/gui-bandeira/takes/take_006.mp4",
-          "aspect": "3840 / 2160"
-        },
-        {
-          "id": "gui-bandeira-007",
-          "index": 7,
-          "title": "Take 007",
-          "timecode": "00:00:11:00",
-          "startSeconds": 11.708,
-          "endSeconds": 13.708,
-          "image": "admin/drafts/gui-bandeira/takes/take_007.jpg",
-          "video": "admin/drafts/gui-bandeira/takes/take_007.mp4",
-          "aspect": "3840 / 2160"
-        },
-        {
-          "id": "gui-bandeira-008",
-          "index": 8,
-          "title": "Take 008",
-          "timecode": "00:00:13:00",
-          "startSeconds": 13.708,
-          "endSeconds": 186.333,
-          "image": "admin/drafts/gui-bandeira/takes/take_008.jpg",
-          "video": "admin/drafts/gui-bandeira/takes/take_008.mp4",
-          "aspect": "3840 / 2160"
         }
       ]
     },
