@@ -46,6 +46,7 @@ let toastTimer = null;
 let loadedDrafts = [];
 let activeDraftState = null;
 let takeAutoplayObserver = null;
+let takeAutoplayCleanup = null;
 
 function showToast(msg) {
   if (!toastEl) return;
@@ -424,11 +425,7 @@ function renderGuideWorkspace() {
                     : "Modo Agrupar Sequência"
               }
             </button>
-            ${
-              d.groupMode
-                ? `<button type="button" class="btn btn-sm guide-btn-create-seq" id="guide-commit-group" ${d.pendingGroupIds.size < 2 ? "disabled" : ""}>Criar Sequência${d.pendingGroupIds.size >= 2 ? ` (${d.pendingGroupIds.size}) ✓` : ""}</button>`
-                : ""
-            }
+            <button type="button" class="btn btn-sm guide-btn-create-seq" id="guide-commit-group" ${d.groupMode ? "" : "hidden"} ${d.pendingGroupIds.size < 2 ? "disabled" : ""}>Criar Sequência${d.pendingGroupIds.size >= 2 ? ` (${d.pendingGroupIds.size}) ✓` : ""}</button>
           </div>
         </div>
 
@@ -592,7 +589,7 @@ function commitPendingGroup() {
   const rawIds = Array.from(activeDraftState.pendingGroupIds);
   if (rawIds.length < 2) {
     activeDraftState.pendingGroupIds.clear();
-    renderGuideTakes();
+    refreshGuideTakesStateUI();
     return;
   }
   // Keep takes in natural timeline order
@@ -608,7 +605,7 @@ function commitPendingGroup() {
   ids.forEach((tid) => activeDraftState.selectedSet.delete(tid));
   activeDraftState.pendingGroupIds.clear();
   activeDraftState.groupMode = false;
-  renderGuideWorkspace();
+  refreshGuideTakesStateUI();
   showToast(`Sequência ${num} criada com ${ids.length} takes.`);
 }
 
@@ -623,7 +620,7 @@ function bindCmdGroupRelease() {
         commitPendingGroup();
       } else if (activeDraftState.pendingGroupIds.size === 1) {
         activeDraftState.pendingGroupIds.clear();
-        renderGuideTakes();
+        refreshGuideTakesStateUI();
       }
     }
   });
@@ -643,6 +640,7 @@ function bindGuideToolbar() {
 
   if (autoplayBtn) {
     autoplayBtn.addEventListener("click", () => {
+      syncFormToState();
       activeDraftState.autoplayEnabled = !activeDraftState.autoplayEnabled;
       renderGuideWorkspace();
       showToast(activeDraftState.autoplayEnabled ? "Autoplay ativado nos takes visíveis." : "Autoplay pausado (modo hover/clique).");
@@ -651,7 +649,7 @@ function bindGuideToolbar() {
   if (selectAllBtn) {
     selectAllBtn.addEventListener("click", () => {
       activeDraftState.takes.forEach((t) => activeDraftState.selectedSet.add(t.id));
-      renderGuideTakes();
+      refreshGuideTakesStateUI();
     });
   }
   if (clearAllBtn) {
@@ -659,13 +657,17 @@ function bindGuideToolbar() {
       activeDraftState.selectedSet.clear();
       activeDraftState.groups = [];
       activeDraftState.pendingGroupIds.clear();
-      renderGuideWorkspace();
+      activeDraftState.groupMode = false;
+      refreshGuideTakesStateUI();
     });
   }
   if (groupModeBtn) {
     groupModeBtn.addEventListener("click", () => {
       activeDraftState.groupMode = !activeDraftState.groupMode;
-      renderGuideWorkspace();
+      if (!activeDraftState.groupMode) {
+        activeDraftState.pendingGroupIds.clear();
+      }
+      refreshGuideTakesStateUI();
     });
   }
   if (commitGroupBtn) {
@@ -689,16 +691,33 @@ function bindGuideToolbar() {
   }
 }
 
-function renderGuideTakes() {
+function refreshGuideTakesStateUI() {
   const gridEl = document.getElementById("guide-takes-grid");
   const statsEl = document.getElementById("guide-stats-text");
   const groupsBar = document.getElementById("guide-groups-bar");
-  if (!gridEl || !activeDraftState) return;
+  const groupModeBtn = document.getElementById("guide-toggle-group-mode");
+  const commitGroupBtn = document.getElementById("guide-commit-group");
+  if (!activeDraftState) return;
 
   const d = activeDraftState;
   const groupedCount = d.groups.reduce((acc, g) => acc + g.takeIds.length, 0);
   if (statsEl) {
     statsEl.innerHTML = `${d.takes.length} takes · ${d.selectedSet.size} sel. · ${d.groups.length} seq. (${groupedCount}) <span class="guide-desktop-hint" style="opacity:0.6;">· Segure ⌘/Ctrl + clique para agrupar</span>`;
+  }
+
+  if (groupModeBtn) {
+    groupModeBtn.className = `btn ${d.groupMode ? "btn-primary" : "btn-ghost"} btn-sm`;
+    groupModeBtn.textContent = d.groupMode
+      ? `Agrupando (${d.pendingGroupIds.size})`
+      : d.pendingGroupIds.size > 0
+        ? `Agrupar Seq. (${d.pendingGroupIds.size})`
+        : "Modo Agrupar Sequência";
+  }
+
+  if (commitGroupBtn) {
+    commitGroupBtn.hidden = !d.groupMode;
+    commitGroupBtn.disabled = d.pendingGroupIds.size < 2;
+    commitGroupBtn.textContent = `Criar Sequência${d.pendingGroupIds.size >= 2 ? ` (${d.pendingGroupIds.size}) ✓` : ""}`;
   }
 
   if (groupsBar) {
@@ -716,9 +735,48 @@ function renderGuideTakes() {
       btn.addEventListener("click", () => {
         const i = Number(btn.dataset.ungroup);
         activeDraftState.groups.splice(i, 1);
-        renderGuideTakes();
+        refreshGuideTakesStateUI();
       });
     });
+  }
+
+  if (!gridEl) return;
+  const takeIndexMap = new Map(d.takes.map((t) => [t.id, t.index || ""]));
+  gridEl.querySelectorAll("[data-take-id]").forEach((card) => {
+    const tid = card.dataset.takeId;
+    const grp = getGroupForTake(tid);
+    const isSelected = d.selectedSet.has(tid);
+    const isPending = d.pendingGroupIds.has(tid);
+    card.classList.toggle("is-selected", isSelected);
+    card.classList.toggle("is-grouped", Boolean(grp));
+    card.classList.toggle("is-group-pending", isPending);
+    const badgeEl = card.querySelector(".guide-pill-check");
+    if (badgeEl) {
+      badgeEl.textContent = grp
+        ? grp.label
+        : isPending
+          ? "AGRUPAR"
+          : isSelected
+            ? "✓"
+            : `#${takeIndexMap.get(tid) ?? ""}`;
+    }
+  });
+}
+
+function renderGuideTakes() {
+  const gridEl = document.getElementById("guide-takes-grid");
+  if (!gridEl || !activeDraftState) return;
+
+  const d = activeDraftState;
+  refreshGuideTakesStateUI();
+
+  if (takeAutoplayObserver) {
+    takeAutoplayObserver.disconnect();
+    takeAutoplayObserver = null;
+  }
+  if (takeAutoplayCleanup) {
+    takeAutoplayCleanup();
+    takeAutoplayCleanup = null;
   }
 
   if (!d.takes.length) {
@@ -755,13 +813,77 @@ function renderGuideTakes() {
     })
     .join("");
 
+  const cachedVideoCards = new Set();
+
+  const unloadTakePreview = (card) => {
+    const mediaEl = card.querySelector(".guide-take-media");
+    const btn = card.querySelector("[data-preview-video]");
+    const vid = mediaEl && mediaEl.querySelector("video");
+    cachedVideoCards.delete(card);
+    if (vid) {
+      try {
+        vid.pause();
+        vid.removeAttribute("src");
+        vid.load();
+      } catch (_) {}
+      vid.remove();
+    }
+    if (btn) btn.textContent = "▶";
+  };
+
+  const pauseTakePreview = (card) => {
+    const mediaEl = card.querySelector(".guide-take-media");
+    const btn = card.querySelector("[data-preview-video]");
+    const vid = mediaEl && mediaEl.querySelector("video");
+    if (vid && !vid.paused) {
+      try {
+        vid.pause();
+      } catch (_) {}
+    }
+    if (btn) btn.textContent = "▶";
+  };
+
+  const evictExcessWarmCache = () => {
+    const maxWarmCached = window.innerWidth <= 768 ? 36 : 96;
+    if (cachedVideoCards.size <= maxWarmCached) return;
+    const vpCenter = window.innerHeight * 0.5;
+    const sorted = Array.from(cachedVideoCards)
+      .filter((c) => c.isConnected)
+      .map((c) => {
+        const r = c.getBoundingClientRect();
+        return { card: c, dist: Math.abs(r.top + r.height * 0.5 - vpCenter) };
+      })
+      .sort((a, b) => b.dist - a.dist);
+
+    const toEvict = cachedVideoCards.size - maxWarmCached;
+    for (let i = 0; i < toEvict && i < sorted.length; i++) {
+      const target = sorted[i].card;
+      const vid = target.querySelector(".guide-take-media video");
+      if (!vid || vid.paused) {
+        unloadTakePreview(target);
+      }
+    }
+  };
+
   const startTakeHoverPreview = (card) => {
     const src = card.dataset.videoSrc;
     const mediaEl = card.querySelector(".guide-take-media");
     const btn = card.querySelector("[data-preview-video]");
-    if (!src || !mediaEl || mediaEl.querySelector("video")) return;
-    const vid = document.createElement("video");
-    vid.preload = "metadata";
+    if (!src || !mediaEl) return;
+
+    let vid = mediaEl.querySelector("video");
+    if (vid) {
+      cachedVideoCards.add(card);
+      if (vid.paused) {
+        const p = vid.play();
+        if (p && typeof p.catch === "function") p.catch(() => {});
+      }
+      if (btn) btn.textContent = "■";
+      return;
+    }
+
+    vid = document.createElement("video");
+    vid.preload = "auto";
     vid.autoplay = true;
     vid.loop = true;
     vid.muted = true;
@@ -778,78 +900,91 @@ function renderGuideTakes() {
       if (btn) btn.textContent = "■";
     });
     vid.addEventListener("error", () => {
-      stopTakeHoverPreview(card);
+      unloadTakePreview(card);
     });
 
     mediaEl.appendChild(vid);
+    cachedVideoCards.add(card);
     const p = vid.play();
     if (p && typeof p.catch === "function") {
-      p.catch(() => {
-        stopTakeHoverPreview(card);
-      });
+      p.catch(() => {});
     }
+    evictExcessWarmCache();
   };
-
-  const stopTakeHoverPreview = (card) => {
-    const mediaEl = card.querySelector(".guide-take-media");
-    const btn = card.querySelector("[data-preview-video]");
-    const vid = mediaEl && mediaEl.querySelector("video");
-    if (vid) {
-      try {
-        vid.pause();
-        vid.removeAttribute("src");
-        vid.load();
-      } catch (_) {}
-      vid.remove();
-    }
-    if (btn) btn.textContent = "▶";
-  };
-
-  if (takeAutoplayObserver) {
-    takeAutoplayObserver.disconnect();
-    takeAutoplayObserver = null;
-  }
 
   if (d.autoplayEnabled && typeof IntersectionObserver !== "undefined") {
-    const visibleCards = new Set();
-    const maxConcurrent = window.innerWidth <= 768 ? 4 : 8;
+    const nearCards = new Set();
+    let rafId = 0;
 
     const syncVisibleAutoplay = () => {
-      const vpCenter = window.innerHeight * 0.5;
-      const ranked = Array.from(visibleCards)
+      rafId = 0;
+      const vh = window.innerHeight || 900;
+      const vpCenter = vh * 0.5;
+      const maxConcurrent = window.innerWidth <= 768 ? 16 : 36;
+
+      const ranked = Array.from(nearCards)
         .filter((c) => c.isConnected)
         .map((c) => {
           const r = c.getBoundingClientRect();
+          const onScreen = r.bottom > 0 && r.top < vh;
           const dist = Math.abs(r.top + r.height * 0.5 - vpCenter);
-          return { card: c, dist };
+          return { card: c, onScreen, dist };
         })
-        .sort((a, b) => a.dist - b.dist);
+        .sort((a, b) => {
+          if (a.onScreen !== b.onScreen) return a.onScreen ? -1 : 1;
+          return a.dist - b.dist;
+        });
 
       const allowed = new Set(ranked.slice(0, maxConcurrent).map((x) => x.card));
-      gridEl.querySelectorAll("[data-take-id]").forEach((c) => {
-        if (allowed.has(c)) startTakeHoverPreview(c);
-        else stopTakeHoverPreview(c);
+
+      // Pause any currently cached video that is no longer in the active allowed set (keeping its warm buffer)
+      cachedVideoCards.forEach((c) => {
+        if (!allowed.has(c) && !c.matches(":hover")) {
+          pauseTakePreview(c);
+        }
       });
+
+      allowed.forEach((c) => startTakeHoverPreview(c));
+      evictExcessWarmCache();
+    };
+
+    const scheduleAutoplaySync = () => {
+      if (!rafId) {
+        rafId = requestAnimationFrame(syncVisibleAutoplay);
+      }
     };
 
     takeAutoplayObserver = new IntersectionObserver(
       (entries) => {
         entries.forEach((entry) => {
-          if (entry.isIntersecting) visibleCards.add(entry.target);
-          else visibleCards.delete(entry.target);
+          if (entry.isIntersecting) {
+            nearCards.add(entry.target);
+          } else {
+            nearCards.delete(entry.target);
+            pauseTakePreview(entry.target);
+          }
         });
-        syncVisibleAutoplay();
+        scheduleAutoplaySync();
       },
-      { threshold: 0.2 }
+      { rootMargin: "600px 0px", threshold: 0.01 }
     );
+
+    window.addEventListener("scroll", scheduleAutoplaySync, { passive: true });
+    window.addEventListener("resize", scheduleAutoplaySync, { passive: true });
+    takeAutoplayCleanup = () => {
+      if (rafId) cancelAnimationFrame(rafId);
+      window.removeEventListener("scroll", scheduleAutoplaySync);
+      window.removeEventListener("resize", scheduleAutoplaySync);
+    };
   }
 
   gridEl.querySelectorAll("[data-take-id]").forEach((card) => {
     if (takeAutoplayObserver) {
       takeAutoplayObserver.observe(card);
+      card.addEventListener("mouseenter", () => startTakeHoverPreview(card));
     } else {
       card.addEventListener("mouseenter", () => startTakeHoverPreview(card));
-      card.addEventListener("mouseleave", () => stopTakeHoverPreview(card));
+      card.addEventListener("mouseleave", () => pauseTakePreview(card));
     }
     card.addEventListener("click", (e) => {
       if (e.target.closest("[data-preview-video]")) return;
@@ -857,8 +992,7 @@ function renderGuideTakes() {
       if (e.metaKey || e.ctrlKey || d.groupMode) {
         if (d.pendingGroupIds.has(tid)) d.pendingGroupIds.delete(tid);
         else d.pendingGroupIds.add(tid);
-        if (d.groupMode) renderGuideWorkspace();
-        else renderGuideTakes();
+        refreshGuideTakesStateUI();
         return;
       }
       if (getGroupForTake(tid)) {
@@ -867,7 +1001,7 @@ function renderGuideTakes() {
       }
       if (d.selectedSet.has(tid)) d.selectedSet.delete(tid);
       else d.selectedSet.add(tid);
-      renderGuideTakes();
+      refreshGuideTakesStateUI();
     });
   });
 
@@ -876,8 +1010,9 @@ function renderGuideTakes() {
       e.stopPropagation();
       const card = btn.closest("[data-take-id]");
       if (!card) return;
-      if (card.querySelector(".guide-take-media video")) {
-        stopTakeHoverPreview(card);
+      const vid = card.querySelector(".guide-take-media video");
+      if (vid && !vid.paused) {
+        pauseTakePreview(card);
       } else {
         startTakeHoverPreview(card);
       }
