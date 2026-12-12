@@ -204,6 +204,43 @@ window.AWA_NEWS = [
 
 window.AWA_PROJECTS = [
   {
+    "id": "festival-hibrido",
+    "title": "Festival Híbrido",
+    "category": "Publicidade",
+    "categories": [
+      "Publicidade"
+    ],
+    "year": "2024",
+    "client": "Puff / Videia",
+    "aspectRatio": "9:16 (1080×1920)",
+    "camera": "Sony a6500",
+    "lenses": "Newyi 25mm f1.8, Sony FE 50mm f1.8, Makinon 135mm f2.8",
+    "format": "Full HD / 4K · Cor",
+    "status": "Publicado",
+    "hidden": true,
+    "youtubeUrl": "",
+    "logline": "Lançamento de produtos Puff durante o Festival Híbrido.",
+    "synopsis": "",
+    "directorNote": "",
+    "coverImage": "assets/shots/festival_hibrido/01_festival_hibrido.jpg",
+    "coverVideo": "assets/videos/festival_hibrido/01_festival_hibrido.mp4",
+    "credits": [
+      {
+        "role": "Filmmaker",
+        "name": "Vitor Gonc"
+      },
+      {
+        "role": "Produção",
+        "name": "Bárbara Dib, Henrique Santana"
+      },
+      {
+        "role": "Elenco",
+        "name": "Bárbara Dib, Henrique Santana"
+      }
+    ],
+    "duration": "41 Takes & Sequências"
+  },
+  {
     "id": "casa-malibu",
     "title": "A Casa Malibu",
     "category": "Publicidade",
@@ -46662,6 +46699,1277 @@ window.AWA_SHOTS = [
       "mãe de gêmeas",
       "luma spilogon",
       "gabriela eglesos"
+    ]
+  },
+  {
+    "id": "festival-hibrido-01",
+    "projectId": "festival-hibrido",
+    "title": "Festival Híbrido",
+    "timecode": "00:00:00:00",
+    "category": "Publicidade",
+    "categories": [
+      "Publicidade"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "Newyi 25mm f1.8, Sony FE 50mm f1.8, Makinon 135mm f2.8",
+    "camera": "Sony a6500",
+    "cor": "Colorido",
+    "image": "assets/shots/festival_hibrido/01_festival_hibrido.jpg",
+    "video": "assets/videos/festival_hibrido/01_festival_hibrido.mp4",
+    "aspect": "1080 / 1920",
+    "popularity": 90,
+    "addedOrder": 1952,
+    "youtubeUrl": "",
+    "notes": "Lançamento de produtos Puff durante o Festival Híbrido.",
+    "tags": [
+      "publicidade",
+      "festival híbrido",
+      "puff / videia",
+      "vitor gonc",
+      "bárbara dib",
+      "henrique santana"
+    ]
+  },
+  {
+    "id": "festival-hibrido-02",
+    "projectId": "festival-hibrido",
+    "title": "Festival Híbrido",
+    "timecode": "00:00:07:00",
+    "category": "Publicidade",
+    "categories": [
+      "Publicidade"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "Newyi 25mm f1.8, Sony FE 50mm f1.8, Makinon 135mm f2.8",
+    "camera": "Sony a6500",
+    "cor": "Colorido",
+    "image": "assets/shots/festival_hibrido/02_festival_hibrido.jpg",
+    "video": "assets/videos/festival_hibrido/02_festival_hibrido.mp4",
+    "aspect": "1080 / 1920",
+    "popularity": 90,
+    "addedOrder": 1953,
+    "youtubeUrl": "",
+    "notes": "Lançamento de produtos Puff durante o Festival Híbrido.",
+    "tags": [
+      "publicidade",
+      "festival híbrido",
+      "puff / videia",
+      "vitor gonc",
+      "bárbara dib",
+      "henrique santana"
+    ]
+  },
+  {
+    "id": "festival-hibrido-03",
+    "projectId": "festival-hibrido",
+    "title": "Festival Híbrido",
+    "timecode": "00:00:15:00",
+    "category": "Publicidade",
+    "categories": [
+      "Publicidade"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "Newyi 25mm f1.8, Sony FE 50mm f1.8, Makinon 135mm f2.8",
+    "camera": "Sony a6500",
+    "cor": "Colorido",
+    "image": "assets/shots/festival_hibrido/03_festival_hibrido.jpg",
+    "video": "assets/videos/festival_hibrido/03_festival_hibrido.mp4",
+    "aspect": "1080 / 1920",
+    "popularity": 90,
+    "addedOrder": 1954,
+    "youtubeUrl": "",
+    "notes": "Lançamento de produtos Puff durante o Festival Híbrido.",
+    "tags": [
+      "publicidade",
+      "festival híbrido",
+      "puff / videia",
+      "vitor gonc",
+      "bárbara dib",
+      "henrique santana"
+    ]
+  },
+  {
+    "id": "festival-hibrido-04",
+    "projectId": "festival-hibrido",
+    "title": "Festival Híbrido",
+    "timecode": "00:00:21:00",
+    "category": "Publicidade",
+    "categories": [
+      "Publicidade"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "Newyi 25mm f1.8, Sony FE 50mm f1.8, Makinon 135mm f2.8",
+    "camera": "Sony a6500",
+    "cor": "Colorido",
+    "image": "assets/shots/festival_hibrido/04_festival_hibrido.jpg",
+    "video": "assets/videos/festival_hibrido/04_festival_hibrido.mp4",
+    "aspect": "1080 / 1920",
+    "popularity": 90,
+    "addedOrder": 1955,
+    "youtubeUrl": "",
+    "notes": "Lançamento de produtos Puff durante o Festival Híbrido.",
+    "tags": [
+      "publicidade",
+      "festival híbrido",
+      "puff / videia",
+      "vitor gonc",
+      "bárbara dib",
+      "henrique santana"
+    ]
+  },
+  {
+    "id": "festival-hibrido-05",
+    "projectId": "festival-hibrido",
+    "title": "Festival Híbrido",
+    "timecode": "00:00:23:00",
+    "category": "Publicidade",
+    "categories": [
+      "Publicidade"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "Newyi 25mm f1.8, Sony FE 50mm f1.8, Makinon 135mm f2.8",
+    "camera": "Sony a6500",
+    "cor": "Colorido",
+    "image": "assets/shots/festival_hibrido/05_festival_hibrido.jpg",
+    "video": "assets/videos/festival_hibrido/05_festival_hibrido.mp4",
+    "aspect": "1080 / 1920",
+    "popularity": 90,
+    "addedOrder": 1956,
+    "youtubeUrl": "",
+    "notes": "Lançamento de produtos Puff durante o Festival Híbrido.",
+    "tags": [
+      "publicidade",
+      "festival híbrido",
+      "puff / videia",
+      "vitor gonc",
+      "bárbara dib",
+      "henrique santana"
+    ]
+  },
+  {
+    "id": "festival-hibrido-06",
+    "projectId": "festival-hibrido",
+    "title": "Festival Híbrido",
+    "timecode": "00:00:00:00",
+    "category": "Publicidade",
+    "categories": [
+      "Publicidade"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "Newyi 25mm f1.8, Sony FE 50mm f1.8, Makinon 135mm f2.8",
+    "camera": "Sony a6500",
+    "cor": "Colorido",
+    "image": "assets/shots/festival_hibrido/06_festival_hibrido.jpg",
+    "video": "assets/videos/festival_hibrido/06_festival_hibrido.mp4",
+    "aspect": "1080 / 1920",
+    "popularity": 90,
+    "addedOrder": 1957,
+    "youtubeUrl": "",
+    "notes": "Lançamento de produtos Puff durante o Festival Híbrido.",
+    "tags": [
+      "publicidade",
+      "festival híbrido",
+      "puff / videia",
+      "vitor gonc",
+      "bárbara dib",
+      "henrique santana"
+    ]
+  },
+  {
+    "id": "festival-hibrido-07",
+    "projectId": "festival-hibrido",
+    "title": "Festival Híbrido",
+    "timecode": "00:00:03:00",
+    "category": "Publicidade",
+    "categories": [
+      "Publicidade"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "Newyi 25mm f1.8, Sony FE 50mm f1.8, Makinon 135mm f2.8",
+    "camera": "Sony a6500",
+    "cor": "Colorido",
+    "image": "assets/shots/festival_hibrido/07_festival_hibrido.jpg",
+    "video": "assets/videos/festival_hibrido/07_festival_hibrido.mp4",
+    "aspect": "1080 / 1920",
+    "popularity": 90,
+    "addedOrder": 1958,
+    "youtubeUrl": "",
+    "notes": "Lançamento de produtos Puff durante o Festival Híbrido.",
+    "tags": [
+      "publicidade",
+      "festival híbrido",
+      "puff / videia",
+      "vitor gonc",
+      "bárbara dib",
+      "henrique santana"
+    ]
+  },
+  {
+    "id": "festival-hibrido-08",
+    "projectId": "festival-hibrido",
+    "title": "Festival Híbrido",
+    "timecode": "00:00:09:00",
+    "category": "Publicidade",
+    "categories": [
+      "Publicidade"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "Newyi 25mm f1.8, Sony FE 50mm f1.8, Makinon 135mm f2.8",
+    "camera": "Sony a6500",
+    "cor": "Colorido",
+    "image": "assets/shots/festival_hibrido/08_festival_hibrido.jpg",
+    "video": "assets/videos/festival_hibrido/08_festival_hibrido.mp4",
+    "aspect": "1080 / 1920",
+    "popularity": 90,
+    "addedOrder": 1959,
+    "youtubeUrl": "",
+    "notes": "Lançamento de produtos Puff durante o Festival Híbrido.",
+    "tags": [
+      "publicidade",
+      "festival híbrido",
+      "puff / videia",
+      "vitor gonc",
+      "bárbara dib",
+      "henrique santana"
+    ]
+  },
+  {
+    "id": "festival-hibrido-09",
+    "projectId": "festival-hibrido",
+    "title": "Festival Híbrido",
+    "timecode": "00:00:13:00",
+    "category": "Publicidade",
+    "categories": [
+      "Publicidade"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "Newyi 25mm f1.8, Sony FE 50mm f1.8, Makinon 135mm f2.8",
+    "camera": "Sony a6500",
+    "cor": "Colorido",
+    "image": "assets/shots/festival_hibrido/09_festival_hibrido.jpg",
+    "video": "assets/videos/festival_hibrido/09_festival_hibrido.mp4",
+    "aspect": "1080 / 1920",
+    "popularity": 90,
+    "addedOrder": 1960,
+    "youtubeUrl": "",
+    "notes": "Lançamento de produtos Puff durante o Festival Híbrido.",
+    "tags": [
+      "publicidade",
+      "festival híbrido",
+      "puff / videia",
+      "vitor gonc",
+      "bárbara dib",
+      "henrique santana"
+    ]
+  },
+  {
+    "id": "festival-hibrido-10",
+    "projectId": "festival-hibrido",
+    "title": "Festival Híbrido",
+    "timecode": "00:00:17:00",
+    "category": "Publicidade",
+    "categories": [
+      "Publicidade"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "Newyi 25mm f1.8, Sony FE 50mm f1.8, Makinon 135mm f2.8",
+    "camera": "Sony a6500",
+    "cor": "Colorido",
+    "image": "assets/shots/festival_hibrido/10_festival_hibrido.jpg",
+    "video": "assets/videos/festival_hibrido/10_festival_hibrido.mp4",
+    "aspect": "1080 / 1920",
+    "popularity": 90,
+    "addedOrder": 1961,
+    "youtubeUrl": "",
+    "notes": "Lançamento de produtos Puff durante o Festival Híbrido.",
+    "tags": [
+      "publicidade",
+      "festival híbrido",
+      "puff / videia",
+      "vitor gonc",
+      "bárbara dib",
+      "henrique santana"
+    ]
+  },
+  {
+    "id": "festival-hibrido-11",
+    "projectId": "festival-hibrido",
+    "title": "Festival Híbrido",
+    "timecode": "00:00:19:00",
+    "category": "Publicidade",
+    "categories": [
+      "Publicidade"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "Newyi 25mm f1.8, Sony FE 50mm f1.8, Makinon 135mm f2.8",
+    "camera": "Sony a6500",
+    "cor": "Colorido",
+    "image": "assets/shots/festival_hibrido/11_festival_hibrido.jpg",
+    "video": "assets/videos/festival_hibrido/11_festival_hibrido.mp4",
+    "aspect": "1080 / 1920",
+    "popularity": 90,
+    "addedOrder": 1962,
+    "youtubeUrl": "",
+    "notes": "Lançamento de produtos Puff durante o Festival Híbrido.",
+    "tags": [
+      "publicidade",
+      "festival híbrido",
+      "puff / videia",
+      "vitor gonc",
+      "bárbara dib",
+      "henrique santana"
+    ]
+  },
+  {
+    "id": "festival-hibrido-12",
+    "projectId": "festival-hibrido",
+    "title": "Festival Híbrido",
+    "timecode": "00:00:25:00",
+    "category": "Publicidade",
+    "categories": [
+      "Publicidade"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "Newyi 25mm f1.8, Sony FE 50mm f1.8, Makinon 135mm f2.8",
+    "camera": "Sony a6500",
+    "cor": "Colorido",
+    "image": "assets/shots/festival_hibrido/12_festival_hibrido.jpg",
+    "video": "assets/videos/festival_hibrido/12_festival_hibrido.mp4",
+    "aspect": "1080 / 1920",
+    "popularity": 90,
+    "addedOrder": 1963,
+    "youtubeUrl": "",
+    "notes": "Lançamento de produtos Puff durante o Festival Híbrido.",
+    "tags": [
+      "publicidade",
+      "festival híbrido",
+      "puff / videia",
+      "vitor gonc",
+      "bárbara dib",
+      "henrique santana"
+    ]
+  },
+  {
+    "id": "festival-hibrido-13",
+    "projectId": "festival-hibrido",
+    "title": "Festival Híbrido",
+    "timecode": "00:00:35:00",
+    "category": "Publicidade",
+    "categories": [
+      "Publicidade"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "Newyi 25mm f1.8, Sony FE 50mm f1.8, Makinon 135mm f2.8",
+    "camera": "Sony a6500",
+    "cor": "Colorido",
+    "image": "assets/shots/festival_hibrido/13_festival_hibrido.jpg",
+    "video": "assets/videos/festival_hibrido/13_festival_hibrido.mp4",
+    "aspect": "1080 / 1920",
+    "popularity": 90,
+    "addedOrder": 1964,
+    "youtubeUrl": "",
+    "notes": "Lançamento de produtos Puff durante o Festival Híbrido.",
+    "tags": [
+      "publicidade",
+      "festival híbrido",
+      "puff / videia",
+      "vitor gonc",
+      "bárbara dib",
+      "henrique santana"
+    ]
+  },
+  {
+    "id": "festival-hibrido-14",
+    "projectId": "festival-hibrido",
+    "title": "Festival Híbrido",
+    "timecode": "00:00:40:00",
+    "category": "Publicidade",
+    "categories": [
+      "Publicidade"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "Newyi 25mm f1.8, Sony FE 50mm f1.8, Makinon 135mm f2.8",
+    "camera": "Sony a6500",
+    "cor": "Colorido",
+    "image": "assets/shots/festival_hibrido/14_festival_hibrido.jpg",
+    "video": "assets/videos/festival_hibrido/14_festival_hibrido.mp4",
+    "aspect": "1080 / 1920",
+    "popularity": 90,
+    "addedOrder": 1965,
+    "youtubeUrl": "",
+    "notes": "Lançamento de produtos Puff durante o Festival Híbrido.",
+    "tags": [
+      "publicidade",
+      "festival híbrido",
+      "puff / videia",
+      "vitor gonc",
+      "bárbara dib",
+      "henrique santana"
+    ]
+  },
+  {
+    "id": "festival-hibrido-15",
+    "projectId": "festival-hibrido",
+    "title": "Festival Híbrido",
+    "timecode": "00:00:43:00",
+    "category": "Publicidade",
+    "categories": [
+      "Publicidade"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "Newyi 25mm f1.8, Sony FE 50mm f1.8, Makinon 135mm f2.8",
+    "camera": "Sony a6500",
+    "cor": "Colorido",
+    "image": "assets/shots/festival_hibrido/15_festival_hibrido.jpg",
+    "video": "assets/videos/festival_hibrido/15_festival_hibrido.mp4",
+    "aspect": "1080 / 1920",
+    "popularity": 90,
+    "addedOrder": 1966,
+    "youtubeUrl": "",
+    "notes": "Lançamento de produtos Puff durante o Festival Híbrido.",
+    "tags": [
+      "publicidade",
+      "festival híbrido",
+      "puff / videia",
+      "vitor gonc",
+      "bárbara dib",
+      "henrique santana"
+    ]
+  },
+  {
+    "id": "festival-hibrido-16",
+    "projectId": "festival-hibrido",
+    "title": "Festival Híbrido",
+    "timecode": "00:00:46:00",
+    "category": "Publicidade",
+    "categories": [
+      "Publicidade"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "Newyi 25mm f1.8, Sony FE 50mm f1.8, Makinon 135mm f2.8",
+    "camera": "Sony a6500",
+    "cor": "Colorido",
+    "image": "assets/shots/festival_hibrido/16_festival_hibrido.jpg",
+    "video": "assets/videos/festival_hibrido/16_festival_hibrido.mp4",
+    "aspect": "1080 / 1920",
+    "popularity": 90,
+    "addedOrder": 1967,
+    "youtubeUrl": "",
+    "notes": "Lançamento de produtos Puff durante o Festival Híbrido.",
+    "tags": [
+      "publicidade",
+      "festival híbrido",
+      "puff / videia",
+      "vitor gonc",
+      "bárbara dib",
+      "henrique santana"
+    ]
+  },
+  {
+    "id": "festival-hibrido-17",
+    "projectId": "festival-hibrido",
+    "title": "Festival Híbrido",
+    "timecode": "00:00:51:00",
+    "category": "Publicidade",
+    "categories": [
+      "Publicidade"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "Newyi 25mm f1.8, Sony FE 50mm f1.8, Makinon 135mm f2.8",
+    "camera": "Sony a6500",
+    "cor": "Colorido",
+    "image": "assets/shots/festival_hibrido/17_festival_hibrido.jpg",
+    "video": "assets/videos/festival_hibrido/17_festival_hibrido.mp4",
+    "aspect": "1080 / 1920",
+    "popularity": 90,
+    "addedOrder": 1968,
+    "youtubeUrl": "",
+    "notes": "Lançamento de produtos Puff durante o Festival Híbrido.",
+    "tags": [
+      "publicidade",
+      "festival híbrido",
+      "puff / videia",
+      "vitor gonc",
+      "bárbara dib",
+      "henrique santana"
+    ]
+  },
+  {
+    "id": "festival-hibrido-18",
+    "projectId": "festival-hibrido",
+    "title": "Festival Híbrido",
+    "timecode": "00:00:01:00",
+    "category": "Publicidade",
+    "categories": [
+      "Publicidade"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "Newyi 25mm f1.8, Sony FE 50mm f1.8, Makinon 135mm f2.8",
+    "camera": "Sony a6500",
+    "cor": "Colorido",
+    "image": "assets/shots/festival_hibrido/18_festival_hibrido.jpg",
+    "video": "assets/videos/festival_hibrido/18_festival_hibrido.mp4",
+    "aspect": "1080 / 1920",
+    "popularity": 90,
+    "addedOrder": 1969,
+    "youtubeUrl": "",
+    "notes": "Lançamento de produtos Puff durante o Festival Híbrido.",
+    "tags": [
+      "publicidade",
+      "festival híbrido",
+      "puff / videia",
+      "vitor gonc",
+      "bárbara dib",
+      "henrique santana"
+    ]
+  },
+  {
+    "id": "festival-hibrido-19",
+    "projectId": "festival-hibrido",
+    "title": "Festival Híbrido",
+    "timecode": "00:00:06:00",
+    "category": "Publicidade",
+    "categories": [
+      "Publicidade"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "Newyi 25mm f1.8, Sony FE 50mm f1.8, Makinon 135mm f2.8",
+    "camera": "Sony a6500",
+    "cor": "Colorido",
+    "image": "assets/shots/festival_hibrido/19_festival_hibrido.jpg",
+    "video": "assets/videos/festival_hibrido/19_festival_hibrido.mp4",
+    "aspect": "1080 / 1920",
+    "popularity": 90,
+    "addedOrder": 1970,
+    "youtubeUrl": "",
+    "notes": "Lançamento de produtos Puff durante o Festival Híbrido.",
+    "tags": [
+      "publicidade",
+      "festival híbrido",
+      "puff / videia",
+      "vitor gonc",
+      "bárbara dib",
+      "henrique santana"
+    ]
+  },
+  {
+    "id": "festival-hibrido-20",
+    "projectId": "festival-hibrido",
+    "title": "Festival Híbrido",
+    "timecode": "00:00:11:00",
+    "category": "Publicidade",
+    "categories": [
+      "Publicidade"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "Newyi 25mm f1.8, Sony FE 50mm f1.8, Makinon 135mm f2.8",
+    "camera": "Sony a6500",
+    "cor": "Colorido",
+    "image": "assets/shots/festival_hibrido/20_festival_hibrido.jpg",
+    "video": "assets/videos/festival_hibrido/20_festival_hibrido.mp4",
+    "aspect": "1080 / 1920",
+    "popularity": 90,
+    "addedOrder": 1971,
+    "youtubeUrl": "",
+    "notes": "Lançamento de produtos Puff durante o Festival Híbrido.",
+    "tags": [
+      "publicidade",
+      "festival híbrido",
+      "puff / videia",
+      "vitor gonc",
+      "bárbara dib",
+      "henrique santana"
+    ]
+  },
+  {
+    "id": "festival-hibrido-21",
+    "projectId": "festival-hibrido",
+    "title": "Festival Híbrido",
+    "timecode": "00:00:18:00",
+    "category": "Publicidade",
+    "categories": [
+      "Publicidade"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "Newyi 25mm f1.8, Sony FE 50mm f1.8, Makinon 135mm f2.8",
+    "camera": "Sony a6500",
+    "cor": "Colorido",
+    "image": "assets/shots/festival_hibrido/21_festival_hibrido.jpg",
+    "video": "assets/videos/festival_hibrido/21_festival_hibrido.mp4",
+    "aspect": "1080 / 1920",
+    "popularity": 90,
+    "addedOrder": 1972,
+    "youtubeUrl": "",
+    "notes": "Lançamento de produtos Puff durante o Festival Híbrido.",
+    "tags": [
+      "publicidade",
+      "festival híbrido",
+      "puff / videia",
+      "vitor gonc",
+      "bárbara dib",
+      "henrique santana"
+    ]
+  },
+  {
+    "id": "festival-hibrido-22",
+    "projectId": "festival-hibrido",
+    "title": "Festival Híbrido",
+    "timecode": "00:00:25:00",
+    "category": "Publicidade",
+    "categories": [
+      "Publicidade"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "Newyi 25mm f1.8, Sony FE 50mm f1.8, Makinon 135mm f2.8",
+    "camera": "Sony a6500",
+    "cor": "Colorido",
+    "image": "assets/shots/festival_hibrido/22_festival_hibrido.jpg",
+    "video": "assets/videos/festival_hibrido/22_festival_hibrido.mp4",
+    "aspect": "1080 / 1920",
+    "popularity": 90,
+    "addedOrder": 1973,
+    "youtubeUrl": "",
+    "notes": "Lançamento de produtos Puff durante o Festival Híbrido.",
+    "tags": [
+      "publicidade",
+      "festival híbrido",
+      "puff / videia",
+      "vitor gonc",
+      "bárbara dib",
+      "henrique santana"
+    ]
+  },
+  {
+    "id": "festival-hibrido-23",
+    "projectId": "festival-hibrido",
+    "title": "Festival Híbrido",
+    "timecode": "00:00:00:00",
+    "category": "Publicidade",
+    "categories": [
+      "Publicidade"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "Newyi 25mm f1.8, Sony FE 50mm f1.8, Makinon 135mm f2.8",
+    "camera": "Sony a6500",
+    "cor": "Colorido",
+    "image": "assets/shots/festival_hibrido/23_festival_hibrido.jpg",
+    "video": "assets/videos/festival_hibrido/23_festival_hibrido.mp4",
+    "aspect": "1080 / 1920",
+    "popularity": 90,
+    "addedOrder": 1974,
+    "youtubeUrl": "",
+    "notes": "Lançamento de produtos Puff durante o Festival Híbrido.",
+    "tags": [
+      "publicidade",
+      "festival híbrido",
+      "puff / videia",
+      "vitor gonc",
+      "bárbara dib",
+      "henrique santana"
+    ]
+  },
+  {
+    "id": "festival-hibrido-24",
+    "projectId": "festival-hibrido",
+    "title": "Festival Híbrido",
+    "timecode": "00:00:06:00",
+    "category": "Publicidade",
+    "categories": [
+      "Publicidade"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "Newyi 25mm f1.8, Sony FE 50mm f1.8, Makinon 135mm f2.8",
+    "camera": "Sony a6500",
+    "cor": "Colorido",
+    "image": "assets/shots/festival_hibrido/24_festival_hibrido.jpg",
+    "video": "assets/videos/festival_hibrido/24_festival_hibrido.mp4",
+    "aspect": "1080 / 1920",
+    "popularity": 90,
+    "addedOrder": 1975,
+    "youtubeUrl": "",
+    "notes": "Lançamento de produtos Puff durante o Festival Híbrido.",
+    "tags": [
+      "publicidade",
+      "festival híbrido",
+      "puff / videia",
+      "vitor gonc",
+      "bárbara dib",
+      "henrique santana"
+    ]
+  },
+  {
+    "id": "festival-hibrido-25",
+    "projectId": "festival-hibrido",
+    "title": "Festival Híbrido",
+    "timecode": "00:00:19:00",
+    "category": "Publicidade",
+    "categories": [
+      "Publicidade"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "Newyi 25mm f1.8, Sony FE 50mm f1.8, Makinon 135mm f2.8",
+    "camera": "Sony a6500",
+    "cor": "Colorido",
+    "image": "assets/shots/festival_hibrido/25_festival_hibrido.jpg",
+    "video": "assets/videos/festival_hibrido/25_festival_hibrido.mp4",
+    "aspect": "1080 / 1920",
+    "popularity": 90,
+    "addedOrder": 1976,
+    "youtubeUrl": "",
+    "notes": "Lançamento de produtos Puff durante o Festival Híbrido.",
+    "tags": [
+      "publicidade",
+      "festival híbrido",
+      "puff / videia",
+      "vitor gonc",
+      "bárbara dib",
+      "henrique santana"
+    ]
+  },
+  {
+    "id": "festival-hibrido-26",
+    "projectId": "festival-hibrido",
+    "title": "Festival Híbrido",
+    "timecode": "00:00:26:00",
+    "category": "Publicidade",
+    "categories": [
+      "Publicidade"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "Newyi 25mm f1.8, Sony FE 50mm f1.8, Makinon 135mm f2.8",
+    "camera": "Sony a6500",
+    "cor": "Colorido",
+    "image": "assets/shots/festival_hibrido/26_festival_hibrido.jpg",
+    "video": "assets/videos/festival_hibrido/26_festival_hibrido.mp4",
+    "aspect": "1080 / 1920",
+    "popularity": 90,
+    "addedOrder": 1977,
+    "youtubeUrl": "",
+    "notes": "Lançamento de produtos Puff durante o Festival Híbrido.",
+    "tags": [
+      "publicidade",
+      "festival híbrido",
+      "puff / videia",
+      "vitor gonc",
+      "bárbara dib",
+      "henrique santana"
+    ]
+  },
+  {
+    "id": "festival-hibrido-27",
+    "projectId": "festival-hibrido",
+    "title": "Festival Híbrido",
+    "timecode": "00:00:37:00",
+    "category": "Publicidade",
+    "categories": [
+      "Publicidade"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "Newyi 25mm f1.8, Sony FE 50mm f1.8, Makinon 135mm f2.8",
+    "camera": "Sony a6500",
+    "cor": "Colorido",
+    "image": "assets/shots/festival_hibrido/27_festival_hibrido.jpg",
+    "video": "assets/videos/festival_hibrido/27_festival_hibrido.mp4",
+    "aspect": "1080 / 1920",
+    "popularity": 90,
+    "addedOrder": 1978,
+    "youtubeUrl": "",
+    "notes": "Lançamento de produtos Puff durante o Festival Híbrido.",
+    "tags": [
+      "publicidade",
+      "festival híbrido",
+      "puff / videia",
+      "vitor gonc",
+      "bárbara dib",
+      "henrique santana"
+    ]
+  },
+  {
+    "id": "festival-hibrido-28",
+    "projectId": "festival-hibrido",
+    "title": "Festival Híbrido",
+    "timecode": "00:00:47:00",
+    "category": "Publicidade",
+    "categories": [
+      "Publicidade"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "Newyi 25mm f1.8, Sony FE 50mm f1.8, Makinon 135mm f2.8",
+    "camera": "Sony a6500",
+    "cor": "Colorido",
+    "image": "assets/shots/festival_hibrido/28_festival_hibrido.jpg",
+    "video": "assets/videos/festival_hibrido/28_festival_hibrido.mp4",
+    "aspect": "1080 / 1920",
+    "popularity": 90,
+    "addedOrder": 1979,
+    "youtubeUrl": "",
+    "notes": "Lançamento de produtos Puff durante o Festival Híbrido.",
+    "tags": [
+      "publicidade",
+      "festival híbrido",
+      "puff / videia",
+      "vitor gonc",
+      "bárbara dib",
+      "henrique santana"
+    ]
+  },
+  {
+    "id": "festival-hibrido-29",
+    "projectId": "festival-hibrido",
+    "title": "Festival Híbrido",
+    "timecode": "00:00:00:00",
+    "category": "Publicidade",
+    "categories": [
+      "Publicidade"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "Newyi 25mm f1.8, Sony FE 50mm f1.8, Makinon 135mm f2.8",
+    "camera": "Sony a6500",
+    "cor": "Colorido",
+    "image": "assets/shots/festival_hibrido/29_festival_hibrido.jpg",
+    "video": "assets/videos/festival_hibrido/29_festival_hibrido.mp4",
+    "aspect": "1080 / 1920",
+    "popularity": 90,
+    "addedOrder": 1980,
+    "youtubeUrl": "",
+    "notes": "Lançamento de produtos Puff durante o Festival Híbrido.",
+    "tags": [
+      "publicidade",
+      "festival híbrido",
+      "puff / videia",
+      "vitor gonc",
+      "bárbara dib",
+      "henrique santana"
+    ]
+  },
+  {
+    "id": "festival-hibrido-30",
+    "projectId": "festival-hibrido",
+    "title": "Festival Híbrido",
+    "timecode": "00:00:05:00",
+    "category": "Publicidade",
+    "categories": [
+      "Publicidade"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "Newyi 25mm f1.8, Sony FE 50mm f1.8, Makinon 135mm f2.8",
+    "camera": "Sony a6500",
+    "cor": "Colorido",
+    "image": "assets/shots/festival_hibrido/30_festival_hibrido.jpg",
+    "video": "assets/videos/festival_hibrido/30_festival_hibrido.mp4",
+    "aspect": "1080 / 1920",
+    "popularity": 90,
+    "addedOrder": 1981,
+    "youtubeUrl": "",
+    "notes": "Lançamento de produtos Puff durante o Festival Híbrido.",
+    "tags": [
+      "publicidade",
+      "festival híbrido",
+      "puff / videia",
+      "vitor gonc",
+      "bárbara dib",
+      "henrique santana"
+    ]
+  },
+  {
+    "id": "festival-hibrido-31",
+    "projectId": "festival-hibrido",
+    "title": "Festival Híbrido",
+    "timecode": "00:00:08:00",
+    "category": "Publicidade",
+    "categories": [
+      "Publicidade"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "Newyi 25mm f1.8, Sony FE 50mm f1.8, Makinon 135mm f2.8",
+    "camera": "Sony a6500",
+    "cor": "Colorido",
+    "image": "assets/shots/festival_hibrido/31_festival_hibrido.jpg",
+    "video": "assets/videos/festival_hibrido/31_festival_hibrido.mp4",
+    "aspect": "1080 / 1920",
+    "popularity": 90,
+    "addedOrder": 1982,
+    "youtubeUrl": "",
+    "notes": "Lançamento de produtos Puff durante o Festival Híbrido.",
+    "tags": [
+      "publicidade",
+      "festival híbrido",
+      "puff / videia",
+      "vitor gonc",
+      "bárbara dib",
+      "henrique santana"
+    ]
+  },
+  {
+    "id": "festival-hibrido-32",
+    "projectId": "festival-hibrido",
+    "title": "Festival Híbrido",
+    "timecode": "00:00:14:00",
+    "category": "Publicidade",
+    "categories": [
+      "Publicidade"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "Newyi 25mm f1.8, Sony FE 50mm f1.8, Makinon 135mm f2.8",
+    "camera": "Sony a6500",
+    "cor": "Colorido",
+    "image": "assets/shots/festival_hibrido/32_festival_hibrido.jpg",
+    "video": "assets/videos/festival_hibrido/32_festival_hibrido.mp4",
+    "aspect": "1080 / 1920",
+    "popularity": 90,
+    "addedOrder": 1983,
+    "youtubeUrl": "",
+    "notes": "Lançamento de produtos Puff durante o Festival Híbrido.",
+    "tags": [
+      "publicidade",
+      "festival híbrido",
+      "puff / videia",
+      "vitor gonc",
+      "bárbara dib",
+      "henrique santana"
+    ]
+  },
+  {
+    "id": "festival-hibrido-33",
+    "projectId": "festival-hibrido",
+    "title": "Festival Híbrido",
+    "timecode": "00:00:17:00",
+    "category": "Publicidade",
+    "categories": [
+      "Publicidade"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "Newyi 25mm f1.8, Sony FE 50mm f1.8, Makinon 135mm f2.8",
+    "camera": "Sony a6500",
+    "cor": "Colorido",
+    "image": "assets/shots/festival_hibrido/33_festival_hibrido.jpg",
+    "video": "assets/videos/festival_hibrido/33_festival_hibrido.mp4",
+    "aspect": "1080 / 1920",
+    "popularity": 90,
+    "addedOrder": 1984,
+    "youtubeUrl": "",
+    "notes": "Lançamento de produtos Puff durante o Festival Híbrido.",
+    "tags": [
+      "publicidade",
+      "festival híbrido",
+      "puff / videia",
+      "vitor gonc",
+      "bárbara dib",
+      "henrique santana"
+    ]
+  },
+  {
+    "id": "festival-hibrido-34",
+    "projectId": "festival-hibrido",
+    "title": "Festival Híbrido",
+    "timecode": "00:00:20:00",
+    "category": "Publicidade",
+    "categories": [
+      "Publicidade"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "Newyi 25mm f1.8, Sony FE 50mm f1.8, Makinon 135mm f2.8",
+    "camera": "Sony a6500",
+    "cor": "Colorido",
+    "image": "assets/shots/festival_hibrido/34_festival_hibrido.jpg",
+    "video": "assets/videos/festival_hibrido/34_festival_hibrido.mp4",
+    "aspect": "1080 / 1920",
+    "popularity": 90,
+    "addedOrder": 1985,
+    "youtubeUrl": "",
+    "notes": "Lançamento de produtos Puff durante o Festival Híbrido.",
+    "tags": [
+      "publicidade",
+      "festival híbrido",
+      "puff / videia",
+      "vitor gonc",
+      "bárbara dib",
+      "henrique santana"
+    ]
+  },
+  {
+    "id": "festival-hibrido-35",
+    "projectId": "festival-hibrido",
+    "title": "Festival Híbrido",
+    "timecode": "00:00:24:00",
+    "category": "Publicidade",
+    "categories": [
+      "Publicidade"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "Newyi 25mm f1.8, Sony FE 50mm f1.8, Makinon 135mm f2.8",
+    "camera": "Sony a6500",
+    "cor": "Colorido",
+    "image": "assets/shots/festival_hibrido/35_festival_hibrido.jpg",
+    "video": "assets/videos/festival_hibrido/35_festival_hibrido.mp4",
+    "aspect": "1080 / 1920",
+    "popularity": 90,
+    "addedOrder": 1986,
+    "youtubeUrl": "",
+    "notes": "Lançamento de produtos Puff durante o Festival Híbrido.",
+    "tags": [
+      "publicidade",
+      "festival híbrido",
+      "puff / videia",
+      "vitor gonc",
+      "bárbara dib",
+      "henrique santana"
+    ]
+  },
+  {
+    "id": "festival-hibrido-36",
+    "projectId": "festival-hibrido",
+    "title": "Festival Híbrido",
+    "timecode": "00:00:27:00",
+    "category": "Publicidade",
+    "categories": [
+      "Publicidade"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "Newyi 25mm f1.8, Sony FE 50mm f1.8, Makinon 135mm f2.8",
+    "camera": "Sony a6500",
+    "cor": "Colorido",
+    "image": "assets/shots/festival_hibrido/36_festival_hibrido.jpg",
+    "video": "assets/videos/festival_hibrido/36_festival_hibrido.mp4",
+    "aspect": "1080 / 1920",
+    "popularity": 90,
+    "addedOrder": 1987,
+    "youtubeUrl": "",
+    "notes": "Lançamento de produtos Puff durante o Festival Híbrido.",
+    "tags": [
+      "publicidade",
+      "festival híbrido",
+      "puff / videia",
+      "vitor gonc",
+      "bárbara dib",
+      "henrique santana"
+    ]
+  },
+  {
+    "id": "festival-hibrido-37",
+    "projectId": "festival-hibrido",
+    "title": "Festival Híbrido",
+    "timecode": "00:00:33:00",
+    "category": "Publicidade",
+    "categories": [
+      "Publicidade"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "Newyi 25mm f1.8, Sony FE 50mm f1.8, Makinon 135mm f2.8",
+    "camera": "Sony a6500",
+    "cor": "Colorido",
+    "image": "assets/shots/festival_hibrido/37_festival_hibrido.jpg",
+    "video": "assets/videos/festival_hibrido/37_festival_hibrido.mp4",
+    "aspect": "1080 / 1920",
+    "popularity": 90,
+    "addedOrder": 1988,
+    "youtubeUrl": "",
+    "notes": "Lançamento de produtos Puff durante o Festival Híbrido.",
+    "tags": [
+      "publicidade",
+      "festival híbrido",
+      "puff / videia",
+      "vitor gonc",
+      "bárbara dib",
+      "henrique santana"
+    ]
+  },
+  {
+    "id": "festival-hibrido-38",
+    "projectId": "festival-hibrido",
+    "title": "Festival Híbrido",
+    "timecode": "00:00:37:00",
+    "category": "Publicidade",
+    "categories": [
+      "Publicidade"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "Newyi 25mm f1.8, Sony FE 50mm f1.8, Makinon 135mm f2.8",
+    "camera": "Sony a6500",
+    "cor": "Colorido",
+    "image": "assets/shots/festival_hibrido/38_festival_hibrido.jpg",
+    "video": "assets/videos/festival_hibrido/38_festival_hibrido.mp4",
+    "aspect": "1080 / 1920",
+    "popularity": 90,
+    "addedOrder": 1989,
+    "youtubeUrl": "",
+    "notes": "Lançamento de produtos Puff durante o Festival Híbrido.",
+    "tags": [
+      "publicidade",
+      "festival híbrido",
+      "puff / videia",
+      "vitor gonc",
+      "bárbara dib",
+      "henrique santana"
+    ]
+  },
+  {
+    "id": "festival-hibrido-39",
+    "projectId": "festival-hibrido",
+    "title": "Festival Híbrido",
+    "timecode": "00:00:43:00",
+    "category": "Publicidade",
+    "categories": [
+      "Publicidade"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "Newyi 25mm f1.8, Sony FE 50mm f1.8, Makinon 135mm f2.8",
+    "camera": "Sony a6500",
+    "cor": "Colorido",
+    "image": "assets/shots/festival_hibrido/39_festival_hibrido.jpg",
+    "video": "assets/videos/festival_hibrido/39_festival_hibrido.mp4",
+    "aspect": "1080 / 1920",
+    "popularity": 90,
+    "addedOrder": 1990,
+    "youtubeUrl": "",
+    "notes": "Lançamento de produtos Puff durante o Festival Híbrido.",
+    "tags": [
+      "publicidade",
+      "festival híbrido",
+      "puff / videia",
+      "vitor gonc",
+      "bárbara dib",
+      "henrique santana"
+    ]
+  },
+  {
+    "id": "festival-hibrido-40",
+    "projectId": "festival-hibrido",
+    "title": "Festival Híbrido",
+    "timecode": "00:00:54:00",
+    "category": "Publicidade",
+    "categories": [
+      "Publicidade"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "Newyi 25mm f1.8, Sony FE 50mm f1.8, Makinon 135mm f2.8",
+    "camera": "Sony a6500",
+    "cor": "Colorido",
+    "image": "assets/shots/festival_hibrido/40_festival_hibrido.jpg",
+    "video": "assets/videos/festival_hibrido/40_festival_hibrido.mp4",
+    "aspect": "1080 / 1920",
+    "popularity": 90,
+    "addedOrder": 1991,
+    "youtubeUrl": "",
+    "notes": "Lançamento de produtos Puff durante o Festival Híbrido.",
+    "tags": [
+      "publicidade",
+      "festival híbrido",
+      "puff / videia",
+      "vitor gonc",
+      "bárbara dib",
+      "henrique santana"
+    ]
+  },
+  {
+    "id": "festival-hibrido-41",
+    "projectId": "festival-hibrido",
+    "title": "Festival Híbrido",
+    "timecode": "00:00:57:00",
+    "category": "Publicidade",
+    "categories": [
+      "Publicidade"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "Newyi 25mm f1.8, Sony FE 50mm f1.8, Makinon 135mm f2.8",
+    "camera": "Sony a6500",
+    "cor": "Colorido",
+    "image": "assets/shots/festival_hibrido/41_festival_hibrido.jpg",
+    "video": "assets/videos/festival_hibrido/41_festival_hibrido.mp4",
+    "aspect": "1080 / 1920",
+    "popularity": 90,
+    "addedOrder": 1992,
+    "youtubeUrl": "",
+    "notes": "Lançamento de produtos Puff durante o Festival Híbrido.",
+    "tags": [
+      "publicidade",
+      "festival híbrido",
+      "puff / videia",
+      "vitor gonc",
+      "bárbara dib",
+      "henrique santana"
     ]
   }
 ];
