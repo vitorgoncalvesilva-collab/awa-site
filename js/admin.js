@@ -374,6 +374,10 @@ function openGuideForDraft(rawDraft) {
   activeDraftState = {
     ...merged,
     selectedSet: new Set(Array.isArray(merged.selectedIds) ? merged.selectedIds : []),
+    hiddenSet: new Set(Array.isArray(merged.hiddenIds) ? merged.hiddenIds : []),
+    hiddenHistory: [],
+    showAllHiddenChips: false,
+    hideMode: false,
     groups: Array.isArray(merged.groups) ? merged.groups : [],
     groupMode: false,
     pendingGroupIds: new Set(),
@@ -426,10 +430,14 @@ function renderGuideWorkspace() {
               }
             </button>
             <button type="button" class="btn btn-sm guide-btn-create-seq" id="guide-commit-group" ${d.groupMode ? "" : "hidden"} ${d.pendingGroupIds.size < 2 ? "disabled" : ""}>Criar Sequência${d.pendingGroupIds.size >= 2 ? ` (${d.pendingGroupIds.size}) ✓` : ""}</button>
+            <button type="button" class="btn ${d.hideMode ? "btn-primary" : "btn-ghost"} btn-sm" id="guide-toggle-hide-mode" title="Atalho rápido: segure Alt (Option) + clique em qualquer take para ocultá-lo">
+              ${d.hideMode ? "Ocultando Takes" : "Ocultar (Alt)"}
+            </button>
           </div>
         </div>
 
         <div class="guide-groups-bar" id="guide-groups-bar"></div>
+        <div class="guide-hidden-bar" id="guide-hidden-bar"></div>
         <div class="guide-takes-grid" id="guide-takes-grid"></div>
       </div>
 
@@ -584,6 +592,95 @@ function renderGuideWorkspace() {
   bindEditorActions();
 }
 
+function normalizeDraftGroups() {
+  if (!activeDraftState) return;
+  const hidden = activeDraftState.hiddenSet || new Set();
+  const takeOrder = new Map(activeDraftState.takes.map((t, i) => [t.id, i]));
+  activeDraftState.groups = (activeDraftState.groups || [])
+    .map((g, i) => ({
+      ...g,
+      id: g.id || `seq-init-${i}-${Date.now()}`,
+      takeIds: [...(g.takeIds || [])]
+        .filter((tid) => takeOrder.has(tid) && !hidden.has(tid))
+        .sort((a, b) => (takeOrder.get(a) ?? 0) - (takeOrder.get(b) ?? 0))
+    }))
+    .filter((g) => g.takeIds.length >= 2)
+    .sort((a, b) => (takeOrder.get(a.takeIds[0]) ?? 0) - (takeOrder.get(b.takeIds[0]) ?? 0));
+
+  activeDraftState.groups.forEach((g, idx) => {
+    const num = String(idx + 1).padStart(2, "0");
+    if (!g.label || /^SEQ\s+\d+$/i.test(g.label.trim())) {
+      g.label = `SEQ ${num}`;
+    }
+  });
+}
+
+function renderGuideTakesPreservingScroll(anchorTakeId) {
+  const gridEl = document.getElementById("guide-takes-grid");
+  let prevTop = null;
+  if (gridEl && anchorTakeId) {
+    const prevEl =
+      gridEl.querySelector(`[data-take-id="${CSS.escape(anchorTakeId)}"]`) ||
+      Array.from(gridEl.querySelectorAll("[data-group-take-ids]")).find((el) =>
+        (el.dataset.groupTakeIds || "").split(",").includes(anchorTakeId)
+      );
+    if (prevEl) {
+      prevTop = prevEl.getBoundingClientRect().top;
+    }
+  }
+
+  renderGuideTakes();
+
+  if (gridEl && anchorTakeId && prevTop !== null) {
+    const nextEl =
+      gridEl.querySelector(`[data-take-id="${CSS.escape(anchorTakeId)}"]`) ||
+      Array.from(gridEl.querySelectorAll("[data-group-take-ids]")).find((el) =>
+        (el.dataset.groupTakeIds || "").split(",").includes(anchorTakeId)
+      );
+    if (nextEl) {
+      const nextTop = nextEl.getBoundingClientRect().top;
+      const delta = nextTop - prevTop;
+      if (Math.abs(delta) > 2) {
+        window.scrollBy({ top: delta, behavior: "instant" });
+      }
+    }
+  }
+}
+
+function ungroupSequenceById(groupId) {
+  if (!activeDraftState || !groupId) return;
+  const idx = activeDraftState.groups.findIndex((g) => g.id === groupId);
+  if (idx < 0) return;
+  const removed = activeDraftState.groups[idx];
+  const anchorId = removed && removed.takeIds && removed.takeIds[0];
+  const removedLabel = (removed && removed.label) || "Sequência";
+  activeDraftState.groups.splice(idx, 1);
+  normalizeDraftGroups();
+  renderGuideTakesPreservingScroll(anchorId);
+  showToast(`${removedLabel} separada novamente em takes individuais.`);
+}
+
+function restoreHiddenTakes(takeIds) {
+  if (!activeDraftState || !Array.isArray(takeIds) || !takeIds.length) return;
+  const d = activeDraftState;
+  takeIds.forEach((tid) => d.hiddenSet.delete(tid));
+  d.hiddenHistory = (d.hiddenHistory || [])
+    .map((batch) => batch.filter((tid) => d.hiddenSet.has(tid)))
+    .filter((batch) => batch.length > 0);
+
+  // Anchor scroll to nearest currently visible take so the page doesn't jump
+  const gridEl = document.getElementById("guide-takes-grid");
+  let anchorId = null;
+  if (gridEl) {
+    const firstVisibleCard = Array.from(gridEl.querySelectorAll("[data-take-id]")).find((c) => {
+      const r = c.getBoundingClientRect();
+      return r.bottom > 90;
+    });
+    if (firstVisibleCard) anchorId = firstVisibleCard.dataset.takeId;
+  }
+  renderGuideTakesPreservingScroll(anchorId || takeIds[0]);
+}
+
 function commitPendingGroup() {
   if (!activeDraftState) return;
   const rawIds = Array.from(activeDraftState.pendingGroupIds);
@@ -594,26 +691,37 @@ function commitPendingGroup() {
   }
   // Keep takes in natural timeline order
   const takeOrder = new Map(activeDraftState.takes.map((t, i) => [t.id, i]));
-  const ids = rawIds.sort((a, b) => (takeOrder.get(a) ?? 0) - (takeOrder.get(b) ?? 0));
+  const ids = Array.from(new Set(rawIds)).sort((a, b) => (takeOrder.get(a) ?? 0) - (takeOrder.get(b) ?? 0));
 
   activeDraftState.groups.forEach((g) => {
     g.takeIds = g.takeIds.filter((tid) => !ids.includes(tid));
   });
   activeDraftState.groups = activeDraftState.groups.filter((g) => g.takeIds.length >= 2);
-  const num = String(activeDraftState.groups.length + 1).padStart(2, "0");
-  activeDraftState.groups.push({ id: `seq-${Date.now()}`, label: `SEQ ${num}`, takeIds: ids });
+  const newGroup = { id: `seq-${Date.now()}`, label: "", takeIds: ids };
+  activeDraftState.groups.push(newGroup);
+  normalizeDraftGroups();
   ids.forEach((tid) => activeDraftState.selectedSet.delete(tid));
   activeDraftState.pendingGroupIds.clear();
   activeDraftState.groupMode = false;
-  refreshGuideTakesStateUI();
-  showToast(`Sequência ${num} criada com ${ids.length} takes.`);
+  renderGuideTakesPreservingScroll(ids[0]);
+  showToast(`${newGroup.label} unificada em 1 bloco (${ids.length} takes em sequência).`);
 }
 
 let _cmdReleaseBound = false;
 function bindCmdGroupRelease() {
   if (_cmdReleaseBound) return;
   _cmdReleaseBound = true;
+  const syncAltVisualCue = (altPressed) => {
+    const gridEl = document.getElementById("guide-takes-grid");
+    if (!gridEl || !activeDraftState) return;
+    gridEl.classList.toggle("is-alt-hide-ready", Boolean(altPressed || activeDraftState.hideMode));
+  };
+  window.addEventListener("keydown", (e) => {
+    if (e.key === "Alt") syncAltVisualCue(true);
+  });
+  window.addEventListener("blur", () => syncAltVisualCue(false));
   window.addEventListener("keyup", (e) => {
+    if (e.key === "Alt") syncAltVisualCue(false);
     if (!activeDraftState || activeDraftState.groupMode) return;
     if (e.key === "Meta" || e.key === "Control") {
       if (activeDraftState.pendingGroupIds.size >= 2) {
@@ -633,6 +741,7 @@ function bindGuideToolbar() {
   const clearAllBtn = document.getElementById("guide-clear-all");
   const groupModeBtn = document.getElementById("guide-toggle-group-mode");
   const commitGroupBtn = document.getElementById("guide-commit-group");
+  const hideModeBtn = document.getElementById("guide-toggle-hide-mode");
   const mobileOpenBtn = document.getElementById("mobile-ficha-open");
   const mobileCloseBtn = document.getElementById("mobile-ficha-close");
   const mobilePublishBtn = document.getElementById("mobile-ficha-publish");
@@ -648,23 +757,41 @@ function bindGuideToolbar() {
   }
   if (selectAllBtn) {
     selectAllBtn.addEventListener("click", () => {
-      activeDraftState.takes.forEach((t) => activeDraftState.selectedSet.add(t.id));
+      activeDraftState.takes.forEach((t) => {
+        if (!getGroupForTake(t.id) && !activeDraftState.hiddenSet.has(t.id)) {
+          activeDraftState.selectedSet.add(t.id);
+        }
+      });
       refreshGuideTakesStateUI();
     });
   }
   if (clearAllBtn) {
     clearAllBtn.addEventListener("click", () => {
+      const hadStructuralChanges = activeDraftState.groups.length > 0;
       activeDraftState.selectedSet.clear();
       activeDraftState.groups = [];
       activeDraftState.pendingGroupIds.clear();
       activeDraftState.groupMode = false;
-      refreshGuideTakesStateUI();
+      activeDraftState.hideMode = false;
+      if (hadStructuralChanges) renderGuideTakes();
+      else refreshGuideTakesStateUI();
     });
   }
   if (groupModeBtn) {
     groupModeBtn.addEventListener("click", () => {
       activeDraftState.groupMode = !activeDraftState.groupMode;
+      if (activeDraftState.groupMode) activeDraftState.hideMode = false;
       if (!activeDraftState.groupMode) {
+        activeDraftState.pendingGroupIds.clear();
+      }
+      refreshGuideTakesStateUI();
+    });
+  }
+  if (hideModeBtn) {
+    hideModeBtn.addEventListener("click", () => {
+      activeDraftState.hideMode = !activeDraftState.hideMode;
+      if (activeDraftState.hideMode) {
+        activeDraftState.groupMode = false;
         activeDraftState.pendingGroupIds.clear();
       }
       refreshGuideTakesStateUI();
@@ -695,14 +822,20 @@ function refreshGuideTakesStateUI() {
   const gridEl = document.getElementById("guide-takes-grid");
   const statsEl = document.getElementById("guide-stats-text");
   const groupsBar = document.getElementById("guide-groups-bar");
+  const hiddenBar = document.getElementById("guide-hidden-bar");
   const groupModeBtn = document.getElementById("guide-toggle-group-mode");
   const commitGroupBtn = document.getElementById("guide-commit-group");
+  const hideModeBtn = document.getElementById("guide-toggle-hide-mode");
   if (!activeDraftState) return;
 
   const d = activeDraftState;
+  const hiddenCount = d.hiddenSet ? d.hiddenSet.size : 0;
   const groupedCount = d.groups.reduce((acc, g) => acc + g.takeIds.length, 0);
+  const visibleBlocksCount = Math.max(0, d.takes.length - hiddenCount - groupedCount + d.groups.length);
   if (statsEl) {
-    statsEl.innerHTML = `${d.takes.length} takes · ${d.selectedSet.size} sel. · ${d.groups.length} seq. (${groupedCount}) <span class="guide-desktop-hint" style="opacity:0.6;">· Segure ⌘/Ctrl + clique para agrupar</span>`;
+    const blocksNote = d.groups.length > 0 || hiddenCount > 0 ? ` (${visibleBlocksCount} na grade)` : "";
+    const hiddenNote = hiddenCount > 0 ? ` · ${hiddenCount} oculto${hiddenCount > 1 ? "s" : ""}` : "";
+    statsEl.innerHTML = `${d.takes.length} takes${blocksNote} · ${d.selectedSet.size} sel. · ${d.groups.length} seq. (${groupedCount})${hiddenNote} <span class="guide-desktop-hint" style="opacity:0.6;">· ⌘/Ctrl agrupa · Alt oculta</span>`;
   }
 
   if (groupModeBtn) {
@@ -720,29 +853,125 @@ function refreshGuideTakesStateUI() {
     commitGroupBtn.textContent = `Criar Sequência${d.pendingGroupIds.size >= 2 ? ` (${d.pendingGroupIds.size}) ✓` : ""}`;
   }
 
+  if (hideModeBtn) {
+    hideModeBtn.className = `btn ${d.hideMode ? "btn-primary" : "btn-ghost"} btn-sm`;
+    hideModeBtn.textContent = d.hideMode ? "Ocultando Takes" : "Ocultar (Alt)";
+  }
+
+  if (gridEl) {
+    gridEl.classList.toggle("is-alt-hide-ready", Boolean(d.hideMode));
+  }
+
   if (groupsBar) {
     groupsBar.innerHTML = d.groups
       .map(
-        (g, idx) => `
+        (g) => `
       <span class="guide-group-chip">
         <span>${escapeHtml(g.label)} (${g.takeIds.length} takes)</span>
-        <button type="button" data-ungroup="${idx}" title="Desfazer sequência">×</button>
+        <button type="button" data-ungroup-id="${escapeHtml(g.id)}" title="Desfazer sequência">×</button>
       </span>`
       )
       .join("");
 
-    groupsBar.querySelectorAll("[data-ungroup]").forEach((btn) => {
+    groupsBar.querySelectorAll("[data-ungroup-id]").forEach((btn) => {
       btn.addEventListener("click", () => {
-        const i = Number(btn.dataset.ungroup);
-        activeDraftState.groups.splice(i, 1);
-        refreshGuideTakesStateUI();
+        ungroupSequenceById(btn.dataset.ungroupId);
       });
     });
   }
 
+  if (hiddenBar) {
+    const hiddenTakes = d.takes.filter((t) => d.hiddenSet && d.hiddenSet.has(t.id));
+    if (!hiddenTakes.length) {
+      hiddenBar.innerHTML = "";
+    } else {
+      const MAX_COLLAPSED = 14;
+      const visibleChips = d.showAllHiddenChips ? hiddenTakes : hiddenTakes.slice(0, MAX_COLLAPSED);
+      const remainingCount = hiddenTakes.length - visibleChips.length;
+      const lastBatch = d.hiddenHistory && d.hiddenHistory.length ? d.hiddenHistory[d.hiddenHistory.length - 1] : null;
+
+      hiddenBar.innerHTML = `
+        <span class="guide-hidden-label">Ocultos (${hiddenTakes.length}):</span>
+        ${visibleChips
+          .map(
+            (t) => `
+          <button type="button" class="guide-hidden-chip" data-restore-take="${escapeHtml(t.id)}" title="${escapeHtml(`${t.title || ""} · ${t.timecode || ""} — Clique para restaurar`)}">
+            <span>#${escapeHtml(String(t.index || ""))}</span>
+            <span class="guide-hidden-chip-x">×</span>
+          </button>`
+          )
+          .join("")}
+        ${
+          remainingCount > 0
+            ? `<button type="button" class="guide-hidden-action" id="guide-hidden-expand">+${remainingCount} ver todos</button>`
+            : hiddenTakes.length > MAX_COLLAPSED && d.showAllHiddenChips
+              ? `<button type="button" class="guide-hidden-action" id="guide-hidden-expand">Recolher</button>`
+              : ""
+        }
+        ${
+          lastBatch && lastBatch.length
+            ? `<button type="button" class="guide-hidden-action" id="guide-hidden-undo-last" title="Restaurar último take ocultado">Desfazer último ↩</button>`
+            : ""
+        }
+        ${
+          hiddenTakes.length > 1
+            ? `<button type="button" class="guide-hidden-action" id="guide-hidden-restore-all">Mostrar todos</button>`
+            : ""
+        }
+      `;
+
+      hiddenBar.querySelectorAll("[data-restore-take]").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          const tid = btn.dataset.restoreTake;
+          const tk = d.takes.find((x) => x.id === tid);
+          restoreHiddenTakes([tid]);
+          showToast(`Take #${tk?.index || ""} restaurado na grade.`);
+        });
+      });
+
+      const expandBtn = document.getElementById("guide-hidden-expand");
+      if (expandBtn) {
+        expandBtn.addEventListener("click", () => {
+          d.showAllHiddenChips = !d.showAllHiddenChips;
+          refreshGuideTakesStateUI();
+        });
+      }
+
+      const undoLastBtn = document.getElementById("guide-hidden-undo-last");
+      if (undoLastBtn) {
+        undoLastBtn.addEventListener("click", () => {
+          const batch = d.hiddenHistory.pop();
+          if (batch && batch.length) {
+            restoreHiddenTakes(batch);
+            showToast("Último ocultamento desfeito.");
+          }
+        });
+      }
+
+      const restoreAllBtn = document.getElementById("guide-hidden-restore-all");
+      if (restoreAllBtn) {
+        restoreAllBtn.addEventListener("click", () => {
+          const allIds = Array.from(d.hiddenSet);
+          d.hiddenHistory = [];
+          restoreHiddenTakes(allIds);
+          showToast(`${allIds.length} takes restaurados na grade.`);
+        });
+      }
+    }
+  }
+
   if (!gridEl) return;
-  const takeIndexMap = new Map(d.takes.map((t) => [t.id, t.index || ""]));
   gridEl.querySelectorAll("[data-take-id]").forEach((card) => {
+    if (card.classList.contains("is-sequence-block")) {
+      const grpIds = (card.dataset.groupTakeIds || "").split(",").filter(Boolean);
+      const isPending = grpIds.length > 0 && grpIds.every((id) => d.pendingGroupIds.has(id));
+      card.classList.toggle("is-group-pending", isPending);
+      const titleEl = card.querySelector(".guide-seq-title");
+      if (titleEl) {
+        titleEl.textContent = card.dataset.seqLabel || "SEQ";
+      }
+      return;
+    }
     const tid = card.dataset.takeId;
     const grp = getGroupForTake(tid);
     const isSelected = d.selectedSet.has(tid);
@@ -750,17 +979,28 @@ function refreshGuideTakesStateUI() {
     card.classList.toggle("is-selected", isSelected);
     card.classList.toggle("is-grouped", Boolean(grp));
     card.classList.toggle("is-group-pending", isPending);
-    const badgeEl = card.querySelector(".guide-pill-check");
-    if (badgeEl) {
-      badgeEl.textContent = grp
-        ? grp.label
-        : isPending
-          ? "AGRUPAR"
-          : isSelected
-            ? "✓"
-            : `#${takeIndexMap.get(tid) ?? ""}`;
-    }
   });
+}
+
+function formatSequenceTakeRange(seqTakes) {
+  const nums = seqTakes.map((t) => Number(t.index)).filter((n) => Number.isFinite(n) && n > 0);
+  if (nums.length === seqTakes.length && nums.length >= 2) {
+    let contiguous = true;
+    for (let i = 1; i < nums.length; i++) {
+      if (nums[i] !== nums[i - 1] + 1) {
+        contiguous = false;
+        break;
+      }
+    }
+    if (contiguous) {
+      return `Takes #${nums[0]} → #${nums[nums.length - 1]}`;
+    }
+    if (nums.length <= 4) {
+      return `Takes ${nums.map((n) => `#${n}`).join(" + ")}`;
+    }
+    return `Takes #${nums[0]} … #${nums[nums.length - 1]} (${nums.length})`;
+  }
+  return `${seqTakes.length} takes combinados`;
 }
 
 function renderGuideTakes() {
@@ -768,7 +1008,7 @@ function renderGuideTakes() {
   if (!gridEl || !activeDraftState) return;
 
   const d = activeDraftState;
-  refreshGuideTakesStateUI();
+  normalizeDraftGroups();
 
   if (takeAutoplayObserver) {
     takeAutoplayObserver.disconnect();
@@ -780,46 +1020,106 @@ function renderGuideTakes() {
   }
 
   if (!d.takes.length) {
+    refreshGuideTakesStateUI();
     gridEl.innerHTML = `<div class="admin-empty-box"><p style="color:var(--fg-muted);font-size:0.88rem;">Nenhum take carregado neste projeto ainda. Os campos da ficha técnica ao lado podem ser editados normalmente.</p></div>`;
     return;
   }
 
   const cacheBust = d.createdAt ? `?v=${encodeURIComponent(d.createdAt)}` : "";
-  gridEl.innerHTML = d.takes
-    .map((take) => {
-      const grp = getGroupForTake(take.id);
+  const takesById = new Map(d.takes.map((t) => [t.id, t]));
+  const groupByTakeId = new Map();
+  d.groups.forEach((g, gIdx) => {
+    g.takeIds.forEach((tid) => groupByTakeId.set(tid, { group: g, groupIdx: gIdx }));
+  });
+
+  const renderedGroupIds = new Set();
+  const displayBlocks = [];
+  d.takes.forEach((take) => {
+    if (d.hiddenSet && d.hiddenSet.has(take.id)) {
+      return; // Hidden by user via Alt+click
+    }
+    const gEntry = groupByTakeId.get(take.id);
+    if (!gEntry) {
+      displayBlocks.push({ kind: "take", take });
+      return;
+    }
+    if (renderedGroupIds.has(gEntry.group.id)) {
+      return; // Collapsed into the unified Sequence Block!
+    }
+    renderedGroupIds.add(gEntry.group.id);
+    const seqTakes = gEntry.group.takeIds.map((tid) => takesById.get(tid)).filter(Boolean);
+    if (seqTakes.length >= 2) {
+      displayBlocks.push({
+        kind: "sequence",
+        group: gEntry.group,
+        takes: seqTakes
+      });
+    } else {
+      displayBlocks.push({ kind: "take", take });
+    }
+  });
+
+  gridEl.innerHTML = displayBlocks
+    .map((item) => {
+      if (item.kind === "sequence") {
+        const { group, takes: seqTakes } = item;
+        const firstTake = seqTakes[0];
+        const ratioParts = String(firstTake.aspect || "16 / 9").match(/(\d+(?:\.\d+)?)\s*\/\s*(\d+(?:\.\d+)?)/);
+        const isVert = ratioParts && Number(ratioParts[1]) < Number(ratioParts[2]);
+        const imgUrl = firstTake.image ? `${firstTake.image}${cacheBust}` : "";
+        const videoUrls = seqTakes.map((t) => (t.video ? `${t.video}${cacheBust}` : "")).filter(Boolean);
+        const grpIdsCsv = seqTakes.map((t) => t.id).join(",");
+        const isPending = seqTakes.every((t) => d.pendingGroupIds.has(t.id));
+        const segmentsHtml = seqTakes
+          .map((_, sIdx) => `<span class="guide-seq-seg ${sIdx === 0 ? "is-active" : ""}" data-seg-idx="${sIdx}"></span>`)
+          .join("");
+
+        return `
+        <article class="guide-take-card is-grouped is-sequence-block ${isVert ? "is-vertical" : ""} ${isPending ? "is-group-pending" : ""}" data-take-id="${escapeHtml(firstTake.id)}" data-group-id="${escapeHtml(group.id)}" data-group-take-ids="${escapeHtml(grpIdsCsv)}" data-seq-label="${escapeHtml(group.label)}" data-video-playlist="${escapeHtml(JSON.stringify(videoUrls))}">
+          <div class="guide-take-media">
+            <img src="${escapeHtml(imgUrl)}" alt="${escapeHtml(group.label)}" loading="lazy" />
+            <div class="guide-take-badge-top">
+              <span class="guide-seq-title">${escapeHtml(group.label)}</span>
+              <button type="button" class="guide-seq-ungroup-btn" data-ungroup-card="${escapeHtml(group.id)}" title="Separar sequência" aria-label="Separar sequência">×</button>
+            </div>
+            <div class="guide-seq-segments">${segmentsHtml}</div>
+          </div>
+        </article>`;
+      }
+
+      const { take } = item;
       const isSelected = d.selectedSet.has(take.id);
       const isPending = d.pendingGroupIds.has(take.id);
       const ratioParts = String(take.aspect || "16 / 9").match(/(\d+(?:\.\d+)?)\s*\/\s*(\d+(?:\.\d+)?)/);
       const isVert = ratioParts && Number(ratioParts[1]) < Number(ratioParts[2]);
-      const badgeLabel = grp ? grp.label : isPending ? "AGRUPAR" : isSelected ? "✓" : `#${take.index || ""}`;
       const imgUrl = take.image ? `${take.image}${cacheBust}` : "";
       const vidUrl = take.video ? `${take.video}${cacheBust}` : "";
 
       return `
-        <article class="guide-take-card ${isVert ? "is-vertical" : ""} ${isSelected ? "is-selected" : ""} ${grp ? "is-grouped" : ""} ${isPending ? "is-group-pending" : ""}" data-take-id="${escapeHtml(take.id)}" data-video-src="${escapeHtml(vidUrl)}">
+        <article class="guide-take-card ${isVert ? "is-vertical" : ""} ${isSelected ? "is-selected" : ""} ${isPending ? "is-group-pending" : ""}" data-take-id="${escapeHtml(take.id)}" data-video-src="${escapeHtml(vidUrl)}">
           <div class="guide-take-media">
-            <img src="${escapeHtml(imgUrl)}" alt="${escapeHtml(take.title)}" loading="lazy" />
+            <img src="${escapeHtml(imgUrl)}" alt="" loading="lazy" />
             <div class="guide-take-badge-top">
-              <span class="guide-pill guide-pill-check">${escapeHtml(badgeLabel)}</span>
+              <span class="guide-select-check" aria-hidden="true">✓</span>
             </div>
-            ${vidUrl ? `<button type="button" class="guide-preview-btn" data-preview-video="${escapeHtml(vidUrl)}" title="Pré-visualizar vídeo">▶</button>` : ""}
-          </div>
-          <div class="guide-take-meta">
-            <div class="guide-take-title" title="${escapeHtml(take.title)}">${escapeHtml(take.title)}</div>
-            <div class="guide-take-tc">${escapeHtml(take.timecode || "")}</div>
           </div>
         </article>`;
     })
     .join("");
+
+  refreshGuideTakesStateUI();
 
   const cachedVideoCards = new Set();
 
   const unloadTakePreview = (card) => {
     const mediaEl = card.querySelector(".guide-take-media");
     const btn = card.querySelector("[data-preview-video]");
-    const vid = mediaEl && mediaEl.querySelector("video");
     cachedVideoCards.delete(card);
+    if (card._seqPlayer) {
+      card._seqPlayer.destroy();
+      card._seqPlayer = null;
+    }
+    const vid = mediaEl && mediaEl.querySelector("video");
     if (vid) {
       try {
         vid.pause();
@@ -834,6 +1134,11 @@ function renderGuideTakes() {
   const pauseTakePreview = (card) => {
     const mediaEl = card.querySelector(".guide-take-media");
     const btn = card.querySelector("[data-preview-video]");
+    if (card._seqPlayer) {
+      card._seqPlayer.pause();
+      if (btn) btn.textContent = "▶";
+      return;
+    }
     const vid = mediaEl && mediaEl.querySelector("video");
     if (vid && !vid.paused) {
       try {
@@ -841,6 +1146,12 @@ function renderGuideTakes() {
       } catch (_) {}
     }
     if (btn) btn.textContent = "▶";
+  };
+
+  const isCardPreviewPlaying = (card) => {
+    if (card._seqPlayer) return card._seqPlayer.isPlaying();
+    const vid = card.querySelector(".guide-take-media video");
+    return Boolean(vid && !vid.paused);
   };
 
   const evictExcessWarmCache = () => {
@@ -858,14 +1169,196 @@ function renderGuideTakes() {
     const toEvict = cachedVideoCards.size - maxWarmCached;
     for (let i = 0; i < toEvict && i < sorted.length; i++) {
       const target = sorted[i].card;
-      const vid = target.querySelector(".guide-take-media video");
-      if (!vid || vid.paused) {
+      if (!isCardPreviewPlaying(target)) {
         unloadTakePreview(target);
       }
     }
   };
 
+  const startSequenceBlockPreview = (card, restartFromZero = false) => {
+    const mediaEl = card.querySelector(".guide-take-media");
+    const btn = card.querySelector("[data-preview-video]");
+    if (!mediaEl) return;
+
+    if (card._seqPlayer) {
+      cachedVideoCards.add(card);
+      if (restartFromZero) card._seqPlayer.restart();
+      else card._seqPlayer.resume();
+      if (btn) btn.textContent = "■";
+      return;
+    }
+
+    let urls = [];
+    let nums = [];
+    try {
+      urls = JSON.parse(card.dataset.videoPlaylist || "[]");
+      nums = JSON.parse(card.dataset.takeNums || "[]");
+    } catch (_) {}
+    if (!urls.length) return;
+
+    const stepPill = card.querySelector("[data-seq-step]");
+    const segEls = Array.from(card.querySelectorAll(".guide-seq-seg"));
+    const wrap = document.createElement("div");
+    wrap.className = "guide-seq-player";
+
+    const makeSlot = () => {
+      const v = document.createElement("video");
+      v.className = "guide-seq-video";
+      v.preload = "auto";
+      v.loop = urls.length === 1;
+      v.muted = true;
+      v.defaultMuted = true;
+      v.playsInline = true;
+      v.setAttribute("muted", "");
+      v.setAttribute("playsinline", "");
+      v.setAttribute("webkit-playsinline", "");
+      if (urls.length === 1) v.setAttribute("loop", "");
+      return v;
+    };
+
+    const slotA = makeSlot();
+    const slotB = makeSlot();
+    wrap.appendChild(slotA);
+    wrap.appendChild(slotB);
+    mediaEl.appendChild(wrap);
+
+    let curIdx = 0;
+    let activeSlot = slotA;
+    let standbySlot = slotB;
+    let paused = false;
+    let destroyed = false;
+
+    const updateStepUI = (idx) => {
+      if (stepPill) {
+        stepPill.textContent = `${idx + 1}/${urls.length}${nums[idx] ? ` · ${nums[idx]}` : ""}`;
+      }
+      segEls.forEach((el, sIdx) => {
+        el.classList.toggle("is-active", sIdx === idx);
+      });
+    };
+
+    const loadSlot = (slot, url) => {
+      if (!url || destroyed) return;
+      if (slot.dataset.loadedSrc === url) {
+        try {
+          slot.pause();
+          slot.currentTime = 0;
+        } catch (_) {}
+        return;
+      }
+      slot.dataset.loadedSrc = url;
+      slot.src = url;
+      slot.load();
+    };
+
+    const advance = () => {
+      if (destroyed || paused || urls.length <= 1) return;
+      const nextIdx = (curIdx + 1) % urls.length;
+      const nextUrl = urls[nextIdx];
+      if (standbySlot.dataset.loadedSrc !== nextUrl) {
+        loadSlot(standbySlot, nextUrl);
+      } else {
+        try {
+          standbySlot.currentTime = 0;
+        } catch (_) {}
+      }
+
+      standbySlot.classList.add("is-active");
+      activeSlot.classList.remove("is-active");
+      try {
+        activeSlot.pause();
+      } catch (_) {}
+
+      const prevSlot = activeSlot;
+      activeSlot = standbySlot;
+      standbySlot = prevSlot;
+      curIdx = nextIdx;
+      updateStepUI(curIdx);
+
+      const p = activeSlot.play();
+      if (p && typeof p.catch === "function") p.catch(() => {});
+
+      const preloadIdx = (curIdx + 1) % urls.length;
+      loadSlot(standbySlot, urls[preloadIdx]);
+    };
+
+    [slotA, slotB].forEach((slot) => {
+      slot.addEventListener("ended", () => {
+        if (slot === activeSlot) advance();
+      });
+      slot.addEventListener("error", () => {
+        if (slot === activeSlot && urls.length > 1) {
+          setTimeout(advance, 120);
+        }
+      });
+      slot.addEventListener("playing", () => {
+        if (slot === activeSlot && btn) btn.textContent = "■";
+      });
+    });
+
+    loadSlot(activeSlot, urls[0]);
+    activeSlot.classList.add("is-active");
+    if (urls.length > 1) {
+      loadSlot(standbySlot, urls[1]);
+    }
+    updateStepUI(0);
+
+    const playActive = () => {
+      const p = activeSlot.play();
+      if (p && typeof p.catch === "function") p.catch(() => {});
+    };
+
+    card._seqPlayer = {
+      pause() {
+        paused = true;
+        try {
+          activeSlot.pause();
+          standbySlot.pause();
+        } catch (_) {}
+      },
+      resume() {
+        if (destroyed) return;
+        paused = false;
+        if (activeSlot.paused) playActive();
+      },
+      restart() {
+        if (destroyed) return;
+        paused = false;
+        curIdx = 0;
+        loadSlot(activeSlot, urls[0]);
+        activeSlot.classList.add("is-active");
+        standbySlot.classList.remove("is-active");
+        if (urls.length > 1) loadSlot(standbySlot, urls[1]);
+        updateStepUI(0);
+        playActive();
+      },
+      isPlaying() {
+        return !destroyed && !paused && !activeSlot.paused;
+      },
+      destroy() {
+        destroyed = true;
+        paused = true;
+        [slotA, slotB].forEach((s) => {
+          try {
+            s.pause();
+            s.removeAttribute("src");
+            s.load();
+          } catch (_) {}
+        });
+        wrap.remove();
+      }
+    };
+
+    cachedVideoCards.add(card);
+    playActive();
+    evictExcessWarmCache();
+  };
+
   const startTakeHoverPreview = (card) => {
+    if (card.classList.contains("is-sequence-block")) {
+      startSequenceBlockPreview(card, false);
+      return;
+    }
     const src = card.dataset.videoSrc;
     const mediaEl = card.querySelector(".guide-take-media");
     const btn = card.querySelector("[data-preview-video]");
@@ -978,6 +1471,37 @@ function renderGuideTakes() {
     };
   }
 
+  gridEl.querySelectorAll("[data-ungroup-card]").forEach((btn) => {
+    btn.addEventListener("click", (e) => {
+      e.stopPropagation();
+      ungroupSequenceById(btn.dataset.ungroupCard);
+    });
+  });
+
+  const surgicallyHideCard = (card, takeIdsToHide) => {
+    if (!takeIdsToHide.length) return;
+    takeIdsToHide.forEach((id) => {
+      d.hiddenSet.add(id);
+      d.selectedSet.delete(id);
+      d.pendingGroupIds.delete(id);
+    });
+    d.hiddenHistory.push([...takeIdsToHide]);
+    if (takeAutoplayObserver) {
+      takeAutoplayObserver.unobserve(card);
+    }
+    unloadTakePreview(card);
+    card.remove();
+    normalizeDraftGroups();
+    // Update seq-label attributes on any remaining sequence blocks after re-numbering
+    const groupMap = new Map(d.groups.map((g) => [g.id, g]));
+    gridEl.querySelectorAll(".is-sequence-block[data-group-id]").forEach((seqCard) => {
+      const grp = groupMap.get(seqCard.dataset.groupId);
+      if (grp) seqCard.dataset.seqLabel = grp.label;
+    });
+    refreshGuideTakesStateUI();
+    window.dispatchEvent(new Event("scroll"));
+  };
+
   gridEl.querySelectorAll("[data-take-id]").forEach((card) => {
     if (takeAutoplayObserver) {
       takeAutoplayObserver.observe(card);
@@ -987,16 +1511,43 @@ function renderGuideTakes() {
       card.addEventListener("mouseleave", () => pauseTakePreview(card));
     }
     card.addEventListener("click", (e) => {
-      if (e.target.closest("[data-preview-video]")) return;
+      if (e.target.closest("[data-preview-video]") || e.target.closest("[data-ungroup-card]")) return;
+
+      const isHideTrigger = e.altKey || d.hideMode;
+
+      if (card.classList.contains("is-sequence-block")) {
+        const grpIds = (card.dataset.groupTakeIds || "").split(",").filter(Boolean);
+        if (isHideTrigger) {
+          e.preventDefault();
+          const gid = card.dataset.groupId;
+          d.groups = d.groups.filter((g) => g.id !== gid);
+          surgicallyHideCard(card, grpIds);
+          return;
+        }
+        if (e.metaKey || e.ctrlKey || d.groupMode) {
+          const allInPending = grpIds.length > 0 && grpIds.every((id) => d.pendingGroupIds.has(id));
+          grpIds.forEach((id) => {
+            if (allInPending) d.pendingGroupIds.delete(id);
+            else d.pendingGroupIds.add(id);
+          });
+          refreshGuideTakesStateUI();
+          return;
+        }
+        // Normal click on a Sequence Block restarts its live stitched preview from take 1
+        startSequenceBlockPreview(card, true);
+        return;
+      }
+
       const tid = card.dataset.takeId;
+      if (isHideTrigger) {
+        e.preventDefault();
+        surgicallyHideCard(card, [tid]);
+        return;
+      }
       if (e.metaKey || e.ctrlKey || d.groupMode) {
         if (d.pendingGroupIds.has(tid)) d.pendingGroupIds.delete(tid);
         else d.pendingGroupIds.add(tid);
         refreshGuideTakesStateUI();
-        return;
-      }
-      if (getGroupForTake(tid)) {
-        showToast("Este take já pertence a uma sequência. Clique no × acima para separar.");
         return;
       }
       if (d.selectedSet.has(tid)) d.selectedSet.delete(tid);
@@ -1010,8 +1561,7 @@ function renderGuideTakes() {
       e.stopPropagation();
       const card = btn.closest("[data-take-id]");
       if (!card) return;
-      const vid = card.querySelector(".guide-take-media video");
-      if (vid && !vid.paused) {
+      if (isCardPreviewPlaying(card)) {
         pauseTakePreview(card);
       } else {
         startTakeHoverPreview(card);
@@ -1148,7 +1698,12 @@ function bindEditorActions() {
       const toStore = {
         ...activeDraftState,
         selectedIds: Array.from(activeDraftState.selectedSet),
+        hiddenIds: Array.from(activeDraftState.hiddenSet || []),
         selectedSet: undefined,
+        hiddenSet: undefined,
+        hiddenHistory: undefined,
+        showAllHiddenChips: undefined,
+        hideMode: undefined,
         pendingGroupIds: undefined
       };
       localStorage.setItem(STORAGE_KEY_PREFIX + activeDraftState.id, JSON.stringify(toStore));
