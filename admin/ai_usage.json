@@ -1,14 +1,23 @@
 {
-  "updatedAt": "2026-12-12T17:22:46.337281+00:00",
+  "updatedAt": "2026-12-12T22:26:50.249930+00:00",
   "currency": "USD",
   "usdToBrl": 5.8,
   "monthlyBudgetUsd": 10.0,
   "model": "gemini-3.5-flash-lite",
-  "totalRequests": 18,
-  "totalInputTokens": 3795,
-  "totalOutputTokens": 2381,
-  "totalCostUsd": 0.001997,
+  "totalRequests": 19,
+  "totalInputTokens": 3990,
+  "totalOutputTokens": 2488,
+  "totalCostUsd": 0.00209,
   "entries": [
+    {
+      "date": "2026-12-12",
+      "project": "junior castro 2021",
+      "model": "gemini-3.5-flash-lite",
+      "inputTokens": 195,
+      "outputTokens": 107,
+      "tokens": 302,
+      "costUsd": 9.3e-05
+    },
     {
       "date": "2026-12-12",
       "project": "jayro",
