@@ -1,14 +1,41 @@
 {
-  "updatedAt": "2026-12-07T00:28:38.062665+00:00",
+  "updatedAt": "2026-12-12T17:22:46.337281+00:00",
   "currency": "USD",
   "usdToBrl": 5.8,
   "monthlyBudgetUsd": 10.0,
   "model": "gemini-3.5-flash-lite",
-  "totalRequests": 15,
-  "totalInputTokens": 3225,
-  "totalOutputTokens": 2086,
-  "totalCostUsd": 0.001734,
+  "totalRequests": 18,
+  "totalInputTokens": 3795,
+  "totalOutputTokens": 2381,
+  "totalCostUsd": 0.001997,
   "entries": [
+    {
+      "date": "2026-12-12",
+      "project": "jayro",
+      "model": "gemini-3.5-flash-lite",
+      "inputTokens": 189,
+      "outputTokens": 102,
+      "tokens": 291,
+      "costUsd": 9e-05
+    },
+    {
+      "date": "2026-12-12",
+      "project": "festival hibrido",
+      "model": "gemini-3.5-flash-lite",
+      "inputTokens": 191,
+      "outputTokens": 95,
+      "tokens": 286,
+      "costUsd": 8.6e-05
+    },
+    {
+      "date": "2026-12-12",
+      "project": "casa malibu",
+      "model": "gemini-3.5-flash-lite",
+      "inputTokens": 190,
+      "outputTokens": 98,
+      "tokens": 288,
+      "costUsd": 8.7e-05
+    },
     {
       "date": "2026-12-07",
       "project": "sessão a2",
