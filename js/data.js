@@ -204,6 +204,51 @@ window.AWA_NEWS = [
 
 window.AWA_PROJECTS = [
   {
+    "id": "junior-castro-2024",
+    "title": "Junior Castro - ViraDONNA 2023/2024",
+    "category": "Publicidade",
+    "categories": [
+      "Publicidade"
+    ],
+    "year": "2023",
+    "client": "Junior Castro",
+    "aspectRatio": "9:16 (1080×1920)",
+    "camera": "Sony a6500",
+    "lenses": "Newyi 25mm f1.8, Sony FE 50mm f1.8, Makinon 135mm f2.8, Rokinon 7mm f3.5",
+    "format": "Full HD / 4K · Cor",
+    "status": "Publicado",
+    "hidden": false,
+    "youtubeUrl": "",
+    "logline": "Virada de Ano 2023-2024 com Junior Castro na Donna, pela Unne Cambury.",
+    "synopsis": "",
+    "directorNote": "",
+    "coverImage": "assets/shots/junior_castro_2024/01_junior_castro_2024.jpg",
+    "coverVideo": "assets/videos/junior_castro_2024/01_junior_castro_2024.mp4",
+    "credits": [
+      {
+        "role": "Filmmaker",
+        "name": "Vitor Gonc"
+      },
+      {
+        "role": "Voz e Violão",
+        "name": "Junior Castro"
+      },
+      {
+        "role": "Bateria",
+        "name": "Vitor Braga"
+      },
+      {
+        "role": "Contrabaixo",
+        "name": "Evandro Andrade"
+      },
+      {
+        "role": "Roadie",
+        "name": "Binho Araújo"
+      }
+    ],
+    "duration": "15 Takes & Sequências"
+  },
+  {
     "id": "junior-castro-2021",
     "title": "Júnior Castro - Santo Gole",
     "category": "Show Ao Vivo",
@@ -48362,6 +48407,486 @@ window.AWA_SHOTS = [
       "vitor braga",
       "evandro andrade",
       "vitor gonc"
+    ]
+  },
+  {
+    "id": "junior-castro-2024-01",
+    "projectId": "junior-castro-2024",
+    "title": "Junior Castro - ViraDONNA 2023/2024",
+    "timecode": "00:00:00:00",
+    "category": "Publicidade",
+    "categories": [
+      "Publicidade"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "Newyi 25mm f1.8, Sony FE 50mm f1.8, Makinon 135mm f2.8, Rokinon 7mm f3.5",
+    "camera": "Sony a6500",
+    "cor": "Colorido",
+    "image": "assets/shots/junior_castro_2024/01_junior_castro_2024.jpg",
+    "video": "assets/videos/junior_castro_2024/01_junior_castro_2024.mp4",
+    "aspect": "1080 / 1920",
+    "popularity": 90,
+    "addedOrder": 2004,
+    "youtubeUrl": "",
+    "notes": "Virada de Ano 2023-2024 com Junior Castro na Donna, pela Unne Cambury.",
+    "tags": [
+      "publicidade",
+      "junior castro - viradonna 2023/2024",
+      "junior castro",
+      "vitor gonc",
+      "vitor braga",
+      "evandro andrade",
+      "binho araújo"
+    ]
+  },
+  {
+    "id": "junior-castro-2024-02",
+    "projectId": "junior-castro-2024",
+    "title": "Junior Castro - ViraDONNA 2023/2024",
+    "timecode": "00:00:08:00",
+    "category": "Publicidade",
+    "categories": [
+      "Publicidade"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "Newyi 25mm f1.8, Sony FE 50mm f1.8, Makinon 135mm f2.8, Rokinon 7mm f3.5",
+    "camera": "Sony a6500",
+    "cor": "Colorido",
+    "image": "assets/shots/junior_castro_2024/02_junior_castro_2024.jpg",
+    "video": "assets/videos/junior_castro_2024/02_junior_castro_2024.mp4",
+    "aspect": "1080 / 1920",
+    "popularity": 90,
+    "addedOrder": 2005,
+    "youtubeUrl": "",
+    "notes": "Virada de Ano 2023-2024 com Junior Castro na Donna, pela Unne Cambury.",
+    "tags": [
+      "publicidade",
+      "junior castro - viradonna 2023/2024",
+      "junior castro",
+      "vitor gonc",
+      "vitor braga",
+      "evandro andrade",
+      "binho araújo"
+    ]
+  },
+  {
+    "id": "junior-castro-2024-03",
+    "projectId": "junior-castro-2024",
+    "title": "Junior Castro - ViraDONNA 2023/2024",
+    "timecode": "00:00:13:00",
+    "category": "Publicidade",
+    "categories": [
+      "Publicidade"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "Newyi 25mm f1.8, Sony FE 50mm f1.8, Makinon 135mm f2.8, Rokinon 7mm f3.5",
+    "camera": "Sony a6500",
+    "cor": "Colorido",
+    "image": "assets/shots/junior_castro_2024/03_junior_castro_2024.jpg",
+    "video": "assets/videos/junior_castro_2024/03_junior_castro_2024.mp4",
+    "aspect": "1080 / 1920",
+    "popularity": 90,
+    "addedOrder": 2006,
+    "youtubeUrl": "",
+    "notes": "Virada de Ano 2023-2024 com Junior Castro na Donna, pela Unne Cambury.",
+    "tags": [
+      "publicidade",
+      "junior castro - viradonna 2023/2024",
+      "junior castro",
+      "vitor gonc",
+      "vitor braga",
+      "evandro andrade",
+      "binho araújo"
+    ]
+  },
+  {
+    "id": "junior-castro-2024-04",
+    "projectId": "junior-castro-2024",
+    "title": "Junior Castro - ViraDONNA 2023/2024",
+    "timecode": "00:00:16:00",
+    "category": "Publicidade",
+    "categories": [
+      "Publicidade"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "Newyi 25mm f1.8, Sony FE 50mm f1.8, Makinon 135mm f2.8, Rokinon 7mm f3.5",
+    "camera": "Sony a6500",
+    "cor": "Colorido",
+    "image": "assets/shots/junior_castro_2024/04_junior_castro_2024.jpg",
+    "video": "assets/videos/junior_castro_2024/04_junior_castro_2024.mp4",
+    "aspect": "1080 / 1920",
+    "popularity": 90,
+    "addedOrder": 2007,
+    "youtubeUrl": "",
+    "notes": "Virada de Ano 2023-2024 com Junior Castro na Donna, pela Unne Cambury.",
+    "tags": [
+      "publicidade",
+      "junior castro - viradonna 2023/2024",
+      "junior castro",
+      "vitor gonc",
+      "vitor braga",
+      "evandro andrade",
+      "binho araújo"
+    ]
+  },
+  {
+    "id": "junior-castro-2024-05",
+    "projectId": "junior-castro-2024",
+    "title": "Junior Castro - ViraDONNA 2023/2024",
+    "timecode": "00:00:25:00",
+    "category": "Publicidade",
+    "categories": [
+      "Publicidade"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "Newyi 25mm f1.8, Sony FE 50mm f1.8, Makinon 135mm f2.8, Rokinon 7mm f3.5",
+    "camera": "Sony a6500",
+    "cor": "Colorido",
+    "image": "assets/shots/junior_castro_2024/05_junior_castro_2024.jpg",
+    "video": "assets/videos/junior_castro_2024/05_junior_castro_2024.mp4",
+    "aspect": "1080 / 1920",
+    "popularity": 90,
+    "addedOrder": 2008,
+    "youtubeUrl": "",
+    "notes": "Virada de Ano 2023-2024 com Junior Castro na Donna, pela Unne Cambury.",
+    "tags": [
+      "publicidade",
+      "junior castro - viradonna 2023/2024",
+      "junior castro",
+      "vitor gonc",
+      "vitor braga",
+      "evandro andrade",
+      "binho araújo"
+    ]
+  },
+  {
+    "id": "junior-castro-2024-06",
+    "projectId": "junior-castro-2024",
+    "title": "Junior Castro - ViraDONNA 2023/2024",
+    "timecode": "00:00:27:00",
+    "category": "Publicidade",
+    "categories": [
+      "Publicidade"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "Newyi 25mm f1.8, Sony FE 50mm f1.8, Makinon 135mm f2.8, Rokinon 7mm f3.5",
+    "camera": "Sony a6500",
+    "cor": "Colorido",
+    "image": "assets/shots/junior_castro_2024/06_junior_castro_2024.jpg",
+    "video": "assets/videos/junior_castro_2024/06_junior_castro_2024.mp4",
+    "aspect": "1080 / 1920",
+    "popularity": 90,
+    "addedOrder": 2009,
+    "youtubeUrl": "",
+    "notes": "Virada de Ano 2023-2024 com Junior Castro na Donna, pela Unne Cambury.",
+    "tags": [
+      "publicidade",
+      "junior castro - viradonna 2023/2024",
+      "junior castro",
+      "vitor gonc",
+      "vitor braga",
+      "evandro andrade",
+      "binho araújo"
+    ]
+  },
+  {
+    "id": "junior-castro-2024-07",
+    "projectId": "junior-castro-2024",
+    "title": "Junior Castro - ViraDONNA 2023/2024",
+    "timecode": "00:00:32:00",
+    "category": "Publicidade",
+    "categories": [
+      "Publicidade"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "Newyi 25mm f1.8, Sony FE 50mm f1.8, Makinon 135mm f2.8, Rokinon 7mm f3.5",
+    "camera": "Sony a6500",
+    "cor": "Colorido",
+    "image": "assets/shots/junior_castro_2024/07_junior_castro_2024.jpg",
+    "video": "assets/videos/junior_castro_2024/07_junior_castro_2024.mp4",
+    "aspect": "1080 / 1920",
+    "popularity": 90,
+    "addedOrder": 2010,
+    "youtubeUrl": "",
+    "notes": "Virada de Ano 2023-2024 com Junior Castro na Donna, pela Unne Cambury.",
+    "tags": [
+      "publicidade",
+      "junior castro - viradonna 2023/2024",
+      "junior castro",
+      "vitor gonc",
+      "vitor braga",
+      "evandro andrade",
+      "binho araújo"
+    ]
+  },
+  {
+    "id": "junior-castro-2024-08",
+    "projectId": "junior-castro-2024",
+    "title": "Junior Castro - ViraDONNA 2023/2024",
+    "timecode": "00:00:37:00",
+    "category": "Publicidade",
+    "categories": [
+      "Publicidade"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "Newyi 25mm f1.8, Sony FE 50mm f1.8, Makinon 135mm f2.8, Rokinon 7mm f3.5",
+    "camera": "Sony a6500",
+    "cor": "Colorido",
+    "image": "assets/shots/junior_castro_2024/08_junior_castro_2024.jpg",
+    "video": "assets/videos/junior_castro_2024/08_junior_castro_2024.mp4",
+    "aspect": "1080 / 1920",
+    "popularity": 90,
+    "addedOrder": 2011,
+    "youtubeUrl": "",
+    "notes": "Virada de Ano 2023-2024 com Junior Castro na Donna, pela Unne Cambury.",
+    "tags": [
+      "publicidade",
+      "junior castro - viradonna 2023/2024",
+      "junior castro",
+      "vitor gonc",
+      "vitor braga",
+      "evandro andrade",
+      "binho araújo"
+    ]
+  },
+  {
+    "id": "junior-castro-2024-09",
+    "projectId": "junior-castro-2024",
+    "title": "Junior Castro - ViraDONNA 2023/2024",
+    "timecode": "00:00:39:00",
+    "category": "Publicidade",
+    "categories": [
+      "Publicidade"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "Newyi 25mm f1.8, Sony FE 50mm f1.8, Makinon 135mm f2.8, Rokinon 7mm f3.5",
+    "camera": "Sony a6500",
+    "cor": "Colorido",
+    "image": "assets/shots/junior_castro_2024/09_junior_castro_2024.jpg",
+    "video": "assets/videos/junior_castro_2024/09_junior_castro_2024.mp4",
+    "aspect": "1080 / 1920",
+    "popularity": 90,
+    "addedOrder": 2012,
+    "youtubeUrl": "",
+    "notes": "Virada de Ano 2023-2024 com Junior Castro na Donna, pela Unne Cambury.",
+    "tags": [
+      "publicidade",
+      "junior castro - viradonna 2023/2024",
+      "junior castro",
+      "vitor gonc",
+      "vitor braga",
+      "evandro andrade",
+      "binho araújo"
+    ]
+  },
+  {
+    "id": "junior-castro-2024-10",
+    "projectId": "junior-castro-2024",
+    "title": "Junior Castro - ViraDONNA 2023/2024",
+    "timecode": "00:00:46:00",
+    "category": "Publicidade",
+    "categories": [
+      "Publicidade"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "Newyi 25mm f1.8, Sony FE 50mm f1.8, Makinon 135mm f2.8, Rokinon 7mm f3.5",
+    "camera": "Sony a6500",
+    "cor": "Colorido",
+    "image": "assets/shots/junior_castro_2024/10_junior_castro_2024.jpg",
+    "video": "assets/videos/junior_castro_2024/10_junior_castro_2024.mp4",
+    "aspect": "1080 / 1920",
+    "popularity": 90,
+    "addedOrder": 2013,
+    "youtubeUrl": "",
+    "notes": "Virada de Ano 2023-2024 com Junior Castro na Donna, pela Unne Cambury.",
+    "tags": [
+      "publicidade",
+      "junior castro - viradonna 2023/2024",
+      "junior castro",
+      "vitor gonc",
+      "vitor braga",
+      "evandro andrade",
+      "binho araújo"
+    ]
+  },
+  {
+    "id": "junior-castro-2024-11",
+    "projectId": "junior-castro-2024",
+    "title": "Junior Castro - ViraDONNA 2023/2024",
+    "timecode": "00:00:50:00",
+    "category": "Publicidade",
+    "categories": [
+      "Publicidade"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "Newyi 25mm f1.8, Sony FE 50mm f1.8, Makinon 135mm f2.8, Rokinon 7mm f3.5",
+    "camera": "Sony a6500",
+    "cor": "Colorido",
+    "image": "assets/shots/junior_castro_2024/11_junior_castro_2024.jpg",
+    "video": "assets/videos/junior_castro_2024/11_junior_castro_2024.mp4",
+    "aspect": "1080 / 1920",
+    "popularity": 90,
+    "addedOrder": 2014,
+    "youtubeUrl": "",
+    "notes": "Virada de Ano 2023-2024 com Junior Castro na Donna, pela Unne Cambury.",
+    "tags": [
+      "publicidade",
+      "junior castro - viradonna 2023/2024",
+      "junior castro",
+      "vitor gonc",
+      "vitor braga",
+      "evandro andrade",
+      "binho araújo"
+    ]
+  },
+  {
+    "id": "junior-castro-2024-12",
+    "projectId": "junior-castro-2024",
+    "title": "Junior Castro - ViraDONNA 2023/2024",
+    "timecode": "00:00:53:00",
+    "category": "Publicidade",
+    "categories": [
+      "Publicidade"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "Newyi 25mm f1.8, Sony FE 50mm f1.8, Makinon 135mm f2.8, Rokinon 7mm f3.5",
+    "camera": "Sony a6500",
+    "cor": "Colorido",
+    "image": "assets/shots/junior_castro_2024/12_junior_castro_2024.jpg",
+    "video": "assets/videos/junior_castro_2024/12_junior_castro_2024.mp4",
+    "aspect": "1080 / 1920",
+    "popularity": 90,
+    "addedOrder": 2015,
+    "youtubeUrl": "",
+    "notes": "Virada de Ano 2023-2024 com Junior Castro na Donna, pela Unne Cambury.",
+    "tags": [
+      "publicidade",
+      "junior castro - viradonna 2023/2024",
+      "junior castro",
+      "vitor gonc",
+      "vitor braga",
+      "evandro andrade",
+      "binho araújo"
+    ]
+  },
+  {
+    "id": "junior-castro-2024-13",
+    "projectId": "junior-castro-2024",
+    "title": "Junior Castro - ViraDONNA 2023/2024",
+    "timecode": "00:00:58:00",
+    "category": "Publicidade",
+    "categories": [
+      "Publicidade"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "Newyi 25mm f1.8, Sony FE 50mm f1.8, Makinon 135mm f2.8, Rokinon 7mm f3.5",
+    "camera": "Sony a6500",
+    "cor": "Colorido",
+    "image": "assets/shots/junior_castro_2024/13_junior_castro_2024.jpg",
+    "video": "assets/videos/junior_castro_2024/13_junior_castro_2024.mp4",
+    "aspect": "1080 / 1920",
+    "popularity": 90,
+    "addedOrder": 2016,
+    "youtubeUrl": "",
+    "notes": "Virada de Ano 2023-2024 com Junior Castro na Donna, pela Unne Cambury.",
+    "tags": [
+      "publicidade",
+      "junior castro - viradonna 2023/2024",
+      "junior castro",
+      "vitor gonc",
+      "vitor braga",
+      "evandro andrade",
+      "binho araújo"
+    ]
+  },
+  {
+    "id": "junior-castro-2024-14",
+    "projectId": "junior-castro-2024",
+    "title": "Junior Castro - ViraDONNA 2023/2024",
+    "timecode": "00:01:13:00",
+    "category": "Publicidade",
+    "categories": [
+      "Publicidade"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "Newyi 25mm f1.8, Sony FE 50mm f1.8, Makinon 135mm f2.8, Rokinon 7mm f3.5",
+    "camera": "Sony a6500",
+    "cor": "Colorido",
+    "image": "assets/shots/junior_castro_2024/14_junior_castro_2024.jpg",
+    "video": "assets/videos/junior_castro_2024/14_junior_castro_2024.mp4",
+    "aspect": "1080 / 1920",
+    "popularity": 90,
+    "addedOrder": 2017,
+    "youtubeUrl": "",
+    "notes": "Virada de Ano 2023-2024 com Junior Castro na Donna, pela Unne Cambury.",
+    "tags": [
+      "publicidade",
+      "junior castro - viradonna 2023/2024",
+      "junior castro",
+      "vitor gonc",
+      "vitor braga",
+      "evandro andrade",
+      "binho araújo"
+    ]
+  },
+  {
+    "id": "junior-castro-2024-15",
+    "projectId": "junior-castro-2024",
+    "title": "Junior Castro - ViraDONNA 2023/2024",
+    "timecode": "00:01:25:00",
+    "category": "Publicidade",
+    "categories": [
+      "Publicidade"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "Newyi 25mm f1.8, Sony FE 50mm f1.8, Makinon 135mm f2.8, Rokinon 7mm f3.5",
+    "camera": "Sony a6500",
+    "cor": "Colorido",
+    "image": "assets/shots/junior_castro_2024/15_junior_castro_2024.jpg",
+    "video": "assets/videos/junior_castro_2024/15_junior_castro_2024.mp4",
+    "aspect": "1080 / 1920",
+    "popularity": 90,
+    "addedOrder": 2018,
+    "youtubeUrl": "",
+    "notes": "Virada de Ano 2023-2024 com Junior Castro na Donna, pela Unne Cambury.",
+    "tags": [
+      "publicidade",
+      "junior castro - viradonna 2023/2024",
+      "junior castro",
+      "vitor gonc",
+      "vitor braga",
+      "evandro andrade",
+      "binho araújo"
     ]
   }
 ];
