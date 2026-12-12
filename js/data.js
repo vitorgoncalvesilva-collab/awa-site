@@ -204,6 +204,30 @@ window.AWA_NEWS = [
 
 window.AWA_PROJECTS = [
   {
+    "id": "caetano-rios",
+    "title": "Caetano Rios",
+    "category": "Videoclipe",
+    "categories": [
+      "Videoclipe"
+    ],
+    "year": "2026",
+    "client": "",
+    "aspectRatio": "16:9 (3840×2160)",
+    "camera": "",
+    "lenses": "",
+    "format": "Full HD / 4K · Cor",
+    "status": "Publicado",
+    "hidden": false,
+    "youtubeUrl": "",
+    "logline": "",
+    "synopsis": "",
+    "directorNote": "",
+    "coverImage": "assets/shots/caetano_rios/01_caetano_rios.jpg",
+    "coverVideo": "assets/videos/caetano_rios/01_caetano_rios.mp4",
+    "credits": [],
+    "duration": "1 Takes & Sequências"
+  },
+  {
     "id": "gui-bandeira",
     "title": "Dezembro - Gui Bandeira",
     "category": "Videoclipe",
@@ -41489,6 +41513,33 @@ window.AWA_SHOTS = [
       "videoclipe",
       "dezembro - gui bandeira",
       "vitor gonc"
+    ]
+  },
+  {
+    "id": "caetano-rios-01",
+    "projectId": "caetano-rios",
+    "title": "Caetano Rios",
+    "timecode": "00:00:05:00",
+    "category": "Videoclipe",
+    "categories": [
+      "Videoclipe"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "—",
+    "camera": "—",
+    "cor": "Colorido",
+    "image": "assets/shots/caetano_rios/01_caetano_rios.jpg",
+    "video": "assets/videos/caetano_rios/01_caetano_rios.mp4",
+    "aspect": "3840 / 2160",
+    "popularity": 90,
+    "addedOrder": 1795,
+    "youtubeUrl": "",
+    "notes": "Take selecionado de Caetano Rios.",
+    "tags": [
+      "videoclipe",
+      "caetano rios"
     ]
   }
 ];
