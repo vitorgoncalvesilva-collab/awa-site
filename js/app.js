@@ -1555,7 +1555,7 @@
       }
     }, 2600);
 
-    // Nuvem randômica de técnicas, categorias & tags reais do acervo (16 termos por carregamento)
+    // Nuvem randômica de técnicas, categorias & tags reais do acervo (32 termos por carregamento)
     const cloudTagMap = new Map();
     const addCloudTerm = (raw) => {
       const clean = String(raw || "").trim();
@@ -1570,7 +1570,7 @@
       addCloudTerm(s.enquadramento);
       (s.tags || []).forEach(addCloudTerm);
     });
-    const cloudTerms = shuffleArray(Array.from(cloudTagMap.values())).slice(0, 16);
+    const cloudTerms = shuffleArray(Array.from(cloudTagMap.values())).slice(0, 32);
 
     // Construir índice de autocompletar
     const suggestionPool = [];
