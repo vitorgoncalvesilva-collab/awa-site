@@ -204,6 +204,47 @@ window.AWA_NEWS = [
 
 window.AWA_PROJECTS = [
   {
+    "id": "junior-castro-2021",
+    "title": "Júnior Castro - Santo Gole",
+    "category": "Show Ao Vivo",
+    "categories": [
+      "Show Ao Vivo"
+    ],
+    "year": "2021",
+    "client": "Junior Castro",
+    "aspectRatio": "16:9 (1920×1080)",
+    "camera": "Sony a6500",
+    "lenses": "Sony FE 50mm f1.8, Rokinon 7mm f3.5, Makinon 135mm f2.8",
+    "format": "Full HD / 4K · Cor",
+    "status": "Publicado",
+    "hidden": false,
+    "youtubeUrl": "",
+    "logline": "Estreia Junior Castro no Santo Gole em Maresias.",
+    "synopsis": "",
+    "directorNote": "",
+    "coverImage": "assets/shots/junior_castro_2021/01_junior_castro_2021.jpg",
+    "coverVideo": "assets/videos/junior_castro_2021/01_junior_castro_2021.mp4",
+    "credits": [
+      {
+        "role": "Voz",
+        "name": "Junior Castro"
+      },
+      {
+        "role": "Bateria",
+        "name": "Vitor Braga"
+      },
+      {
+        "role": "Contrabaixo",
+        "name": "Evandro Andrade"
+      },
+      {
+        "role": "Filmmaker",
+        "name": "Vitor Gonc"
+      }
+    ],
+    "duration": "11 Takes & Sequências"
+  },
+  {
     "id": "festival-hibrido",
     "title": "Festival Híbrido",
     "category": "Publicidade",
@@ -47980,6 +48021,347 @@ window.AWA_SHOTS = [
       "vitor gonc",
       "bárbara dib",
       "henrique santana"
+    ]
+  },
+  {
+    "id": "junior-castro-2021-01",
+    "projectId": "junior-castro-2021",
+    "title": "Júnior Castro - Santo Gole",
+    "timecode": "00:00:00:00",
+    "category": "Show Ao Vivo",
+    "categories": [
+      "Show Ao Vivo"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "Sony FE 50mm f1.8, Rokinon 7mm f3.5, Makinon 135mm f2.8",
+    "camera": "Sony a6500",
+    "cor": "Colorido",
+    "image": "assets/shots/junior_castro_2021/01_junior_castro_2021.jpg",
+    "video": "assets/videos/junior_castro_2021/01_junior_castro_2021.mp4",
+    "aspect": "1920 / 1080",
+    "popularity": 90,
+    "addedOrder": 1993,
+    "youtubeUrl": "",
+    "notes": "Estreia Junior Castro no Santo Gole em Maresias.",
+    "tags": [
+      "show ao vivo",
+      "júnior castro - santo gole",
+      "junior castro",
+      "vitor braga",
+      "evandro andrade",
+      "vitor gonc"
+    ]
+  },
+  {
+    "id": "junior-castro-2021-02",
+    "projectId": "junior-castro-2021",
+    "title": "Júnior Castro - Santo Gole",
+    "timecode": "00:00:09:00",
+    "category": "Show Ao Vivo",
+    "categories": [
+      "Show Ao Vivo"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "Sony FE 50mm f1.8, Rokinon 7mm f3.5, Makinon 135mm f2.8",
+    "camera": "Sony a6500",
+    "cor": "Colorido",
+    "image": "assets/shots/junior_castro_2021/02_junior_castro_2021.jpg",
+    "video": "assets/videos/junior_castro_2021/02_junior_castro_2021.mp4",
+    "aspect": "1920 / 1080",
+    "popularity": 90,
+    "addedOrder": 1994,
+    "youtubeUrl": "",
+    "notes": "Estreia Junior Castro no Santo Gole em Maresias.",
+    "tags": [
+      "show ao vivo",
+      "júnior castro - santo gole",
+      "junior castro",
+      "vitor braga",
+      "evandro andrade",
+      "vitor gonc"
+    ]
+  },
+  {
+    "id": "junior-castro-2021-03",
+    "projectId": "junior-castro-2021",
+    "title": "Júnior Castro - Santo Gole",
+    "timecode": "00:00:13:00",
+    "category": "Show Ao Vivo",
+    "categories": [
+      "Show Ao Vivo"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "Sony FE 50mm f1.8, Rokinon 7mm f3.5, Makinon 135mm f2.8",
+    "camera": "Sony a6500",
+    "cor": "Colorido",
+    "image": "assets/shots/junior_castro_2021/03_junior_castro_2021.jpg",
+    "video": "assets/videos/junior_castro_2021/03_junior_castro_2021.mp4",
+    "aspect": "1920 / 1080",
+    "popularity": 90,
+    "addedOrder": 1995,
+    "youtubeUrl": "",
+    "notes": "Estreia Junior Castro no Santo Gole em Maresias.",
+    "tags": [
+      "show ao vivo",
+      "júnior castro - santo gole",
+      "junior castro",
+      "vitor braga",
+      "evandro andrade",
+      "vitor gonc"
+    ]
+  },
+  {
+    "id": "junior-castro-2021-04",
+    "projectId": "junior-castro-2021",
+    "title": "Júnior Castro - Santo Gole",
+    "timecode": "00:00:14:00",
+    "category": "Show Ao Vivo",
+    "categories": [
+      "Show Ao Vivo"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "Sony FE 50mm f1.8, Rokinon 7mm f3.5, Makinon 135mm f2.8",
+    "camera": "Sony a6500",
+    "cor": "Colorido",
+    "image": "assets/shots/junior_castro_2021/04_junior_castro_2021.jpg",
+    "video": "assets/videos/junior_castro_2021/04_junior_castro_2021.mp4",
+    "aspect": "1920 / 1080",
+    "popularity": 90,
+    "addedOrder": 1996,
+    "youtubeUrl": "",
+    "notes": "Estreia Junior Castro no Santo Gole em Maresias.",
+    "tags": [
+      "show ao vivo",
+      "júnior castro - santo gole",
+      "junior castro",
+      "vitor braga",
+      "evandro andrade",
+      "vitor gonc"
+    ]
+  },
+  {
+    "id": "junior-castro-2021-05",
+    "projectId": "junior-castro-2021",
+    "title": "Júnior Castro - Santo Gole",
+    "timecode": "00:00:26:00",
+    "category": "Show Ao Vivo",
+    "categories": [
+      "Show Ao Vivo"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "Sony FE 50mm f1.8, Rokinon 7mm f3.5, Makinon 135mm f2.8",
+    "camera": "Sony a6500",
+    "cor": "Colorido",
+    "image": "assets/shots/junior_castro_2021/05_junior_castro_2021.jpg",
+    "video": "assets/videos/junior_castro_2021/05_junior_castro_2021.mp4",
+    "aspect": "1920 / 1080",
+    "popularity": 90,
+    "addedOrder": 1997,
+    "youtubeUrl": "",
+    "notes": "Estreia Junior Castro no Santo Gole em Maresias.",
+    "tags": [
+      "show ao vivo",
+      "júnior castro - santo gole",
+      "junior castro",
+      "vitor braga",
+      "evandro andrade",
+      "vitor gonc"
+    ]
+  },
+  {
+    "id": "junior-castro-2021-06",
+    "projectId": "junior-castro-2021",
+    "title": "Júnior Castro - Santo Gole",
+    "timecode": "00:00:33:00",
+    "category": "Show Ao Vivo",
+    "categories": [
+      "Show Ao Vivo"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "Sony FE 50mm f1.8, Rokinon 7mm f3.5, Makinon 135mm f2.8",
+    "camera": "Sony a6500",
+    "cor": "Colorido",
+    "image": "assets/shots/junior_castro_2021/06_junior_castro_2021.jpg",
+    "video": "assets/videos/junior_castro_2021/06_junior_castro_2021.mp4",
+    "aspect": "1920 / 1080",
+    "popularity": 90,
+    "addedOrder": 1998,
+    "youtubeUrl": "",
+    "notes": "Estreia Junior Castro no Santo Gole em Maresias.",
+    "tags": [
+      "show ao vivo",
+      "júnior castro - santo gole",
+      "junior castro",
+      "vitor braga",
+      "evandro andrade",
+      "vitor gonc"
+    ]
+  },
+  {
+    "id": "junior-castro-2021-07",
+    "projectId": "junior-castro-2021",
+    "title": "Júnior Castro - Santo Gole",
+    "timecode": "00:00:35:00",
+    "category": "Show Ao Vivo",
+    "categories": [
+      "Show Ao Vivo"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "Sony FE 50mm f1.8, Rokinon 7mm f3.5, Makinon 135mm f2.8",
+    "camera": "Sony a6500",
+    "cor": "Colorido",
+    "image": "assets/shots/junior_castro_2021/07_junior_castro_2021.jpg",
+    "video": "assets/videos/junior_castro_2021/07_junior_castro_2021.mp4",
+    "aspect": "1920 / 1080",
+    "popularity": 90,
+    "addedOrder": 1999,
+    "youtubeUrl": "",
+    "notes": "Estreia Junior Castro no Santo Gole em Maresias.",
+    "tags": [
+      "show ao vivo",
+      "júnior castro - santo gole",
+      "junior castro",
+      "vitor braga",
+      "evandro andrade",
+      "vitor gonc"
+    ]
+  },
+  {
+    "id": "junior-castro-2021-08",
+    "projectId": "junior-castro-2021",
+    "title": "Júnior Castro - Santo Gole",
+    "timecode": "00:00:37:00",
+    "category": "Show Ao Vivo",
+    "categories": [
+      "Show Ao Vivo"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "Sony FE 50mm f1.8, Rokinon 7mm f3.5, Makinon 135mm f2.8",
+    "camera": "Sony a6500",
+    "cor": "Colorido",
+    "image": "assets/shots/junior_castro_2021/08_junior_castro_2021.jpg",
+    "video": "assets/videos/junior_castro_2021/08_junior_castro_2021.mp4",
+    "aspect": "1920 / 1080",
+    "popularity": 90,
+    "addedOrder": 2000,
+    "youtubeUrl": "",
+    "notes": "Estreia Junior Castro no Santo Gole em Maresias.",
+    "tags": [
+      "show ao vivo",
+      "júnior castro - santo gole",
+      "junior castro",
+      "vitor braga",
+      "evandro andrade",
+      "vitor gonc"
+    ]
+  },
+  {
+    "id": "junior-castro-2021-09",
+    "projectId": "junior-castro-2021",
+    "title": "Júnior Castro - Santo Gole",
+    "timecode": "00:00:45:00",
+    "category": "Show Ao Vivo",
+    "categories": [
+      "Show Ao Vivo"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "Sony FE 50mm f1.8, Rokinon 7mm f3.5, Makinon 135mm f2.8",
+    "camera": "Sony a6500",
+    "cor": "Colorido",
+    "image": "assets/shots/junior_castro_2021/09_junior_castro_2021.jpg",
+    "video": "assets/videos/junior_castro_2021/09_junior_castro_2021.mp4",
+    "aspect": "1920 / 1080",
+    "popularity": 90,
+    "addedOrder": 2001,
+    "youtubeUrl": "",
+    "notes": "Estreia Junior Castro no Santo Gole em Maresias.",
+    "tags": [
+      "show ao vivo",
+      "júnior castro - santo gole",
+      "junior castro",
+      "vitor braga",
+      "evandro andrade",
+      "vitor gonc"
+    ]
+  },
+  {
+    "id": "junior-castro-2021-10",
+    "projectId": "junior-castro-2021",
+    "title": "Júnior Castro - Santo Gole",
+    "timecode": "00:00:54:00",
+    "category": "Show Ao Vivo",
+    "categories": [
+      "Show Ao Vivo"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "Sony FE 50mm f1.8, Rokinon 7mm f3.5, Makinon 135mm f2.8",
+    "camera": "Sony a6500",
+    "cor": "Colorido",
+    "image": "assets/shots/junior_castro_2021/10_junior_castro_2021.jpg",
+    "video": "assets/videos/junior_castro_2021/10_junior_castro_2021.mp4",
+    "aspect": "1920 / 1080",
+    "popularity": 90,
+    "addedOrder": 2002,
+    "youtubeUrl": "",
+    "notes": "Estreia Junior Castro no Santo Gole em Maresias.",
+    "tags": [
+      "show ao vivo",
+      "júnior castro - santo gole",
+      "junior castro",
+      "vitor braga",
+      "evandro andrade",
+      "vitor gonc"
+    ]
+  },
+  {
+    "id": "junior-castro-2021-11",
+    "projectId": "junior-castro-2021",
+    "title": "Júnior Castro - Santo Gole",
+    "timecode": "00:00:22:00",
+    "category": "Show Ao Vivo",
+    "categories": [
+      "Show Ao Vivo"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "Sony FE 50mm f1.8, Rokinon 7mm f3.5, Makinon 135mm f2.8",
+    "camera": "Sony a6500",
+    "cor": "Colorido",
+    "image": "assets/shots/junior_castro_2021/11_junior_castro_2021.jpg",
+    "video": "assets/videos/junior_castro_2021/11_junior_castro_2021.mp4",
+    "aspect": "1920 / 1080",
+    "popularity": 90,
+    "addedOrder": 2003,
+    "youtubeUrl": "",
+    "notes": "Estreia Junior Castro no Santo Gole em Maresias.",
+    "tags": [
+      "show ao vivo",
+      "júnior castro - santo gole",
+      "junior castro",
+      "vitor braga",
+      "evandro andrade",
+      "vitor gonc"
     ]
   }
 ];
