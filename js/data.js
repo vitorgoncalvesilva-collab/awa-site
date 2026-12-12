@@ -4441,8 +4441,18 @@ window.AWA_PROJECTS = [
       {
         "role": "Edição, Color e Motion",
         "name": "João Victor Toledo"
+      },
+      {
+        "role": "Assistente de Câmera",
+        "name": "Matheus Zemuner"
       }
-    ]
+    ],
+    "categories": [
+      "Publicidade"
+    ],
+    "hidden": false,
+    "youtubeUrl": "",
+    "liveUrl": "https://vitorgoncalvesilva-collab.github.io/awa-site/projeto.html?id=vizzela-fix-pro-sealer"
   },
   {
     "id": "vizzela-lapiseiras-fix",
