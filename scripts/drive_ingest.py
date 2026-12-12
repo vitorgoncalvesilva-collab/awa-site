@@ -21,6 +21,7 @@ import smtplib
 import subprocess
 import sys
 import tempfile
+import time
 import unicodedata
 import zipfile
 import xml.etree.ElementTree as ET
@@ -125,22 +126,34 @@ def download_drive_file(service: Any, file_item: dict[str, Any], dest_dir: Path)
     name = file_item["name"]
     file_id = file_item["id"]
 
-    if mime == "application/vnd.google-apps.document":
-        out_path = dest_dir / f"{name}.txt"
-        request = service.files().export_media(fileId=file_id, mimeType="text/plain")
-    elif mime == "application/vnd.google-apps.spreadsheet":
-        out_path = dest_dir / f"{name}.csv"
-        request = service.files().export_media(fileId=file_id, mimeType="text/csv")
-    else:
-        out_path = dest_dir / name
-        request = service.files().get_media(fileId=file_id, supportsAllDrives=True)
+    last_exc: Exception | None = None
+    for attempt in range(1, 4):
+        if mime == "application/vnd.google-apps.document":
+            out_path = dest_dir / f"{name}.txt"
+            request = service.files().export_media(fileId=file_id, mimeType="text/plain")
+        elif mime == "application/vnd.google-apps.spreadsheet":
+            out_path = dest_dir / f"{name}.csv"
+            request = service.files().export_media(fileId=file_id, mimeType="text/csv")
+        else:
+            out_path = dest_dir / name
+            request = service.files().get_media(fileId=file_id, supportsAllDrives=True)
 
-    with io.FileIO(out_path, "wb") as fh:
-        downloader = MediaIoBaseDownload(fh, request, chunksize=32 * 1024 * 1024)
-        done = False
-        while not done:
-            _, done = downloader.next_chunk(num_retries=3)
-    return out_path
+        try:
+            with io.FileIO(out_path, "wb") as fh:
+                downloader = MediaIoBaseDownload(fh, request, chunksize=32 * 1024 * 1024)
+                done = False
+                while not done:
+                    _, done = downloader.next_chunk(num_retries=4)
+            return out_path
+        except Exception as exc:
+            last_exc = exc
+            out_path.unlink(missing_ok=True)
+            print(f"[retry] download '{name}' attempt {attempt}/3 failed ({exc})")
+            time.sleep(2 * attempt)
+
+    if last_exc:
+        raise last_exc
+    return None
 
 
 def extract_docx_text(path: Path) -> str:
@@ -250,45 +263,44 @@ def encode_take_preview(
     clip_dur = min(10.0, safe_end - safe_start)
     scale_filter = "scale=720:-2" if is_vertical else "scale=-2:720"
 
-    # Encode clean 720p MP4 first using generous pre-seek + exact post-input decode (zero B-frame drift)
+    # Single-pass VBV-capped 720p encode: crisp CRF 23 quality, capped bitrate, ~6x faster than multi-pass CRF retries
     pre_seek = max(0.0, safe_start - 5.0)
     fine_seek = safe_start - pre_seek
-    encoded_ok = False
-    for crf in ("22", "25", "28", "31"):
-        proc = subprocess.run(
-            [
-                "ffmpeg",
-                "-y",
-                "-ss",
-                f"{pre_seek:.3f}",
-                "-i",
-                str(video_path),
-                "-ss",
-                f"{fine_seek:.3f}",
-                "-t",
-                f"{clip_dur:.3f}",
-                "-an",
-                "-vf",
-                scale_filter,
-                "-c:v",
-                "libx264",
-                "-preset",
-                "medium",
-                "-crf",
-                crf,
-                "-pix_fmt",
-                "yuv420p",
-                "-movflags",
-                "+faststart",
-                str(out_mp4),
-            ],
-            stdout=subprocess.DEVNULL,
-            stderr=subprocess.DEVNULL,
-        )
-        if proc.returncode == 0 and out_mp4.exists() and out_mp4.stat().st_size > 1024:
-            encoded_ok = True
-            if out_mp4.stat().st_size <= 750_000:
-                break
+    proc = subprocess.run(
+        [
+            "ffmpeg",
+            "-y",
+            "-ss",
+            f"{pre_seek:.3f}",
+            "-i",
+            str(video_path),
+            "-ss",
+            f"{fine_seek:.3f}",
+            "-t",
+            f"{clip_dur:.3f}",
+            "-an",
+            "-vf",
+            scale_filter,
+            "-c:v",
+            "libx264",
+            "-preset",
+            "fast",
+            "-crf",
+            "23",
+            "-maxrate",
+            "1400k",
+            "-bufsize",
+            "2800k",
+            "-pix_fmt",
+            "yuv420p",
+            "-movflags",
+            "+faststart",
+            str(out_mp4),
+        ],
+        stdout=subprocess.DEVNULL,
+        stderr=subprocess.DEVNULL,
+    )
+    encoded_ok = proc.returncode == 0 and out_mp4.exists() and out_mp4.stat().st_size > 1024
 
     if not encoded_ok:
         out_mp4.unlink(missing_ok=True)
@@ -647,36 +659,41 @@ def send_gmail_notification(new_drafts: list[dict[str, Any]]) -> None:
         print(f"[warn] Gmail notification failed ({exc})")
 
 
-def process_project_folder(service: Any, folder: dict[str, Any]) -> dict[str, Any] | None:
+def is_video_drive_item(item: dict[str, Any]) -> bool:
+    mime = str(item.get("mimeType") or "").lower()
+    ext = Path(str(item.get("name") or "")).suffix.lower()
+    return ext in VIDEO_EXTS or mime.startswith("video/")
+
+
+def process_project_folder(service: Any, folder: dict[str, Any], children: list[dict[str, Any]] | None = None) -> dict[str, Any] | None:
     folder_name = folder["name"]
     slug = slugify(folder_name)
-    children = list_drive_children(service, folder["id"])
+    if children is None:
+        children = list_drive_children(service, folder["id"])
     if not children:
         return None
 
+    video_items = sorted(
+        [item for item in children if is_video_drive_item(item)],
+        key=lambda x: str(x.get("name") or "").lower(),
+    )
+    if not video_items:
+        print(f"[skip] {folder_name}: no video file found")
+        return None
+
+    non_video_items = [item for item in children if not is_video_drive_item(item)]
+
     with tempfile.TemporaryDirectory() as tmp:
         tmp_dir = Path(tmp)
-        local_files = [
-            f for f in (download_drive_file(service, item, tmp_dir) for item in children) if f is not None
+        # 1. Download lightweight metadata docs/images first
+        doc_files = [
+            f for f in (download_drive_file(service, item, tmp_dir) for item in non_video_items) if f is not None
         ]
-
-        video_files = sorted(
-            [f for f in local_files if f.suffix.lower() in VIDEO_EXTS],
-            key=lambda p: p.name.lower(),
-        )
-        if not video_files:
-            print(f"[skip] {folder_name}: no video file found")
-            return None
-
-        primary_info = probe_video(video_files[0])
-        pw, ph = primary_info["width"], primary_info["height"]
-        primary_is_vertical = ph > pw
-        aspect_label = f"{'9:16' if primary_is_vertical else '16:9'} ({pw}×{ph})"
 
         text_blobs: list[str] = []
         media_for_ai: list[Path] = []
         extra_links: list[str] = []
-        for f in local_files:
+        for f in doc_files:
             ext = f.suffix.lower()
             if ext in TEXT_EXTS:
                 content = f.read_text(encoding="utf-8", errors="ignore")
@@ -687,6 +704,80 @@ def process_project_folder(service: Any, folder: dict[str, Any]) -> dict[str, An
                 text_blobs.append(f"[{f.name}]\n{extract_docx_text(f)}")
             elif ext == ".pdf" or ext in IMAGE_EXTS:
                 media_for_ai.append(f)
+
+        takes_dir = DRAFTS_DIR / slug / "takes"
+        if takes_dir.exists():
+            shutil.rmtree(takes_dir)
+        takes_dir.mkdir(parents=True, exist_ok=True)
+
+        # 2. Stream videos ONE BY ONE so multi-video 5GB+ folders never exhaust /tmp or memory
+        takes: list[dict[str, Any]] = []
+        take_num = 0
+        aspect_label: str | None = None
+
+        for v_idx, v_item in enumerate(video_items, start=1):
+            v_name = v_item.get("name", f"video_{v_idx}")
+            print(f"  [video {v_idx}/{len(video_items)}] downloading & slicing {v_name}...")
+            try:
+                video_path = download_drive_file(service, v_item, tmp_dir)
+            except Exception as exc:
+                print(f"  [warn] skipping video '{v_name}' after download retries ({exc})")
+                continue
+            if video_path is None or not video_path.exists():
+                continue
+
+            try:
+                v_info = probe_video(video_path)
+                vw, vh, vdur = v_info["width"], v_info["height"], v_info["duration"]
+                v_is_vertical = vh > vw
+                v_aspect_css = f"{vw} / {vh}" if vw and vh else ("9 / 16" if v_is_vertical else "16 / 9")
+                if aspect_label is None:
+                    aspect_label = f"{'9:16' if v_is_vertical else '16:9'} ({vw}×{vh})"
+
+                scenes = detect_all_scenes(video_path, vdur)
+                for start_s, end_s in scenes:
+                    idx = take_num + 1
+                    mp4_name = f"take_{idx:03d}.mp4"
+                    jpg_name = f"take_{idx:03d}.jpg"
+                    out_mp4 = takes_dir / mp4_name
+                    out_jpg = takes_dir / jpg_name
+                    ok = encode_take_preview(
+                        video_path,
+                        start_s,
+                        end_s,
+                        out_mp4,
+                        out_jpg,
+                        v_is_vertical,
+                        fps=v_info["fps"],
+                        total_duration=vdur,
+                    )
+                    if not ok:
+                        continue
+                    take_num += 1
+                    takes.append(
+                        {
+                            "id": f"{slug}-{take_num:03d}",
+                            "index": take_num,
+                            "title": f"Take {take_num:03d}",
+                            "timecode": format_tc(start_s),
+                            "startSeconds": round(start_s, 3),
+                            "endSeconds": round(end_s, 3),
+                            "image": f"admin/drafts/{slug}/takes/{jpg_name}",
+                            "video": f"admin/drafts/{slug}/takes/{mp4_name}",
+                            "aspect": v_aspect_css,
+                        }
+                    )
+            except Exception as exc:
+                print(f"  [warn] failed processing video '{v_name}': {exc}")
+            finally:
+                video_path.unlink(missing_ok=True)
+
+        if not takes:
+            print(f"[warn] {folder_name}: 0 valid takes encoded")
+            return None
+
+        if aspect_label is None:
+            aspect_label = "16:9 (1920×1080)"
 
         try:
             ai_meta, usage_rec = call_gemini_for_metadata(folder_name, text_blobs, media_for_ai, aspect_label)
@@ -703,56 +794,6 @@ def process_project_folder(service: Any, folder: dict[str, Any]) -> dict[str, An
             for k in ("camera", "lenses", "credits"):
                 if not ai_meta.get(k) and fallback_meta.get(k):
                     ai_meta[k] = fallback_meta[k]
-
-        takes_dir = DRAFTS_DIR / slug / "takes"
-        if takes_dir.exists():
-            shutil.rmtree(takes_dir)
-        takes_dir.mkdir(parents=True, exist_ok=True)
-
-        takes: list[dict[str, Any]] = []
-        take_num = 0
-        for video_path in video_files:
-            v_info = probe_video(video_path)
-            vw, vh, vdur = v_info["width"], v_info["height"], v_info["duration"]
-            v_is_vertical = vh > vw
-            v_aspect_css = f"{vw} / {vh}" if vw and vh else ("9 / 16" if v_is_vertical else "16 / 9")
-            scenes = detect_all_scenes(video_path, vdur)
-            for start_s, end_s in scenes:
-                idx = take_num + 1
-                mp4_name = f"take_{idx:03d}.mp4"
-                jpg_name = f"take_{idx:03d}.jpg"
-                out_mp4 = takes_dir / mp4_name
-                out_jpg = takes_dir / jpg_name
-                ok = encode_take_preview(
-                    video_path,
-                    start_s,
-                    end_s,
-                    out_mp4,
-                    out_jpg,
-                    v_is_vertical,
-                    fps=v_info["fps"],
-                    total_duration=vdur,
-                )
-                if not ok:
-                    continue
-                take_num += 1
-                takes.append(
-                    {
-                        "id": f"{slug}-{take_num:03d}",
-                        "index": take_num,
-                        "title": f"Take {take_num:03d}",
-                        "timecode": format_tc(start_s),
-                        "startSeconds": round(start_s, 3),
-                        "endSeconds": round(end_s, 3),
-                        "image": f"admin/drafts/{slug}/takes/{jpg_name}",
-                        "video": f"admin/drafts/{slug}/takes/{mp4_name}",
-                        "aspect": v_aspect_css,
-                    }
-                )
-
-        if not takes:
-            print(f"[warn] {folder_name}: 0 valid takes encoded")
-            return None
 
         making_of = ai_meta.get("makingOf") or []
         if isinstance(making_of, str):
@@ -789,6 +830,53 @@ def process_project_folder(service: Any, folder: dict[str, Any]) -> dict[str, An
         return draft
 
 
+def git_commit_and_push_draft(draft: dict[str, Any]) -> None:
+    """ Incrementally pulls latest main, updates admin/drafts/index.json, and pushes immediately."""
+    in_ci = os.environ.get("GITHUB_ACTIONS", "").lower() == "true"
+    if in_ci:
+        subprocess.run(["git", "config", "user.name", "awa-ingest-bot"], cwd=REPO_ROOT, check=False)
+        subprocess.run(["git", "config", "user.email", "bot@awa.cinema"], cwd=REPO_ROOT, check=False)
+        # Rebase before modifying index.json so concurrent publishes never cause JSON merge conflicts
+        subprocess.run(
+            ["git", "pull", "--rebase", "--autostash", "origin", "main"],
+            cwd=REPO_ROOT,
+            check=False,
+        )
+
+    fresh_index = load_json(DRAFTS_INDEX_PATH, {"updatedAt": None, "drafts": []})
+    fresh_index["drafts"] = [d for d in fresh_index.get("drafts", []) if d.get("id") != draft["id"]]
+    fresh_index["drafts"].insert(0, draft)
+    fresh_index["updatedAt"] = datetime.now(timezone.utc).isoformat()
+    save_json(DRAFTS_INDEX_PATH, fresh_index)
+
+    if not in_ci:
+        return
+
+    subprocess.run(["git", "add", "admin/"], cwd=REPO_ROOT, check=False)
+    status = subprocess.run(
+        ["git", "status", "--porcelain", "admin/"],
+        cwd=REPO_ROOT,
+        capture_output=True,
+        text=True,
+        check=False,
+    )
+    if not status.stdout.strip():
+        return
+
+    subprocess.run(
+        ["git", "commit", "-m", f"chore(ingest): add generated guide for {draft['id']} ({len(draft['takes'])} takes)"],
+        cwd=REPO_ROOT,
+        check=False,
+    )
+    for attempt in range(1, 4):
+        push_res = subprocess.run(["git", "push", "origin", "HEAD:main"], cwd=REPO_ROOT, check=False)
+        if push_res.returncode == 0:
+            print(f"[git] pushed guide '{draft['id']}' to main.")
+            return
+        print(f"[git] push attempt {attempt}/3 rejected; rebasing and retrying...")
+        subprocess.run(["git", "pull", "--rebase", "--autostash", "origin", "main"], cwd=REPO_ROOT, check=False)
+
+
 def main() -> int:
     service = build_drive_service()
     index_data = load_json(DRAFTS_INDEX_PATH, {"updatedAt": None, "drafts": []})
@@ -798,30 +886,40 @@ def main() -> int:
     children = list_drive_children(service, DRIVE_INBOX_ID)
     folders = [c for c in children if c.get("mimeType") == "application/vnd.google-apps.folder"]
 
-    new_drafts: list[dict[str, Any]] = []
-    failed_folders: list[str] = []
-    max_folders = int(os.environ.get("MAX_FOLDERS_PER_RUN", "3") or "3")
-    processed_count = 0
+    # Inspect pending folders and sort lightest-first so quick guides publish in minutes
+    pending: list[tuple[int, dict[str, Any], list[dict[str, Any]]]] = []
     for folder in folders:
         if not force and folder["id"] in existing_ids:
             print(f"[skip] already indexed: {folder['name']}")
             continue
+        f_children = list_drive_children(service, folder["id"])
+        total_bytes = sum(int(item.get("size") or 0) for item in f_children if is_video_drive_item(item))
+        if total_bytes == 0 and not any(is_video_drive_item(item) for item in f_children):
+            print(f"[skip] {folder['name']}: no video file found")
+            continue
+        pending.append((total_bytes, folder, f_children))
+
+    pending.sort(key=lambda entry: entry[0])
+
+    new_drafts: list[dict[str, Any]] = []
+    failed_folders: list[str] = []
+    max_folders = int(os.environ.get("MAX_FOLDERS_PER_RUN", "4") or "4")
+    processed_count = 0
+    for total_bytes, folder, f_children in pending:
         if max_folders > 0 and processed_count >= max_folders:
             print(f"[limit] reached MAX_FOLDERS_PER_RUN={max_folders}; remaining folders will run next.")
             break
-        print(f"[ingest] processing {folder['name']}...")
+        mb_str = f"{total_bytes / (1024 * 1024):.1f} MB"
+        print(f"[ingest] processing {folder['name']} ({mb_str})...")
         try:
-            draft = process_project_folder(service, folder)
+            draft = process_project_folder(service, folder, children=f_children)
         except Exception as exc:
             print(f"[error] failed to process '{folder['name']}': {exc}")
             failed_folders.append(folder["name"])
             continue
         if draft:
             processed_count += 1
-            index_data["drafts"] = [d for d in index_data.get("drafts", []) if d["id"] != draft["id"]]
-            index_data["drafts"].insert(0, draft)
-            index_data["updatedAt"] = datetime.now(timezone.utc).isoformat()
-            save_json(DRAFTS_INDEX_PATH, index_data)
+            git_commit_and_push_draft(draft)
             new_drafts.append(draft)
 
     if new_drafts:
