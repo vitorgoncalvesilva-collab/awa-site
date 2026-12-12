@@ -204,6 +204,30 @@ window.AWA_NEWS = [
 
 window.AWA_PROJECTS = [
   {
+    "id": "antonio-nobrega",
+    "title": "Antônio Nóbrega - Extiepr",
+    "category": "Show Ao Vivo",
+    "categories": [
+      "Show Ao Vivo"
+    ],
+    "year": "2023",
+    "client": "Contadores de Mentira",
+    "aspectRatio": "16:9 (1920×1080)",
+    "camera": "BMCC 2.5k, Sony a6500, Sony Nex5N",
+    "lenses": "Sony FE 50mm f1.8, Canon FD 24mm f2.8, Makinon 135mm f2.8",
+    "format": "Full HD / 4K · Cor",
+    "status": "Publicado",
+    "hidden": false,
+    "youtubeUrl": "",
+    "logline": "",
+    "synopsis": "",
+    "directorNote": "",
+    "coverImage": "assets/shots/antonio_nobrega/01_antonio_nobrega.jpg",
+    "coverVideo": "assets/videos/antonio_nobrega/01_antonio_nobrega.mp4",
+    "credits": [],
+    "duration": "21 Takes & Sequências"
+  },
+  {
     "id": "plena",
     "title": "Plena Makeup",
     "category": "Publicidade",
@@ -43291,6 +43315,594 @@ window.AWA_SHOTS = [
       "vitor gonc",
       "adam maskot",
       "matheus zemuner"
+    ]
+  },
+  {
+    "id": "antonio-nobrega-01",
+    "projectId": "antonio-nobrega",
+    "title": "Antônio Nóbrega - Extiepr",
+    "timecode": "00:01:08:00",
+    "category": "Show Ao Vivo",
+    "categories": [
+      "Show Ao Vivo"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "Sony FE 50mm f1.8, Canon FD 24mm f2.8, Makinon 135mm f2.8",
+    "camera": "BMCC 2.5k, Sony a6500, Sony Nex5N",
+    "cor": "Colorido",
+    "image": "assets/shots/antonio_nobrega/01_antonio_nobrega.jpg",
+    "video": "assets/videos/antonio_nobrega/01_antonio_nobrega.mp4",
+    "aspect": "1920 / 1080",
+    "popularity": 90,
+    "addedOrder": 1853,
+    "youtubeUrl": "",
+    "notes": "Take selecionado de Antônio Nóbrega - Extiepr.",
+    "tags": [
+      "show ao vivo",
+      "antônio nóbrega - extiepr",
+      "contadores de mentira"
+    ]
+  },
+  {
+    "id": "antonio-nobrega-02",
+    "projectId": "antonio-nobrega",
+    "title": "Antônio Nóbrega - Extiepr",
+    "timecode": "00:02:08:00",
+    "category": "Show Ao Vivo",
+    "categories": [
+      "Show Ao Vivo"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "Sony FE 50mm f1.8, Canon FD 24mm f2.8, Makinon 135mm f2.8",
+    "camera": "BMCC 2.5k, Sony a6500, Sony Nex5N",
+    "cor": "Colorido",
+    "image": "assets/shots/antonio_nobrega/02_antonio_nobrega.jpg",
+    "video": "assets/videos/antonio_nobrega/02_antonio_nobrega.mp4",
+    "aspect": "1920 / 1080",
+    "popularity": 90,
+    "addedOrder": 1854,
+    "youtubeUrl": "",
+    "notes": "Take selecionado de Antônio Nóbrega - Extiepr.",
+    "tags": [
+      "show ao vivo",
+      "antônio nóbrega - extiepr",
+      "contadores de mentira"
+    ]
+  },
+  {
+    "id": "antonio-nobrega-03",
+    "projectId": "antonio-nobrega",
+    "title": "Antônio Nóbrega - Extiepr",
+    "timecode": "00:03:29:00",
+    "category": "Show Ao Vivo",
+    "categories": [
+      "Show Ao Vivo"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "Sony FE 50mm f1.8, Canon FD 24mm f2.8, Makinon 135mm f2.8",
+    "camera": "BMCC 2.5k, Sony a6500, Sony Nex5N",
+    "cor": "Colorido",
+    "image": "assets/shots/antonio_nobrega/03_antonio_nobrega.jpg",
+    "video": "assets/videos/antonio_nobrega/03_antonio_nobrega.mp4",
+    "aspect": "1920 / 1080",
+    "popularity": 90,
+    "addedOrder": 1855,
+    "youtubeUrl": "",
+    "notes": "Take selecionado de Antônio Nóbrega - Extiepr.",
+    "tags": [
+      "show ao vivo",
+      "antônio nóbrega - extiepr",
+      "contadores de mentira"
+    ]
+  },
+  {
+    "id": "antonio-nobrega-04",
+    "projectId": "antonio-nobrega",
+    "title": "Antônio Nóbrega - Extiepr",
+    "timecode": "00:04:11:00",
+    "category": "Show Ao Vivo",
+    "categories": [
+      "Show Ao Vivo"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "Sony FE 50mm f1.8, Canon FD 24mm f2.8, Makinon 135mm f2.8",
+    "camera": "BMCC 2.5k, Sony a6500, Sony Nex5N",
+    "cor": "Colorido",
+    "image": "assets/shots/antonio_nobrega/04_antonio_nobrega.jpg",
+    "video": "assets/videos/antonio_nobrega/04_antonio_nobrega.mp4",
+    "aspect": "1920 / 1080",
+    "popularity": 90,
+    "addedOrder": 1856,
+    "youtubeUrl": "",
+    "notes": "Take selecionado de Antônio Nóbrega - Extiepr.",
+    "tags": [
+      "show ao vivo",
+      "antônio nóbrega - extiepr",
+      "contadores de mentira"
+    ]
+  },
+  {
+    "id": "antonio-nobrega-05",
+    "projectId": "antonio-nobrega",
+    "title": "Antônio Nóbrega - Extiepr",
+    "timecode": "00:05:10:00",
+    "category": "Show Ao Vivo",
+    "categories": [
+      "Show Ao Vivo"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "Sony FE 50mm f1.8, Canon FD 24mm f2.8, Makinon 135mm f2.8",
+    "camera": "BMCC 2.5k, Sony a6500, Sony Nex5N",
+    "cor": "Colorido",
+    "image": "assets/shots/antonio_nobrega/05_antonio_nobrega.jpg",
+    "video": "assets/videos/antonio_nobrega/05_antonio_nobrega.mp4",
+    "aspect": "1920 / 1080",
+    "popularity": 90,
+    "addedOrder": 1857,
+    "youtubeUrl": "",
+    "notes": "Take selecionado de Antônio Nóbrega - Extiepr.",
+    "tags": [
+      "show ao vivo",
+      "antônio nóbrega - extiepr",
+      "contadores de mentira"
+    ]
+  },
+  {
+    "id": "antonio-nobrega-06",
+    "projectId": "antonio-nobrega",
+    "title": "Antônio Nóbrega - Extiepr",
+    "timecode": "00:05:17:00",
+    "category": "Show Ao Vivo",
+    "categories": [
+      "Show Ao Vivo"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "Sony FE 50mm f1.8, Canon FD 24mm f2.8, Makinon 135mm f2.8",
+    "camera": "BMCC 2.5k, Sony a6500, Sony Nex5N",
+    "cor": "Colorido",
+    "image": "assets/shots/antonio_nobrega/06_antonio_nobrega.jpg",
+    "video": "assets/videos/antonio_nobrega/06_antonio_nobrega.mp4",
+    "aspect": "1920 / 1080",
+    "popularity": 90,
+    "addedOrder": 1858,
+    "youtubeUrl": "",
+    "notes": "Take selecionado de Antônio Nóbrega - Extiepr.",
+    "tags": [
+      "show ao vivo",
+      "antônio nóbrega - extiepr",
+      "contadores de mentira"
+    ]
+  },
+  {
+    "id": "antonio-nobrega-07",
+    "projectId": "antonio-nobrega",
+    "title": "Antônio Nóbrega - Extiepr",
+    "timecode": "00:08:17:00",
+    "category": "Show Ao Vivo",
+    "categories": [
+      "Show Ao Vivo"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "Sony FE 50mm f1.8, Canon FD 24mm f2.8, Makinon 135mm f2.8",
+    "camera": "BMCC 2.5k, Sony a6500, Sony Nex5N",
+    "cor": "Colorido",
+    "image": "assets/shots/antonio_nobrega/07_antonio_nobrega.jpg",
+    "video": "assets/videos/antonio_nobrega/07_antonio_nobrega.mp4",
+    "aspect": "1920 / 1080",
+    "popularity": 90,
+    "addedOrder": 1859,
+    "youtubeUrl": "",
+    "notes": "Take selecionado de Antônio Nóbrega - Extiepr.",
+    "tags": [
+      "show ao vivo",
+      "antônio nóbrega - extiepr",
+      "contadores de mentira"
+    ]
+  },
+  {
+    "id": "antonio-nobrega-08",
+    "projectId": "antonio-nobrega",
+    "title": "Antônio Nóbrega - Extiepr",
+    "timecode": "00:08:50:00",
+    "category": "Show Ao Vivo",
+    "categories": [
+      "Show Ao Vivo"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "Sony FE 50mm f1.8, Canon FD 24mm f2.8, Makinon 135mm f2.8",
+    "camera": "BMCC 2.5k, Sony a6500, Sony Nex5N",
+    "cor": "Colorido",
+    "image": "assets/shots/antonio_nobrega/08_antonio_nobrega.jpg",
+    "video": "assets/videos/antonio_nobrega/08_antonio_nobrega.mp4",
+    "aspect": "1920 / 1080",
+    "popularity": 90,
+    "addedOrder": 1860,
+    "youtubeUrl": "",
+    "notes": "Take selecionado de Antônio Nóbrega - Extiepr.",
+    "tags": [
+      "show ao vivo",
+      "antônio nóbrega - extiepr",
+      "contadores de mentira"
+    ]
+  },
+  {
+    "id": "antonio-nobrega-09",
+    "projectId": "antonio-nobrega",
+    "title": "Antônio Nóbrega - Extiepr",
+    "timecode": "00:11:35:00",
+    "category": "Show Ao Vivo",
+    "categories": [
+      "Show Ao Vivo"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "Sony FE 50mm f1.8, Canon FD 24mm f2.8, Makinon 135mm f2.8",
+    "camera": "BMCC 2.5k, Sony a6500, Sony Nex5N",
+    "cor": "Colorido",
+    "image": "assets/shots/antonio_nobrega/09_antonio_nobrega.jpg",
+    "video": "assets/videos/antonio_nobrega/09_antonio_nobrega.mp4",
+    "aspect": "1920 / 1080",
+    "popularity": 90,
+    "addedOrder": 1861,
+    "youtubeUrl": "",
+    "notes": "Take selecionado de Antônio Nóbrega - Extiepr.",
+    "tags": [
+      "show ao vivo",
+      "antônio nóbrega - extiepr",
+      "contadores de mentira"
+    ]
+  },
+  {
+    "id": "antonio-nobrega-10",
+    "projectId": "antonio-nobrega",
+    "title": "Antônio Nóbrega - Extiepr",
+    "timecode": "00:11:52:00",
+    "category": "Show Ao Vivo",
+    "categories": [
+      "Show Ao Vivo"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "Sony FE 50mm f1.8, Canon FD 24mm f2.8, Makinon 135mm f2.8",
+    "camera": "BMCC 2.5k, Sony a6500, Sony Nex5N",
+    "cor": "Colorido",
+    "image": "assets/shots/antonio_nobrega/10_antonio_nobrega.jpg",
+    "video": "assets/videos/antonio_nobrega/10_antonio_nobrega.mp4",
+    "aspect": "1920 / 1080",
+    "popularity": 90,
+    "addedOrder": 1862,
+    "youtubeUrl": "",
+    "notes": "Take selecionado de Antônio Nóbrega - Extiepr.",
+    "tags": [
+      "show ao vivo",
+      "antônio nóbrega - extiepr",
+      "contadores de mentira"
+    ]
+  },
+  {
+    "id": "antonio-nobrega-11",
+    "projectId": "antonio-nobrega",
+    "title": "Antônio Nóbrega - Extiepr",
+    "timecode": "00:13:14:00",
+    "category": "Show Ao Vivo",
+    "categories": [
+      "Show Ao Vivo"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "Sony FE 50mm f1.8, Canon FD 24mm f2.8, Makinon 135mm f2.8",
+    "camera": "BMCC 2.5k, Sony a6500, Sony Nex5N",
+    "cor": "Colorido",
+    "image": "assets/shots/antonio_nobrega/11_antonio_nobrega.jpg",
+    "video": "assets/videos/antonio_nobrega/11_antonio_nobrega.mp4",
+    "aspect": "1920 / 1080",
+    "popularity": 90,
+    "addedOrder": 1863,
+    "youtubeUrl": "",
+    "notes": "Take selecionado de Antônio Nóbrega - Extiepr.",
+    "tags": [
+      "show ao vivo",
+      "antônio nóbrega - extiepr",
+      "contadores de mentira"
+    ]
+  },
+  {
+    "id": "antonio-nobrega-12",
+    "projectId": "antonio-nobrega",
+    "title": "Antônio Nóbrega - Extiepr",
+    "timecode": "00:15:51:00",
+    "category": "Show Ao Vivo",
+    "categories": [
+      "Show Ao Vivo"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "Sony FE 50mm f1.8, Canon FD 24mm f2.8, Makinon 135mm f2.8",
+    "camera": "BMCC 2.5k, Sony a6500, Sony Nex5N",
+    "cor": "Colorido",
+    "image": "assets/shots/antonio_nobrega/12_antonio_nobrega.jpg",
+    "video": "assets/videos/antonio_nobrega/12_antonio_nobrega.mp4",
+    "aspect": "1920 / 1080",
+    "popularity": 90,
+    "addedOrder": 1864,
+    "youtubeUrl": "",
+    "notes": "Take selecionado de Antônio Nóbrega - Extiepr.",
+    "tags": [
+      "show ao vivo",
+      "antônio nóbrega - extiepr",
+      "contadores de mentira"
+    ]
+  },
+  {
+    "id": "antonio-nobrega-13",
+    "projectId": "antonio-nobrega",
+    "title": "Antônio Nóbrega - Extiepr",
+    "timecode": "00:18:06:00",
+    "category": "Show Ao Vivo",
+    "categories": [
+      "Show Ao Vivo"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "Sony FE 50mm f1.8, Canon FD 24mm f2.8, Makinon 135mm f2.8",
+    "camera": "BMCC 2.5k, Sony a6500, Sony Nex5N",
+    "cor": "Colorido",
+    "image": "assets/shots/antonio_nobrega/13_antonio_nobrega.jpg",
+    "video": "assets/videos/antonio_nobrega/13_antonio_nobrega.mp4",
+    "aspect": "1920 / 1080",
+    "popularity": 90,
+    "addedOrder": 1865,
+    "youtubeUrl": "",
+    "notes": "Take selecionado de Antônio Nóbrega - Extiepr.",
+    "tags": [
+      "show ao vivo",
+      "antônio nóbrega - extiepr",
+      "contadores de mentira"
+    ]
+  },
+  {
+    "id": "antonio-nobrega-14",
+    "projectId": "antonio-nobrega",
+    "title": "Antônio Nóbrega - Extiepr",
+    "timecode": "00:21:12:00",
+    "category": "Show Ao Vivo",
+    "categories": [
+      "Show Ao Vivo"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "Sony FE 50mm f1.8, Canon FD 24mm f2.8, Makinon 135mm f2.8",
+    "camera": "BMCC 2.5k, Sony a6500, Sony Nex5N",
+    "cor": "Colorido",
+    "image": "assets/shots/antonio_nobrega/14_antonio_nobrega.jpg",
+    "video": "assets/videos/antonio_nobrega/14_antonio_nobrega.mp4",
+    "aspect": "1920 / 1080",
+    "popularity": 90,
+    "addedOrder": 1866,
+    "youtubeUrl": "",
+    "notes": "Take selecionado de Antônio Nóbrega - Extiepr.",
+    "tags": [
+      "show ao vivo",
+      "antônio nóbrega - extiepr",
+      "contadores de mentira"
+    ]
+  },
+  {
+    "id": "antonio-nobrega-15",
+    "projectId": "antonio-nobrega",
+    "title": "Antônio Nóbrega - Extiepr",
+    "timecode": "00:23:43:00",
+    "category": "Show Ao Vivo",
+    "categories": [
+      "Show Ao Vivo"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "Sony FE 50mm f1.8, Canon FD 24mm f2.8, Makinon 135mm f2.8",
+    "camera": "BMCC 2.5k, Sony a6500, Sony Nex5N",
+    "cor": "Colorido",
+    "image": "assets/shots/antonio_nobrega/15_antonio_nobrega.jpg",
+    "video": "assets/videos/antonio_nobrega/15_antonio_nobrega.mp4",
+    "aspect": "1920 / 1080",
+    "popularity": 90,
+    "addedOrder": 1867,
+    "youtubeUrl": "",
+    "notes": "Take selecionado de Antônio Nóbrega - Extiepr.",
+    "tags": [
+      "show ao vivo",
+      "antônio nóbrega - extiepr",
+      "contadores de mentira"
+    ]
+  },
+  {
+    "id": "antonio-nobrega-16",
+    "projectId": "antonio-nobrega",
+    "title": "Antônio Nóbrega - Extiepr",
+    "timecode": "00:26:56:00",
+    "category": "Show Ao Vivo",
+    "categories": [
+      "Show Ao Vivo"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "Sony FE 50mm f1.8, Canon FD 24mm f2.8, Makinon 135mm f2.8",
+    "camera": "BMCC 2.5k, Sony a6500, Sony Nex5N",
+    "cor": "Colorido",
+    "image": "assets/shots/antonio_nobrega/16_antonio_nobrega.jpg",
+    "video": "assets/videos/antonio_nobrega/16_antonio_nobrega.mp4",
+    "aspect": "1920 / 1080",
+    "popularity": 90,
+    "addedOrder": 1868,
+    "youtubeUrl": "",
+    "notes": "Take selecionado de Antônio Nóbrega - Extiepr.",
+    "tags": [
+      "show ao vivo",
+      "antônio nóbrega - extiepr",
+      "contadores de mentira"
+    ]
+  },
+  {
+    "id": "antonio-nobrega-17",
+    "projectId": "antonio-nobrega",
+    "title": "Antônio Nóbrega - Extiepr",
+    "timecode": "00:27:17:00",
+    "category": "Show Ao Vivo",
+    "categories": [
+      "Show Ao Vivo"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "Sony FE 50mm f1.8, Canon FD 24mm f2.8, Makinon 135mm f2.8",
+    "camera": "BMCC 2.5k, Sony a6500, Sony Nex5N",
+    "cor": "Colorido",
+    "image": "assets/shots/antonio_nobrega/17_antonio_nobrega.jpg",
+    "video": "assets/videos/antonio_nobrega/17_antonio_nobrega.mp4",
+    "aspect": "1920 / 1080",
+    "popularity": 90,
+    "addedOrder": 1869,
+    "youtubeUrl": "",
+    "notes": "Take selecionado de Antônio Nóbrega - Extiepr.",
+    "tags": [
+      "show ao vivo",
+      "antônio nóbrega - extiepr",
+      "contadores de mentira"
+    ]
+  },
+  {
+    "id": "antonio-nobrega-18",
+    "projectId": "antonio-nobrega",
+    "title": "Antônio Nóbrega - Extiepr",
+    "timecode": "00:36:35:00",
+    "category": "Show Ao Vivo",
+    "categories": [
+      "Show Ao Vivo"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "Sony FE 50mm f1.8, Canon FD 24mm f2.8, Makinon 135mm f2.8",
+    "camera": "BMCC 2.5k, Sony a6500, Sony Nex5N",
+    "cor": "Colorido",
+    "image": "assets/shots/antonio_nobrega/18_antonio_nobrega.jpg",
+    "video": "assets/videos/antonio_nobrega/18_antonio_nobrega.mp4",
+    "aspect": "1920 / 1080",
+    "popularity": 90,
+    "addedOrder": 1870,
+    "youtubeUrl": "",
+    "notes": "Take selecionado de Antônio Nóbrega - Extiepr.",
+    "tags": [
+      "show ao vivo",
+      "antônio nóbrega - extiepr",
+      "contadores de mentira"
+    ]
+  },
+  {
+    "id": "antonio-nobrega-19",
+    "projectId": "antonio-nobrega",
+    "title": "Antônio Nóbrega - Extiepr",
+    "timecode": "00:36:47:00",
+    "category": "Show Ao Vivo",
+    "categories": [
+      "Show Ao Vivo"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "Sony FE 50mm f1.8, Canon FD 24mm f2.8, Makinon 135mm f2.8",
+    "camera": "BMCC 2.5k, Sony a6500, Sony Nex5N",
+    "cor": "Colorido",
+    "image": "assets/shots/antonio_nobrega/19_antonio_nobrega.jpg",
+    "video": "assets/videos/antonio_nobrega/19_antonio_nobrega.mp4",
+    "aspect": "1920 / 1080",
+    "popularity": 90,
+    "addedOrder": 1871,
+    "youtubeUrl": "",
+    "notes": "Take selecionado de Antônio Nóbrega - Extiepr.",
+    "tags": [
+      "show ao vivo",
+      "antônio nóbrega - extiepr",
+      "contadores de mentira"
+    ]
+  },
+  {
+    "id": "antonio-nobrega-20",
+    "projectId": "antonio-nobrega",
+    "title": "Antônio Nóbrega - Extiepr",
+    "timecode": "00:41:52:00",
+    "category": "Show Ao Vivo",
+    "categories": [
+      "Show Ao Vivo"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "Sony FE 50mm f1.8, Canon FD 24mm f2.8, Makinon 135mm f2.8",
+    "camera": "BMCC 2.5k, Sony a6500, Sony Nex5N",
+    "cor": "Colorido",
+    "image": "assets/shots/antonio_nobrega/20_antonio_nobrega.jpg",
+    "video": "assets/videos/antonio_nobrega/20_antonio_nobrega.mp4",
+    "aspect": "1920 / 1080",
+    "popularity": 90,
+    "addedOrder": 1872,
+    "youtubeUrl": "",
+    "notes": "Take selecionado de Antônio Nóbrega - Extiepr.",
+    "tags": [
+      "show ao vivo",
+      "antônio nóbrega - extiepr",
+      "contadores de mentira"
+    ]
+  },
+  {
+    "id": "antonio-nobrega-21",
+    "projectId": "antonio-nobrega",
+    "title": "Antônio Nóbrega - Extiepr",
+    "timecode": "00:15:01:00",
+    "category": "Show Ao Vivo",
+    "categories": [
+      "Show Ao Vivo"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "Sony FE 50mm f1.8, Canon FD 24mm f2.8, Makinon 135mm f2.8",
+    "camera": "BMCC 2.5k, Sony a6500, Sony Nex5N",
+    "cor": "Colorido",
+    "image": "assets/shots/antonio_nobrega/21_antonio_nobrega.jpg",
+    "video": "assets/videos/antonio_nobrega/21_antonio_nobrega.mp4",
+    "aspect": "1920 / 1080",
+    "popularity": 90,
+    "addedOrder": 1873,
+    "youtubeUrl": "",
+    "notes": "Take selecionado de Antônio Nóbrega - Extiepr.",
+    "tags": [
+      "show ao vivo",
+      "antônio nóbrega - extiepr",
+      "contadores de mentira"
     ]
   }
 ];
