@@ -204,6 +204,47 @@ window.AWA_NEWS = [
 
 window.AWA_PROJECTS = [
   {
+    "id": "plena",
+    "title": "Plena Makeup",
+    "category": "Publicidade",
+    "categories": [
+      "Publicidade"
+    ],
+    "year": "2026",
+    "client": "Plena Makeup",
+    "aspectRatio": "9:16 (2160×3840)",
+    "camera": "Blackmagic Pocket 4K, Olympus OM-D E-M1 Mark II",
+    "lenses": "Lumix 25mm f1.8, Olympus Zuiko 12-50mm f3.5, Tamron 70-210mm f2.8, Canon STM 50mm f1.8",
+    "format": "Full HD / 4K · Cor",
+    "status": "Publicado",
+    "hidden": false,
+    "youtubeUrl": "",
+    "logline": "Campanha de lançamento de marca para Plena Makeup.",
+    "synopsis": "",
+    "directorNote": "",
+    "coverImage": "assets/shots/plena/01_plena.jpg",
+    "coverVideo": "assets/videos/plena/01_plena.mp4",
+    "credits": [
+      {
+        "role": "Direção Audiovisual",
+        "name": "Vitor Gonc"
+      },
+      {
+        "role": "Direção de Fotografia",
+        "name": "Vitor Gonc"
+      },
+      {
+        "role": "Operação de Câmera",
+        "name": "Adam Maskot"
+      },
+      {
+        "role": "Assistente de Câmera",
+        "name": "Matheus Zemuner"
+      }
+    ],
+    "duration": "57 Takes & Sequências"
+  },
+  {
     "id": "caetano-rios",
     "title": "Caetano Rios",
     "category": "Videoclipe",
@@ -41540,6 +41581,1716 @@ window.AWA_SHOTS = [
     "tags": [
       "videoclipe",
       "caetano rios"
+    ]
+  },
+  {
+    "id": "plena-01",
+    "projectId": "plena",
+    "title": "Plena Makeup",
+    "timecode": "00:00:00:00",
+    "category": "Publicidade",
+    "categories": [
+      "Publicidade"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "Lumix 25mm f1.8, Olympus Zuiko 12-50mm f3.5, Tamron 70-210mm f2.8, Canon STM 50mm f1.8",
+    "camera": "Blackmagic Pocket 4K, Olympus OM-D E-M1 Mark II",
+    "cor": "Colorido",
+    "image": "assets/shots/plena/01_plena.jpg",
+    "video": "assets/videos/plena/01_plena.mp4",
+    "aspect": "2160 / 3840",
+    "popularity": 90,
+    "addedOrder": 1796,
+    "youtubeUrl": "",
+    "notes": "Campanha de lançamento de marca para Plena Makeup.",
+    "tags": [
+      "publicidade",
+      "plena makeup",
+      "vitor gonc",
+      "adam maskot",
+      "matheus zemuner"
+    ]
+  },
+  {
+    "id": "plena-02",
+    "projectId": "plena",
+    "title": "Plena Makeup",
+    "timecode": "00:00:06:00",
+    "category": "Publicidade",
+    "categories": [
+      "Publicidade"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "Lumix 25mm f1.8, Olympus Zuiko 12-50mm f3.5, Tamron 70-210mm f2.8, Canon STM 50mm f1.8",
+    "camera": "Blackmagic Pocket 4K, Olympus OM-D E-M1 Mark II",
+    "cor": "Colorido",
+    "image": "assets/shots/plena/02_plena.jpg",
+    "video": "assets/videos/plena/02_plena.mp4",
+    "aspect": "2160 / 3840",
+    "popularity": 90,
+    "addedOrder": 1797,
+    "youtubeUrl": "",
+    "notes": "Campanha de lançamento de marca para Plena Makeup.",
+    "tags": [
+      "publicidade",
+      "plena makeup",
+      "vitor gonc",
+      "adam maskot",
+      "matheus zemuner"
+    ]
+  },
+  {
+    "id": "plena-03",
+    "projectId": "plena",
+    "title": "Plena Makeup",
+    "timecode": "00:00:10:00",
+    "category": "Publicidade",
+    "categories": [
+      "Publicidade"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "Lumix 25mm f1.8, Olympus Zuiko 12-50mm f3.5, Tamron 70-210mm f2.8, Canon STM 50mm f1.8",
+    "camera": "Blackmagic Pocket 4K, Olympus OM-D E-M1 Mark II",
+    "cor": "Colorido",
+    "image": "assets/shots/plena/03_plena.jpg",
+    "video": "assets/videos/plena/03_plena.mp4",
+    "aspect": "2160 / 3840",
+    "popularity": 90,
+    "addedOrder": 1798,
+    "youtubeUrl": "",
+    "notes": "Campanha de lançamento de marca para Plena Makeup.",
+    "tags": [
+      "publicidade",
+      "plena makeup",
+      "vitor gonc",
+      "adam maskot",
+      "matheus zemuner"
+    ]
+  },
+  {
+    "id": "plena-04",
+    "projectId": "plena",
+    "title": "Plena Makeup",
+    "timecode": "00:00:11:00",
+    "category": "Publicidade",
+    "categories": [
+      "Publicidade"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "Lumix 25mm f1.8, Olympus Zuiko 12-50mm f3.5, Tamron 70-210mm f2.8, Canon STM 50mm f1.8",
+    "camera": "Blackmagic Pocket 4K, Olympus OM-D E-M1 Mark II",
+    "cor": "Colorido",
+    "image": "assets/shots/plena/04_plena.jpg",
+    "video": "assets/videos/plena/04_plena.mp4",
+    "aspect": "2160 / 3840",
+    "popularity": 90,
+    "addedOrder": 1799,
+    "youtubeUrl": "",
+    "notes": "Campanha de lançamento de marca para Plena Makeup.",
+    "tags": [
+      "publicidade",
+      "plena makeup",
+      "vitor gonc",
+      "adam maskot",
+      "matheus zemuner"
+    ]
+  },
+  {
+    "id": "plena-05",
+    "projectId": "plena",
+    "title": "Plena Makeup",
+    "timecode": "00:00:14:00",
+    "category": "Publicidade",
+    "categories": [
+      "Publicidade"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "Lumix 25mm f1.8, Olympus Zuiko 12-50mm f3.5, Tamron 70-210mm f2.8, Canon STM 50mm f1.8",
+    "camera": "Blackmagic Pocket 4K, Olympus OM-D E-M1 Mark II",
+    "cor": "Colorido",
+    "image": "assets/shots/plena/05_plena.jpg",
+    "video": "assets/videos/plena/05_plena.mp4",
+    "aspect": "2160 / 3840",
+    "popularity": 90,
+    "addedOrder": 1800,
+    "youtubeUrl": "",
+    "notes": "Campanha de lançamento de marca para Plena Makeup.",
+    "tags": [
+      "publicidade",
+      "plena makeup",
+      "vitor gonc",
+      "adam maskot",
+      "matheus zemuner"
+    ]
+  },
+  {
+    "id": "plena-06",
+    "projectId": "plena",
+    "title": "Plena Makeup",
+    "timecode": "00:00:17:00",
+    "category": "Publicidade",
+    "categories": [
+      "Publicidade"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "Lumix 25mm f1.8, Olympus Zuiko 12-50mm f3.5, Tamron 70-210mm f2.8, Canon STM 50mm f1.8",
+    "camera": "Blackmagic Pocket 4K, Olympus OM-D E-M1 Mark II",
+    "cor": "Colorido",
+    "image": "assets/shots/plena/06_plena.jpg",
+    "video": "assets/videos/plena/06_plena.mp4",
+    "aspect": "2160 / 3840",
+    "popularity": 90,
+    "addedOrder": 1801,
+    "youtubeUrl": "",
+    "notes": "Campanha de lançamento de marca para Plena Makeup.",
+    "tags": [
+      "publicidade",
+      "plena makeup",
+      "vitor gonc",
+      "adam maskot",
+      "matheus zemuner"
+    ]
+  },
+  {
+    "id": "plena-07",
+    "projectId": "plena",
+    "title": "Plena Makeup",
+    "timecode": "00:00:17:00",
+    "category": "Publicidade",
+    "categories": [
+      "Publicidade"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "Lumix 25mm f1.8, Olympus Zuiko 12-50mm f3.5, Tamron 70-210mm f2.8, Canon STM 50mm f1.8",
+    "camera": "Blackmagic Pocket 4K, Olympus OM-D E-M1 Mark II",
+    "cor": "Colorido",
+    "image": "assets/shots/plena/07_plena.jpg",
+    "video": "assets/videos/plena/07_plena.mp4",
+    "aspect": "2160 / 3840",
+    "popularity": 90,
+    "addedOrder": 1802,
+    "youtubeUrl": "",
+    "notes": "Campanha de lançamento de marca para Plena Makeup.",
+    "tags": [
+      "publicidade",
+      "plena makeup",
+      "vitor gonc",
+      "adam maskot",
+      "matheus zemuner"
+    ]
+  },
+  {
+    "id": "plena-08",
+    "projectId": "plena",
+    "title": "Plena Makeup",
+    "timecode": "00:00:18:00",
+    "category": "Publicidade",
+    "categories": [
+      "Publicidade"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "Lumix 25mm f1.8, Olympus Zuiko 12-50mm f3.5, Tamron 70-210mm f2.8, Canon STM 50mm f1.8",
+    "camera": "Blackmagic Pocket 4K, Olympus OM-D E-M1 Mark II",
+    "cor": "Colorido",
+    "image": "assets/shots/plena/08_plena.jpg",
+    "video": "assets/videos/plena/08_plena.mp4",
+    "aspect": "2160 / 3840",
+    "popularity": 90,
+    "addedOrder": 1803,
+    "youtubeUrl": "",
+    "notes": "Campanha de lançamento de marca para Plena Makeup.",
+    "tags": [
+      "publicidade",
+      "plena makeup",
+      "vitor gonc",
+      "adam maskot",
+      "matheus zemuner"
+    ]
+  },
+  {
+    "id": "plena-09",
+    "projectId": "plena",
+    "title": "Plena Makeup",
+    "timecode": "00:00:20:00",
+    "category": "Publicidade",
+    "categories": [
+      "Publicidade"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "Lumix 25mm f1.8, Olympus Zuiko 12-50mm f3.5, Tamron 70-210mm f2.8, Canon STM 50mm f1.8",
+    "camera": "Blackmagic Pocket 4K, Olympus OM-D E-M1 Mark II",
+    "cor": "Colorido",
+    "image": "assets/shots/plena/09_plena.jpg",
+    "video": "assets/videos/plena/09_plena.mp4",
+    "aspect": "2160 / 3840",
+    "popularity": 90,
+    "addedOrder": 1804,
+    "youtubeUrl": "",
+    "notes": "Campanha de lançamento de marca para Plena Makeup.",
+    "tags": [
+      "publicidade",
+      "plena makeup",
+      "vitor gonc",
+      "adam maskot",
+      "matheus zemuner"
+    ]
+  },
+  {
+    "id": "plena-10",
+    "projectId": "plena",
+    "title": "Plena Makeup",
+    "timecode": "00:00:05:00",
+    "category": "Publicidade",
+    "categories": [
+      "Publicidade"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "Lumix 25mm f1.8, Olympus Zuiko 12-50mm f3.5, Tamron 70-210mm f2.8, Canon STM 50mm f1.8",
+    "camera": "Blackmagic Pocket 4K, Olympus OM-D E-M1 Mark II",
+    "cor": "Colorido",
+    "image": "assets/shots/plena/10_plena.jpg",
+    "video": "assets/videos/plena/10_plena.mp4",
+    "aspect": "2160 / 3840",
+    "popularity": 90,
+    "addedOrder": 1805,
+    "youtubeUrl": "",
+    "notes": "Campanha de lançamento de marca para Plena Makeup.",
+    "tags": [
+      "publicidade",
+      "plena makeup",
+      "vitor gonc",
+      "adam maskot",
+      "matheus zemuner"
+    ]
+  },
+  {
+    "id": "plena-11",
+    "projectId": "plena",
+    "title": "Plena Makeup",
+    "timecode": "00:00:06:00",
+    "category": "Publicidade",
+    "categories": [
+      "Publicidade"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "Lumix 25mm f1.8, Olympus Zuiko 12-50mm f3.5, Tamron 70-210mm f2.8, Canon STM 50mm f1.8",
+    "camera": "Blackmagic Pocket 4K, Olympus OM-D E-M1 Mark II",
+    "cor": "Colorido",
+    "image": "assets/shots/plena/11_plena.jpg",
+    "video": "assets/videos/plena/11_plena.mp4",
+    "aspect": "2160 / 3840",
+    "popularity": 90,
+    "addedOrder": 1806,
+    "youtubeUrl": "",
+    "notes": "Campanha de lançamento de marca para Plena Makeup.",
+    "tags": [
+      "publicidade",
+      "plena makeup",
+      "vitor gonc",
+      "adam maskot",
+      "matheus zemuner"
+    ]
+  },
+  {
+    "id": "plena-12",
+    "projectId": "plena",
+    "title": "Plena Makeup",
+    "timecode": "00:00:07:00",
+    "category": "Publicidade",
+    "categories": [
+      "Publicidade"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "Lumix 25mm f1.8, Olympus Zuiko 12-50mm f3.5, Tamron 70-210mm f2.8, Canon STM 50mm f1.8",
+    "camera": "Blackmagic Pocket 4K, Olympus OM-D E-M1 Mark II",
+    "cor": "Colorido",
+    "image": "assets/shots/plena/12_plena.jpg",
+    "video": "assets/videos/plena/12_plena.mp4",
+    "aspect": "2160 / 3840",
+    "popularity": 90,
+    "addedOrder": 1807,
+    "youtubeUrl": "",
+    "notes": "Campanha de lançamento de marca para Plena Makeup.",
+    "tags": [
+      "publicidade",
+      "plena makeup",
+      "vitor gonc",
+      "adam maskot",
+      "matheus zemuner"
+    ]
+  },
+  {
+    "id": "plena-13",
+    "projectId": "plena",
+    "title": "Plena Makeup",
+    "timecode": "00:00:13:00",
+    "category": "Publicidade",
+    "categories": [
+      "Publicidade"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "Lumix 25mm f1.8, Olympus Zuiko 12-50mm f3.5, Tamron 70-210mm f2.8, Canon STM 50mm f1.8",
+    "camera": "Blackmagic Pocket 4K, Olympus OM-D E-M1 Mark II",
+    "cor": "Colorido",
+    "image": "assets/shots/plena/13_plena.jpg",
+    "video": "assets/videos/plena/13_plena.mp4",
+    "aspect": "2160 / 3840",
+    "popularity": 90,
+    "addedOrder": 1808,
+    "youtubeUrl": "",
+    "notes": "Campanha de lançamento de marca para Plena Makeup.",
+    "tags": [
+      "publicidade",
+      "plena makeup",
+      "vitor gonc",
+      "adam maskot",
+      "matheus zemuner"
+    ]
+  },
+  {
+    "id": "plena-14",
+    "projectId": "plena",
+    "title": "Plena Makeup",
+    "timecode": "00:00:14:00",
+    "category": "Publicidade",
+    "categories": [
+      "Publicidade"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "Lumix 25mm f1.8, Olympus Zuiko 12-50mm f3.5, Tamron 70-210mm f2.8, Canon STM 50mm f1.8",
+    "camera": "Blackmagic Pocket 4K, Olympus OM-D E-M1 Mark II",
+    "cor": "Colorido",
+    "image": "assets/shots/plena/14_plena.jpg",
+    "video": "assets/videos/plena/14_plena.mp4",
+    "aspect": "2160 / 3840",
+    "popularity": 90,
+    "addedOrder": 1809,
+    "youtubeUrl": "",
+    "notes": "Campanha de lançamento de marca para Plena Makeup.",
+    "tags": [
+      "publicidade",
+      "plena makeup",
+      "vitor gonc",
+      "adam maskot",
+      "matheus zemuner"
+    ]
+  },
+  {
+    "id": "plena-15",
+    "projectId": "plena",
+    "title": "Plena Makeup",
+    "timecode": "00:00:18:00",
+    "category": "Publicidade",
+    "categories": [
+      "Publicidade"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "Lumix 25mm f1.8, Olympus Zuiko 12-50mm f3.5, Tamron 70-210mm f2.8, Canon STM 50mm f1.8",
+    "camera": "Blackmagic Pocket 4K, Olympus OM-D E-M1 Mark II",
+    "cor": "Colorido",
+    "image": "assets/shots/plena/15_plena.jpg",
+    "video": "assets/videos/plena/15_plena.mp4",
+    "aspect": "2160 / 3840",
+    "popularity": 90,
+    "addedOrder": 1810,
+    "youtubeUrl": "",
+    "notes": "Campanha de lançamento de marca para Plena Makeup.",
+    "tags": [
+      "publicidade",
+      "plena makeup",
+      "vitor gonc",
+      "adam maskot",
+      "matheus zemuner"
+    ]
+  },
+  {
+    "id": "plena-16",
+    "projectId": "plena",
+    "title": "Plena Makeup",
+    "timecode": "00:00:01:00",
+    "category": "Publicidade",
+    "categories": [
+      "Publicidade"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "Lumix 25mm f1.8, Olympus Zuiko 12-50mm f3.5, Tamron 70-210mm f2.8, Canon STM 50mm f1.8",
+    "camera": "Blackmagic Pocket 4K, Olympus OM-D E-M1 Mark II",
+    "cor": "Colorido",
+    "image": "assets/shots/plena/16_plena.jpg",
+    "video": "assets/videos/plena/16_plena.mp4",
+    "aspect": "2160 / 3840",
+    "popularity": 90,
+    "addedOrder": 1811,
+    "youtubeUrl": "",
+    "notes": "Campanha de lançamento de marca para Plena Makeup.",
+    "tags": [
+      "publicidade",
+      "plena makeup",
+      "vitor gonc",
+      "adam maskot",
+      "matheus zemuner"
+    ]
+  },
+  {
+    "id": "plena-17",
+    "projectId": "plena",
+    "title": "Plena Makeup",
+    "timecode": "00:00:03:00",
+    "category": "Publicidade",
+    "categories": [
+      "Publicidade"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "Lumix 25mm f1.8, Olympus Zuiko 12-50mm f3.5, Tamron 70-210mm f2.8, Canon STM 50mm f1.8",
+    "camera": "Blackmagic Pocket 4K, Olympus OM-D E-M1 Mark II",
+    "cor": "Colorido",
+    "image": "assets/shots/plena/17_plena.jpg",
+    "video": "assets/videos/plena/17_plena.mp4",
+    "aspect": "2160 / 3840",
+    "popularity": 90,
+    "addedOrder": 1812,
+    "youtubeUrl": "",
+    "notes": "Campanha de lançamento de marca para Plena Makeup.",
+    "tags": [
+      "publicidade",
+      "plena makeup",
+      "vitor gonc",
+      "adam maskot",
+      "matheus zemuner"
+    ]
+  },
+  {
+    "id": "plena-18",
+    "projectId": "plena",
+    "title": "Plena Makeup",
+    "timecode": "00:00:07:00",
+    "category": "Publicidade",
+    "categories": [
+      "Publicidade"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "Lumix 25mm f1.8, Olympus Zuiko 12-50mm f3.5, Tamron 70-210mm f2.8, Canon STM 50mm f1.8",
+    "camera": "Blackmagic Pocket 4K, Olympus OM-D E-M1 Mark II",
+    "cor": "Colorido",
+    "image": "assets/shots/plena/18_plena.jpg",
+    "video": "assets/videos/plena/18_plena.mp4",
+    "aspect": "2160 / 3840",
+    "popularity": 90,
+    "addedOrder": 1813,
+    "youtubeUrl": "",
+    "notes": "Campanha de lançamento de marca para Plena Makeup.",
+    "tags": [
+      "publicidade",
+      "plena makeup",
+      "vitor gonc",
+      "adam maskot",
+      "matheus zemuner"
+    ]
+  },
+  {
+    "id": "plena-19",
+    "projectId": "plena",
+    "title": "Plena Makeup",
+    "timecode": "00:00:00:00",
+    "category": "Publicidade",
+    "categories": [
+      "Publicidade"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "Lumix 25mm f1.8, Olympus Zuiko 12-50mm f3.5, Tamron 70-210mm f2.8, Canon STM 50mm f1.8",
+    "camera": "Blackmagic Pocket 4K, Olympus OM-D E-M1 Mark II",
+    "cor": "Colorido",
+    "image": "assets/shots/plena/19_plena.jpg",
+    "video": "assets/videos/plena/19_plena.mp4",
+    "aspect": "2160 / 3840",
+    "popularity": 90,
+    "addedOrder": 1814,
+    "youtubeUrl": "",
+    "notes": "Campanha de lançamento de marca para Plena Makeup.",
+    "tags": [
+      "publicidade",
+      "plena makeup",
+      "vitor gonc",
+      "adam maskot",
+      "matheus zemuner"
+    ]
+  },
+  {
+    "id": "plena-20",
+    "projectId": "plena",
+    "title": "Plena Makeup",
+    "timecode": "00:00:08:00",
+    "category": "Publicidade",
+    "categories": [
+      "Publicidade"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "Lumix 25mm f1.8, Olympus Zuiko 12-50mm f3.5, Tamron 70-210mm f2.8, Canon STM 50mm f1.8",
+    "camera": "Blackmagic Pocket 4K, Olympus OM-D E-M1 Mark II",
+    "cor": "Colorido",
+    "image": "assets/shots/plena/20_plena.jpg",
+    "video": "assets/videos/plena/20_plena.mp4",
+    "aspect": "2160 / 3840",
+    "popularity": 90,
+    "addedOrder": 1815,
+    "youtubeUrl": "",
+    "notes": "Campanha de lançamento de marca para Plena Makeup.",
+    "tags": [
+      "publicidade",
+      "plena makeup",
+      "vitor gonc",
+      "adam maskot",
+      "matheus zemuner"
+    ]
+  },
+  {
+    "id": "plena-21",
+    "projectId": "plena",
+    "title": "Plena Makeup",
+    "timecode": "00:00:11:00",
+    "category": "Publicidade",
+    "categories": [
+      "Publicidade"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "Lumix 25mm f1.8, Olympus Zuiko 12-50mm f3.5, Tamron 70-210mm f2.8, Canon STM 50mm f1.8",
+    "camera": "Blackmagic Pocket 4K, Olympus OM-D E-M1 Mark II",
+    "cor": "Colorido",
+    "image": "assets/shots/plena/21_plena.jpg",
+    "video": "assets/videos/plena/21_plena.mp4",
+    "aspect": "2160 / 3840",
+    "popularity": 90,
+    "addedOrder": 1816,
+    "youtubeUrl": "",
+    "notes": "Campanha de lançamento de marca para Plena Makeup.",
+    "tags": [
+      "publicidade",
+      "plena makeup",
+      "vitor gonc",
+      "adam maskot",
+      "matheus zemuner"
+    ]
+  },
+  {
+    "id": "plena-22",
+    "projectId": "plena",
+    "title": "Plena Makeup",
+    "timecode": "00:00:15:00",
+    "category": "Publicidade",
+    "categories": [
+      "Publicidade"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "Lumix 25mm f1.8, Olympus Zuiko 12-50mm f3.5, Tamron 70-210mm f2.8, Canon STM 50mm f1.8",
+    "camera": "Blackmagic Pocket 4K, Olympus OM-D E-M1 Mark II",
+    "cor": "Colorido",
+    "image": "assets/shots/plena/22_plena.jpg",
+    "video": "assets/videos/plena/22_plena.mp4",
+    "aspect": "2160 / 3840",
+    "popularity": 90,
+    "addedOrder": 1817,
+    "youtubeUrl": "",
+    "notes": "Campanha de lançamento de marca para Plena Makeup.",
+    "tags": [
+      "publicidade",
+      "plena makeup",
+      "vitor gonc",
+      "adam maskot",
+      "matheus zemuner"
+    ]
+  },
+  {
+    "id": "plena-23",
+    "projectId": "plena",
+    "title": "Plena Makeup",
+    "timecode": "00:00:22:00",
+    "category": "Publicidade",
+    "categories": [
+      "Publicidade"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "Lumix 25mm f1.8, Olympus Zuiko 12-50mm f3.5, Tamron 70-210mm f2.8, Canon STM 50mm f1.8",
+    "camera": "Blackmagic Pocket 4K, Olympus OM-D E-M1 Mark II",
+    "cor": "Colorido",
+    "image": "assets/shots/plena/23_plena.jpg",
+    "video": "assets/videos/plena/23_plena.mp4",
+    "aspect": "2160 / 3840",
+    "popularity": 90,
+    "addedOrder": 1818,
+    "youtubeUrl": "",
+    "notes": "Campanha de lançamento de marca para Plena Makeup.",
+    "tags": [
+      "publicidade",
+      "plena makeup",
+      "vitor gonc",
+      "adam maskot",
+      "matheus zemuner"
+    ]
+  },
+  {
+    "id": "plena-24",
+    "projectId": "plena",
+    "title": "Plena Makeup",
+    "timecode": "00:00:00:00",
+    "category": "Publicidade",
+    "categories": [
+      "Publicidade"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "Lumix 25mm f1.8, Olympus Zuiko 12-50mm f3.5, Tamron 70-210mm f2.8, Canon STM 50mm f1.8",
+    "camera": "Blackmagic Pocket 4K, Olympus OM-D E-M1 Mark II",
+    "cor": "Colorido",
+    "image": "assets/shots/plena/24_plena.jpg",
+    "video": "assets/videos/plena/24_plena.mp4",
+    "aspect": "2160 / 3840",
+    "popularity": 90,
+    "addedOrder": 1819,
+    "youtubeUrl": "",
+    "notes": "Campanha de lançamento de marca para Plena Makeup.",
+    "tags": [
+      "publicidade",
+      "plena makeup",
+      "vitor gonc",
+      "adam maskot",
+      "matheus zemuner"
+    ]
+  },
+  {
+    "id": "plena-25",
+    "projectId": "plena",
+    "title": "Plena Makeup",
+    "timecode": "00:00:08:00",
+    "category": "Publicidade",
+    "categories": [
+      "Publicidade"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "Lumix 25mm f1.8, Olympus Zuiko 12-50mm f3.5, Tamron 70-210mm f2.8, Canon STM 50mm f1.8",
+    "camera": "Blackmagic Pocket 4K, Olympus OM-D E-M1 Mark II",
+    "cor": "Colorido",
+    "image": "assets/shots/plena/25_plena.jpg",
+    "video": "assets/videos/plena/25_plena.mp4",
+    "aspect": "2160 / 3840",
+    "popularity": 90,
+    "addedOrder": 1820,
+    "youtubeUrl": "",
+    "notes": "Campanha de lançamento de marca para Plena Makeup.",
+    "tags": [
+      "publicidade",
+      "plena makeup",
+      "vitor gonc",
+      "adam maskot",
+      "matheus zemuner"
+    ]
+  },
+  {
+    "id": "plena-26",
+    "projectId": "plena",
+    "title": "Plena Makeup",
+    "timecode": "00:00:11:00",
+    "category": "Publicidade",
+    "categories": [
+      "Publicidade"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "Lumix 25mm f1.8, Olympus Zuiko 12-50mm f3.5, Tamron 70-210mm f2.8, Canon STM 50mm f1.8",
+    "camera": "Blackmagic Pocket 4K, Olympus OM-D E-M1 Mark II",
+    "cor": "Colorido",
+    "image": "assets/shots/plena/26_plena.jpg",
+    "video": "assets/videos/plena/26_plena.mp4",
+    "aspect": "2160 / 3840",
+    "popularity": 90,
+    "addedOrder": 1821,
+    "youtubeUrl": "",
+    "notes": "Campanha de lançamento de marca para Plena Makeup.",
+    "tags": [
+      "publicidade",
+      "plena makeup",
+      "vitor gonc",
+      "adam maskot",
+      "matheus zemuner"
+    ]
+  },
+  {
+    "id": "plena-27",
+    "projectId": "plena",
+    "title": "Plena Makeup",
+    "timecode": "00:00:16:00",
+    "category": "Publicidade",
+    "categories": [
+      "Publicidade"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "Lumix 25mm f1.8, Olympus Zuiko 12-50mm f3.5, Tamron 70-210mm f2.8, Canon STM 50mm f1.8",
+    "camera": "Blackmagic Pocket 4K, Olympus OM-D E-M1 Mark II",
+    "cor": "Colorido",
+    "image": "assets/shots/plena/27_plena.jpg",
+    "video": "assets/videos/plena/27_plena.mp4",
+    "aspect": "2160 / 3840",
+    "popularity": 90,
+    "addedOrder": 1822,
+    "youtubeUrl": "",
+    "notes": "Campanha de lançamento de marca para Plena Makeup.",
+    "tags": [
+      "publicidade",
+      "plena makeup",
+      "vitor gonc",
+      "adam maskot",
+      "matheus zemuner"
+    ]
+  },
+  {
+    "id": "plena-28",
+    "projectId": "plena",
+    "title": "Plena Makeup",
+    "timecode": "00:00:00:00",
+    "category": "Publicidade",
+    "categories": [
+      "Publicidade"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "Lumix 25mm f1.8, Olympus Zuiko 12-50mm f3.5, Tamron 70-210mm f2.8, Canon STM 50mm f1.8",
+    "camera": "Blackmagic Pocket 4K, Olympus OM-D E-M1 Mark II",
+    "cor": "Colorido",
+    "image": "assets/shots/plena/28_plena.jpg",
+    "video": "assets/videos/plena/28_plena.mp4",
+    "aspect": "2160 / 3840",
+    "popularity": 90,
+    "addedOrder": 1823,
+    "youtubeUrl": "",
+    "notes": "Campanha de lançamento de marca para Plena Makeup.",
+    "tags": [
+      "publicidade",
+      "plena makeup",
+      "vitor gonc",
+      "adam maskot",
+      "matheus zemuner"
+    ]
+  },
+  {
+    "id": "plena-29",
+    "projectId": "plena",
+    "title": "Plena Makeup",
+    "timecode": "00:00:01:00",
+    "category": "Publicidade",
+    "categories": [
+      "Publicidade"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "Lumix 25mm f1.8, Olympus Zuiko 12-50mm f3.5, Tamron 70-210mm f2.8, Canon STM 50mm f1.8",
+    "camera": "Blackmagic Pocket 4K, Olympus OM-D E-M1 Mark II",
+    "cor": "Colorido",
+    "image": "assets/shots/plena/29_plena.jpg",
+    "video": "assets/videos/plena/29_plena.mp4",
+    "aspect": "2160 / 3840",
+    "popularity": 90,
+    "addedOrder": 1824,
+    "youtubeUrl": "",
+    "notes": "Campanha de lançamento de marca para Plena Makeup.",
+    "tags": [
+      "publicidade",
+      "plena makeup",
+      "vitor gonc",
+      "adam maskot",
+      "matheus zemuner"
+    ]
+  },
+  {
+    "id": "plena-30",
+    "projectId": "plena",
+    "title": "Plena Makeup",
+    "timecode": "00:00:12:00",
+    "category": "Publicidade",
+    "categories": [
+      "Publicidade"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "Lumix 25mm f1.8, Olympus Zuiko 12-50mm f3.5, Tamron 70-210mm f2.8, Canon STM 50mm f1.8",
+    "camera": "Blackmagic Pocket 4K, Olympus OM-D E-M1 Mark II",
+    "cor": "Colorido",
+    "image": "assets/shots/plena/30_plena.jpg",
+    "video": "assets/videos/plena/30_plena.mp4",
+    "aspect": "2160 / 3840",
+    "popularity": 90,
+    "addedOrder": 1825,
+    "youtubeUrl": "",
+    "notes": "Campanha de lançamento de marca para Plena Makeup.",
+    "tags": [
+      "publicidade",
+      "plena makeup",
+      "vitor gonc",
+      "adam maskot",
+      "matheus zemuner"
+    ]
+  },
+  {
+    "id": "plena-31",
+    "projectId": "plena",
+    "title": "Plena Makeup",
+    "timecode": "00:00:24:00",
+    "category": "Publicidade",
+    "categories": [
+      "Publicidade"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "Lumix 25mm f1.8, Olympus Zuiko 12-50mm f3.5, Tamron 70-210mm f2.8, Canon STM 50mm f1.8",
+    "camera": "Blackmagic Pocket 4K, Olympus OM-D E-M1 Mark II",
+    "cor": "Colorido",
+    "image": "assets/shots/plena/31_plena.jpg",
+    "video": "assets/videos/plena/31_plena.mp4",
+    "aspect": "2160 / 3840",
+    "popularity": 90,
+    "addedOrder": 1826,
+    "youtubeUrl": "",
+    "notes": "Campanha de lançamento de marca para Plena Makeup.",
+    "tags": [
+      "publicidade",
+      "plena makeup",
+      "vitor gonc",
+      "adam maskot",
+      "matheus zemuner"
+    ]
+  },
+  {
+    "id": "plena-32",
+    "projectId": "plena",
+    "title": "Plena Makeup",
+    "timecode": "00:00:03:00",
+    "category": "Publicidade",
+    "categories": [
+      "Publicidade"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "Lumix 25mm f1.8, Olympus Zuiko 12-50mm f3.5, Tamron 70-210mm f2.8, Canon STM 50mm f1.8",
+    "camera": "Blackmagic Pocket 4K, Olympus OM-D E-M1 Mark II",
+    "cor": "Colorido",
+    "image": "assets/shots/plena/32_plena.jpg",
+    "video": "assets/videos/plena/32_plena.mp4",
+    "aspect": "2160 / 3840",
+    "popularity": 90,
+    "addedOrder": 1827,
+    "youtubeUrl": "",
+    "notes": "Campanha de lançamento de marca para Plena Makeup.",
+    "tags": [
+      "publicidade",
+      "plena makeup",
+      "vitor gonc",
+      "adam maskot",
+      "matheus zemuner"
+    ]
+  },
+  {
+    "id": "plena-33",
+    "projectId": "plena",
+    "title": "Plena Makeup",
+    "timecode": "00:00:06:00",
+    "category": "Publicidade",
+    "categories": [
+      "Publicidade"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "Lumix 25mm f1.8, Olympus Zuiko 12-50mm f3.5, Tamron 70-210mm f2.8, Canon STM 50mm f1.8",
+    "camera": "Blackmagic Pocket 4K, Olympus OM-D E-M1 Mark II",
+    "cor": "Colorido",
+    "image": "assets/shots/plena/33_plena.jpg",
+    "video": "assets/videos/plena/33_plena.mp4",
+    "aspect": "2160 / 3840",
+    "popularity": 90,
+    "addedOrder": 1828,
+    "youtubeUrl": "",
+    "notes": "Campanha de lançamento de marca para Plena Makeup.",
+    "tags": [
+      "publicidade",
+      "plena makeup",
+      "vitor gonc",
+      "adam maskot",
+      "matheus zemuner"
+    ]
+  },
+  {
+    "id": "plena-34",
+    "projectId": "plena",
+    "title": "Plena Makeup",
+    "timecode": "00:00:10:00",
+    "category": "Publicidade",
+    "categories": [
+      "Publicidade"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "Lumix 25mm f1.8, Olympus Zuiko 12-50mm f3.5, Tamron 70-210mm f2.8, Canon STM 50mm f1.8",
+    "camera": "Blackmagic Pocket 4K, Olympus OM-D E-M1 Mark II",
+    "cor": "Colorido",
+    "image": "assets/shots/plena/34_plena.jpg",
+    "video": "assets/videos/plena/34_plena.mp4",
+    "aspect": "2160 / 3840",
+    "popularity": 90,
+    "addedOrder": 1829,
+    "youtubeUrl": "",
+    "notes": "Campanha de lançamento de marca para Plena Makeup.",
+    "tags": [
+      "publicidade",
+      "plena makeup",
+      "vitor gonc",
+      "adam maskot",
+      "matheus zemuner"
+    ]
+  },
+  {
+    "id": "plena-35",
+    "projectId": "plena",
+    "title": "Plena Makeup",
+    "timecode": "00:00:00:00",
+    "category": "Publicidade",
+    "categories": [
+      "Publicidade"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "Lumix 25mm f1.8, Olympus Zuiko 12-50mm f3.5, Tamron 70-210mm f2.8, Canon STM 50mm f1.8",
+    "camera": "Blackmagic Pocket 4K, Olympus OM-D E-M1 Mark II",
+    "cor": "Colorido",
+    "image": "assets/shots/plena/35_plena.jpg",
+    "video": "assets/videos/plena/35_plena.mp4",
+    "aspect": "2160 / 3840",
+    "popularity": 90,
+    "addedOrder": 1830,
+    "youtubeUrl": "",
+    "notes": "Campanha de lançamento de marca para Plena Makeup.",
+    "tags": [
+      "publicidade",
+      "plena makeup",
+      "vitor gonc",
+      "adam maskot",
+      "matheus zemuner"
+    ]
+  },
+  {
+    "id": "plena-36",
+    "projectId": "plena",
+    "title": "Plena Makeup",
+    "timecode": "00:00:08:00",
+    "category": "Publicidade",
+    "categories": [
+      "Publicidade"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "Lumix 25mm f1.8, Olympus Zuiko 12-50mm f3.5, Tamron 70-210mm f2.8, Canon STM 50mm f1.8",
+    "camera": "Blackmagic Pocket 4K, Olympus OM-D E-M1 Mark II",
+    "cor": "Colorido",
+    "image": "assets/shots/plena/36_plena.jpg",
+    "video": "assets/videos/plena/36_plena.mp4",
+    "aspect": "2160 / 3840",
+    "popularity": 90,
+    "addedOrder": 1831,
+    "youtubeUrl": "",
+    "notes": "Campanha de lançamento de marca para Plena Makeup.",
+    "tags": [
+      "publicidade",
+      "plena makeup",
+      "vitor gonc",
+      "adam maskot",
+      "matheus zemuner"
+    ]
+  },
+  {
+    "id": "plena-37",
+    "projectId": "plena",
+    "title": "Plena Makeup",
+    "timecode": "00:00:14:00",
+    "category": "Publicidade",
+    "categories": [
+      "Publicidade"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "Lumix 25mm f1.8, Olympus Zuiko 12-50mm f3.5, Tamron 70-210mm f2.8, Canon STM 50mm f1.8",
+    "camera": "Blackmagic Pocket 4K, Olympus OM-D E-M1 Mark II",
+    "cor": "Colorido",
+    "image": "assets/shots/plena/37_plena.jpg",
+    "video": "assets/videos/plena/37_plena.mp4",
+    "aspect": "2160 / 3840",
+    "popularity": 90,
+    "addedOrder": 1832,
+    "youtubeUrl": "",
+    "notes": "Campanha de lançamento de marca para Plena Makeup.",
+    "tags": [
+      "publicidade",
+      "plena makeup",
+      "vitor gonc",
+      "adam maskot",
+      "matheus zemuner"
+    ]
+  },
+  {
+    "id": "plena-38",
+    "projectId": "plena",
+    "title": "Plena Makeup",
+    "timecode": "00:00:17:00",
+    "category": "Publicidade",
+    "categories": [
+      "Publicidade"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "Lumix 25mm f1.8, Olympus Zuiko 12-50mm f3.5, Tamron 70-210mm f2.8, Canon STM 50mm f1.8",
+    "camera": "Blackmagic Pocket 4K, Olympus OM-D E-M1 Mark II",
+    "cor": "Colorido",
+    "image": "assets/shots/plena/38_plena.jpg",
+    "video": "assets/videos/plena/38_plena.mp4",
+    "aspect": "2160 / 3840",
+    "popularity": 90,
+    "addedOrder": 1833,
+    "youtubeUrl": "",
+    "notes": "Campanha de lançamento de marca para Plena Makeup.",
+    "tags": [
+      "publicidade",
+      "plena makeup",
+      "vitor gonc",
+      "adam maskot",
+      "matheus zemuner"
+    ]
+  },
+  {
+    "id": "plena-39",
+    "projectId": "plena",
+    "title": "Plena Makeup",
+    "timecode": "00:00:00:00",
+    "category": "Publicidade",
+    "categories": [
+      "Publicidade"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "Lumix 25mm f1.8, Olympus Zuiko 12-50mm f3.5, Tamron 70-210mm f2.8, Canon STM 50mm f1.8",
+    "camera": "Blackmagic Pocket 4K, Olympus OM-D E-M1 Mark II",
+    "cor": "Colorido",
+    "image": "assets/shots/plena/39_plena.jpg",
+    "video": "assets/videos/plena/39_plena.mp4",
+    "aspect": "2160 / 3840",
+    "popularity": 90,
+    "addedOrder": 1834,
+    "youtubeUrl": "",
+    "notes": "Campanha de lançamento de marca para Plena Makeup.",
+    "tags": [
+      "publicidade",
+      "plena makeup",
+      "vitor gonc",
+      "adam maskot",
+      "matheus zemuner"
+    ]
+  },
+  {
+    "id": "plena-40",
+    "projectId": "plena",
+    "title": "Plena Makeup",
+    "timecode": "00:00:09:00",
+    "category": "Publicidade",
+    "categories": [
+      "Publicidade"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "Lumix 25mm f1.8, Olympus Zuiko 12-50mm f3.5, Tamron 70-210mm f2.8, Canon STM 50mm f1.8",
+    "camera": "Blackmagic Pocket 4K, Olympus OM-D E-M1 Mark II",
+    "cor": "Colorido",
+    "image": "assets/shots/plena/40_plena.jpg",
+    "video": "assets/videos/plena/40_plena.mp4",
+    "aspect": "2160 / 3840",
+    "popularity": 90,
+    "addedOrder": 1835,
+    "youtubeUrl": "",
+    "notes": "Campanha de lançamento de marca para Plena Makeup.",
+    "tags": [
+      "publicidade",
+      "plena makeup",
+      "vitor gonc",
+      "adam maskot",
+      "matheus zemuner"
+    ]
+  },
+  {
+    "id": "plena-41",
+    "projectId": "plena",
+    "title": "Plena Makeup",
+    "timecode": "00:00:14:00",
+    "category": "Publicidade",
+    "categories": [
+      "Publicidade"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "Lumix 25mm f1.8, Olympus Zuiko 12-50mm f3.5, Tamron 70-210mm f2.8, Canon STM 50mm f1.8",
+    "camera": "Blackmagic Pocket 4K, Olympus OM-D E-M1 Mark II",
+    "cor": "Colorido",
+    "image": "assets/shots/plena/41_plena.jpg",
+    "video": "assets/videos/plena/41_plena.mp4",
+    "aspect": "2160 / 3840",
+    "popularity": 90,
+    "addedOrder": 1836,
+    "youtubeUrl": "",
+    "notes": "Campanha de lançamento de marca para Plena Makeup.",
+    "tags": [
+      "publicidade",
+      "plena makeup",
+      "vitor gonc",
+      "adam maskot",
+      "matheus zemuner"
+    ]
+  },
+  {
+    "id": "plena-42",
+    "projectId": "plena",
+    "title": "Plena Makeup",
+    "timecode": "00:00:19:00",
+    "category": "Publicidade",
+    "categories": [
+      "Publicidade"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "Lumix 25mm f1.8, Olympus Zuiko 12-50mm f3.5, Tamron 70-210mm f2.8, Canon STM 50mm f1.8",
+    "camera": "Blackmagic Pocket 4K, Olympus OM-D E-M1 Mark II",
+    "cor": "Colorido",
+    "image": "assets/shots/plena/42_plena.jpg",
+    "video": "assets/videos/plena/42_plena.mp4",
+    "aspect": "2160 / 3840",
+    "popularity": 90,
+    "addedOrder": 1837,
+    "youtubeUrl": "",
+    "notes": "Campanha de lançamento de marca para Plena Makeup.",
+    "tags": [
+      "publicidade",
+      "plena makeup",
+      "vitor gonc",
+      "adam maskot",
+      "matheus zemuner"
+    ]
+  },
+  {
+    "id": "plena-43",
+    "projectId": "plena",
+    "title": "Plena Makeup",
+    "timecode": "00:00:24:00",
+    "category": "Publicidade",
+    "categories": [
+      "Publicidade"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "Lumix 25mm f1.8, Olympus Zuiko 12-50mm f3.5, Tamron 70-210mm f2.8, Canon STM 50mm f1.8",
+    "camera": "Blackmagic Pocket 4K, Olympus OM-D E-M1 Mark II",
+    "cor": "Colorido",
+    "image": "assets/shots/plena/43_plena.jpg",
+    "video": "assets/videos/plena/43_plena.mp4",
+    "aspect": "2160 / 3840",
+    "popularity": 90,
+    "addedOrder": 1838,
+    "youtubeUrl": "",
+    "notes": "Campanha de lançamento de marca para Plena Makeup.",
+    "tags": [
+      "publicidade",
+      "plena makeup",
+      "vitor gonc",
+      "adam maskot",
+      "matheus zemuner"
+    ]
+  },
+  {
+    "id": "plena-44",
+    "projectId": "plena",
+    "title": "Plena Makeup",
+    "timecode": "00:00:00:00",
+    "category": "Publicidade",
+    "categories": [
+      "Publicidade"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "Lumix 25mm f1.8, Olympus Zuiko 12-50mm f3.5, Tamron 70-210mm f2.8, Canon STM 50mm f1.8",
+    "camera": "Blackmagic Pocket 4K, Olympus OM-D E-M1 Mark II",
+    "cor": "Colorido",
+    "image": "assets/shots/plena/44_plena.jpg",
+    "video": "assets/videos/plena/44_plena.mp4",
+    "aspect": "2160 / 3840",
+    "popularity": 90,
+    "addedOrder": 1839,
+    "youtubeUrl": "",
+    "notes": "Campanha de lançamento de marca para Plena Makeup.",
+    "tags": [
+      "publicidade",
+      "plena makeup",
+      "vitor gonc",
+      "adam maskot",
+      "matheus zemuner"
+    ]
+  },
+  {
+    "id": "plena-45",
+    "projectId": "plena",
+    "title": "Plena Makeup",
+    "timecode": "00:00:04:00",
+    "category": "Publicidade",
+    "categories": [
+      "Publicidade"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "Lumix 25mm f1.8, Olympus Zuiko 12-50mm f3.5, Tamron 70-210mm f2.8, Canon STM 50mm f1.8",
+    "camera": "Blackmagic Pocket 4K, Olympus OM-D E-M1 Mark II",
+    "cor": "Colorido",
+    "image": "assets/shots/plena/45_plena.jpg",
+    "video": "assets/videos/plena/45_plena.mp4",
+    "aspect": "2160 / 3840",
+    "popularity": 90,
+    "addedOrder": 1840,
+    "youtubeUrl": "",
+    "notes": "Campanha de lançamento de marca para Plena Makeup.",
+    "tags": [
+      "publicidade",
+      "plena makeup",
+      "vitor gonc",
+      "adam maskot",
+      "matheus zemuner"
+    ]
+  },
+  {
+    "id": "plena-46",
+    "projectId": "plena",
+    "title": "Plena Makeup",
+    "timecode": "00:00:07:00",
+    "category": "Publicidade",
+    "categories": [
+      "Publicidade"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "Lumix 25mm f1.8, Olympus Zuiko 12-50mm f3.5, Tamron 70-210mm f2.8, Canon STM 50mm f1.8",
+    "camera": "Blackmagic Pocket 4K, Olympus OM-D E-M1 Mark II",
+    "cor": "Colorido",
+    "image": "assets/shots/plena/46_plena.jpg",
+    "video": "assets/videos/plena/46_plena.mp4",
+    "aspect": "2160 / 3840",
+    "popularity": 90,
+    "addedOrder": 1841,
+    "youtubeUrl": "",
+    "notes": "Campanha de lançamento de marca para Plena Makeup.",
+    "tags": [
+      "publicidade",
+      "plena makeup",
+      "vitor gonc",
+      "adam maskot",
+      "matheus zemuner"
+    ]
+  },
+  {
+    "id": "plena-47",
+    "projectId": "plena",
+    "title": "Plena Makeup",
+    "timecode": "00:00:11:00",
+    "category": "Publicidade",
+    "categories": [
+      "Publicidade"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "Lumix 25mm f1.8, Olympus Zuiko 12-50mm f3.5, Tamron 70-210mm f2.8, Canon STM 50mm f1.8",
+    "camera": "Blackmagic Pocket 4K, Olympus OM-D E-M1 Mark II",
+    "cor": "Colorido",
+    "image": "assets/shots/plena/47_plena.jpg",
+    "video": "assets/videos/plena/47_plena.mp4",
+    "aspect": "2160 / 3840",
+    "popularity": 90,
+    "addedOrder": 1842,
+    "youtubeUrl": "",
+    "notes": "Campanha de lançamento de marca para Plena Makeup.",
+    "tags": [
+      "publicidade",
+      "plena makeup",
+      "vitor gonc",
+      "adam maskot",
+      "matheus zemuner"
+    ]
+  },
+  {
+    "id": "plena-48",
+    "projectId": "plena",
+    "title": "Plena Makeup",
+    "timecode": "00:00:00:00",
+    "category": "Publicidade",
+    "categories": [
+      "Publicidade"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "Lumix 25mm f1.8, Olympus Zuiko 12-50mm f3.5, Tamron 70-210mm f2.8, Canon STM 50mm f1.8",
+    "camera": "Blackmagic Pocket 4K, Olympus OM-D E-M1 Mark II",
+    "cor": "Colorido",
+    "image": "assets/shots/plena/48_plena.jpg",
+    "video": "assets/videos/plena/48_plena.mp4",
+    "aspect": "2160 / 3840",
+    "popularity": 90,
+    "addedOrder": 1843,
+    "youtubeUrl": "",
+    "notes": "Campanha de lançamento de marca para Plena Makeup.",
+    "tags": [
+      "publicidade",
+      "plena makeup",
+      "vitor gonc",
+      "adam maskot",
+      "matheus zemuner"
+    ]
+  },
+  {
+    "id": "plena-49",
+    "projectId": "plena",
+    "title": "Plena Makeup",
+    "timecode": "00:00:05:00",
+    "category": "Publicidade",
+    "categories": [
+      "Publicidade"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "Lumix 25mm f1.8, Olympus Zuiko 12-50mm f3.5, Tamron 70-210mm f2.8, Canon STM 50mm f1.8",
+    "camera": "Blackmagic Pocket 4K, Olympus OM-D E-M1 Mark II",
+    "cor": "Colorido",
+    "image": "assets/shots/plena/49_plena.jpg",
+    "video": "assets/videos/plena/49_plena.mp4",
+    "aspect": "2160 / 3840",
+    "popularity": 90,
+    "addedOrder": 1844,
+    "youtubeUrl": "",
+    "notes": "Campanha de lançamento de marca para Plena Makeup.",
+    "tags": [
+      "publicidade",
+      "plena makeup",
+      "vitor gonc",
+      "adam maskot",
+      "matheus zemuner"
+    ]
+  },
+  {
+    "id": "plena-50",
+    "projectId": "plena",
+    "title": "Plena Makeup",
+    "timecode": "00:00:00:00",
+    "category": "Publicidade",
+    "categories": [
+      "Publicidade"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "Lumix 25mm f1.8, Olympus Zuiko 12-50mm f3.5, Tamron 70-210mm f2.8, Canon STM 50mm f1.8",
+    "camera": "Blackmagic Pocket 4K, Olympus OM-D E-M1 Mark II",
+    "cor": "Colorido",
+    "image": "assets/shots/plena/50_plena.jpg",
+    "video": "assets/videos/plena/50_plena.mp4",
+    "aspect": "2160 / 3840",
+    "popularity": 90,
+    "addedOrder": 1845,
+    "youtubeUrl": "",
+    "notes": "Campanha de lançamento de marca para Plena Makeup.",
+    "tags": [
+      "publicidade",
+      "plena makeup",
+      "vitor gonc",
+      "adam maskot",
+      "matheus zemuner"
+    ]
+  },
+  {
+    "id": "plena-51",
+    "projectId": "plena",
+    "title": "Plena Makeup",
+    "timecode": "00:00:00:00",
+    "category": "Publicidade",
+    "categories": [
+      "Publicidade"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "Lumix 25mm f1.8, Olympus Zuiko 12-50mm f3.5, Tamron 70-210mm f2.8, Canon STM 50mm f1.8",
+    "camera": "Blackmagic Pocket 4K, Olympus OM-D E-M1 Mark II",
+    "cor": "Colorido",
+    "image": "assets/shots/plena/51_plena.jpg",
+    "video": "assets/videos/plena/51_plena.mp4",
+    "aspect": "2160 / 3840",
+    "popularity": 90,
+    "addedOrder": 1846,
+    "youtubeUrl": "",
+    "notes": "Campanha de lançamento de marca para Plena Makeup.",
+    "tags": [
+      "publicidade",
+      "plena makeup",
+      "vitor gonc",
+      "adam maskot",
+      "matheus zemuner"
+    ]
+  },
+  {
+    "id": "plena-52",
+    "projectId": "plena",
+    "title": "Plena Makeup",
+    "timecode": "00:00:05:00",
+    "category": "Publicidade",
+    "categories": [
+      "Publicidade"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "Lumix 25mm f1.8, Olympus Zuiko 12-50mm f3.5, Tamron 70-210mm f2.8, Canon STM 50mm f1.8",
+    "camera": "Blackmagic Pocket 4K, Olympus OM-D E-M1 Mark II",
+    "cor": "Colorido",
+    "image": "assets/shots/plena/52_plena.jpg",
+    "video": "assets/videos/plena/52_plena.mp4",
+    "aspect": "2160 / 3840",
+    "popularity": 90,
+    "addedOrder": 1847,
+    "youtubeUrl": "",
+    "notes": "Campanha de lançamento de marca para Plena Makeup.",
+    "tags": [
+      "publicidade",
+      "plena makeup",
+      "vitor gonc",
+      "adam maskot",
+      "matheus zemuner"
+    ]
+  },
+  {
+    "id": "plena-53",
+    "projectId": "plena",
+    "title": "Plena Makeup",
+    "timecode": "00:00:08:00",
+    "category": "Publicidade",
+    "categories": [
+      "Publicidade"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "Lumix 25mm f1.8, Olympus Zuiko 12-50mm f3.5, Tamron 70-210mm f2.8, Canon STM 50mm f1.8",
+    "camera": "Blackmagic Pocket 4K, Olympus OM-D E-M1 Mark II",
+    "cor": "Colorido",
+    "image": "assets/shots/plena/53_plena.jpg",
+    "video": "assets/videos/plena/53_plena.mp4",
+    "aspect": "2160 / 3840",
+    "popularity": 90,
+    "addedOrder": 1848,
+    "youtubeUrl": "",
+    "notes": "Campanha de lançamento de marca para Plena Makeup.",
+    "tags": [
+      "publicidade",
+      "plena makeup",
+      "vitor gonc",
+      "adam maskot",
+      "matheus zemuner"
+    ]
+  },
+  {
+    "id": "plena-54",
+    "projectId": "plena",
+    "title": "Plena Makeup",
+    "timecode": "00:00:00:00",
+    "category": "Publicidade",
+    "categories": [
+      "Publicidade"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "Lumix 25mm f1.8, Olympus Zuiko 12-50mm f3.5, Tamron 70-210mm f2.8, Canon STM 50mm f1.8",
+    "camera": "Blackmagic Pocket 4K, Olympus OM-D E-M1 Mark II",
+    "cor": "Colorido",
+    "image": "assets/shots/plena/54_plena.jpg",
+    "video": "assets/videos/plena/54_plena.mp4",
+    "aspect": "2160 / 3840",
+    "popularity": 90,
+    "addedOrder": 1849,
+    "youtubeUrl": "",
+    "notes": "Campanha de lançamento de marca para Plena Makeup.",
+    "tags": [
+      "publicidade",
+      "plena makeup",
+      "vitor gonc",
+      "adam maskot",
+      "matheus zemuner"
+    ]
+  },
+  {
+    "id": "plena-55",
+    "projectId": "plena",
+    "title": "Plena Makeup",
+    "timecode": "00:00:07:00",
+    "category": "Publicidade",
+    "categories": [
+      "Publicidade"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "Lumix 25mm f1.8, Olympus Zuiko 12-50mm f3.5, Tamron 70-210mm f2.8, Canon STM 50mm f1.8",
+    "camera": "Blackmagic Pocket 4K, Olympus OM-D E-M1 Mark II",
+    "cor": "Colorido",
+    "image": "assets/shots/plena/55_plena.jpg",
+    "video": "assets/videos/plena/55_plena.mp4",
+    "aspect": "2160 / 3840",
+    "popularity": 90,
+    "addedOrder": 1850,
+    "youtubeUrl": "",
+    "notes": "Campanha de lançamento de marca para Plena Makeup.",
+    "tags": [
+      "publicidade",
+      "plena makeup",
+      "vitor gonc",
+      "adam maskot",
+      "matheus zemuner"
+    ]
+  },
+  {
+    "id": "plena-56",
+    "projectId": "plena",
+    "title": "Plena Makeup",
+    "timecode": "00:00:15:00",
+    "category": "Publicidade",
+    "categories": [
+      "Publicidade"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "Lumix 25mm f1.8, Olympus Zuiko 12-50mm f3.5, Tamron 70-210mm f2.8, Canon STM 50mm f1.8",
+    "camera": "Blackmagic Pocket 4K, Olympus OM-D E-M1 Mark II",
+    "cor": "Colorido",
+    "image": "assets/shots/plena/56_plena.jpg",
+    "video": "assets/videos/plena/56_plena.mp4",
+    "aspect": "2160 / 3840",
+    "popularity": 90,
+    "addedOrder": 1851,
+    "youtubeUrl": "",
+    "notes": "Campanha de lançamento de marca para Plena Makeup.",
+    "tags": [
+      "publicidade",
+      "plena makeup",
+      "vitor gonc",
+      "adam maskot",
+      "matheus zemuner"
+    ]
+  },
+  {
+    "id": "plena-57",
+    "projectId": "plena",
+    "title": "Plena Makeup",
+    "timecode": "00:00:18:00",
+    "category": "Publicidade",
+    "categories": [
+      "Publicidade"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "Lumix 25mm f1.8, Olympus Zuiko 12-50mm f3.5, Tamron 70-210mm f2.8, Canon STM 50mm f1.8",
+    "camera": "Blackmagic Pocket 4K, Olympus OM-D E-M1 Mark II",
+    "cor": "Colorido",
+    "image": "assets/shots/plena/57_plena.jpg",
+    "video": "assets/videos/plena/57_plena.mp4",
+    "aspect": "2160 / 3840",
+    "popularity": 90,
+    "addedOrder": 1852,
+    "youtubeUrl": "",
+    "notes": "Campanha de lançamento de marca para Plena Makeup.",
+    "tags": [
+      "publicidade",
+      "plena makeup",
+      "vitor gonc",
+      "adam maskot",
+      "matheus zemuner"
     ]
   }
 ];
