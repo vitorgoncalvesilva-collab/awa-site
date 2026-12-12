@@ -2136,7 +2136,7 @@ main {
 }
 
 .eyecandy-center {
-  max-width: 1120px;
+  max-width: 1240px;
   margin: 0 auto;
   text-align: center;
   display: flex;
@@ -2158,7 +2158,7 @@ main {
   justify-content: center;
   align-items: center;
   gap: 8px 18px;
-  max-width: 1040px;
+  max-width: 1180px;
   margin: 4px auto;
   line-height: 1.4;
 }
