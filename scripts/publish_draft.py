@@ -419,11 +419,17 @@ def main() -> int:
 
     if is_draft:
         index_data = load_json(DRAFTS_INDEX_PATH, {"updatedAt": None, "drafts": []})
-        index_data["drafts"] = [d for d in index_data.get("drafts", []) if d.get("id") != proj_id]
+        remaining_drafts = [d for d in index_data.get("drafts", []) if d.get("id") != proj_id]
+        index_data["drafts"] = remaining_drafts
         index_data["updatedAt"] = datetime.now(timezone.utc).isoformat()
         save_json(DRAFTS_INDEX_PATH, index_data)
         shutil.rmtree(draft_dir, ignore_errors=True)
-        move_drive_folder_to_done(draft_data.get("driveFolderId", ""))
+        folder_id = draft_data.get("driveFolderId", "")
+        still_referenced = bool(folder_id) and any(d.get("driveFolderId") == folder_id for d in remaining_drafts)
+        if folder_id and not still_referenced:
+            move_drive_folder_to_done(folder_id)
+        elif still_referenced:
+            print(f"[drive] keeping shared folder {folder_id} in 00_inbox_processar until remaining sibling guides finish.")
 
     send_publish_email(proj_obj, len(new_shots))
     print(f"[published] {proj_id} ({len(new_shots)} new shots)")
