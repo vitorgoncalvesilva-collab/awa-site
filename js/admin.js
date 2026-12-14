@@ -23,6 +23,7 @@ const AI_BUDGET_STORAGE_KEY = "awa_admin_ai_budget_usd";
 const GH_TOKEN_STORAGE_KEY = "awa_admin_gh_token";
 const GH_REPO = "vitorgoncalvesilva-collab/awa-site";
 const PUBLISH_WORKFLOW_FILE = "publish-draft.yml";
+const DELETE_WORKFLOW_FILE = "delete-item.yml";
 const DRIVE_FOLDERS = {
   root: "1bFR5bJFodhvSFRxKiAz4YvOthmp-Oz71",
   inbox: "1AiAVYhlr-PGMSvJSA9-Kgx36GgQPASFa",
@@ -280,9 +281,14 @@ function renderDraftsQueue() {
           </div>
           <h3 style="font-family:var(--font-display);font-size:1.1rem;font-weight:500;">${escapeHtml(d.title || d.id)}</h3>
           <p class="admin-draft-folder" style="font-size:0.82rem;color:var(--fg-muted);">${escapeHtml(d.driveFolder || "00_inbox_processar")}</p>
-          <button type="button" class="btn btn-primary btn-sm" data-open-draft="${escapeHtml(d.id)}" style="margin-top:auto;">
-            Abrir Guide
-          </button>
+          <div class="admin-draft-actions" style="display:flex;gap:8px;margin-top:auto;">
+            <button type="button" class="btn btn-primary btn-sm" data-open-draft="${escapeHtml(d.id)}" style="flex:1;">
+              Abrir Guide
+            </button>
+            <button type="button" class="btn btn-danger-ghost btn-sm" data-delete-draft="${escapeHtml(d.id)}" data-delete-title="${escapeHtml(d.title || d.id)}" title="Remover Guide da fila">
+              Excluir
+            </button>
+          </div>
         </article>`;
     })
     .join("");
@@ -299,6 +305,13 @@ function renderDraftsQueue() {
     btn.addEventListener("click", () => {
       const found = loadedDrafts.find((d) => d.id === btn.dataset.openDraft);
       if (found) openGuideForDraft(found);
+    });
+  });
+
+  queueEl.querySelectorAll("[data-delete-draft]").forEach((btn) => {
+    btn.addEventListener("click", (e) => {
+      e.stopPropagation();
+      deleteItemViaGitHub("draft", btn.dataset.deleteDraft, btn.dataset.deleteTitle, btn);
     });
   });
 }
@@ -614,6 +627,7 @@ function renderGuideWorkspace() {
           <button type="button" class="btn btn-ghost btn-sm" id="ed-save-local">Salvar Rascunho</button>
           <button type="button" class="btn btn-ghost btn-sm" id="ed-copy-json">Copiar JSON</button>
           <button type="button" class="btn btn-ghost btn-sm" id="ed-download-json">Baixar JSON</button>
+          <button type="button" class="btn btn-danger-ghost btn-sm" id="ed-delete-item">Excluir</button>
           <button type="button" class="btn btn-primary btn-sm" id="ed-publish-site">Publicar no Site ↑</button>
         </div>
         <div class="admin-publish-status" id="ed-publish-status" hidden></div>
@@ -1726,7 +1740,16 @@ function bindEditorActions() {
   const saveLocalBtn = document.getElementById("ed-save-local");
   const copyJsonBtn = document.getElementById("ed-copy-json");
   const dlJsonBtn = document.getElementById("ed-download-json");
+  const deleteItemBtn = document.getElementById("ed-delete-item");
   const publishBtn = document.getElementById("ed-publish-site");
+
+  if (deleteItemBtn) {
+    deleteItemBtn.addEventListener("click", () => {
+      if (!activeDraftState) return;
+      const isDraft = loadedDrafts.some((d) => d.id === activeDraftState.id);
+      deleteItemViaGitHub(isDraft ? "draft" : "project", activeDraftState.id, activeDraftState.title || activeDraftState.id, deleteItemBtn);
+    });
+  }
 
   if (addCreditBtn) {
     addCreditBtn.addEventListener("click", () => {
@@ -1824,6 +1847,74 @@ function initGitHubTokenButton() {
   const btn = document.getElementById("admin-gh-token-btn");
   if (btn) {
     btn.addEventListener("click", promptForGitHubToken);
+  }
+}
+
+async function deleteItemViaGitHub(kind, itemId, itemTitle, triggerBtn) {
+  const label = kind === "draft" ? "Guide" : "projeto publicado";
+  const ok = window.confirm(
+    `Tem certeza que deseja REMOVER o ${label} "${itemTitle}" (${itemId})?\n\nEssa ação apaga o item e os arquivos de vídeo/imagem dele do repositório e do site.`
+  );
+  if (!ok) return;
+
+  let token = getStoredGhToken();
+  if (!token) {
+    token = promptForGitHubToken();
+    if (!token) return;
+  }
+
+  const origText = triggerBtn ? triggerBtn.textContent : "";
+  if (triggerBtn) {
+    triggerBtn.disabled = true;
+    triggerBtn.textContent = "Removendo...";
+  }
+
+  try {
+    const res = await fetch(
+      `https://api.github.com/repos/${GH_REPO}/actions/workflows/${DELETE_WORKFLOW_FILE}/dispatches`,
+      {
+        method: "POST",
+        headers: {
+          Accept: "application/vnd.github+json",
+          Authorization: `Bearer ${token}`,
+          "Content-Type": "application/json"
+        },
+        body: JSON.stringify({
+          ref: "main",
+          inputs: { payload_json: JSON.stringify({ kind, id: itemId }) }
+        })
+      }
+    );
+    if (!res.ok) {
+      const errText = await res.text();
+      throw new Error(`Erro GitHub (${res.status}): ${errText.slice(0, 120)}`);
+    }
+
+    localStorage.removeItem(STORAGE_KEY_PREFIX + itemId);
+    if (kind === "draft") {
+      loadedDrafts = loadedDrafts.filter((d) => d.id !== itemId);
+      renderDraftsQueue();
+    } else if (Array.isArray(window.AWA_PROJECTS)) {
+      window.AWA_PROJECTS = window.AWA_PROJECTS.filter((p) => p.id !== itemId);
+      if (Array.isArray(window.AWA_SHOTS)) {
+        window.AWA_SHOTS = window.AWA_SHOTS.filter((s) => s.projectId !== itemId);
+      }
+      renderPublishedProjects();
+    }
+
+    if (activeDraftState && activeDraftState.id === itemId) {
+      activeDraftState = null;
+      const root = document.getElementById("guide-workspace-root");
+      if (root) root.innerHTML = "";
+    }
+
+    showToast(`Remoção de "${itemTitle}" iniciada! O site atualiza em ~1 minuto.`);
+  } catch (err) {
+    showToast(err.message || "Falha ao remover item.");
+    if (triggerBtn) {
+      triggerBtn.disabled = false;
+      triggerBtn.textContent = origText;
+    }
   }
 }
 
@@ -1994,11 +2085,20 @@ function renderPublishedProjects() {
           </div>
           <div class="admin-proj-item-foot">
             <a href="projeto.html?id=${encodeURIComponent(p.id)}" target="_blank" rel="noopener noreferrer" class="mono" style="font-size:0.72rem;text-decoration:underline;">Abrir página ↗</a>
-            <button type="button" class="btn btn-primary btn-sm" data-edit-project="${escapeHtml(p.id)}">Editar Ficha</button>
+            <div style="display:flex;gap:8px;align-items:center;">
+              <button type="button" class="btn btn-danger-ghost btn-sm" data-delete-project="${escapeHtml(p.id)}" data-delete-title="${escapeHtml(p.title)}">Excluir</button>
+              <button type="button" class="btn btn-primary btn-sm" data-edit-project="${escapeHtml(p.id)}">Editar Ficha</button>
+            </div>
           </div>
         </article>`;
     })
     .join("");
+
+  listEl.querySelectorAll("[data-delete-project]").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      deleteItemViaGitHub("project", btn.dataset.deleteProject, btn.dataset.deleteTitle, btn);
+    });
+  });
 
   listEl.querySelectorAll("[data-edit-project]").forEach((btn) => {
     btn.addEventListener("click", () => {
