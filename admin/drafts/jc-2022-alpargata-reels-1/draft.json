@@ -1,0 +1,486 @@
+{
+  "id": "jc-2022-alpargata-reels-1",
+  "status": "AGUARDANDO CURADORIA",
+  "driveFolder": "00_inbox_processar/junior castro 2022/alpargata reels_1.mp4",
+  "driveFolderId": "1JLfD7kps366c7BQKvfQVEHOo_SCtCZuX",
+  "createdAt": "2026-12-14T00:28:24.057002+00:00",
+  "title": "Junior Castro - Alpargata Reels 1",
+  "category": "Show Ao Vivo",
+  "categories": [
+    "Show Ao Vivo"
+  ],
+  "year": "2022",
+  "client": "Junior Castro",
+  "aspectRatio": "9:16 (1080×1920)",
+  "camera": "",
+  "lenses": "",
+  "logline": "",
+  "synopsis": "",
+  "directorNote": "",
+  "youtubeUrl": "",
+  "makingOf": [],
+  "credits": [
+    {
+      "role": "Voz",
+      "name": "Junior Castro"
+    },
+    {
+      "role": "Bateria",
+      "name": "Vitor Braga"
+    },
+    {
+      "role": "Contrabaixo",
+      "name": "Evandro Andrade"
+    },
+    {
+      "role": "Roadie",
+      "name": "Binho Araújo"
+    },
+    {
+      "role": "Filmmaker",
+      "name": "Vitor Gonc"
+    }
+  ],
+  "takes": [
+    {
+      "id": "jc-2022-alpargata-reels-1-001",
+      "index": 1,
+      "title": "Take 001",
+      "timecode": "00:00:00:00",
+      "startSeconds": 0.0,
+      "endSeconds": 3.629,
+      "image": "admin/drafts/jc-2022-alpargata-reels-1/takes/take_001.jpg",
+      "video": "admin/drafts/jc-2022-alpargata-reels-1/takes/take_001.mp4",
+      "aspect": "1080 / 1920"
+    },
+    {
+      "id": "jc-2022-alpargata-reels-1-002",
+      "index": 2,
+      "title": "Take 002",
+      "timecode": "00:00:03:00",
+      "startSeconds": 3.629,
+      "endSeconds": 6.34,
+      "image": "admin/drafts/jc-2022-alpargata-reels-1/takes/take_002.jpg",
+      "video": "admin/drafts/jc-2022-alpargata-reels-1/takes/take_002.mp4",
+      "aspect": "1080 / 1920"
+    },
+    {
+      "id": "jc-2022-alpargata-reels-1-003",
+      "index": 3,
+      "title": "Take 003",
+      "timecode": "00:00:06:00",
+      "startSeconds": 6.34,
+      "endSeconds": 7.049,
+      "image": "admin/drafts/jc-2022-alpargata-reels-1/takes/take_003.jpg",
+      "video": "admin/drafts/jc-2022-alpargata-reels-1/takes/take_003.mp4",
+      "aspect": "1080 / 1920"
+    },
+    {
+      "id": "jc-2022-alpargata-reels-1-004",
+      "index": 4,
+      "title": "Take 004",
+      "timecode": "00:00:07:00",
+      "startSeconds": 7.049,
+      "endSeconds": 12.387,
+      "image": "admin/drafts/jc-2022-alpargata-reels-1/takes/take_004.jpg",
+      "video": "admin/drafts/jc-2022-alpargata-reels-1/takes/take_004.mp4",
+      "aspect": "1080 / 1920"
+    },
+    {
+      "id": "jc-2022-alpargata-reels-1-005",
+      "index": 5,
+      "title": "Take 005",
+      "timecode": "00:00:12:00",
+      "startSeconds": 12.387,
+      "endSeconds": 13.68,
+      "image": "admin/drafts/jc-2022-alpargata-reels-1/takes/take_005.jpg",
+      "video": "admin/drafts/jc-2022-alpargata-reels-1/takes/take_005.mp4",
+      "aspect": "1080 / 1920"
+    },
+    {
+      "id": "jc-2022-alpargata-reels-1-006",
+      "index": 6,
+      "title": "Take 006",
+      "timecode": "00:00:13:00",
+      "startSeconds": 13.68,
+      "endSeconds": 16.35,
+      "image": "admin/drafts/jc-2022-alpargata-reels-1/takes/take_006.jpg",
+      "video": "admin/drafts/jc-2022-alpargata-reels-1/takes/take_006.mp4",
+      "aspect": "1080 / 1920"
+    },
+    {
+      "id": "jc-2022-alpargata-reels-1-007",
+      "index": 7,
+      "title": "Take 007",
+      "timecode": "00:00:16:00",
+      "startSeconds": 16.35,
+      "endSeconds": 17.267,
+      "image": "admin/drafts/jc-2022-alpargata-reels-1/takes/take_007.jpg",
+      "video": "admin/drafts/jc-2022-alpargata-reels-1/takes/take_007.mp4",
+      "aspect": "1080 / 1920"
+    },
+    {
+      "id": "jc-2022-alpargata-reels-1-008",
+      "index": 8,
+      "title": "Take 008",
+      "timecode": "00:00:17:00",
+      "startSeconds": 17.267,
+      "endSeconds": 18.101,
+      "image": "admin/drafts/jc-2022-alpargata-reels-1/takes/take_008.jpg",
+      "video": "admin/drafts/jc-2022-alpargata-reels-1/takes/take_008.mp4",
+      "aspect": "1080 / 1920"
+    },
+    {
+      "id": "jc-2022-alpargata-reels-1-009",
+      "index": 9,
+      "title": "Take 009",
+      "timecode": "00:00:18:00",
+      "startSeconds": 18.101,
+      "endSeconds": 19.311,
+      "image": "admin/drafts/jc-2022-alpargata-reels-1/takes/take_009.jpg",
+      "video": "admin/drafts/jc-2022-alpargata-reels-1/takes/take_009.mp4",
+      "aspect": "1080 / 1920"
+    },
+    {
+      "id": "jc-2022-alpargata-reels-1-010",
+      "index": 10,
+      "title": "Take 010",
+      "timecode": "00:00:19:00",
+      "startSeconds": 19.311,
+      "endSeconds": 20.312,
+      "image": "admin/drafts/jc-2022-alpargata-reels-1/takes/take_010.jpg",
+      "video": "admin/drafts/jc-2022-alpargata-reels-1/takes/take_010.mp4",
+      "aspect": "1080 / 1920"
+    },
+    {
+      "id": "jc-2022-alpargata-reels-1-011",
+      "index": 11,
+      "title": "Take 011",
+      "timecode": "00:00:20:00",
+      "startSeconds": 20.312,
+      "endSeconds": 21.438,
+      "image": "admin/drafts/jc-2022-alpargata-reels-1/takes/take_011.jpg",
+      "video": "admin/drafts/jc-2022-alpargata-reels-1/takes/take_011.mp4",
+      "aspect": "1080 / 1920"
+    },
+    {
+      "id": "jc-2022-alpargata-reels-1-012",
+      "index": 12,
+      "title": "Take 012",
+      "timecode": "00:00:21:00",
+      "startSeconds": 21.438,
+      "endSeconds": 22.481,
+      "image": "admin/drafts/jc-2022-alpargata-reels-1/takes/take_012.jpg",
+      "video": "admin/drafts/jc-2022-alpargata-reels-1/takes/take_012.mp4",
+      "aspect": "1080 / 1920"
+    },
+    {
+      "id": "jc-2022-alpargata-reels-1-013",
+      "index": 13,
+      "title": "Take 013",
+      "timecode": "00:00:22:00",
+      "startSeconds": 22.481,
+      "endSeconds": 23.273,
+      "image": "admin/drafts/jc-2022-alpargata-reels-1/takes/take_013.jpg",
+      "video": "admin/drafts/jc-2022-alpargata-reels-1/takes/take_013.mp4",
+      "aspect": "1080 / 1920"
+    },
+    {
+      "id": "jc-2022-alpargata-reels-1-014",
+      "index": 14,
+      "title": "Take 014",
+      "timecode": "00:00:23:00",
+      "startSeconds": 23.273,
+      "endSeconds": 28.237,
+      "image": "admin/drafts/jc-2022-alpargata-reels-1/takes/take_014.jpg",
+      "video": "admin/drafts/jc-2022-alpargata-reels-1/takes/take_014.mp4",
+      "aspect": "1080 / 1920"
+    },
+    {
+      "id": "jc-2022-alpargata-reels-1-015",
+      "index": 15,
+      "title": "Take 015",
+      "timecode": "00:00:28:00",
+      "startSeconds": 28.237,
+      "endSeconds": 30.489,
+      "image": "admin/drafts/jc-2022-alpargata-reels-1/takes/take_015.jpg",
+      "video": "admin/drafts/jc-2022-alpargata-reels-1/takes/take_015.mp4",
+      "aspect": "1080 / 1920"
+    },
+    {
+      "id": "jc-2022-alpargata-reels-1-016",
+      "index": 16,
+      "title": "Take 016",
+      "timecode": "00:00:30:00",
+      "startSeconds": 30.489,
+      "endSeconds": 31.657,
+      "image": "admin/drafts/jc-2022-alpargata-reels-1/takes/take_016.jpg",
+      "video": "admin/drafts/jc-2022-alpargata-reels-1/takes/take_016.mp4",
+      "aspect": "1080 / 1920"
+    },
+    {
+      "id": "jc-2022-alpargata-reels-1-017",
+      "index": 17,
+      "title": "Take 017",
+      "timecode": "00:00:31:00",
+      "startSeconds": 31.657,
+      "endSeconds": 34.409,
+      "image": "admin/drafts/jc-2022-alpargata-reels-1/takes/take_017.jpg",
+      "video": "admin/drafts/jc-2022-alpargata-reels-1/takes/take_017.mp4",
+      "aspect": "1080 / 1920"
+    },
+    {
+      "id": "jc-2022-alpargata-reels-1-018",
+      "index": 18,
+      "title": "Take 018",
+      "timecode": "00:00:34:00",
+      "startSeconds": 34.409,
+      "endSeconds": 35.619,
+      "image": "admin/drafts/jc-2022-alpargata-reels-1/takes/take_018.jpg",
+      "video": "admin/drafts/jc-2022-alpargata-reels-1/takes/take_018.mp4",
+      "aspect": "1080 / 1920"
+    },
+    {
+      "id": "jc-2022-alpargata-reels-1-019",
+      "index": 19,
+      "title": "Take 019",
+      "timecode": "00:00:35:00",
+      "startSeconds": 35.619,
+      "endSeconds": 36.995,
+      "image": "admin/drafts/jc-2022-alpargata-reels-1/takes/take_019.jpg",
+      "video": "admin/drafts/jc-2022-alpargata-reels-1/takes/take_019.mp4",
+      "aspect": "1080 / 1920"
+    },
+    {
+      "id": "jc-2022-alpargata-reels-1-020",
+      "index": 20,
+      "title": "Take 020",
+      "timecode": "00:00:36:00",
+      "startSeconds": 36.995,
+      "endSeconds": 38.705,
+      "image": "admin/drafts/jc-2022-alpargata-reels-1/takes/take_020.jpg",
+      "video": "admin/drafts/jc-2022-alpargata-reels-1/takes/take_020.mp4",
+      "aspect": "1080 / 1920"
+    },
+    {
+      "id": "jc-2022-alpargata-reels-1-021",
+      "index": 21,
+      "title": "Take 021",
+      "timecode": "00:00:38:00",
+      "startSeconds": 38.705,
+      "endSeconds": 42.793,
+      "image": "admin/drafts/jc-2022-alpargata-reels-1/takes/take_021.jpg",
+      "video": "admin/drafts/jc-2022-alpargata-reels-1/takes/take_021.mp4",
+      "aspect": "1080 / 1920"
+    },
+    {
+      "id": "jc-2022-alpargata-reels-1-022",
+      "index": 22,
+      "title": "Take 022",
+      "timecode": "00:00:42:00",
+      "startSeconds": 42.793,
+      "endSeconds": 46.797,
+      "image": "admin/drafts/jc-2022-alpargata-reels-1/takes/take_022.jpg",
+      "video": "admin/drafts/jc-2022-alpargata-reels-1/takes/take_022.mp4",
+      "aspect": "1080 / 1920"
+    },
+    {
+      "id": "jc-2022-alpargata-reels-1-023",
+      "index": 23,
+      "title": "Take 023",
+      "timecode": "00:00:46:00",
+      "startSeconds": 46.797,
+      "endSeconds": 50.842,
+      "image": "admin/drafts/jc-2022-alpargata-reels-1/takes/take_023.jpg",
+      "video": "admin/drafts/jc-2022-alpargata-reels-1/takes/take_023.mp4",
+      "aspect": "1080 / 1920"
+    },
+    {
+      "id": "jc-2022-alpargata-reels-1-024",
+      "index": 24,
+      "title": "Take 024",
+      "timecode": "00:00:50:00",
+      "startSeconds": 50.842,
+      "endSeconds": 52.427,
+      "image": "admin/drafts/jc-2022-alpargata-reels-1/takes/take_024.jpg",
+      "video": "admin/drafts/jc-2022-alpargata-reels-1/takes/take_024.mp4",
+      "aspect": "1080 / 1920"
+    },
+    {
+      "id": "jc-2022-alpargata-reels-1-025",
+      "index": 25,
+      "title": "Take 025",
+      "timecode": "00:00:52:00",
+      "startSeconds": 52.427,
+      "endSeconds": 56.848,
+      "image": "admin/drafts/jc-2022-alpargata-reels-1/takes/take_025.jpg",
+      "video": "admin/drafts/jc-2022-alpargata-reels-1/takes/take_025.mp4",
+      "aspect": "1080 / 1920"
+    },
+    {
+      "id": "jc-2022-alpargata-reels-1-026",
+      "index": 26,
+      "title": "Take 026",
+      "timecode": "00:00:56:00",
+      "startSeconds": 56.848,
+      "endSeconds": 59.184,
+      "image": "admin/drafts/jc-2022-alpargata-reels-1/takes/take_026.jpg",
+      "video": "admin/drafts/jc-2022-alpargata-reels-1/takes/take_026.mp4",
+      "aspect": "1080 / 1920"
+    },
+    {
+      "id": "jc-2022-alpargata-reels-1-027",
+      "index": 27,
+      "title": "Take 027",
+      "timecode": "00:00:59:00",
+      "startSeconds": 59.184,
+      "endSeconds": 60.394,
+      "image": "admin/drafts/jc-2022-alpargata-reels-1/takes/take_027.jpg",
+      "video": "admin/drafts/jc-2022-alpargata-reels-1/takes/take_027.mp4",
+      "aspect": "1080 / 1920"
+    },
+    {
+      "id": "jc-2022-alpargata-reels-1-028",
+      "index": 28,
+      "title": "Take 028",
+      "timecode": "00:01:00:00",
+      "startSeconds": 60.394,
+      "endSeconds": 61.52,
+      "image": "admin/drafts/jc-2022-alpargata-reels-1/takes/take_028.jpg",
+      "video": "admin/drafts/jc-2022-alpargata-reels-1/takes/take_028.mp4",
+      "aspect": "1080 / 1920"
+    },
+    {
+      "id": "jc-2022-alpargata-reels-1-029",
+      "index": 29,
+      "title": "Take 029",
+      "timecode": "00:01:01:00",
+      "startSeconds": 61.52,
+      "endSeconds": 62.604,
+      "image": "admin/drafts/jc-2022-alpargata-reels-1/takes/take_029.jpg",
+      "video": "admin/drafts/jc-2022-alpargata-reels-1/takes/take_029.mp4",
+      "aspect": "1080 / 1920"
+    },
+    {
+      "id": "jc-2022-alpargata-reels-1-030",
+      "index": 30,
+      "title": "Take 030",
+      "timecode": "00:01:02:00",
+      "startSeconds": 62.604,
+      "endSeconds": 63.772,
+      "image": "admin/drafts/jc-2022-alpargata-reels-1/takes/take_030.jpg",
+      "video": "admin/drafts/jc-2022-alpargata-reels-1/takes/take_030.mp4",
+      "aspect": "1080 / 1920"
+    },
+    {
+      "id": "jc-2022-alpargata-reels-1-031",
+      "index": 31,
+      "title": "Take 031",
+      "timecode": "00:01:03:00",
+      "startSeconds": 63.772,
+      "endSeconds": 65.399,
+      "image": "admin/drafts/jc-2022-alpargata-reels-1/takes/take_031.jpg",
+      "video": "admin/drafts/jc-2022-alpargata-reels-1/takes/take_031.mp4",
+      "aspect": "1080 / 1920"
+    },
+    {
+      "id": "jc-2022-alpargata-reels-1-032",
+      "index": 32,
+      "title": "Take 032",
+      "timecode": "00:01:05:00",
+      "startSeconds": 65.399,
+      "endSeconds": 68.694,
+      "image": "admin/drafts/jc-2022-alpargata-reels-1/takes/take_032.jpg",
+      "video": "admin/drafts/jc-2022-alpargata-reels-1/takes/take_032.mp4",
+      "aspect": "1080 / 1920"
+    },
+    {
+      "id": "jc-2022-alpargata-reels-1-033",
+      "index": 33,
+      "title": "Take 033",
+      "timecode": "00:01:08:00",
+      "startSeconds": 68.694,
+      "endSeconds": 69.987,
+      "image": "admin/drafts/jc-2022-alpargata-reels-1/takes/take_033.jpg",
+      "video": "admin/drafts/jc-2022-alpargata-reels-1/takes/take_033.mp4",
+      "aspect": "1080 / 1920"
+    },
+    {
+      "id": "jc-2022-alpargata-reels-1-034",
+      "index": 34,
+      "title": "Take 034",
+      "timecode": "00:01:09:00",
+      "startSeconds": 69.987,
+      "endSeconds": 78.161,
+      "image": "admin/drafts/jc-2022-alpargata-reels-1/takes/take_034.jpg",
+      "video": "admin/drafts/jc-2022-alpargata-reels-1/takes/take_034.mp4",
+      "aspect": "1080 / 1920"
+    },
+    {
+      "id": "jc-2022-alpargata-reels-1-035",
+      "index": 35,
+      "title": "Take 035",
+      "timecode": "00:01:18:00",
+      "startSeconds": 78.161,
+      "endSeconds": 84.334,
+      "image": "admin/drafts/jc-2022-alpargata-reels-1/takes/take_035.jpg",
+      "video": "admin/drafts/jc-2022-alpargata-reels-1/takes/take_035.mp4",
+      "aspect": "1080 / 1920"
+    },
+    {
+      "id": "jc-2022-alpargata-reels-1-036",
+      "index": 36,
+      "title": "Take 036",
+      "timecode": "00:01:24:00",
+      "startSeconds": 84.334,
+      "endSeconds": 85.544,
+      "image": "admin/drafts/jc-2022-alpargata-reels-1/takes/take_036.jpg",
+      "video": "admin/drafts/jc-2022-alpargata-reels-1/takes/take_036.mp4",
+      "aspect": "1080 / 1920"
+    },
+    {
+      "id": "jc-2022-alpargata-reels-1-037",
+      "index": 37,
+      "title": "Take 037",
+      "timecode": "00:01:25:00",
+      "startSeconds": 85.544,
+      "endSeconds": 86.503,
+      "image": "admin/drafts/jc-2022-alpargata-reels-1/takes/take_037.jpg",
+      "video": "admin/drafts/jc-2022-alpargata-reels-1/takes/take_037.mp4",
+      "aspect": "1080 / 1920"
+    },
+    {
+      "id": "jc-2022-alpargata-reels-1-038",
+      "index": 38,
+      "title": "Take 038",
+      "timecode": "00:01:26:00",
+      "startSeconds": 86.503,
+      "endSeconds": 87.296,
+      "image": "admin/drafts/jc-2022-alpargata-reels-1/takes/take_038.jpg",
+      "video": "admin/drafts/jc-2022-alpargata-reels-1/takes/take_038.mp4",
+      "aspect": "1080 / 1920"
+    },
+    {
+      "id": "jc-2022-alpargata-reels-1-039",
+      "index": 39,
+      "title": "Take 039",
+      "timecode": "00:01:27:00",
+      "startSeconds": 87.296,
+      "endSeconds": 89.548,
+      "image": "admin/drafts/jc-2022-alpargata-reels-1/takes/take_039.jpg",
+      "video": "admin/drafts/jc-2022-alpargata-reels-1/takes/take_039.mp4",
+      "aspect": "1080 / 1920"
+    },
+    {
+      "id": "jc-2022-alpargata-reels-1-040",
+      "index": 40,
+      "title": "Take 040",
+      "timecode": "00:01:29:00",
+      "startSeconds": 89.548,
+      "endSeconds": 90.257,
+      "image": "admin/drafts/jc-2022-alpargata-reels-1/takes/take_040.jpg",
+      "video": "admin/drafts/jc-2022-alpargata-reels-1/takes/take_040.mp4",
+      "aspect": "1080 / 1920"
+    }
+  ]
+}

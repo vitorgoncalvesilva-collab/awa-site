@@ -1,0 +1,68 @@
+{
+  "id": "jc-2022-dig-bilhar",
+  "status": "AGUARDANDO CURADORIA",
+  "driveFolder": "00_inbox_processar/junior castro 2022/dig bilhar.mp4",
+  "driveFolderId": "1JLfD7kps366c7BQKvfQVEHOo_SCtCZuX",
+  "createdAt": "2026-12-14T00:28:24.057002+00:00",
+  "title": "Junior Castro - Dig Bilhar",
+  "category": "Show Ao Vivo",
+  "categories": [
+    "Show Ao Vivo"
+  ],
+  "year": "2022",
+  "client": "Junior Castro",
+  "aspectRatio": "16:9 (1920×1080)",
+  "camera": "",
+  "lenses": "",
+  "logline": "",
+  "synopsis": "",
+  "directorNote": "",
+  "youtubeUrl": "",
+  "makingOf": [],
+  "credits": [
+    {
+      "role": "Voz",
+      "name": "Junior Castro"
+    },
+    {
+      "role": "Bateria",
+      "name": "Vitor Braga"
+    },
+    {
+      "role": "Contrabaixo",
+      "name": "Evandro Andrade"
+    },
+    {
+      "role": "Roadie",
+      "name": "Binho Araújo"
+    },
+    {
+      "role": "Filmmaker",
+      "name": "Vitor Gonc"
+    }
+  ],
+  "takes": [
+    {
+      "id": "jc-2022-dig-bilhar-001",
+      "index": 1,
+      "title": "Take 001",
+      "timecode": "00:00:00:00",
+      "startSeconds": 0.0,
+      "endSeconds": 12.262,
+      "image": "admin/drafts/jc-2022-dig-bilhar/takes/take_001.jpg",
+      "video": "admin/drafts/jc-2022-dig-bilhar/takes/take_001.mp4",
+      "aspect": "1920 / 1080"
+    },
+    {
+      "id": "jc-2022-dig-bilhar-002",
+      "index": 2,
+      "title": "Take 002",
+      "timecode": "00:00:12:00",
+      "startSeconds": 12.262,
+      "endSeconds": 38.288,
+      "image": "admin/drafts/jc-2022-dig-bilhar/takes/take_002.jpg",
+      "video": "admin/drafts/jc-2022-dig-bilhar/takes/take_002.mp4",
+      "aspect": "1920 / 1080"
+    }
+  ]
+}

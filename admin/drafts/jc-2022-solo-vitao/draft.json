@@ -1,0 +1,101 @@
+{
+  "id": "jc-2022-solo-vitao",
+  "status": "AGUARDANDO CURADORIA",
+  "driveFolder": "00_inbox_processar/junior castro 2022/solo vitão.mp4",
+  "driveFolderId": "1JLfD7kps366c7BQKvfQVEHOo_SCtCZuX",
+  "createdAt": "2026-12-14T00:28:24.057002+00:00",
+  "title": "Junior Castro - Solo Vitão",
+  "category": "Show Ao Vivo",
+  "categories": [
+    "Show Ao Vivo"
+  ],
+  "year": "2022",
+  "client": "Junior Castro",
+  "aspectRatio": "16:9 (1920×1080)",
+  "camera": "",
+  "lenses": "",
+  "logline": "",
+  "synopsis": "",
+  "directorNote": "",
+  "youtubeUrl": "",
+  "makingOf": [],
+  "credits": [
+    {
+      "role": "Voz",
+      "name": "Junior Castro"
+    },
+    {
+      "role": "Bateria",
+      "name": "Vitor Braga"
+    },
+    {
+      "role": "Contrabaixo",
+      "name": "Evandro Andrade"
+    },
+    {
+      "role": "Roadie",
+      "name": "Binho Araújo"
+    },
+    {
+      "role": "Filmmaker",
+      "name": "Vitor Gonc"
+    }
+  ],
+  "takes": [
+    {
+      "id": "jc-2022-solo-vitao-001",
+      "index": 1,
+      "title": "Take 001",
+      "timecode": "00:00:00:00",
+      "startSeconds": 0.0,
+      "endSeconds": 0.709,
+      "image": "admin/drafts/jc-2022-solo-vitao/takes/take_001.jpg",
+      "video": "admin/drafts/jc-2022-solo-vitao/takes/take_001.mp4",
+      "aspect": "1920 / 1080"
+    },
+    {
+      "id": "jc-2022-solo-vitao-002",
+      "index": 2,
+      "title": "Take 002",
+      "timecode": "00:00:00:00",
+      "startSeconds": 0.709,
+      "endSeconds": 1.835,
+      "image": "admin/drafts/jc-2022-solo-vitao/takes/take_002.jpg",
+      "video": "admin/drafts/jc-2022-solo-vitao/takes/take_002.mp4",
+      "aspect": "1920 / 1080"
+    },
+    {
+      "id": "jc-2022-solo-vitao-003",
+      "index": 3,
+      "title": "Take 003",
+      "timecode": "00:00:01:00",
+      "startSeconds": 1.835,
+      "endSeconds": 16.683,
+      "image": "admin/drafts/jc-2022-solo-vitao/takes/take_003.jpg",
+      "video": "admin/drafts/jc-2022-solo-vitao/takes/take_003.mp4",
+      "aspect": "1920 / 1080"
+    },
+    {
+      "id": "jc-2022-solo-vitao-004",
+      "index": 4,
+      "title": "Take 004",
+      "timecode": "00:00:16:00",
+      "startSeconds": 16.683,
+      "endSeconds": 17.434,
+      "image": "admin/drafts/jc-2022-solo-vitao/takes/take_004.jpg",
+      "video": "admin/drafts/jc-2022-solo-vitao/takes/take_004.mp4",
+      "aspect": "1920 / 1080"
+    },
+    {
+      "id": "jc-2022-solo-vitao-005",
+      "index": 5,
+      "title": "Take 005",
+      "timecode": "00:00:17:00",
+      "startSeconds": 17.434,
+      "endSeconds": 19.895,
+      "image": "admin/drafts/jc-2022-solo-vitao/takes/take_005.jpg",
+      "video": "admin/drafts/jc-2022-solo-vitao/takes/take_005.mp4",
+      "aspect": "1920 / 1080"
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "id": "jc-2023-edit-2",
+  "status": "AGUARDANDO CURADORIA",
+  "driveFolder": "00_inbox_processar/junior castro 2023/edit 2.mp4",
+  "driveFolderId": "1JEsPvhaBumk3hUfWd8tIrEPus9xL7QFX",
+  "createdAt": "2026-12-14T00:28:24.057002+00:00",
+  "title": "Junior Castro - Edit 2",
+  "category": "Show Ao Vivo",
+  "categories": [
+    "Show Ao Vivo"
+  ],
+  "year": "2023",
+  "client": "Junior Castro",
+  "aspectRatio": "16:9 (3840×2160)",
+  "camera": "",
+  "lenses": "",
+  "logline": "",
+  "synopsis": "",
+  "directorNote": "",
+  "youtubeUrl": "",
+  "makingOf": [],
+  "credits": [
+    {
+      "role": "Voz",
+      "name": "Junior Castro"
+    },
+    {
+      "role": "Bateria",
+      "name": "Vitor Braga"
+    },
+    {
+      "role": "Contrabaixo",
+      "name": "Evandro Andrade"
+    },
+    {
+      "role": "Roadie",
+      "name": "Binho Araújo"
+    },
+    {
+      "role": "Filmmaker",
+      "name": "Vitor Gonc"
+    }
+  ],
+  "takes": [
+    {
+      "id": "jc-2023-edit-2-001",
+      "index": 1,
+      "title": "Take 001",
+      "timecode": "00:00:00:00",
+      "startSeconds": 0.0,
+      "endSeconds": 147.022,
+      "image": "admin/drafts/jc-2023-edit-2/takes/take_001.jpg",
+      "video": "admin/drafts/jc-2023-edit-2/takes/take_001.mp4",
+      "aspect": "3840 / 2160"
+    }
+  ]
+}
