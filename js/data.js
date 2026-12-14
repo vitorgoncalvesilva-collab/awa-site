@@ -204,6 +204,51 @@ window.AWA_NEWS = [
 
 window.AWA_PROJECTS = [
   {
+    "id": "jc-2022-aracariguama-60s",
+    "title": "Junior Castro - Araçariguama",
+    "category": "Show Ao Vivo",
+    "categories": [
+      "Show Ao Vivo"
+    ],
+    "year": "2022",
+    "client": "Junior Castro",
+    "aspectRatio": "16:9 (1920×1080)",
+    "camera": "",
+    "lenses": "",
+    "format": "Full HD / 4K · Cor",
+    "status": "Publicado",
+    "hidden": false,
+    "youtubeUrl": "",
+    "logline": "Festa de Casamento com Junior Castro em Araçariguama.",
+    "synopsis": "",
+    "directorNote": "",
+    "coverImage": "assets/shots/jc_2022_aracariguama_60s/01_jc_2022_aracariguama_60s.jpg",
+    "coverVideo": "assets/videos/jc_2022_aracariguama_60s/01_jc_2022_aracariguama_60s.mp4",
+    "credits": [
+      {
+        "role": "Voz",
+        "name": "Junior Castro"
+      },
+      {
+        "role": "Bateria",
+        "name": "Vitor Braga"
+      },
+      {
+        "role": "Contrabaixo",
+        "name": "Evandro Andrade"
+      },
+      {
+        "role": "Roadie",
+        "name": "Binho Araújo"
+      },
+      {
+        "role": "Filmmaker",
+        "name": "Vitor Gonc"
+      }
+    ],
+    "duration": "6 Takes & Sequências"
+  },
+  {
     "id": "jc-2022-alpargata-reels-1",
     "title": "Junior Castro - Alpargata Reels",
     "category": "Show Ao Vivo",
@@ -50557,6 +50602,198 @@ window.AWA_SHOTS = [
       "binho araújo",
       "vitor gonc",
       "júlio cesan"
+    ]
+  },
+  {
+    "id": "jc-2022-aracariguama-60s-01",
+    "projectId": "jc-2022-aracariguama-60s",
+    "title": "Junior Castro - Araçariguama",
+    "timecode": "00:00:00:00",
+    "category": "Show Ao Vivo",
+    "categories": [
+      "Show Ao Vivo"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "—",
+    "camera": "—",
+    "cor": "Colorido",
+    "image": "assets/shots/jc_2022_aracariguama_60s/01_jc_2022_aracariguama_60s.jpg",
+    "video": "assets/videos/jc_2022_aracariguama_60s/01_jc_2022_aracariguama_60s.mp4",
+    "aspect": "1920 / 1080",
+    "popularity": 90,
+    "addedOrder": 2070,
+    "youtubeUrl": "",
+    "notes": "Festa de Casamento com Junior Castro em Araçariguama.",
+    "tags": [
+      "show ao vivo",
+      "junior castro - araçariguama",
+      "junior castro",
+      "vitor braga",
+      "evandro andrade",
+      "binho araújo",
+      "vitor gonc"
+    ]
+  },
+  {
+    "id": "jc-2022-aracariguama-60s-02",
+    "projectId": "jc-2022-aracariguama-60s",
+    "title": "Junior Castro - Araçariguama",
+    "timecode": "00:00:06:00",
+    "category": "Show Ao Vivo",
+    "categories": [
+      "Show Ao Vivo"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "—",
+    "camera": "—",
+    "cor": "Colorido",
+    "image": "assets/shots/jc_2022_aracariguama_60s/02_jc_2022_aracariguama_60s.jpg",
+    "video": "assets/videos/jc_2022_aracariguama_60s/02_jc_2022_aracariguama_60s.mp4",
+    "aspect": "1920 / 1080",
+    "popularity": 90,
+    "addedOrder": 2071,
+    "youtubeUrl": "",
+    "notes": "Festa de Casamento com Junior Castro em Araçariguama.",
+    "tags": [
+      "show ao vivo",
+      "junior castro - araçariguama",
+      "junior castro",
+      "vitor braga",
+      "evandro andrade",
+      "binho araújo",
+      "vitor gonc"
+    ]
+  },
+  {
+    "id": "jc-2022-aracariguama-60s-03",
+    "projectId": "jc-2022-aracariguama-60s",
+    "title": "Junior Castro - Araçariguama",
+    "timecode": "00:00:17:00",
+    "category": "Show Ao Vivo",
+    "categories": [
+      "Show Ao Vivo"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "—",
+    "camera": "—",
+    "cor": "Colorido",
+    "image": "assets/shots/jc_2022_aracariguama_60s/03_jc_2022_aracariguama_60s.jpg",
+    "video": "assets/videos/jc_2022_aracariguama_60s/03_jc_2022_aracariguama_60s.mp4",
+    "aspect": "1920 / 1080",
+    "popularity": 90,
+    "addedOrder": 2072,
+    "youtubeUrl": "",
+    "notes": "Festa de Casamento com Junior Castro em Araçariguama.",
+    "tags": [
+      "show ao vivo",
+      "junior castro - araçariguama",
+      "junior castro",
+      "vitor braga",
+      "evandro andrade",
+      "binho araújo",
+      "vitor gonc"
+    ]
+  },
+  {
+    "id": "jc-2022-aracariguama-60s-04",
+    "projectId": "jc-2022-aracariguama-60s",
+    "title": "Junior Castro - Araçariguama",
+    "timecode": "00:00:23:00",
+    "category": "Show Ao Vivo",
+    "categories": [
+      "Show Ao Vivo"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "—",
+    "camera": "—",
+    "cor": "Colorido",
+    "image": "assets/shots/jc_2022_aracariguama_60s/04_jc_2022_aracariguama_60s.jpg",
+    "video": "assets/videos/jc_2022_aracariguama_60s/04_jc_2022_aracariguama_60s.mp4",
+    "aspect": "1920 / 1080",
+    "popularity": 90,
+    "addedOrder": 2073,
+    "youtubeUrl": "",
+    "notes": "Festa de Casamento com Junior Castro em Araçariguama.",
+    "tags": [
+      "show ao vivo",
+      "junior castro - araçariguama",
+      "junior castro",
+      "vitor braga",
+      "evandro andrade",
+      "binho araújo",
+      "vitor gonc"
+    ]
+  },
+  {
+    "id": "jc-2022-aracariguama-60s-05",
+    "projectId": "jc-2022-aracariguama-60s",
+    "title": "Junior Castro - Araçariguama",
+    "timecode": "00:00:33:00",
+    "category": "Show Ao Vivo",
+    "categories": [
+      "Show Ao Vivo"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "—",
+    "camera": "—",
+    "cor": "Colorido",
+    "image": "assets/shots/jc_2022_aracariguama_60s/05_jc_2022_aracariguama_60s.jpg",
+    "video": "assets/videos/jc_2022_aracariguama_60s/05_jc_2022_aracariguama_60s.mp4",
+    "aspect": "1920 / 1080",
+    "popularity": 90,
+    "addedOrder": 2074,
+    "youtubeUrl": "",
+    "notes": "Festa de Casamento com Junior Castro em Araçariguama.",
+    "tags": [
+      "show ao vivo",
+      "junior castro - araçariguama",
+      "junior castro",
+      "vitor braga",
+      "evandro andrade",
+      "binho araújo",
+      "vitor gonc"
+    ]
+  },
+  {
+    "id": "jc-2022-aracariguama-60s-06",
+    "projectId": "jc-2022-aracariguama-60s",
+    "title": "Junior Castro - Araçariguama",
+    "timecode": "00:00:42:00",
+    "category": "Show Ao Vivo",
+    "categories": [
+      "Show Ao Vivo"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "—",
+    "camera": "—",
+    "cor": "Colorido",
+    "image": "assets/shots/jc_2022_aracariguama_60s/06_jc_2022_aracariguama_60s.jpg",
+    "video": "assets/videos/jc_2022_aracariguama_60s/06_jc_2022_aracariguama_60s.mp4",
+    "aspect": "1920 / 1080",
+    "popularity": 90,
+    "addedOrder": 2075,
+    "youtubeUrl": "",
+    "notes": "Festa de Casamento com Junior Castro em Araçariguama.",
+    "tags": [
+      "show ao vivo",
+      "junior castro - araçariguama",
+      "junior castro",
+      "vitor braga",
+      "evandro andrade",
+      "binho araújo",
+      "vitor gonc"
     ]
   }
 ];
