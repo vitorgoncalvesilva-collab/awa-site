@@ -204,6 +204,59 @@ window.AWA_NEWS = [
 
 window.AWA_PROJECTS = [
   {
+    "id": "jc-2022-juqy-gaboz",
+    "title": "Junior Castro - Juqy - Casamento Gaby & Oz",
+    "category": "Show Ao Vivo",
+    "categories": [
+      "Show Ao Vivo"
+    ],
+    "year": "2022",
+    "client": "Junior Castro",
+    "aspectRatio": "16:9 (1920×1080)",
+    "camera": "",
+    "lenses": "",
+    "format": "Full HD / 4K · Cor",
+    "status": "Publicado",
+    "hidden": false,
+    "youtubeUrl": "",
+    "logline": "",
+    "synopsis": "",
+    "directorNote": "",
+    "coverImage": "assets/shots/jc_2022_juqy_gaboz/01_jc_2022_juqy_gaboz.jpg",
+    "coverVideo": "assets/videos/jc_2022_juqy_gaboz/01_jc_2022_juqy_gaboz.mp4",
+    "credits": [
+      {
+        "role": "Voz",
+        "name": "Junior Castro"
+      },
+      {
+        "role": "Bateria",
+        "name": "Vitor Braga"
+      },
+      {
+        "role": "Contrabaixo",
+        "name": "Evandro Andrade"
+      },
+      {
+        "role": "Roadie",
+        "name": "Binho Araújo"
+      },
+      {
+        "role": "Filmmaker",
+        "name": "Vitor Gonc"
+      },
+      {
+        "role": "Trombone",
+        "name": "Diego Siqueira"
+      },
+      {
+        "role": "Trompete",
+        "name": "Jonathan Frasão"
+      }
+    ],
+    "duration": "18 Takes & Sequências"
+  },
+  {
     "id": "jc-2022-casamento-itu",
     "title": "Junior Castro - Casamento em Itu",
     "category": "Show Ao Vivo",
@@ -52450,6 +52503,618 @@ window.AWA_SHOTS = [
       "vitor gonc",
       "jonathan frasão",
       "diego siqueira"
+    ]
+  },
+  {
+    "id": "jc-2022-juqy-gaboz-01",
+    "projectId": "jc-2022-juqy-gaboz",
+    "title": "Junior Castro - Juqy - Casamento Gaby & Oz",
+    "timecode": "00:00:07:00",
+    "category": "Show Ao Vivo",
+    "categories": [
+      "Show Ao Vivo"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "—",
+    "camera": "—",
+    "cor": "Colorido",
+    "image": "assets/shots/jc_2022_juqy_gaboz/01_jc_2022_juqy_gaboz.jpg",
+    "video": "assets/videos/jc_2022_juqy_gaboz/01_jc_2022_juqy_gaboz.mp4",
+    "aspect": "1920 / 1080",
+    "popularity": 90,
+    "addedOrder": 2120,
+    "youtubeUrl": "",
+    "notes": "Take selecionado de Junior Castro - Juqy - Casamento Gaby & Oz.",
+    "tags": [
+      "show ao vivo",
+      "junior castro - juqy - casamento gaby & oz",
+      "junior castro",
+      "vitor braga",
+      "evandro andrade",
+      "binho araújo",
+      "vitor gonc",
+      "diego siqueira",
+      "jonathan frasão"
+    ]
+  },
+  {
+    "id": "jc-2022-juqy-gaboz-02",
+    "projectId": "jc-2022-juqy-gaboz",
+    "title": "Junior Castro - Juqy - Casamento Gaby & Oz",
+    "timecode": "00:00:11:00",
+    "category": "Show Ao Vivo",
+    "categories": [
+      "Show Ao Vivo"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "—",
+    "camera": "—",
+    "cor": "Colorido",
+    "image": "assets/shots/jc_2022_juqy_gaboz/02_jc_2022_juqy_gaboz.jpg",
+    "video": "assets/videos/jc_2022_juqy_gaboz/02_jc_2022_juqy_gaboz.mp4",
+    "aspect": "1920 / 1080",
+    "popularity": 90,
+    "addedOrder": 2121,
+    "youtubeUrl": "",
+    "notes": "Take selecionado de Junior Castro - Juqy - Casamento Gaby & Oz.",
+    "tags": [
+      "show ao vivo",
+      "junior castro - juqy - casamento gaby & oz",
+      "junior castro",
+      "vitor braga",
+      "evandro andrade",
+      "binho araújo",
+      "vitor gonc",
+      "diego siqueira",
+      "jonathan frasão"
+    ]
+  },
+  {
+    "id": "jc-2022-juqy-gaboz-03",
+    "projectId": "jc-2022-juqy-gaboz",
+    "title": "Junior Castro - Juqy - Casamento Gaby & Oz",
+    "timecode": "00:00:15:00",
+    "category": "Show Ao Vivo",
+    "categories": [
+      "Show Ao Vivo"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "—",
+    "camera": "—",
+    "cor": "Colorido",
+    "image": "assets/shots/jc_2022_juqy_gaboz/03_jc_2022_juqy_gaboz.jpg",
+    "video": "assets/videos/jc_2022_juqy_gaboz/03_jc_2022_juqy_gaboz.mp4",
+    "aspect": "1920 / 1080",
+    "popularity": 90,
+    "addedOrder": 2122,
+    "youtubeUrl": "",
+    "notes": "Take selecionado de Junior Castro - Juqy - Casamento Gaby & Oz.",
+    "tags": [
+      "show ao vivo",
+      "junior castro - juqy - casamento gaby & oz",
+      "junior castro",
+      "vitor braga",
+      "evandro andrade",
+      "binho araújo",
+      "vitor gonc",
+      "diego siqueira",
+      "jonathan frasão"
+    ]
+  },
+  {
+    "id": "jc-2022-juqy-gaboz-04",
+    "projectId": "jc-2022-juqy-gaboz",
+    "title": "Junior Castro - Juqy - Casamento Gaby & Oz",
+    "timecode": "00:00:23:00",
+    "category": "Show Ao Vivo",
+    "categories": [
+      "Show Ao Vivo"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "—",
+    "camera": "—",
+    "cor": "Colorido",
+    "image": "assets/shots/jc_2022_juqy_gaboz/04_jc_2022_juqy_gaboz.jpg",
+    "video": "assets/videos/jc_2022_juqy_gaboz/04_jc_2022_juqy_gaboz.mp4",
+    "aspect": "1920 / 1080",
+    "popularity": 90,
+    "addedOrder": 2123,
+    "youtubeUrl": "",
+    "notes": "Take selecionado de Junior Castro - Juqy - Casamento Gaby & Oz.",
+    "tags": [
+      "show ao vivo",
+      "junior castro - juqy - casamento gaby & oz",
+      "junior castro",
+      "vitor braga",
+      "evandro andrade",
+      "binho araújo",
+      "vitor gonc",
+      "diego siqueira",
+      "jonathan frasão"
+    ]
+  },
+  {
+    "id": "jc-2022-juqy-gaboz-05",
+    "projectId": "jc-2022-juqy-gaboz",
+    "title": "Junior Castro - Juqy - Casamento Gaby & Oz",
+    "timecode": "00:00:27:00",
+    "category": "Show Ao Vivo",
+    "categories": [
+      "Show Ao Vivo"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "—",
+    "camera": "—",
+    "cor": "Colorido",
+    "image": "assets/shots/jc_2022_juqy_gaboz/05_jc_2022_juqy_gaboz.jpg",
+    "video": "assets/videos/jc_2022_juqy_gaboz/05_jc_2022_juqy_gaboz.mp4",
+    "aspect": "1920 / 1080",
+    "popularity": 90,
+    "addedOrder": 2124,
+    "youtubeUrl": "",
+    "notes": "Take selecionado de Junior Castro - Juqy - Casamento Gaby & Oz.",
+    "tags": [
+      "show ao vivo",
+      "junior castro - juqy - casamento gaby & oz",
+      "junior castro",
+      "vitor braga",
+      "evandro andrade",
+      "binho araújo",
+      "vitor gonc",
+      "diego siqueira",
+      "jonathan frasão"
+    ]
+  },
+  {
+    "id": "jc-2022-juqy-gaboz-06",
+    "projectId": "jc-2022-juqy-gaboz",
+    "title": "Junior Castro - Juqy - Casamento Gaby & Oz",
+    "timecode": "00:00:45:00",
+    "category": "Show Ao Vivo",
+    "categories": [
+      "Show Ao Vivo"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "—",
+    "camera": "—",
+    "cor": "Colorido",
+    "image": "assets/shots/jc_2022_juqy_gaboz/06_jc_2022_juqy_gaboz.jpg",
+    "video": "assets/videos/jc_2022_juqy_gaboz/06_jc_2022_juqy_gaboz.mp4",
+    "aspect": "1920 / 1080",
+    "popularity": 90,
+    "addedOrder": 2125,
+    "youtubeUrl": "",
+    "notes": "Take selecionado de Junior Castro - Juqy - Casamento Gaby & Oz.",
+    "tags": [
+      "show ao vivo",
+      "junior castro - juqy - casamento gaby & oz",
+      "junior castro",
+      "vitor braga",
+      "evandro andrade",
+      "binho araújo",
+      "vitor gonc",
+      "diego siqueira",
+      "jonathan frasão"
+    ]
+  },
+  {
+    "id": "jc-2022-juqy-gaboz-07",
+    "projectId": "jc-2022-juqy-gaboz",
+    "title": "Junior Castro - Juqy - Casamento Gaby & Oz",
+    "timecode": "00:00:57:00",
+    "category": "Show Ao Vivo",
+    "categories": [
+      "Show Ao Vivo"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "—",
+    "camera": "—",
+    "cor": "Colorido",
+    "image": "assets/shots/jc_2022_juqy_gaboz/07_jc_2022_juqy_gaboz.jpg",
+    "video": "assets/videos/jc_2022_juqy_gaboz/07_jc_2022_juqy_gaboz.mp4",
+    "aspect": "1920 / 1080",
+    "popularity": 90,
+    "addedOrder": 2126,
+    "youtubeUrl": "",
+    "notes": "Take selecionado de Junior Castro - Juqy - Casamento Gaby & Oz.",
+    "tags": [
+      "show ao vivo",
+      "junior castro - juqy - casamento gaby & oz",
+      "junior castro",
+      "vitor braga",
+      "evandro andrade",
+      "binho araújo",
+      "vitor gonc",
+      "diego siqueira",
+      "jonathan frasão"
+    ]
+  },
+  {
+    "id": "jc-2022-juqy-gaboz-08",
+    "projectId": "jc-2022-juqy-gaboz",
+    "title": "Junior Castro - Juqy - Casamento Gaby & Oz",
+    "timecode": "00:01:00:00",
+    "category": "Show Ao Vivo",
+    "categories": [
+      "Show Ao Vivo"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "—",
+    "camera": "—",
+    "cor": "Colorido",
+    "image": "assets/shots/jc_2022_juqy_gaboz/08_jc_2022_juqy_gaboz.jpg",
+    "video": "assets/videos/jc_2022_juqy_gaboz/08_jc_2022_juqy_gaboz.mp4",
+    "aspect": "1920 / 1080",
+    "popularity": 90,
+    "addedOrder": 2127,
+    "youtubeUrl": "",
+    "notes": "Take selecionado de Junior Castro - Juqy - Casamento Gaby & Oz.",
+    "tags": [
+      "show ao vivo",
+      "junior castro - juqy - casamento gaby & oz",
+      "junior castro",
+      "vitor braga",
+      "evandro andrade",
+      "binho araújo",
+      "vitor gonc",
+      "diego siqueira",
+      "jonathan frasão"
+    ]
+  },
+  {
+    "id": "jc-2022-juqy-gaboz-09",
+    "projectId": "jc-2022-juqy-gaboz",
+    "title": "Junior Castro - Juqy - Casamento Gaby & Oz",
+    "timecode": "00:01:05:00",
+    "category": "Show Ao Vivo",
+    "categories": [
+      "Show Ao Vivo"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "—",
+    "camera": "—",
+    "cor": "Colorido",
+    "image": "assets/shots/jc_2022_juqy_gaboz/09_jc_2022_juqy_gaboz.jpg",
+    "video": "assets/videos/jc_2022_juqy_gaboz/09_jc_2022_juqy_gaboz.mp4",
+    "aspect": "1920 / 1080",
+    "popularity": 90,
+    "addedOrder": 2128,
+    "youtubeUrl": "",
+    "notes": "Take selecionado de Junior Castro - Juqy - Casamento Gaby & Oz.",
+    "tags": [
+      "show ao vivo",
+      "junior castro - juqy - casamento gaby & oz",
+      "junior castro",
+      "vitor braga",
+      "evandro andrade",
+      "binho araújo",
+      "vitor gonc",
+      "diego siqueira",
+      "jonathan frasão"
+    ]
+  },
+  {
+    "id": "jc-2022-juqy-gaboz-10",
+    "projectId": "jc-2022-juqy-gaboz",
+    "title": "Junior Castro - Juqy - Casamento Gaby & Oz",
+    "timecode": "00:01:10:00",
+    "category": "Show Ao Vivo",
+    "categories": [
+      "Show Ao Vivo"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "—",
+    "camera": "—",
+    "cor": "Colorido",
+    "image": "assets/shots/jc_2022_juqy_gaboz/10_jc_2022_juqy_gaboz.jpg",
+    "video": "assets/videos/jc_2022_juqy_gaboz/10_jc_2022_juqy_gaboz.mp4",
+    "aspect": "1920 / 1080",
+    "popularity": 90,
+    "addedOrder": 2129,
+    "youtubeUrl": "",
+    "notes": "Take selecionado de Junior Castro - Juqy - Casamento Gaby & Oz.",
+    "tags": [
+      "show ao vivo",
+      "junior castro - juqy - casamento gaby & oz",
+      "junior castro",
+      "vitor braga",
+      "evandro andrade",
+      "binho araújo",
+      "vitor gonc",
+      "diego siqueira",
+      "jonathan frasão"
+    ]
+  },
+  {
+    "id": "jc-2022-juqy-gaboz-11",
+    "projectId": "jc-2022-juqy-gaboz",
+    "title": "Junior Castro - Juqy - Casamento Gaby & Oz",
+    "timecode": "00:01:20:00",
+    "category": "Show Ao Vivo",
+    "categories": [
+      "Show Ao Vivo"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "—",
+    "camera": "—",
+    "cor": "Colorido",
+    "image": "assets/shots/jc_2022_juqy_gaboz/11_jc_2022_juqy_gaboz.jpg",
+    "video": "assets/videos/jc_2022_juqy_gaboz/11_jc_2022_juqy_gaboz.mp4",
+    "aspect": "1920 / 1080",
+    "popularity": 90,
+    "addedOrder": 2130,
+    "youtubeUrl": "",
+    "notes": "Take selecionado de Junior Castro - Juqy - Casamento Gaby & Oz.",
+    "tags": [
+      "show ao vivo",
+      "junior castro - juqy - casamento gaby & oz",
+      "junior castro",
+      "vitor braga",
+      "evandro andrade",
+      "binho araújo",
+      "vitor gonc",
+      "diego siqueira",
+      "jonathan frasão"
+    ]
+  },
+  {
+    "id": "jc-2022-juqy-gaboz-12",
+    "projectId": "jc-2022-juqy-gaboz",
+    "title": "Junior Castro - Juqy - Casamento Gaby & Oz",
+    "timecode": "00:01:23:00",
+    "category": "Show Ao Vivo",
+    "categories": [
+      "Show Ao Vivo"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "—",
+    "camera": "—",
+    "cor": "Colorido",
+    "image": "assets/shots/jc_2022_juqy_gaboz/12_jc_2022_juqy_gaboz.jpg",
+    "video": "assets/videos/jc_2022_juqy_gaboz/12_jc_2022_juqy_gaboz.mp4",
+    "aspect": "1920 / 1080",
+    "popularity": 90,
+    "addedOrder": 2131,
+    "youtubeUrl": "",
+    "notes": "Take selecionado de Junior Castro - Juqy - Casamento Gaby & Oz.",
+    "tags": [
+      "show ao vivo",
+      "junior castro - juqy - casamento gaby & oz",
+      "junior castro",
+      "vitor braga",
+      "evandro andrade",
+      "binho araújo",
+      "vitor gonc",
+      "diego siqueira",
+      "jonathan frasão"
+    ]
+  },
+  {
+    "id": "jc-2022-juqy-gaboz-13",
+    "projectId": "jc-2022-juqy-gaboz",
+    "title": "Junior Castro - Juqy - Casamento Gaby & Oz",
+    "timecode": "00:01:26:00",
+    "category": "Show Ao Vivo",
+    "categories": [
+      "Show Ao Vivo"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "—",
+    "camera": "—",
+    "cor": "Colorido",
+    "image": "assets/shots/jc_2022_juqy_gaboz/13_jc_2022_juqy_gaboz.jpg",
+    "video": "assets/videos/jc_2022_juqy_gaboz/13_jc_2022_juqy_gaboz.mp4",
+    "aspect": "1920 / 1080",
+    "popularity": 90,
+    "addedOrder": 2132,
+    "youtubeUrl": "",
+    "notes": "Take selecionado de Junior Castro - Juqy - Casamento Gaby & Oz.",
+    "tags": [
+      "show ao vivo",
+      "junior castro - juqy - casamento gaby & oz",
+      "junior castro",
+      "vitor braga",
+      "evandro andrade",
+      "binho araújo",
+      "vitor gonc",
+      "diego siqueira",
+      "jonathan frasão"
+    ]
+  },
+  {
+    "id": "jc-2022-juqy-gaboz-14",
+    "projectId": "jc-2022-juqy-gaboz",
+    "title": "Junior Castro - Juqy - Casamento Gaby & Oz",
+    "timecode": "00:01:37:00",
+    "category": "Show Ao Vivo",
+    "categories": [
+      "Show Ao Vivo"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "—",
+    "camera": "—",
+    "cor": "Colorido",
+    "image": "assets/shots/jc_2022_juqy_gaboz/14_jc_2022_juqy_gaboz.jpg",
+    "video": "assets/videos/jc_2022_juqy_gaboz/14_jc_2022_juqy_gaboz.mp4",
+    "aspect": "1920 / 1080",
+    "popularity": 90,
+    "addedOrder": 2133,
+    "youtubeUrl": "",
+    "notes": "Take selecionado de Junior Castro - Juqy - Casamento Gaby & Oz.",
+    "tags": [
+      "show ao vivo",
+      "junior castro - juqy - casamento gaby & oz",
+      "junior castro",
+      "vitor braga",
+      "evandro andrade",
+      "binho araújo",
+      "vitor gonc",
+      "diego siqueira",
+      "jonathan frasão"
+    ]
+  },
+  {
+    "id": "jc-2022-juqy-gaboz-15",
+    "projectId": "jc-2022-juqy-gaboz",
+    "title": "Junior Castro - Juqy - Casamento Gaby & Oz",
+    "timecode": "00:01:39:00",
+    "category": "Show Ao Vivo",
+    "categories": [
+      "Show Ao Vivo"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "—",
+    "camera": "—",
+    "cor": "Colorido",
+    "image": "assets/shots/jc_2022_juqy_gaboz/15_jc_2022_juqy_gaboz.jpg",
+    "video": "assets/videos/jc_2022_juqy_gaboz/15_jc_2022_juqy_gaboz.mp4",
+    "aspect": "1920 / 1080",
+    "popularity": 90,
+    "addedOrder": 2134,
+    "youtubeUrl": "",
+    "notes": "Take selecionado de Junior Castro - Juqy - Casamento Gaby & Oz.",
+    "tags": [
+      "show ao vivo",
+      "junior castro - juqy - casamento gaby & oz",
+      "junior castro",
+      "vitor braga",
+      "evandro andrade",
+      "binho araújo",
+      "vitor gonc",
+      "diego siqueira",
+      "jonathan frasão"
+    ]
+  },
+  {
+    "id": "jc-2022-juqy-gaboz-16",
+    "projectId": "jc-2022-juqy-gaboz",
+    "title": "Junior Castro - Juqy - Casamento Gaby & Oz",
+    "timecode": "00:00:00:00",
+    "category": "Show Ao Vivo",
+    "categories": [
+      "Show Ao Vivo"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "—",
+    "camera": "—",
+    "cor": "Colorido",
+    "image": "assets/shots/jc_2022_juqy_gaboz/16_jc_2022_juqy_gaboz.jpg",
+    "video": "assets/videos/jc_2022_juqy_gaboz/16_jc_2022_juqy_gaboz.mp4",
+    "aspect": "1920 / 1080",
+    "popularity": 90,
+    "addedOrder": 2135,
+    "youtubeUrl": "",
+    "notes": "Take selecionado de Junior Castro - Juqy - Casamento Gaby & Oz.",
+    "tags": [
+      "show ao vivo",
+      "junior castro - juqy - casamento gaby & oz",
+      "junior castro",
+      "vitor braga",
+      "evandro andrade",
+      "binho araújo",
+      "vitor gonc",
+      "diego siqueira",
+      "jonathan frasão"
+    ]
+  },
+  {
+    "id": "jc-2022-juqy-gaboz-17",
+    "projectId": "jc-2022-juqy-gaboz",
+    "title": "Junior Castro - Juqy - Casamento Gaby & Oz",
+    "timecode": "00:00:33:00",
+    "category": "Show Ao Vivo",
+    "categories": [
+      "Show Ao Vivo"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "—",
+    "camera": "—",
+    "cor": "Colorido",
+    "image": "assets/shots/jc_2022_juqy_gaboz/17_jc_2022_juqy_gaboz.jpg",
+    "video": "assets/videos/jc_2022_juqy_gaboz/17_jc_2022_juqy_gaboz.mp4",
+    "aspect": "1920 / 1080",
+    "popularity": 90,
+    "addedOrder": 2136,
+    "youtubeUrl": "",
+    "notes": "Take selecionado de Junior Castro - Juqy - Casamento Gaby & Oz.",
+    "tags": [
+      "show ao vivo",
+      "junior castro - juqy - casamento gaby & oz",
+      "junior castro",
+      "vitor braga",
+      "evandro andrade",
+      "binho araújo",
+      "vitor gonc",
+      "diego siqueira",
+      "jonathan frasão"
+    ]
+  },
+  {
+    "id": "jc-2022-juqy-gaboz-18",
+    "projectId": "jc-2022-juqy-gaboz",
+    "title": "Junior Castro - Juqy - Casamento Gaby & Oz",
+    "timecode": "00:00:50:00",
+    "category": "Show Ao Vivo",
+    "categories": [
+      "Show Ao Vivo"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "—",
+    "camera": "—",
+    "cor": "Colorido",
+    "image": "assets/shots/jc_2022_juqy_gaboz/18_jc_2022_juqy_gaboz.jpg",
+    "video": "assets/videos/jc_2022_juqy_gaboz/18_jc_2022_juqy_gaboz.mp4",
+    "aspect": "1920 / 1080",
+    "popularity": 90,
+    "addedOrder": 2137,
+    "youtubeUrl": "",
+    "notes": "Take selecionado de Junior Castro - Juqy - Casamento Gaby & Oz.",
+    "tags": [
+      "show ao vivo",
+      "junior castro - juqy - casamento gaby & oz",
+      "junior castro",
+      "vitor braga",
+      "evandro andrade",
+      "binho araújo",
+      "vitor gonc",
+      "diego siqueira",
+      "jonathan frasão"
     ]
   }
 ];
