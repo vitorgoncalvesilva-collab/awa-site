@@ -204,6 +204,30 @@ window.AWA_NEWS = [
 
 window.AWA_PROJECTS = [
   {
+    "id": "escola-da-cidade",
+    "title": "Escola da Cidade - Seminário Internacional",
+    "category": "Documentário",
+    "categories": [
+      "Documentário"
+    ],
+    "year": "2022",
+    "client": "Escola da Cidade / Ciro Pirondi",
+    "aspectRatio": "16:9 (3840×1744)",
+    "camera": "BMCC 2.5k, Sony a6500",
+    "lenses": "canon FD 24mm f2.8, Sony FE 50mm f1.8, Newyi 25mm f1.8",
+    "format": "Full HD / 4K · Cor",
+    "status": "Publicado",
+    "hidden": false,
+    "youtubeUrl": "",
+    "logline": "Documentário de apresentação da escola para o XIV Seminário Internacional de Arquitetura e Urbanismo.",
+    "synopsis": "Documentário de apresentação da escola para o XIV Seminário Internacional de Arquitetura e Urbanismo.",
+    "directorNote": "",
+    "coverImage": "assets/shots/escola_da_cidade/01_escola_da_cidade.jpg",
+    "coverVideo": "assets/videos/escola_da_cidade/01_escola_da_cidade.mp4",
+    "credits": [],
+    "duration": "27 Takes & Sequências"
+  },
+  {
     "id": "jc-2022-alpargata",
     "title": "Junior Castro - Alpargatas",
     "category": "Show Ao Vivo",
@@ -49530,6 +49554,762 @@ window.AWA_SHOTS = [
       "binho araújo",
       "vitor gonc",
       "júlio cesan"
+    ]
+  },
+  {
+    "id": "escola-da-cidade-01",
+    "projectId": "escola-da-cidade",
+    "title": "Escola da Cidade - Seminário Internacional",
+    "timecode": "00:00:01:00",
+    "category": "Documentário",
+    "categories": [
+      "Documentário"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "canon FD 24mm f2.8, Sony FE 50mm f1.8, Newyi 25mm f1.8",
+    "camera": "BMCC 2.5k, Sony a6500",
+    "cor": "Colorido",
+    "image": "assets/shots/escola_da_cidade/01_escola_da_cidade.jpg",
+    "video": "assets/videos/escola_da_cidade/01_escola_da_cidade.mp4",
+    "aspect": "3840 / 1744",
+    "popularity": 90,
+    "addedOrder": 2037,
+    "youtubeUrl": "",
+    "notes": "Documentário de apresentação da escola para o XIV Seminário Internacional de Arquitetura e Urbanismo.",
+    "tags": [
+      "documentário",
+      "escola da cidade - seminário internacional",
+      "escola da cidade / ciro pirondi"
+    ]
+  },
+  {
+    "id": "escola-da-cidade-02",
+    "projectId": "escola-da-cidade",
+    "title": "Escola da Cidade - Seminário Internacional",
+    "timecode": "00:00:08:00",
+    "category": "Documentário",
+    "categories": [
+      "Documentário"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "canon FD 24mm f2.8, Sony FE 50mm f1.8, Newyi 25mm f1.8",
+    "camera": "BMCC 2.5k, Sony a6500",
+    "cor": "Colorido",
+    "image": "assets/shots/escola_da_cidade/02_escola_da_cidade.jpg",
+    "video": "assets/videos/escola_da_cidade/02_escola_da_cidade.mp4",
+    "aspect": "3840 / 1744",
+    "popularity": 90,
+    "addedOrder": 2038,
+    "youtubeUrl": "",
+    "notes": "Documentário de apresentação da escola para o XIV Seminário Internacional de Arquitetura e Urbanismo.",
+    "tags": [
+      "documentário",
+      "escola da cidade - seminário internacional",
+      "escola da cidade / ciro pirondi"
+    ]
+  },
+  {
+    "id": "escola-da-cidade-03",
+    "projectId": "escola-da-cidade",
+    "title": "Escola da Cidade - Seminário Internacional",
+    "timecode": "00:00:19:00",
+    "category": "Documentário",
+    "categories": [
+      "Documentário"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "canon FD 24mm f2.8, Sony FE 50mm f1.8, Newyi 25mm f1.8",
+    "camera": "BMCC 2.5k, Sony a6500",
+    "cor": "Colorido",
+    "image": "assets/shots/escola_da_cidade/03_escola_da_cidade.jpg",
+    "video": "assets/videos/escola_da_cidade/03_escola_da_cidade.mp4",
+    "aspect": "3840 / 1744",
+    "popularity": 90,
+    "addedOrder": 2039,
+    "youtubeUrl": "",
+    "notes": "Documentário de apresentação da escola para o XIV Seminário Internacional de Arquitetura e Urbanismo.",
+    "tags": [
+      "documentário",
+      "escola da cidade - seminário internacional",
+      "escola da cidade / ciro pirondi"
+    ]
+  },
+  {
+    "id": "escola-da-cidade-04",
+    "projectId": "escola-da-cidade",
+    "title": "Escola da Cidade - Seminário Internacional",
+    "timecode": "00:00:34:00",
+    "category": "Documentário",
+    "categories": [
+      "Documentário"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "canon FD 24mm f2.8, Sony FE 50mm f1.8, Newyi 25mm f1.8",
+    "camera": "BMCC 2.5k, Sony a6500",
+    "cor": "Colorido",
+    "image": "assets/shots/escola_da_cidade/04_escola_da_cidade.jpg",
+    "video": "assets/videos/escola_da_cidade/04_escola_da_cidade.mp4",
+    "aspect": "3840 / 1744",
+    "popularity": 90,
+    "addedOrder": 2040,
+    "youtubeUrl": "",
+    "notes": "Documentário de apresentação da escola para o XIV Seminário Internacional de Arquitetura e Urbanismo.",
+    "tags": [
+      "documentário",
+      "escola da cidade - seminário internacional",
+      "escola da cidade / ciro pirondi"
+    ]
+  },
+  {
+    "id": "escola-da-cidade-05",
+    "projectId": "escola-da-cidade",
+    "title": "Escola da Cidade - Seminário Internacional",
+    "timecode": "00:00:42:00",
+    "category": "Documentário",
+    "categories": [
+      "Documentário"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "canon FD 24mm f2.8, Sony FE 50mm f1.8, Newyi 25mm f1.8",
+    "camera": "BMCC 2.5k, Sony a6500",
+    "cor": "Colorido",
+    "image": "assets/shots/escola_da_cidade/05_escola_da_cidade.jpg",
+    "video": "assets/videos/escola_da_cidade/05_escola_da_cidade.mp4",
+    "aspect": "3840 / 1744",
+    "popularity": 90,
+    "addedOrder": 2041,
+    "youtubeUrl": "",
+    "notes": "Documentário de apresentação da escola para o XIV Seminário Internacional de Arquitetura e Urbanismo.",
+    "tags": [
+      "documentário",
+      "escola da cidade - seminário internacional",
+      "escola da cidade / ciro pirondi"
+    ]
+  },
+  {
+    "id": "escola-da-cidade-06",
+    "projectId": "escola-da-cidade",
+    "title": "Escola da Cidade - Seminário Internacional",
+    "timecode": "00:00:47:00",
+    "category": "Documentário",
+    "categories": [
+      "Documentário"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "canon FD 24mm f2.8, Sony FE 50mm f1.8, Newyi 25mm f1.8",
+    "camera": "BMCC 2.5k, Sony a6500",
+    "cor": "Colorido",
+    "image": "assets/shots/escola_da_cidade/06_escola_da_cidade.jpg",
+    "video": "assets/videos/escola_da_cidade/06_escola_da_cidade.mp4",
+    "aspect": "3840 / 1744",
+    "popularity": 90,
+    "addedOrder": 2042,
+    "youtubeUrl": "",
+    "notes": "Documentário de apresentação da escola para o XIV Seminário Internacional de Arquitetura e Urbanismo.",
+    "tags": [
+      "documentário",
+      "escola da cidade - seminário internacional",
+      "escola da cidade / ciro pirondi"
+    ]
+  },
+  {
+    "id": "escola-da-cidade-07",
+    "projectId": "escola-da-cidade",
+    "title": "Escola da Cidade - Seminário Internacional",
+    "timecode": "00:00:52:00",
+    "category": "Documentário",
+    "categories": [
+      "Documentário"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "canon FD 24mm f2.8, Sony FE 50mm f1.8, Newyi 25mm f1.8",
+    "camera": "BMCC 2.5k, Sony a6500",
+    "cor": "Colorido",
+    "image": "assets/shots/escola_da_cidade/07_escola_da_cidade.jpg",
+    "video": "assets/videos/escola_da_cidade/07_escola_da_cidade.mp4",
+    "aspect": "3840 / 1744",
+    "popularity": 90,
+    "addedOrder": 2043,
+    "youtubeUrl": "",
+    "notes": "Documentário de apresentação da escola para o XIV Seminário Internacional de Arquitetura e Urbanismo.",
+    "tags": [
+      "documentário",
+      "escola da cidade - seminário internacional",
+      "escola da cidade / ciro pirondi"
+    ]
+  },
+  {
+    "id": "escola-da-cidade-08",
+    "projectId": "escola-da-cidade",
+    "title": "Escola da Cidade - Seminário Internacional",
+    "timecode": "00:01:00:00",
+    "category": "Documentário",
+    "categories": [
+      "Documentário"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "canon FD 24mm f2.8, Sony FE 50mm f1.8, Newyi 25mm f1.8",
+    "camera": "BMCC 2.5k, Sony a6500",
+    "cor": "Colorido",
+    "image": "assets/shots/escola_da_cidade/08_escola_da_cidade.jpg",
+    "video": "assets/videos/escola_da_cidade/08_escola_da_cidade.mp4",
+    "aspect": "3840 / 1744",
+    "popularity": 90,
+    "addedOrder": 2044,
+    "youtubeUrl": "",
+    "notes": "Documentário de apresentação da escola para o XIV Seminário Internacional de Arquitetura e Urbanismo.",
+    "tags": [
+      "documentário",
+      "escola da cidade - seminário internacional",
+      "escola da cidade / ciro pirondi"
+    ]
+  },
+  {
+    "id": "escola-da-cidade-09",
+    "projectId": "escola-da-cidade",
+    "title": "Escola da Cidade - Seminário Internacional",
+    "timecode": "00:01:20:00",
+    "category": "Documentário",
+    "categories": [
+      "Documentário"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "canon FD 24mm f2.8, Sony FE 50mm f1.8, Newyi 25mm f1.8",
+    "camera": "BMCC 2.5k, Sony a6500",
+    "cor": "Colorido",
+    "image": "assets/shots/escola_da_cidade/09_escola_da_cidade.jpg",
+    "video": "assets/videos/escola_da_cidade/09_escola_da_cidade.mp4",
+    "aspect": "3840 / 1744",
+    "popularity": 90,
+    "addedOrder": 2045,
+    "youtubeUrl": "",
+    "notes": "Documentário de apresentação da escola para o XIV Seminário Internacional de Arquitetura e Urbanismo.",
+    "tags": [
+      "documentário",
+      "escola da cidade - seminário internacional",
+      "escola da cidade / ciro pirondi"
+    ]
+  },
+  {
+    "id": "escola-da-cidade-10",
+    "projectId": "escola-da-cidade",
+    "title": "Escola da Cidade - Seminário Internacional",
+    "timecode": "00:01:25:00",
+    "category": "Documentário",
+    "categories": [
+      "Documentário"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "canon FD 24mm f2.8, Sony FE 50mm f1.8, Newyi 25mm f1.8",
+    "camera": "BMCC 2.5k, Sony a6500",
+    "cor": "Colorido",
+    "image": "assets/shots/escola_da_cidade/10_escola_da_cidade.jpg",
+    "video": "assets/videos/escola_da_cidade/10_escola_da_cidade.mp4",
+    "aspect": "3840 / 1744",
+    "popularity": 90,
+    "addedOrder": 2046,
+    "youtubeUrl": "",
+    "notes": "Documentário de apresentação da escola para o XIV Seminário Internacional de Arquitetura e Urbanismo.",
+    "tags": [
+      "documentário",
+      "escola da cidade - seminário internacional",
+      "escola da cidade / ciro pirondi"
+    ]
+  },
+  {
+    "id": "escola-da-cidade-11",
+    "projectId": "escola-da-cidade",
+    "title": "Escola da Cidade - Seminário Internacional",
+    "timecode": "00:01:29:00",
+    "category": "Documentário",
+    "categories": [
+      "Documentário"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "canon FD 24mm f2.8, Sony FE 50mm f1.8, Newyi 25mm f1.8",
+    "camera": "BMCC 2.5k, Sony a6500",
+    "cor": "Colorido",
+    "image": "assets/shots/escola_da_cidade/11_escola_da_cidade.jpg",
+    "video": "assets/videos/escola_da_cidade/11_escola_da_cidade.mp4",
+    "aspect": "3840 / 1744",
+    "popularity": 90,
+    "addedOrder": 2047,
+    "youtubeUrl": "",
+    "notes": "Documentário de apresentação da escola para o XIV Seminário Internacional de Arquitetura e Urbanismo.",
+    "tags": [
+      "documentário",
+      "escola da cidade - seminário internacional",
+      "escola da cidade / ciro pirondi"
+    ]
+  },
+  {
+    "id": "escola-da-cidade-12",
+    "projectId": "escola-da-cidade",
+    "title": "Escola da Cidade - Seminário Internacional",
+    "timecode": "00:01:33:00",
+    "category": "Documentário",
+    "categories": [
+      "Documentário"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "canon FD 24mm f2.8, Sony FE 50mm f1.8, Newyi 25mm f1.8",
+    "camera": "BMCC 2.5k, Sony a6500",
+    "cor": "Colorido",
+    "image": "assets/shots/escola_da_cidade/12_escola_da_cidade.jpg",
+    "video": "assets/videos/escola_da_cidade/12_escola_da_cidade.mp4",
+    "aspect": "3840 / 1744",
+    "popularity": 90,
+    "addedOrder": 2048,
+    "youtubeUrl": "",
+    "notes": "Documentário de apresentação da escola para o XIV Seminário Internacional de Arquitetura e Urbanismo.",
+    "tags": [
+      "documentário",
+      "escola da cidade - seminário internacional",
+      "escola da cidade / ciro pirondi"
+    ]
+  },
+  {
+    "id": "escola-da-cidade-13",
+    "projectId": "escola-da-cidade",
+    "title": "Escola da Cidade - Seminário Internacional",
+    "timecode": "00:02:10:00",
+    "category": "Documentário",
+    "categories": [
+      "Documentário"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "canon FD 24mm f2.8, Sony FE 50mm f1.8, Newyi 25mm f1.8",
+    "camera": "BMCC 2.5k, Sony a6500",
+    "cor": "Colorido",
+    "image": "assets/shots/escola_da_cidade/13_escola_da_cidade.jpg",
+    "video": "assets/videos/escola_da_cidade/13_escola_da_cidade.mp4",
+    "aspect": "3840 / 1744",
+    "popularity": 90,
+    "addedOrder": 2049,
+    "youtubeUrl": "",
+    "notes": "Documentário de apresentação da escola para o XIV Seminário Internacional de Arquitetura e Urbanismo.",
+    "tags": [
+      "documentário",
+      "escola da cidade - seminário internacional",
+      "escola da cidade / ciro pirondi"
+    ]
+  },
+  {
+    "id": "escola-da-cidade-14",
+    "projectId": "escola-da-cidade",
+    "title": "Escola da Cidade - Seminário Internacional",
+    "timecode": "00:02:23:00",
+    "category": "Documentário",
+    "categories": [
+      "Documentário"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "canon FD 24mm f2.8, Sony FE 50mm f1.8, Newyi 25mm f1.8",
+    "camera": "BMCC 2.5k, Sony a6500",
+    "cor": "Colorido",
+    "image": "assets/shots/escola_da_cidade/14_escola_da_cidade.jpg",
+    "video": "assets/videos/escola_da_cidade/14_escola_da_cidade.mp4",
+    "aspect": "3840 / 1744",
+    "popularity": 90,
+    "addedOrder": 2050,
+    "youtubeUrl": "",
+    "notes": "Documentário de apresentação da escola para o XIV Seminário Internacional de Arquitetura e Urbanismo.",
+    "tags": [
+      "documentário",
+      "escola da cidade - seminário internacional",
+      "escola da cidade / ciro pirondi"
+    ]
+  },
+  {
+    "id": "escola-da-cidade-15",
+    "projectId": "escola-da-cidade",
+    "title": "Escola da Cidade - Seminário Internacional",
+    "timecode": "00:02:33:00",
+    "category": "Documentário",
+    "categories": [
+      "Documentário"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "canon FD 24mm f2.8, Sony FE 50mm f1.8, Newyi 25mm f1.8",
+    "camera": "BMCC 2.5k, Sony a6500",
+    "cor": "Colorido",
+    "image": "assets/shots/escola_da_cidade/15_escola_da_cidade.jpg",
+    "video": "assets/videos/escola_da_cidade/15_escola_da_cidade.mp4",
+    "aspect": "3840 / 1744",
+    "popularity": 90,
+    "addedOrder": 2051,
+    "youtubeUrl": "",
+    "notes": "Documentário de apresentação da escola para o XIV Seminário Internacional de Arquitetura e Urbanismo.",
+    "tags": [
+      "documentário",
+      "escola da cidade - seminário internacional",
+      "escola da cidade / ciro pirondi"
+    ]
+  },
+  {
+    "id": "escola-da-cidade-16",
+    "projectId": "escola-da-cidade",
+    "title": "Escola da Cidade - Seminário Internacional",
+    "timecode": "00:02:55:00",
+    "category": "Documentário",
+    "categories": [
+      "Documentário"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "canon FD 24mm f2.8, Sony FE 50mm f1.8, Newyi 25mm f1.8",
+    "camera": "BMCC 2.5k, Sony a6500",
+    "cor": "Colorido",
+    "image": "assets/shots/escola_da_cidade/16_escola_da_cidade.jpg",
+    "video": "assets/videos/escola_da_cidade/16_escola_da_cidade.mp4",
+    "aspect": "3840 / 1744",
+    "popularity": 90,
+    "addedOrder": 2052,
+    "youtubeUrl": "",
+    "notes": "Documentário de apresentação da escola para o XIV Seminário Internacional de Arquitetura e Urbanismo.",
+    "tags": [
+      "documentário",
+      "escola da cidade - seminário internacional",
+      "escola da cidade / ciro pirondi"
+    ]
+  },
+  {
+    "id": "escola-da-cidade-17",
+    "projectId": "escola-da-cidade",
+    "title": "Escola da Cidade - Seminário Internacional",
+    "timecode": "00:03:21:00",
+    "category": "Documentário",
+    "categories": [
+      "Documentário"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "canon FD 24mm f2.8, Sony FE 50mm f1.8, Newyi 25mm f1.8",
+    "camera": "BMCC 2.5k, Sony a6500",
+    "cor": "Colorido",
+    "image": "assets/shots/escola_da_cidade/17_escola_da_cidade.jpg",
+    "video": "assets/videos/escola_da_cidade/17_escola_da_cidade.mp4",
+    "aspect": "3840 / 1744",
+    "popularity": 90,
+    "addedOrder": 2053,
+    "youtubeUrl": "",
+    "notes": "Documentário de apresentação da escola para o XIV Seminário Internacional de Arquitetura e Urbanismo.",
+    "tags": [
+      "documentário",
+      "escola da cidade - seminário internacional",
+      "escola da cidade / ciro pirondi"
+    ]
+  },
+  {
+    "id": "escola-da-cidade-18",
+    "projectId": "escola-da-cidade",
+    "title": "Escola da Cidade - Seminário Internacional",
+    "timecode": "00:03:53:00",
+    "category": "Documentário",
+    "categories": [
+      "Documentário"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "canon FD 24mm f2.8, Sony FE 50mm f1.8, Newyi 25mm f1.8",
+    "camera": "BMCC 2.5k, Sony a6500",
+    "cor": "Colorido",
+    "image": "assets/shots/escola_da_cidade/18_escola_da_cidade.jpg",
+    "video": "assets/videos/escola_da_cidade/18_escola_da_cidade.mp4",
+    "aspect": "3840 / 1744",
+    "popularity": 90,
+    "addedOrder": 2054,
+    "youtubeUrl": "",
+    "notes": "Documentário de apresentação da escola para o XIV Seminário Internacional de Arquitetura e Urbanismo.",
+    "tags": [
+      "documentário",
+      "escola da cidade - seminário internacional",
+      "escola da cidade / ciro pirondi"
+    ]
+  },
+  {
+    "id": "escola-da-cidade-19",
+    "projectId": "escola-da-cidade",
+    "title": "Escola da Cidade - Seminário Internacional",
+    "timecode": "00:03:56:00",
+    "category": "Documentário",
+    "categories": [
+      "Documentário"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "canon FD 24mm f2.8, Sony FE 50mm f1.8, Newyi 25mm f1.8",
+    "camera": "BMCC 2.5k, Sony a6500",
+    "cor": "Colorido",
+    "image": "assets/shots/escola_da_cidade/19_escola_da_cidade.jpg",
+    "video": "assets/videos/escola_da_cidade/19_escola_da_cidade.mp4",
+    "aspect": "3840 / 1744",
+    "popularity": 90,
+    "addedOrder": 2055,
+    "youtubeUrl": "",
+    "notes": "Documentário de apresentação da escola para o XIV Seminário Internacional de Arquitetura e Urbanismo.",
+    "tags": [
+      "documentário",
+      "escola da cidade - seminário internacional",
+      "escola da cidade / ciro pirondi"
+    ]
+  },
+  {
+    "id": "escola-da-cidade-20",
+    "projectId": "escola-da-cidade",
+    "title": "Escola da Cidade - Seminário Internacional",
+    "timecode": "00:04:11:00",
+    "category": "Documentário",
+    "categories": [
+      "Documentário"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "canon FD 24mm f2.8, Sony FE 50mm f1.8, Newyi 25mm f1.8",
+    "camera": "BMCC 2.5k, Sony a6500",
+    "cor": "Colorido",
+    "image": "assets/shots/escola_da_cidade/20_escola_da_cidade.jpg",
+    "video": "assets/videos/escola_da_cidade/20_escola_da_cidade.mp4",
+    "aspect": "3840 / 1744",
+    "popularity": 90,
+    "addedOrder": 2056,
+    "youtubeUrl": "",
+    "notes": "Documentário de apresentação da escola para o XIV Seminário Internacional de Arquitetura e Urbanismo.",
+    "tags": [
+      "documentário",
+      "escola da cidade - seminário internacional",
+      "escola da cidade / ciro pirondi"
+    ]
+  },
+  {
+    "id": "escola-da-cidade-21",
+    "projectId": "escola-da-cidade",
+    "title": "Escola da Cidade - Seminário Internacional",
+    "timecode": "00:04:35:00",
+    "category": "Documentário",
+    "categories": [
+      "Documentário"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "canon FD 24mm f2.8, Sony FE 50mm f1.8, Newyi 25mm f1.8",
+    "camera": "BMCC 2.5k, Sony a6500",
+    "cor": "Colorido",
+    "image": "assets/shots/escola_da_cidade/21_escola_da_cidade.jpg",
+    "video": "assets/videos/escola_da_cidade/21_escola_da_cidade.mp4",
+    "aspect": "3840 / 1744",
+    "popularity": 90,
+    "addedOrder": 2057,
+    "youtubeUrl": "",
+    "notes": "Documentário de apresentação da escola para o XIV Seminário Internacional de Arquitetura e Urbanismo.",
+    "tags": [
+      "documentário",
+      "escola da cidade - seminário internacional",
+      "escola da cidade / ciro pirondi"
+    ]
+  },
+  {
+    "id": "escola-da-cidade-22",
+    "projectId": "escola-da-cidade",
+    "title": "Escola da Cidade - Seminário Internacional",
+    "timecode": "00:04:38:00",
+    "category": "Documentário",
+    "categories": [
+      "Documentário"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "canon FD 24mm f2.8, Sony FE 50mm f1.8, Newyi 25mm f1.8",
+    "camera": "BMCC 2.5k, Sony a6500",
+    "cor": "Colorido",
+    "image": "assets/shots/escola_da_cidade/22_escola_da_cidade.jpg",
+    "video": "assets/videos/escola_da_cidade/22_escola_da_cidade.mp4",
+    "aspect": "3840 / 1744",
+    "popularity": 90,
+    "addedOrder": 2058,
+    "youtubeUrl": "",
+    "notes": "Documentário de apresentação da escola para o XIV Seminário Internacional de Arquitetura e Urbanismo.",
+    "tags": [
+      "documentário",
+      "escola da cidade - seminário internacional",
+      "escola da cidade / ciro pirondi"
+    ]
+  },
+  {
+    "id": "escola-da-cidade-23",
+    "projectId": "escola-da-cidade",
+    "title": "Escola da Cidade - Seminário Internacional",
+    "timecode": "00:04:41:00",
+    "category": "Documentário",
+    "categories": [
+      "Documentário"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "canon FD 24mm f2.8, Sony FE 50mm f1.8, Newyi 25mm f1.8",
+    "camera": "BMCC 2.5k, Sony a6500",
+    "cor": "Colorido",
+    "image": "assets/shots/escola_da_cidade/23_escola_da_cidade.jpg",
+    "video": "assets/videos/escola_da_cidade/23_escola_da_cidade.mp4",
+    "aspect": "3840 / 1744",
+    "popularity": 90,
+    "addedOrder": 2059,
+    "youtubeUrl": "",
+    "notes": "Documentário de apresentação da escola para o XIV Seminário Internacional de Arquitetura e Urbanismo.",
+    "tags": [
+      "documentário",
+      "escola da cidade - seminário internacional",
+      "escola da cidade / ciro pirondi"
+    ]
+  },
+  {
+    "id": "escola-da-cidade-24",
+    "projectId": "escola-da-cidade",
+    "title": "Escola da Cidade - Seminário Internacional",
+    "timecode": "00:01:16:00",
+    "category": "Documentário",
+    "categories": [
+      "Documentário"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "canon FD 24mm f2.8, Sony FE 50mm f1.8, Newyi 25mm f1.8",
+    "camera": "BMCC 2.5k, Sony a6500",
+    "cor": "Colorido",
+    "image": "assets/shots/escola_da_cidade/24_escola_da_cidade.jpg",
+    "video": "assets/videos/escola_da_cidade/24_escola_da_cidade.mp4",
+    "aspect": "3840 / 1744",
+    "popularity": 90,
+    "addedOrder": 2060,
+    "youtubeUrl": "",
+    "notes": "Documentário de apresentação da escola para o XIV Seminário Internacional de Arquitetura e Urbanismo.",
+    "tags": [
+      "documentário",
+      "escola da cidade - seminário internacional",
+      "escola da cidade / ciro pirondi"
+    ]
+  },
+  {
+    "id": "escola-da-cidade-25",
+    "projectId": "escola-da-cidade",
+    "title": "Escola da Cidade - Seminário Internacional",
+    "timecode": "00:01:55:00",
+    "category": "Documentário",
+    "categories": [
+      "Documentário"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "canon FD 24mm f2.8, Sony FE 50mm f1.8, Newyi 25mm f1.8",
+    "camera": "BMCC 2.5k, Sony a6500",
+    "cor": "Colorido",
+    "image": "assets/shots/escola_da_cidade/25_escola_da_cidade.jpg",
+    "video": "assets/videos/escola_da_cidade/25_escola_da_cidade.mp4",
+    "aspect": "3840 / 1744",
+    "popularity": 90,
+    "addedOrder": 2061,
+    "youtubeUrl": "",
+    "notes": "Documentário de apresentação da escola para o XIV Seminário Internacional de Arquitetura e Urbanismo.",
+    "tags": [
+      "documentário",
+      "escola da cidade - seminário internacional",
+      "escola da cidade / ciro pirondi"
+    ]
+  },
+  {
+    "id": "escola-da-cidade-26",
+    "projectId": "escola-da-cidade",
+    "title": "Escola da Cidade - Seminário Internacional",
+    "timecode": "00:02:37:00",
+    "category": "Documentário",
+    "categories": [
+      "Documentário"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "canon FD 24mm f2.8, Sony FE 50mm f1.8, Newyi 25mm f1.8",
+    "camera": "BMCC 2.5k, Sony a6500",
+    "cor": "Colorido",
+    "image": "assets/shots/escola_da_cidade/26_escola_da_cidade.jpg",
+    "video": "assets/videos/escola_da_cidade/26_escola_da_cidade.mp4",
+    "aspect": "3840 / 1744",
+    "popularity": 90,
+    "addedOrder": 2062,
+    "youtubeUrl": "",
+    "notes": "Documentário de apresentação da escola para o XIV Seminário Internacional de Arquitetura e Urbanismo.",
+    "tags": [
+      "documentário",
+      "escola da cidade - seminário internacional",
+      "escola da cidade / ciro pirondi"
+    ]
+  },
+  {
+    "id": "escola-da-cidade-27",
+    "projectId": "escola-da-cidade",
+    "title": "Escola da Cidade - Seminário Internacional",
+    "timecode": "00:04:02:00",
+    "category": "Documentário",
+    "categories": [
+      "Documentário"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "canon FD 24mm f2.8, Sony FE 50mm f1.8, Newyi 25mm f1.8",
+    "camera": "BMCC 2.5k, Sony a6500",
+    "cor": "Colorido",
+    "image": "assets/shots/escola_da_cidade/27_escola_da_cidade.jpg",
+    "video": "assets/videos/escola_da_cidade/27_escola_da_cidade.mp4",
+    "aspect": "3840 / 1744",
+    "popularity": 90,
+    "addedOrder": 2063,
+    "youtubeUrl": "",
+    "notes": "Documentário de apresentação da escola para o XIV Seminário Internacional de Arquitetura e Urbanismo.",
+    "tags": [
+      "documentário",
+      "escola da cidade - seminário internacional",
+      "escola da cidade / ciro pirondi"
     ]
   }
 ];
