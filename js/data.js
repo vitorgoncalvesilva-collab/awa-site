@@ -204,6 +204,51 @@ window.AWA_NEWS = [
 
 window.AWA_PROJECTS = [
   {
+    "id": "jc-2023-d405c3f5-7a06-4cc7-93f5-a3af309ff8ea",
+    "title": "Junior Castro - Reveillon 2022-2023",
+    "category": "Show Ao Vivo",
+    "categories": [
+      "Show Ao Vivo"
+    ],
+    "year": "2023",
+    "client": "Junior Castro",
+    "aspectRatio": "16:9 (3840×2160)",
+    "camera": "",
+    "lenses": "",
+    "format": "Full HD / 4K · Cor",
+    "status": "Publicado",
+    "hidden": false,
+    "youtubeUrl": "",
+    "logline": "",
+    "synopsis": "",
+    "directorNote": "",
+    "coverImage": "assets/shots/jc_2023_d405c3f5_7a06_4cc7_93f5_a3af309ff8ea/01_jc_2023_d405c3f5_7a06_4cc7_93f5_a3af309ff8ea.jpg",
+    "coverVideo": "assets/videos/jc_2023_d405c3f5_7a06_4cc7_93f5_a3af309ff8ea/01_jc_2023_d405c3f5_7a06_4cc7_93f5_a3af309ff8ea.mp4",
+    "credits": [
+      {
+        "role": "Voz",
+        "name": "Junior Castro"
+      },
+      {
+        "role": "Bateria",
+        "name": "Vitor Braga"
+      },
+      {
+        "role": "Contrabaixo",
+        "name": "Evandro Andrade"
+      },
+      {
+        "role": "Roadie",
+        "name": "Binho Araújo"
+      },
+      {
+        "role": "Filmmaker",
+        "name": "Vitor Gonc"
+      }
+    ],
+    "duration": "1 Takes & Sequências"
+  },
+  {
     "id": "jc-2023-linha-de-frente-morumbi",
     "title": "Junior Castro - Linha de Frente (Criolo)",
     "category": "Show Ao Vivo",
@@ -53399,6 +53444,38 @@ window.AWA_SHOTS = [
       "junior castro - linha de frente (criolo)",
       "junior castro",
       "evandro andrade",
+      "vitor gonc"
+    ]
+  },
+  {
+    "id": "jc-2023-d405c3f5-7a06-4cc7-93f5-a3af309ff8ea-01",
+    "projectId": "jc-2023-d405c3f5-7a06-4cc7-93f5-a3af309ff8ea",
+    "title": "Junior Castro - Reveillon 2022-2023",
+    "timecode": "00:00:00:00",
+    "category": "Show Ao Vivo",
+    "categories": [
+      "Show Ao Vivo"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "—",
+    "camera": "—",
+    "cor": "Colorido",
+    "image": "assets/shots/jc_2023_d405c3f5_7a06_4cc7_93f5_a3af309ff8ea/01_jc_2023_d405c3f5_7a06_4cc7_93f5_a3af309ff8ea.jpg",
+    "video": "assets/videos/jc_2023_d405c3f5_7a06_4cc7_93f5_a3af309ff8ea/01_jc_2023_d405c3f5_7a06_4cc7_93f5_a3af309ff8ea.mp4",
+    "aspect": "3840 / 2160",
+    "popularity": 90,
+    "addedOrder": 2144,
+    "youtubeUrl": "",
+    "notes": "Take selecionado de Junior Castro - Reveillon 2022-2023.",
+    "tags": [
+      "show ao vivo",
+      "junior castro - reveillon 2022-2023",
+      "junior castro",
+      "vitor braga",
+      "evandro andrade",
+      "binho araújo",
       "vitor gonc"
     ]
   }
