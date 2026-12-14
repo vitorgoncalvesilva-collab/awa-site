@@ -204,6 +204,55 @@ window.AWA_NEWS = [
 
 window.AWA_PROJECTS = [
   {
+    "id": "jc-2022-alpargata-reels-1",
+    "title": "Junior Castro - Alpargata Reels",
+    "category": "Show Ao Vivo",
+    "categories": [
+      "Show Ao Vivo"
+    ],
+    "year": "2022",
+    "client": "Junior Castro",
+    "aspectRatio": "9:16 (1080×1920)",
+    "camera": "",
+    "lenses": "",
+    "format": "Full HD / 4K · Cor",
+    "status": "Publicado",
+    "hidden": false,
+    "youtubeUrl": "",
+    "logline": "",
+    "synopsis": "",
+    "directorNote": "",
+    "coverImage": "assets/shots/jc_2022_alpargata_reels_1/01_jc_2022_alpargata_reels_1.jpg",
+    "coverVideo": "assets/videos/jc_2022_alpargata_reels_1/01_jc_2022_alpargata_reels_1.mp4",
+    "credits": [
+      {
+        "role": "Voz",
+        "name": "Junior Castro"
+      },
+      {
+        "role": "Bateria",
+        "name": "Vitor Braga"
+      },
+      {
+        "role": "Contrabaixo",
+        "name": "Evandro Andrade"
+      },
+      {
+        "role": "Roadie",
+        "name": "Binho Araújo"
+      },
+      {
+        "role": "Filmmaker",
+        "name": "Vitor Gonc"
+      },
+      {
+        "role": "Teclas",
+        "name": "Júlio Cesan"
+      }
+    ],
+    "duration": "6 Takes & Sequências"
+  },
+  {
     "id": "escola-da-cidade",
     "title": "Escola da Cidade - Seminário Internacional",
     "category": "Documentário",
@@ -50310,6 +50359,204 @@ window.AWA_SHOTS = [
       "documentário",
       "escola da cidade - seminário internacional",
       "escola da cidade / ciro pirondi"
+    ]
+  },
+  {
+    "id": "jc-2022-alpargata-reels-1-01",
+    "projectId": "jc-2022-alpargata-reels-1",
+    "title": "Junior Castro - Alpargata Reels",
+    "timecode": "00:00:03:00",
+    "category": "Show Ao Vivo",
+    "categories": [
+      "Show Ao Vivo"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "—",
+    "camera": "—",
+    "cor": "Colorido",
+    "image": "assets/shots/jc_2022_alpargata_reels_1/01_jc_2022_alpargata_reels_1.jpg",
+    "video": "assets/videos/jc_2022_alpargata_reels_1/01_jc_2022_alpargata_reels_1.mp4",
+    "aspect": "1080 / 1920",
+    "popularity": 90,
+    "addedOrder": 2064,
+    "youtubeUrl": "",
+    "notes": "Take selecionado de Junior Castro - Alpargata Reels.",
+    "tags": [
+      "show ao vivo",
+      "junior castro - alpargata reels",
+      "junior castro",
+      "vitor braga",
+      "evandro andrade",
+      "binho araújo",
+      "vitor gonc",
+      "júlio cesan"
+    ]
+  },
+  {
+    "id": "jc-2022-alpargata-reels-1-02",
+    "projectId": "jc-2022-alpargata-reels-1",
+    "title": "Junior Castro - Alpargata Reels",
+    "timecode": "00:00:18:00",
+    "category": "Show Ao Vivo",
+    "categories": [
+      "Show Ao Vivo"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "—",
+    "camera": "—",
+    "cor": "Colorido",
+    "image": "assets/shots/jc_2022_alpargata_reels_1/02_jc_2022_alpargata_reels_1.jpg",
+    "video": "assets/videos/jc_2022_alpargata_reels_1/02_jc_2022_alpargata_reels_1.mp4",
+    "aspect": "1080 / 1920",
+    "popularity": 90,
+    "addedOrder": 2065,
+    "youtubeUrl": "",
+    "notes": "Take selecionado de Junior Castro - Alpargata Reels.",
+    "tags": [
+      "show ao vivo",
+      "junior castro - alpargata reels",
+      "junior castro",
+      "vitor braga",
+      "evandro andrade",
+      "binho araújo",
+      "vitor gonc",
+      "júlio cesan"
+    ]
+  },
+  {
+    "id": "jc-2022-alpargata-reels-1-03",
+    "projectId": "jc-2022-alpargata-reels-1",
+    "title": "Junior Castro - Alpargata Reels",
+    "timecode": "00:00:21:00",
+    "category": "Show Ao Vivo",
+    "categories": [
+      "Show Ao Vivo"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "—",
+    "camera": "—",
+    "cor": "Colorido",
+    "image": "assets/shots/jc_2022_alpargata_reels_1/03_jc_2022_alpargata_reels_1.jpg",
+    "video": "assets/videos/jc_2022_alpargata_reels_1/03_jc_2022_alpargata_reels_1.mp4",
+    "aspect": "1080 / 1920",
+    "popularity": 90,
+    "addedOrder": 2066,
+    "youtubeUrl": "",
+    "notes": "Take selecionado de Junior Castro - Alpargata Reels.",
+    "tags": [
+      "show ao vivo",
+      "junior castro - alpargata reels",
+      "junior castro",
+      "vitor braga",
+      "evandro andrade",
+      "binho araújo",
+      "vitor gonc",
+      "júlio cesan"
+    ]
+  },
+  {
+    "id": "jc-2022-alpargata-reels-1-04",
+    "projectId": "jc-2022-alpargata-reels-1",
+    "title": "Junior Castro - Alpargata Reels",
+    "timecode": "00:00:42:00",
+    "category": "Show Ao Vivo",
+    "categories": [
+      "Show Ao Vivo"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "—",
+    "camera": "—",
+    "cor": "Colorido",
+    "image": "assets/shots/jc_2022_alpargata_reels_1/04_jc_2022_alpargata_reels_1.jpg",
+    "video": "assets/videos/jc_2022_alpargata_reels_1/04_jc_2022_alpargata_reels_1.mp4",
+    "aspect": "1080 / 1920",
+    "popularity": 90,
+    "addedOrder": 2067,
+    "youtubeUrl": "",
+    "notes": "Take selecionado de Junior Castro - Alpargata Reels.",
+    "tags": [
+      "show ao vivo",
+      "junior castro - alpargata reels",
+      "junior castro",
+      "vitor braga",
+      "evandro andrade",
+      "binho araújo",
+      "vitor gonc",
+      "júlio cesan"
+    ]
+  },
+  {
+    "id": "jc-2022-alpargata-reels-1-05",
+    "projectId": "jc-2022-alpargata-reels-1",
+    "title": "Junior Castro - Alpargata Reels",
+    "timecode": "00:00:46:00",
+    "category": "Show Ao Vivo",
+    "categories": [
+      "Show Ao Vivo"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "—",
+    "camera": "—",
+    "cor": "Colorido",
+    "image": "assets/shots/jc_2022_alpargata_reels_1/05_jc_2022_alpargata_reels_1.jpg",
+    "video": "assets/videos/jc_2022_alpargata_reels_1/05_jc_2022_alpargata_reels_1.mp4",
+    "aspect": "1080 / 1920",
+    "popularity": 90,
+    "addedOrder": 2068,
+    "youtubeUrl": "",
+    "notes": "Take selecionado de Junior Castro - Alpargata Reels.",
+    "tags": [
+      "show ao vivo",
+      "junior castro - alpargata reels",
+      "junior castro",
+      "vitor braga",
+      "evandro andrade",
+      "binho araújo",
+      "vitor gonc",
+      "júlio cesan"
+    ]
+  },
+  {
+    "id": "jc-2022-alpargata-reels-1-06",
+    "projectId": "jc-2022-alpargata-reels-1",
+    "title": "Junior Castro - Alpargata Reels",
+    "timecode": "00:01:09:00",
+    "category": "Show Ao Vivo",
+    "categories": [
+      "Show Ao Vivo"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "—",
+    "camera": "—",
+    "cor": "Colorido",
+    "image": "assets/shots/jc_2022_alpargata_reels_1/06_jc_2022_alpargata_reels_1.jpg",
+    "video": "assets/videos/jc_2022_alpargata_reels_1/06_jc_2022_alpargata_reels_1.mp4",
+    "aspect": "1080 / 1920",
+    "popularity": 90,
+    "addedOrder": 2069,
+    "youtubeUrl": "",
+    "notes": "Take selecionado de Junior Castro - Alpargata Reels.",
+    "tags": [
+      "show ao vivo",
+      "junior castro - alpargata reels",
+      "junior castro",
+      "vitor braga",
+      "evandro andrade",
+      "binho araújo",
+      "vitor gonc",
+      "júlio cesan"
     ]
   }
 ];
