@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T12:41:53.581938+00:00",
+  "updatedAt": "2026-12-14T12:43:22.061338+00:00",
   "drafts": [
     {
       "id": "jc-2022-araca-e-grama",
@@ -25698,85 +25698,6 @@
           "image": "admin/drafts/jc-2023-junior-castro-ilhabela-1/takes/take_057.jpg",
           "video": "admin/drafts/jc-2023-junior-castro-ilhabela-1/takes/take_057.mp4",
           "aspect": "1080 / 1920"
-        }
-      ]
-    },
-    {
-      "id": "jc-2023-linha-de-frente-morumbi",
-      "status": "AGUARDANDO CURADORIA",
-      "driveFolder": "00_inbox_processar/junior castro 2023/LINHA DE FRENTE_morumbi.mp4",
-      "driveFolderId": "1JEsPvhaBumk3hUfWd8tIrEPus9xL7QFX",
-      "createdAt": "2026-12-14T00:28:24.057002+00:00",
-      "title": "Junior Castro - Linha de Frente Morumbi",
-      "category": "Show Ao Vivo",
-      "categories": [
-        "Show Ao Vivo"
-      ],
-      "year": "2023",
-      "client": "Junior Castro",
-      "aspectRatio": "16:9 (3840×2160)",
-      "camera": "",
-      "lenses": "",
-      "logline": "",
-      "synopsis": "",
-      "directorNote": "",
-      "youtubeUrl": "",
-      "makingOf": [],
-      "credits": [
-        {
-          "role": "Voz",
-          "name": "Junior Castro"
-        },
-        {
-          "role": "Bateria",
-          "name": "Vitor Braga"
-        },
-        {
-          "role": "Contrabaixo",
-          "name": "Evandro Andrade"
-        },
-        {
-          "role": "Roadie",
-          "name": "Binho Araújo"
-        },
-        {
-          "role": "Filmmaker",
-          "name": "Vitor Gonc"
-        }
-      ],
-      "takes": [
-        {
-          "id": "jc-2023-linha-de-frente-morumbi-001",
-          "index": 1,
-          "title": "Take 001",
-          "timecode": "00:00:00:00",
-          "startSeconds": 0.0,
-          "endSeconds": 0.834,
-          "image": "admin/drafts/jc-2023-linha-de-frente-morumbi/takes/take_001.jpg",
-          "video": "admin/drafts/jc-2023-linha-de-frente-morumbi/takes/take_001.mp4",
-          "aspect": "3840 / 2160"
-        },
-        {
-          "id": "jc-2023-linha-de-frente-morumbi-002",
-          "index": 2,
-          "title": "Take 002",
-          "timecode": "00:00:00:00",
-          "startSeconds": 0.834,
-          "endSeconds": 112.779,
-          "image": "admin/drafts/jc-2023-linha-de-frente-morumbi/takes/take_002.jpg",
-          "video": "admin/drafts/jc-2023-linha-de-frente-morumbi/takes/take_002.mp4",
-          "aspect": "3840 / 2160"
-        },
-        {
-          "id": "jc-2023-linha-de-frente-morumbi-003",
-          "index": 3,
-          "title": "Take 003",
-          "timecode": "00:01:52:00",
-          "startSeconds": 112.779,
-          "endSeconds": 114.031,
-          "image": "admin/drafts/jc-2023-linha-de-frente-morumbi/takes/take_003.jpg",
-          "video": "admin/drafts/jc-2023-linha-de-frente-morumbi/takes/take_003.mp4",
-          "aspect": "3840 / 2160"
         }
       ]
     },

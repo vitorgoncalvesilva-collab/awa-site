@@ -204,6 +204,43 @@ window.AWA_NEWS = [
 
 window.AWA_PROJECTS = [
   {
+    "id": "jc-2023-linha-de-frente-morumbi",
+    "title": "Junior Castro - Linha de Frente (Criolo)",
+    "category": "Show Ao Vivo",
+    "categories": [
+      "Show Ao Vivo"
+    ],
+    "year": "2023",
+    "client": "Junior Castro",
+    "aspectRatio": "16:9 (3840×2160)",
+    "camera": "Sony a6500",
+    "lenses": "Newyi 25mm f1.8",
+    "format": "Full HD / 4K · Cor",
+    "status": "Publicado",
+    "hidden": false,
+    "youtubeUrl": "",
+    "logline": "Cover de Linha de Frente, Criolo.",
+    "synopsis": "",
+    "directorNote": "",
+    "coverImage": "assets/shots/jc_2023_linha_de_frente_morumbi/01_jc_2023_linha_de_frente_morumbi.jpg",
+    "coverVideo": "assets/videos/jc_2023_linha_de_frente_morumbi/01_jc_2023_linha_de_frente_morumbi.mp4",
+    "credits": [
+      {
+        "role": "Voz",
+        "name": "Junior Castro"
+      },
+      {
+        "role": "Violão",
+        "name": "Evandro Andrade"
+      },
+      {
+        "role": "Filmmaker",
+        "name": "Vitor Gonc"
+      }
+    ],
+    "duration": "1 Takes & Sequências"
+  },
+  {
     "id": "jc-2023-rita-lee",
     "title": "Junior Castro - Mania de Você (Rita Lee)",
     "category": "Videoclipe",
@@ -53332,6 +53369,36 @@ window.AWA_SHOTS = [
       "videoclipe",
       "junior castro - mania de você (rita lee)",
       "junior castro",
+      "vitor gonc"
+    ]
+  },
+  {
+    "id": "jc-2023-linha-de-frente-morumbi-01",
+    "projectId": "jc-2023-linha-de-frente-morumbi",
+    "title": "Junior Castro - Linha de Frente (Criolo)",
+    "timecode": "00:00:00:00",
+    "category": "Show Ao Vivo",
+    "categories": [
+      "Show Ao Vivo"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "Newyi 25mm f1.8",
+    "camera": "Sony a6500",
+    "cor": "Colorido",
+    "image": "assets/shots/jc_2023_linha_de_frente_morumbi/01_jc_2023_linha_de_frente_morumbi.jpg",
+    "video": "assets/videos/jc_2023_linha_de_frente_morumbi/01_jc_2023_linha_de_frente_morumbi.mp4",
+    "aspect": "3840 / 2160",
+    "popularity": 90,
+    "addedOrder": 2143,
+    "youtubeUrl": "",
+    "notes": "Cover de Linha de Frente, Criolo.",
+    "tags": [
+      "show ao vivo",
+      "junior castro - linha de frente (criolo)",
+      "junior castro",
+      "evandro andrade",
       "vitor gonc"
     ]
   }
