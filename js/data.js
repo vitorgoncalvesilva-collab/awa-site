@@ -204,6 +204,43 @@ window.AWA_NEWS = [
 
 window.AWA_PROJECTS = [
   {
+    "id": "jc-2022-itu-v2",
+    "title": "Junior Castro - Linha Vermelha (O Rappa)",
+    "category": "Show Ao Vivo",
+    "categories": [
+      "Show Ao Vivo"
+    ],
+    "year": "2022",
+    "client": "Junior Castro",
+    "aspectRatio": "2.20:1 (1920×872)",
+    "camera": "",
+    "lenses": "",
+    "format": "Full HD / 4K · Cor",
+    "status": "Publicado",
+    "hidden": false,
+    "youtubeUrl": "",
+    "logline": "Cover de Linha Vermelha, O Rappa.",
+    "synopsis": "",
+    "directorNote": "",
+    "coverImage": "assets/shots/jc_2022_itu_v2/01_jc_2022_itu_v2.jpg",
+    "coverVideo": "assets/videos/jc_2022_itu_v2/01_jc_2022_itu_v2.mp4",
+    "credits": [
+      {
+        "role": "Voz",
+        "name": "Junior Castro"
+      },
+      {
+        "role": "Filmmaker",
+        "name": "Vitor Gonc"
+      },
+      {
+        "role": "Trompete",
+        "name": "Jonathan Frasão"
+      }
+    ],
+    "duration": "3 Takes & Sequências"
+  },
+  {
     "id": "jc-2022-juqy-gaboz",
     "title": "Junior Castro - Juqy - Casamento Gaby & Oz",
     "category": "Show Ao Vivo",
@@ -53114,6 +53151,96 @@ window.AWA_SHOTS = [
       "binho araújo",
       "vitor gonc",
       "diego siqueira",
+      "jonathan frasão"
+    ]
+  },
+  {
+    "id": "jc-2022-itu-v2-01",
+    "projectId": "jc-2022-itu-v2",
+    "title": "Junior Castro - Linha Vermelha (O Rappa)",
+    "timecode": "00:00:00:00",
+    "category": "Show Ao Vivo",
+    "categories": [
+      "Show Ao Vivo"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "—",
+    "camera": "—",
+    "cor": "Colorido",
+    "image": "assets/shots/jc_2022_itu_v2/01_jc_2022_itu_v2.jpg",
+    "video": "assets/videos/jc_2022_itu_v2/01_jc_2022_itu_v2.mp4",
+    "aspect": "1920 / 872",
+    "popularity": 90,
+    "addedOrder": 2138,
+    "youtubeUrl": "",
+    "notes": "Cover de Linha Vermelha, O Rappa.",
+    "tags": [
+      "show ao vivo",
+      "junior castro - linha vermelha (o rappa)",
+      "junior castro",
+      "vitor gonc",
+      "jonathan frasão"
+    ]
+  },
+  {
+    "id": "jc-2022-itu-v2-02",
+    "projectId": "jc-2022-itu-v2",
+    "title": "Junior Castro - Linha Vermelha (O Rappa)",
+    "timecode": "00:01:40:00",
+    "category": "Show Ao Vivo",
+    "categories": [
+      "Show Ao Vivo"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "—",
+    "camera": "—",
+    "cor": "Colorido",
+    "image": "assets/shots/jc_2022_itu_v2/02_jc_2022_itu_v2.jpg",
+    "video": "assets/videos/jc_2022_itu_v2/02_jc_2022_itu_v2.mp4",
+    "aspect": "1920 / 872",
+    "popularity": 90,
+    "addedOrder": 2139,
+    "youtubeUrl": "",
+    "notes": "Cover de Linha Vermelha, O Rappa.",
+    "tags": [
+      "show ao vivo",
+      "junior castro - linha vermelha (o rappa)",
+      "junior castro",
+      "vitor gonc",
+      "jonathan frasão"
+    ]
+  },
+  {
+    "id": "jc-2022-itu-v2-03",
+    "projectId": "jc-2022-itu-v2",
+    "title": "Junior Castro - Linha Vermelha (O Rappa)",
+    "timecode": "00:03:10:00",
+    "category": "Show Ao Vivo",
+    "categories": [
+      "Show Ao Vivo"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "—",
+    "camera": "—",
+    "cor": "Colorido",
+    "image": "assets/shots/jc_2022_itu_v2/03_jc_2022_itu_v2.jpg",
+    "video": "assets/videos/jc_2022_itu_v2/03_jc_2022_itu_v2.mp4",
+    "aspect": "1920 / 872",
+    "popularity": 90,
+    "addedOrder": 2140,
+    "youtubeUrl": "",
+    "notes": "Cover de Linha Vermelha, O Rappa.",
+    "tags": [
+      "show ao vivo",
+      "junior castro - linha vermelha (o rappa)",
+      "junior castro",
+      "vitor gonc",
       "jonathan frasão"
     ]
   }
