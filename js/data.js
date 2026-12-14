@@ -204,6 +204,63 @@ window.AWA_NEWS = [
 
 window.AWA_PROJECTS = [
   {
+    "id": "jc-2022-buxixo",
+    "title": "Junior Castro - Buxixo",
+    "category": "Show Ao Vivo",
+    "categories": [
+      "Show Ao Vivo"
+    ],
+    "year": "2021",
+    "client": "Junior Castro",
+    "aspectRatio": "16:9 (1920×1080)",
+    "camera": "Sony a6500",
+    "lenses": "Sony FE 50mm f1.8, Newyi 25mm f1.8, Rokinon 7mm f3.5",
+    "format": "Full HD / 4K · Cor",
+    "status": "Publicado",
+    "hidden": false,
+    "youtubeUrl": "",
+    "logline": "",
+    "synopsis": "",
+    "directorNote": "",
+    "coverImage": "assets/shots/jc_2022_buxixo/01_jc_2022_buxixo.jpg",
+    "coverVideo": "assets/videos/jc_2022_buxixo/01_jc_2022_buxixo.mp4",
+    "credits": [
+      {
+        "role": "Voz",
+        "name": "Junior Castro"
+      },
+      {
+        "role": "Bateria",
+        "name": "Vitor Braga"
+      },
+      {
+        "role": "Contrabaixo",
+        "name": "Evandro Andrade"
+      },
+      {
+        "role": "Roadie",
+        "name": "Binho Araújo"
+      },
+      {
+        "role": "Filmmaker",
+        "name": "Vitor Gonc"
+      },
+      {
+        "role": "Trompete",
+        "name": "Jonathan Frasão"
+      },
+      {
+        "role": "Trombone",
+        "name": "Diego Siqueira"
+      },
+      {
+        "role": "Tamborim e Cavaco",
+        "name": "Rogerinho Cândido"
+      }
+    ],
+    "duration": "9 Takes & Sequências"
+  },
+  {
     "id": "jc-2022-bananas",
     "title": "Junior Castro - Reveillon 2021 no Bananas",
     "category": "Show Ao Vivo",
@@ -51107,6 +51164,321 @@ window.AWA_SHOTS = [
       "binho araújo",
       "vitor gonc",
       "jonathan frasão"
+    ]
+  },
+  {
+    "id": "jc-2022-buxixo-01",
+    "projectId": "jc-2022-buxixo",
+    "title": "Junior Castro - Buxixo",
+    "timecode": "00:00:13:00",
+    "category": "Show Ao Vivo",
+    "categories": [
+      "Show Ao Vivo"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "Sony FE 50mm f1.8, Newyi 25mm f1.8, Rokinon 7mm f3.5",
+    "camera": "Sony a6500",
+    "cor": "Colorido",
+    "image": "assets/shots/jc_2022_buxixo/01_jc_2022_buxixo.jpg",
+    "video": "assets/videos/jc_2022_buxixo/01_jc_2022_buxixo.mp4",
+    "aspect": "1920 / 1080",
+    "popularity": 90,
+    "addedOrder": 2084,
+    "youtubeUrl": "",
+    "notes": "Take selecionado de Junior Castro - Buxixo.",
+    "tags": [
+      "show ao vivo",
+      "junior castro - buxixo",
+      "junior castro",
+      "vitor braga",
+      "evandro andrade",
+      "binho araújo",
+      "vitor gonc",
+      "jonathan frasão",
+      "diego siqueira",
+      "rogerinho cândido"
+    ]
+  },
+  {
+    "id": "jc-2022-buxixo-02",
+    "projectId": "jc-2022-buxixo",
+    "title": "Junior Castro - Buxixo",
+    "timecode": "00:00:27:00",
+    "category": "Show Ao Vivo",
+    "categories": [
+      "Show Ao Vivo"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "Sony FE 50mm f1.8, Newyi 25mm f1.8, Rokinon 7mm f3.5",
+    "camera": "Sony a6500",
+    "cor": "Colorido",
+    "image": "assets/shots/jc_2022_buxixo/02_jc_2022_buxixo.jpg",
+    "video": "assets/videos/jc_2022_buxixo/02_jc_2022_buxixo.mp4",
+    "aspect": "1920 / 1080",
+    "popularity": 90,
+    "addedOrder": 2085,
+    "youtubeUrl": "",
+    "notes": "Take selecionado de Junior Castro - Buxixo.",
+    "tags": [
+      "show ao vivo",
+      "junior castro - buxixo",
+      "junior castro",
+      "vitor braga",
+      "evandro andrade",
+      "binho araújo",
+      "vitor gonc",
+      "jonathan frasão",
+      "diego siqueira",
+      "rogerinho cândido"
+    ]
+  },
+  {
+    "id": "jc-2022-buxixo-03",
+    "projectId": "jc-2022-buxixo",
+    "title": "Junior Castro - Buxixo",
+    "timecode": "00:00:31:00",
+    "category": "Show Ao Vivo",
+    "categories": [
+      "Show Ao Vivo"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "Sony FE 50mm f1.8, Newyi 25mm f1.8, Rokinon 7mm f3.5",
+    "camera": "Sony a6500",
+    "cor": "Colorido",
+    "image": "assets/shots/jc_2022_buxixo/03_jc_2022_buxixo.jpg",
+    "video": "assets/videos/jc_2022_buxixo/03_jc_2022_buxixo.mp4",
+    "aspect": "1920 / 1080",
+    "popularity": 90,
+    "addedOrder": 2086,
+    "youtubeUrl": "",
+    "notes": "Take selecionado de Junior Castro - Buxixo.",
+    "tags": [
+      "show ao vivo",
+      "junior castro - buxixo",
+      "junior castro",
+      "vitor braga",
+      "evandro andrade",
+      "binho araújo",
+      "vitor gonc",
+      "jonathan frasão",
+      "diego siqueira",
+      "rogerinho cândido"
+    ]
+  },
+  {
+    "id": "jc-2022-buxixo-04",
+    "projectId": "jc-2022-buxixo",
+    "title": "Junior Castro - Buxixo",
+    "timecode": "00:00:51:00",
+    "category": "Show Ao Vivo",
+    "categories": [
+      "Show Ao Vivo"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "Sony FE 50mm f1.8, Newyi 25mm f1.8, Rokinon 7mm f3.5",
+    "camera": "Sony a6500",
+    "cor": "Colorido",
+    "image": "assets/shots/jc_2022_buxixo/04_jc_2022_buxixo.jpg",
+    "video": "assets/videos/jc_2022_buxixo/04_jc_2022_buxixo.mp4",
+    "aspect": "1920 / 1080",
+    "popularity": 90,
+    "addedOrder": 2087,
+    "youtubeUrl": "",
+    "notes": "Take selecionado de Junior Castro - Buxixo.",
+    "tags": [
+      "show ao vivo",
+      "junior castro - buxixo",
+      "junior castro",
+      "vitor braga",
+      "evandro andrade",
+      "binho araújo",
+      "vitor gonc",
+      "jonathan frasão",
+      "diego siqueira",
+      "rogerinho cândido"
+    ]
+  },
+  {
+    "id": "jc-2022-buxixo-05",
+    "projectId": "jc-2022-buxixo",
+    "title": "Junior Castro - Buxixo",
+    "timecode": "00:00:55:00",
+    "category": "Show Ao Vivo",
+    "categories": [
+      "Show Ao Vivo"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "Sony FE 50mm f1.8, Newyi 25mm f1.8, Rokinon 7mm f3.5",
+    "camera": "Sony a6500",
+    "cor": "Colorido",
+    "image": "assets/shots/jc_2022_buxixo/05_jc_2022_buxixo.jpg",
+    "video": "assets/videos/jc_2022_buxixo/05_jc_2022_buxixo.mp4",
+    "aspect": "1920 / 1080",
+    "popularity": 90,
+    "addedOrder": 2088,
+    "youtubeUrl": "",
+    "notes": "Take selecionado de Junior Castro - Buxixo.",
+    "tags": [
+      "show ao vivo",
+      "junior castro - buxixo",
+      "junior castro",
+      "vitor braga",
+      "evandro andrade",
+      "binho araújo",
+      "vitor gonc",
+      "jonathan frasão",
+      "diego siqueira",
+      "rogerinho cândido"
+    ]
+  },
+  {
+    "id": "jc-2022-buxixo-06",
+    "projectId": "jc-2022-buxixo",
+    "title": "Junior Castro - Buxixo",
+    "timecode": "00:00:00:00",
+    "category": "Show Ao Vivo",
+    "categories": [
+      "Show Ao Vivo"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "Sony FE 50mm f1.8, Newyi 25mm f1.8, Rokinon 7mm f3.5",
+    "camera": "Sony a6500",
+    "cor": "Colorido",
+    "image": "assets/shots/jc_2022_buxixo/06_jc_2022_buxixo.jpg",
+    "video": "assets/videos/jc_2022_buxixo/06_jc_2022_buxixo.mp4",
+    "aspect": "1920 / 1080",
+    "popularity": 90,
+    "addedOrder": 2089,
+    "youtubeUrl": "",
+    "notes": "Take selecionado de Junior Castro - Buxixo.",
+    "tags": [
+      "show ao vivo",
+      "junior castro - buxixo",
+      "junior castro",
+      "vitor braga",
+      "evandro andrade",
+      "binho araújo",
+      "vitor gonc",
+      "jonathan frasão",
+      "diego siqueira",
+      "rogerinho cândido"
+    ]
+  },
+  {
+    "id": "jc-2022-buxixo-07",
+    "projectId": "jc-2022-buxixo",
+    "title": "Junior Castro - Buxixo",
+    "timecode": "00:00:45:00",
+    "category": "Show Ao Vivo",
+    "categories": [
+      "Show Ao Vivo"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "Sony FE 50mm f1.8, Newyi 25mm f1.8, Rokinon 7mm f3.5",
+    "camera": "Sony a6500",
+    "cor": "Colorido",
+    "image": "assets/shots/jc_2022_buxixo/07_jc_2022_buxixo.jpg",
+    "video": "assets/videos/jc_2022_buxixo/07_jc_2022_buxixo.mp4",
+    "aspect": "1920 / 1080",
+    "popularity": 90,
+    "addedOrder": 2090,
+    "youtubeUrl": "",
+    "notes": "Take selecionado de Junior Castro - Buxixo.",
+    "tags": [
+      "show ao vivo",
+      "junior castro - buxixo",
+      "junior castro",
+      "vitor braga",
+      "evandro andrade",
+      "binho araújo",
+      "vitor gonc",
+      "jonathan frasão",
+      "diego siqueira",
+      "rogerinho cândido"
+    ]
+  },
+  {
+    "id": "jc-2022-buxixo-08",
+    "projectId": "jc-2022-buxixo",
+    "title": "Junior Castro - Buxixo",
+    "timecode": "00:00:49:00",
+    "category": "Show Ao Vivo",
+    "categories": [
+      "Show Ao Vivo"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "Sony FE 50mm f1.8, Newyi 25mm f1.8, Rokinon 7mm f3.5",
+    "camera": "Sony a6500",
+    "cor": "Colorido",
+    "image": "assets/shots/jc_2022_buxixo/08_jc_2022_buxixo.jpg",
+    "video": "assets/videos/jc_2022_buxixo/08_jc_2022_buxixo.mp4",
+    "aspect": "1920 / 1080",
+    "popularity": 90,
+    "addedOrder": 2091,
+    "youtubeUrl": "",
+    "notes": "Take selecionado de Junior Castro - Buxixo.",
+    "tags": [
+      "show ao vivo",
+      "junior castro - buxixo",
+      "junior castro",
+      "vitor braga",
+      "evandro andrade",
+      "binho araújo",
+      "vitor gonc",
+      "jonathan frasão",
+      "diego siqueira",
+      "rogerinho cândido"
+    ]
+  },
+  {
+    "id": "jc-2022-buxixo-09",
+    "projectId": "jc-2022-buxixo",
+    "title": "Junior Castro - Buxixo",
+    "timecode": "00:00:59:00",
+    "category": "Show Ao Vivo",
+    "categories": [
+      "Show Ao Vivo"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "Sony FE 50mm f1.8, Newyi 25mm f1.8, Rokinon 7mm f3.5",
+    "camera": "Sony a6500",
+    "cor": "Colorido",
+    "image": "assets/shots/jc_2022_buxixo/09_jc_2022_buxixo.jpg",
+    "video": "assets/videos/jc_2022_buxixo/09_jc_2022_buxixo.mp4",
+    "aspect": "1920 / 1080",
+    "popularity": 90,
+    "addedOrder": 2092,
+    "youtubeUrl": "",
+    "notes": "Take selecionado de Junior Castro - Buxixo.",
+    "tags": [
+      "show ao vivo",
+      "junior castro - buxixo",
+      "junior castro",
+      "vitor braga",
+      "evandro andrade",
+      "binho araújo",
+      "vitor gonc",
+      "jonathan frasão",
+      "diego siqueira",
+      "rogerinho cândido"
     ]
   }
 ];
