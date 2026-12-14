@@ -1555,7 +1555,7 @@
       }
     }, 2600);
 
-    // Nuvem randômica de técnicas, categorias & tags reais do acervo (32 termos por carregamento)
+    // Nuvem randômica de técnicas, categorias & tags reais do acervo (35 termos por carregamento)
     const cloudTagMap = new Map();
     const addCloudTerm = (raw) => {
       const clean = String(raw || "").trim();
@@ -1570,7 +1570,9 @@
       addCloudTerm(s.enquadramento);
       (s.tags || []).forEach(addCloudTerm);
     });
-    const cloudTerms = shuffleArray(Array.from(cloudTagMap.values())).slice(0, 32);
+    const allCloudTerms = Array.from(cloudTagMap.values());
+    let cloudTerms = shuffleArray(allCloudTerms).slice(0, 35);
+    let tagsHidden = false;
 
     // Construir índice de autocompletar
     const suggestionPool = [];
@@ -1596,16 +1598,26 @@
 
     function renderTagCloud() {
       if (!tagCloudEl) return;
-      tagCloudEl.innerHTML = cloudTerms
-        .map((t) => {
-          const safeDisplay = t.replace(/&/g, "&amp;").replace(/"/g, "&quot;");
-          const safeQuery = t.toLowerCase().replace(/&/g, "&amp;").replace(/"/g, "&quot;");
-          return `
+      const tagsHtml = tagsHidden
+        ? ""
+        : cloudTerms
+            .map((t) => {
+              const safeDisplay = t.replace(/&/g, "&amp;").replace(/"/g, "&quot;");
+              const safeQuery = t.toLowerCase().replace(/&/g, "&amp;").replace(/"/g, "&quot;");
+              return `
         <button type="button" class="cloud-tag-btn ${norm(state.query) === norm(t) ? "active" : ""}" data-q="${safeQuery}">
           ${safeDisplay}
         </button>`;
-        })
-        .join("");
+            })
+            .join("");
+
+      tagCloudEl.innerHTML = `
+        ${tagsHtml ? `<div class="eyecandy-tag-list">${tagsHtml}</div>` : ""}
+        <div class="eyecandy-tag-controls">
+          <button type="button" class="cloud-ctrl-btn" id="cloud-toggle-tags" title="${tagsHidden ? "Mostrar tags" : "Esconder tags"}" aria-label="${tagsHidden ? "Mostrar tags" : "Esconder tags"}">${tagsHidden ? "↓" : "↑"}</button>
+          ${tagsHidden ? "" : `<button type="button" class="cloud-ctrl-btn" id="cloud-shuffle-tags" title="Randomizar tags" aria-label="Randomizar tags">↻</button>`}
+        </div>
+      `;
 
       tagCloudEl.querySelectorAll("[data-q]").forEach((btn) => {
         btn.addEventListener("click", () => {
@@ -1614,6 +1626,22 @@
           renderAll();
         });
       });
+
+      const toggleBtn = document.getElementById("cloud-toggle-tags");
+      if (toggleBtn) {
+        toggleBtn.addEventListener("click", () => {
+          tagsHidden = !tagsHidden;
+          renderTagCloud();
+        });
+      }
+
+      const shuffleBtn = document.getElementById("cloud-shuffle-tags");
+      if (shuffleBtn) {
+        shuffleBtn.addEventListener("click", () => {
+          cloudTerms = shuffleArray(allCloudTerms).slice(0, 35);
+          renderTagCloud();
+        });
+      }
     }
 
     function renderSuggestions() {
