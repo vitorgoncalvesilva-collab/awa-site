@@ -788,8 +788,26 @@ window.AWA_PROJECTS = [
     "directorNote": "",
     "coverImage": "assets/shots/escola_da_cidade/01_escola_da_cidade.jpg",
     "coverVideo": "assets/videos/escola_da_cidade/01_escola_da_cidade.mp4",
-    "credits": [],
-    "duration": "27 Takes & Sequências"
+    "credits": [
+      {
+        "role": "Direção",
+        "name": "Vitor Gonc"
+      },
+      {
+        "role": "Operação de Câmera e Drone",
+        "name": "Vitor Gonc"
+      },
+      {
+        "role": "Assistente de Câmera",
+        "name": "Xand Klein"
+      },
+      {
+        "role": "Som Direto",
+        "name": "Xand Klein"
+      }
+    ],
+    "duration": "27 Takes & Sequências",
+    "liveUrl": "https://vitorgoncalvesilva-collab.github.io/awa-site/projeto.html?id=escola-da-cidade"
   },
   {
     "id": "jc-2022-alpargata",
