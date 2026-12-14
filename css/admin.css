@@ -216,6 +216,18 @@
 }
 
 /* Draft Queue Cards */
+.btn-danger-ghost {
+  border: 1px solid rgba(255, 107, 107, 0.45);
+  color: #ff9c9c;
+  background: transparent;
+}
+
+.btn-danger-ghost:hover {
+  border-color: #ff6b6b;
+  background: rgba(255, 77, 77, 0.16);
+  color: #ffffff;
+}
+
 .admin-drafts-grid {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
@@ -1142,7 +1154,19 @@
     font-size: 0.62rem;
   }
 
-  .admin-drafts-grid {
+  .btn-danger-ghost {
+  border: 1px solid rgba(255, 107, 107, 0.45);
+  color: #ff9c9c;
+  background: transparent;
+}
+
+.btn-danger-ghost:hover {
+  border-color: #ff6b6b;
+  background: rgba(255, 77, 77, 0.16);
+  color: #ffffff;
+}
+
+.admin-drafts-grid {
     display: grid;
     grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 6px;
