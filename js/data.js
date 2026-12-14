@@ -204,6 +204,39 @@ window.AWA_NEWS = [
 
 window.AWA_PROJECTS = [
   {
+    "id": "jc-2023-rita-lee",
+    "title": "Junior Castro - Mania de Você (Rita Lee)",
+    "category": "Videoclipe",
+    "categories": [
+      "Videoclipe"
+    ],
+    "year": "2023",
+    "client": "Junior Castro",
+    "aspectRatio": "16:9 (3840×2160)",
+    "camera": "",
+    "lenses": "",
+    "format": "Full HD / 4K · Cor",
+    "status": "Publicado",
+    "hidden": false,
+    "youtubeUrl": "",
+    "logline": "Cover de Mania de Você, Rita Lee.",
+    "synopsis": "",
+    "directorNote": "",
+    "coverImage": "assets/shots/jc_2023_rita_lee/01_jc_2023_rita_lee.jpg",
+    "coverVideo": "assets/videos/jc_2023_rita_lee/01_jc_2023_rita_lee.mp4",
+    "credits": [
+      {
+        "role": "Voz e Violão",
+        "name": "Junior Castro"
+      },
+      {
+        "role": "Filmmaker",
+        "name": "Vitor Gonc"
+      }
+    ],
+    "duration": "2 Takes & Sequências"
+  },
+  {
     "id": "jc-2022-itu-v2",
     "title": "Junior Castro - Linha Vermelha (O Rappa)",
     "category": "Show Ao Vivo",
@@ -53242,6 +53275,64 @@ window.AWA_SHOTS = [
       "junior castro",
       "vitor gonc",
       "jonathan frasão"
+    ]
+  },
+  {
+    "id": "jc-2023-rita-lee-01",
+    "projectId": "jc-2023-rita-lee",
+    "title": "Junior Castro - Mania de Você (Rita Lee)",
+    "timecode": "00:00:00:00",
+    "category": "Videoclipe",
+    "categories": [
+      "Videoclipe"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "—",
+    "camera": "—",
+    "cor": "Colorido",
+    "image": "assets/shots/jc_2023_rita_lee/01_jc_2023_rita_lee.jpg",
+    "video": "assets/videos/jc_2023_rita_lee/01_jc_2023_rita_lee.mp4",
+    "aspect": "3840 / 2160",
+    "popularity": 90,
+    "addedOrder": 2141,
+    "youtubeUrl": "",
+    "notes": "Cover de Mania de Você, Rita Lee.",
+    "tags": [
+      "videoclipe",
+      "junior castro - mania de você (rita lee)",
+      "junior castro",
+      "vitor gonc"
+    ]
+  },
+  {
+    "id": "jc-2023-rita-lee-02",
+    "projectId": "jc-2023-rita-lee",
+    "title": "Junior Castro - Mania de Você (Rita Lee)",
+    "timecode": "00:00:01:00",
+    "category": "Videoclipe",
+    "categories": [
+      "Videoclipe"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "—",
+    "camera": "—",
+    "cor": "Colorido",
+    "image": "assets/shots/jc_2023_rita_lee/02_jc_2023_rita_lee.jpg",
+    "video": "assets/videos/jc_2023_rita_lee/02_jc_2023_rita_lee.mp4",
+    "aspect": "3840 / 2160",
+    "popularity": 90,
+    "addedOrder": 2142,
+    "youtubeUrl": "",
+    "notes": "Cover de Mania de Você, Rita Lee.",
+    "tags": [
+      "videoclipe",
+      "junior castro - mania de você (rita lee)",
+      "junior castro",
+      "vitor gonc"
     ]
   }
 ];
