@@ -204,6 +204,55 @@ window.AWA_NEWS = [
 
 window.AWA_PROJECTS = [
   {
+    "id": "jc-2022-alpargata",
+    "title": "Junior Castro - Alpargatas",
+    "category": "Show Ao Vivo",
+    "categories": [
+      "Show Ao Vivo"
+    ],
+    "year": "2022",
+    "client": "Junior Castro",
+    "aspectRatio": "16:9 (1920×1080)",
+    "camera": "Sony a6500",
+    "lenses": "Sony FE 50mm f1.8, Sony Pancake 24mm f2.8",
+    "format": "Full HD / 4K · Cor",
+    "status": "Publicado",
+    "hidden": false,
+    "youtubeUrl": "",
+    "logline": "",
+    "synopsis": "",
+    "directorNote": "",
+    "coverImage": "assets/shots/jc_2022_alpargata/01_jc_2022_alpargata.jpg",
+    "coverVideo": "assets/videos/jc_2022_alpargata/01_jc_2022_alpargata.mp4",
+    "credits": [
+      {
+        "role": "Voz",
+        "name": "Junior Castro"
+      },
+      {
+        "role": "Bateria",
+        "name": "Vitor Braga"
+      },
+      {
+        "role": "Contrabaixo",
+        "name": "Evandro Andrade"
+      },
+      {
+        "role": "Roadie",
+        "name": "Binho Araújo"
+      },
+      {
+        "role": "Filmmaker",
+        "name": "Vitor Gonc"
+      },
+      {
+        "role": "Teclas",
+        "name": "Júlio Cesan"
+      }
+    ],
+    "duration": "18 Takes & Sequências"
+  },
+  {
     "id": "junior-castro-2024",
     "title": "Junior Castro - ViraDONNA 2023/2024",
     "category": "Publicidade",
@@ -48887,6 +48936,600 @@ window.AWA_SHOTS = [
       "vitor braga",
       "evandro andrade",
       "binho araújo"
+    ]
+  },
+  {
+    "id": "jc-2022-alpargata-01",
+    "projectId": "jc-2022-alpargata",
+    "title": "Junior Castro - Alpargatas",
+    "timecode": "00:00:03:00",
+    "category": "Show Ao Vivo",
+    "categories": [
+      "Show Ao Vivo"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "Sony FE 50mm f1.8, Sony Pancake 24mm f2.8",
+    "camera": "Sony a6500",
+    "cor": "Colorido",
+    "image": "assets/shots/jc_2022_alpargata/01_jc_2022_alpargata.jpg",
+    "video": "assets/videos/jc_2022_alpargata/01_jc_2022_alpargata.mp4",
+    "aspect": "1920 / 1080",
+    "popularity": 90,
+    "addedOrder": 2019,
+    "youtubeUrl": "",
+    "notes": "Take selecionado de Junior Castro - Alpargatas.",
+    "tags": [
+      "show ao vivo",
+      "junior castro - alpargatas",
+      "junior castro",
+      "vitor braga",
+      "evandro andrade",
+      "binho araújo",
+      "vitor gonc",
+      "júlio cesan"
+    ]
+  },
+  {
+    "id": "jc-2022-alpargata-02",
+    "projectId": "jc-2022-alpargata",
+    "title": "Junior Castro - Alpargatas",
+    "timecode": "00:00:06:00",
+    "category": "Show Ao Vivo",
+    "categories": [
+      "Show Ao Vivo"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "Sony FE 50mm f1.8, Sony Pancake 24mm f2.8",
+    "camera": "Sony a6500",
+    "cor": "Colorido",
+    "image": "assets/shots/jc_2022_alpargata/02_jc_2022_alpargata.jpg",
+    "video": "assets/videos/jc_2022_alpargata/02_jc_2022_alpargata.mp4",
+    "aspect": "1920 / 1080",
+    "popularity": 90,
+    "addedOrder": 2020,
+    "youtubeUrl": "",
+    "notes": "Take selecionado de Junior Castro - Alpargatas.",
+    "tags": [
+      "show ao vivo",
+      "junior castro - alpargatas",
+      "junior castro",
+      "vitor braga",
+      "evandro andrade",
+      "binho araújo",
+      "vitor gonc",
+      "júlio cesan"
+    ]
+  },
+  {
+    "id": "jc-2022-alpargata-03",
+    "projectId": "jc-2022-alpargata",
+    "title": "Junior Castro - Alpargatas",
+    "timecode": "00:00:13:00",
+    "category": "Show Ao Vivo",
+    "categories": [
+      "Show Ao Vivo"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "Sony FE 50mm f1.8, Sony Pancake 24mm f2.8",
+    "camera": "Sony a6500",
+    "cor": "Colorido",
+    "image": "assets/shots/jc_2022_alpargata/03_jc_2022_alpargata.jpg",
+    "video": "assets/videos/jc_2022_alpargata/03_jc_2022_alpargata.mp4",
+    "aspect": "1920 / 1080",
+    "popularity": 90,
+    "addedOrder": 2021,
+    "youtubeUrl": "",
+    "notes": "Take selecionado de Junior Castro - Alpargatas.",
+    "tags": [
+      "show ao vivo",
+      "junior castro - alpargatas",
+      "junior castro",
+      "vitor braga",
+      "evandro andrade",
+      "binho araújo",
+      "vitor gonc",
+      "júlio cesan"
+    ]
+  },
+  {
+    "id": "jc-2022-alpargata-04",
+    "projectId": "jc-2022-alpargata",
+    "title": "Junior Castro - Alpargatas",
+    "timecode": "00:00:23:00",
+    "category": "Show Ao Vivo",
+    "categories": [
+      "Show Ao Vivo"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "Sony FE 50mm f1.8, Sony Pancake 24mm f2.8",
+    "camera": "Sony a6500",
+    "cor": "Colorido",
+    "image": "assets/shots/jc_2022_alpargata/04_jc_2022_alpargata.jpg",
+    "video": "assets/videos/jc_2022_alpargata/04_jc_2022_alpargata.mp4",
+    "aspect": "1920 / 1080",
+    "popularity": 90,
+    "addedOrder": 2022,
+    "youtubeUrl": "",
+    "notes": "Take selecionado de Junior Castro - Alpargatas.",
+    "tags": [
+      "show ao vivo",
+      "junior castro - alpargatas",
+      "junior castro",
+      "vitor braga",
+      "evandro andrade",
+      "binho araújo",
+      "vitor gonc",
+      "júlio cesan"
+    ]
+  },
+  {
+    "id": "jc-2022-alpargata-05",
+    "projectId": "jc-2022-alpargata",
+    "title": "Junior Castro - Alpargatas",
+    "timecode": "00:00:35:00",
+    "category": "Show Ao Vivo",
+    "categories": [
+      "Show Ao Vivo"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "Sony FE 50mm f1.8, Sony Pancake 24mm f2.8",
+    "camera": "Sony a6500",
+    "cor": "Colorido",
+    "image": "assets/shots/jc_2022_alpargata/05_jc_2022_alpargata.jpg",
+    "video": "assets/videos/jc_2022_alpargata/05_jc_2022_alpargata.mp4",
+    "aspect": "1920 / 1080",
+    "popularity": 90,
+    "addedOrder": 2023,
+    "youtubeUrl": "",
+    "notes": "Take selecionado de Junior Castro - Alpargatas.",
+    "tags": [
+      "show ao vivo",
+      "junior castro - alpargatas",
+      "junior castro",
+      "vitor braga",
+      "evandro andrade",
+      "binho araújo",
+      "vitor gonc",
+      "júlio cesan"
+    ]
+  },
+  {
+    "id": "jc-2022-alpargata-06",
+    "projectId": "jc-2022-alpargata",
+    "title": "Junior Castro - Alpargatas",
+    "timecode": "00:00:36:00",
+    "category": "Show Ao Vivo",
+    "categories": [
+      "Show Ao Vivo"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "Sony FE 50mm f1.8, Sony Pancake 24mm f2.8",
+    "camera": "Sony a6500",
+    "cor": "Colorido",
+    "image": "assets/shots/jc_2022_alpargata/06_jc_2022_alpargata.jpg",
+    "video": "assets/videos/jc_2022_alpargata/06_jc_2022_alpargata.mp4",
+    "aspect": "1920 / 1080",
+    "popularity": 90,
+    "addedOrder": 2024,
+    "youtubeUrl": "",
+    "notes": "Take selecionado de Junior Castro - Alpargatas.",
+    "tags": [
+      "show ao vivo",
+      "junior castro - alpargatas",
+      "junior castro",
+      "vitor braga",
+      "evandro andrade",
+      "binho araújo",
+      "vitor gonc",
+      "júlio cesan"
+    ]
+  },
+  {
+    "id": "jc-2022-alpargata-07",
+    "projectId": "jc-2022-alpargata",
+    "title": "Junior Castro - Alpargatas",
+    "timecode": "00:00:40:00",
+    "category": "Show Ao Vivo",
+    "categories": [
+      "Show Ao Vivo"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "Sony FE 50mm f1.8, Sony Pancake 24mm f2.8",
+    "camera": "Sony a6500",
+    "cor": "Colorido",
+    "image": "assets/shots/jc_2022_alpargata/07_jc_2022_alpargata.jpg",
+    "video": "assets/videos/jc_2022_alpargata/07_jc_2022_alpargata.mp4",
+    "aspect": "1920 / 1080",
+    "popularity": 90,
+    "addedOrder": 2025,
+    "youtubeUrl": "",
+    "notes": "Take selecionado de Junior Castro - Alpargatas.",
+    "tags": [
+      "show ao vivo",
+      "junior castro - alpargatas",
+      "junior castro",
+      "vitor braga",
+      "evandro andrade",
+      "binho araújo",
+      "vitor gonc",
+      "júlio cesan"
+    ]
+  },
+  {
+    "id": "jc-2022-alpargata-08",
+    "projectId": "jc-2022-alpargata",
+    "title": "Junior Castro - Alpargatas",
+    "timecode": "00:00:43:00",
+    "category": "Show Ao Vivo",
+    "categories": [
+      "Show Ao Vivo"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "Sony FE 50mm f1.8, Sony Pancake 24mm f2.8",
+    "camera": "Sony a6500",
+    "cor": "Colorido",
+    "image": "assets/shots/jc_2022_alpargata/08_jc_2022_alpargata.jpg",
+    "video": "assets/videos/jc_2022_alpargata/08_jc_2022_alpargata.mp4",
+    "aspect": "1920 / 1080",
+    "popularity": 90,
+    "addedOrder": 2026,
+    "youtubeUrl": "",
+    "notes": "Take selecionado de Junior Castro - Alpargatas.",
+    "tags": [
+      "show ao vivo",
+      "junior castro - alpargatas",
+      "junior castro",
+      "vitor braga",
+      "evandro andrade",
+      "binho araújo",
+      "vitor gonc",
+      "júlio cesan"
+    ]
+  },
+  {
+    "id": "jc-2022-alpargata-09",
+    "projectId": "jc-2022-alpargata",
+    "title": "Junior Castro - Alpargatas",
+    "timecode": "00:00:47:00",
+    "category": "Show Ao Vivo",
+    "categories": [
+      "Show Ao Vivo"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "Sony FE 50mm f1.8, Sony Pancake 24mm f2.8",
+    "camera": "Sony a6500",
+    "cor": "Colorido",
+    "image": "assets/shots/jc_2022_alpargata/09_jc_2022_alpargata.jpg",
+    "video": "assets/videos/jc_2022_alpargata/09_jc_2022_alpargata.mp4",
+    "aspect": "1920 / 1080",
+    "popularity": 90,
+    "addedOrder": 2027,
+    "youtubeUrl": "",
+    "notes": "Take selecionado de Junior Castro - Alpargatas.",
+    "tags": [
+      "show ao vivo",
+      "junior castro - alpargatas",
+      "junior castro",
+      "vitor braga",
+      "evandro andrade",
+      "binho araújo",
+      "vitor gonc",
+      "júlio cesan"
+    ]
+  },
+  {
+    "id": "jc-2022-alpargata-10",
+    "projectId": "jc-2022-alpargata",
+    "title": "Junior Castro - Alpargatas",
+    "timecode": "00:00:53:00",
+    "category": "Show Ao Vivo",
+    "categories": [
+      "Show Ao Vivo"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "Sony FE 50mm f1.8, Sony Pancake 24mm f2.8",
+    "camera": "Sony a6500",
+    "cor": "Colorido",
+    "image": "assets/shots/jc_2022_alpargata/10_jc_2022_alpargata.jpg",
+    "video": "assets/videos/jc_2022_alpargata/10_jc_2022_alpargata.mp4",
+    "aspect": "1920 / 1080",
+    "popularity": 90,
+    "addedOrder": 2028,
+    "youtubeUrl": "",
+    "notes": "Take selecionado de Junior Castro - Alpargatas.",
+    "tags": [
+      "show ao vivo",
+      "junior castro - alpargatas",
+      "junior castro",
+      "vitor braga",
+      "evandro andrade",
+      "binho araújo",
+      "vitor gonc",
+      "júlio cesan"
+    ]
+  },
+  {
+    "id": "jc-2022-alpargata-11",
+    "projectId": "jc-2022-alpargata",
+    "title": "Junior Castro - Alpargatas",
+    "timecode": "00:00:55:00",
+    "category": "Show Ao Vivo",
+    "categories": [
+      "Show Ao Vivo"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "Sony FE 50mm f1.8, Sony Pancake 24mm f2.8",
+    "camera": "Sony a6500",
+    "cor": "Colorido",
+    "image": "assets/shots/jc_2022_alpargata/11_jc_2022_alpargata.jpg",
+    "video": "assets/videos/jc_2022_alpargata/11_jc_2022_alpargata.mp4",
+    "aspect": "1920 / 1080",
+    "popularity": 90,
+    "addedOrder": 2029,
+    "youtubeUrl": "",
+    "notes": "Take selecionado de Junior Castro - Alpargatas.",
+    "tags": [
+      "show ao vivo",
+      "junior castro - alpargatas",
+      "junior castro",
+      "vitor braga",
+      "evandro andrade",
+      "binho araújo",
+      "vitor gonc",
+      "júlio cesan"
+    ]
+  },
+  {
+    "id": "jc-2022-alpargata-12",
+    "projectId": "jc-2022-alpargata",
+    "title": "Junior Castro - Alpargatas",
+    "timecode": "00:00:59:00",
+    "category": "Show Ao Vivo",
+    "categories": [
+      "Show Ao Vivo"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "Sony FE 50mm f1.8, Sony Pancake 24mm f2.8",
+    "camera": "Sony a6500",
+    "cor": "Colorido",
+    "image": "assets/shots/jc_2022_alpargata/12_jc_2022_alpargata.jpg",
+    "video": "assets/videos/jc_2022_alpargata/12_jc_2022_alpargata.mp4",
+    "aspect": "1920 / 1080",
+    "popularity": 90,
+    "addedOrder": 2030,
+    "youtubeUrl": "",
+    "notes": "Take selecionado de Junior Castro - Alpargatas.",
+    "tags": [
+      "show ao vivo",
+      "junior castro - alpargatas",
+      "junior castro",
+      "vitor braga",
+      "evandro andrade",
+      "binho araújo",
+      "vitor gonc",
+      "júlio cesan"
+    ]
+  },
+  {
+    "id": "jc-2022-alpargata-13",
+    "projectId": "jc-2022-alpargata",
+    "title": "Junior Castro - Alpargatas",
+    "timecode": "00:01:17:00",
+    "category": "Show Ao Vivo",
+    "categories": [
+      "Show Ao Vivo"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "Sony FE 50mm f1.8, Sony Pancake 24mm f2.8",
+    "camera": "Sony a6500",
+    "cor": "Colorido",
+    "image": "assets/shots/jc_2022_alpargata/13_jc_2022_alpargata.jpg",
+    "video": "assets/videos/jc_2022_alpargata/13_jc_2022_alpargata.mp4",
+    "aspect": "1920 / 1080",
+    "popularity": 90,
+    "addedOrder": 2031,
+    "youtubeUrl": "",
+    "notes": "Take selecionado de Junior Castro - Alpargatas.",
+    "tags": [
+      "show ao vivo",
+      "junior castro - alpargatas",
+      "junior castro",
+      "vitor braga",
+      "evandro andrade",
+      "binho araújo",
+      "vitor gonc",
+      "júlio cesan"
+    ]
+  },
+  {
+    "id": "jc-2022-alpargata-14",
+    "projectId": "jc-2022-alpargata",
+    "title": "Junior Castro - Alpargatas",
+    "timecode": "00:01:25:00",
+    "category": "Show Ao Vivo",
+    "categories": [
+      "Show Ao Vivo"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "Sony FE 50mm f1.8, Sony Pancake 24mm f2.8",
+    "camera": "Sony a6500",
+    "cor": "Colorido",
+    "image": "assets/shots/jc_2022_alpargata/14_jc_2022_alpargata.jpg",
+    "video": "assets/videos/jc_2022_alpargata/14_jc_2022_alpargata.mp4",
+    "aspect": "1920 / 1080",
+    "popularity": 90,
+    "addedOrder": 2032,
+    "youtubeUrl": "",
+    "notes": "Take selecionado de Junior Castro - Alpargatas.",
+    "tags": [
+      "show ao vivo",
+      "junior castro - alpargatas",
+      "junior castro",
+      "vitor braga",
+      "evandro andrade",
+      "binho araújo",
+      "vitor gonc",
+      "júlio cesan"
+    ]
+  },
+  {
+    "id": "jc-2022-alpargata-15",
+    "projectId": "jc-2022-alpargata",
+    "title": "Junior Castro - Alpargatas",
+    "timecode": "00:01:30:00",
+    "category": "Show Ao Vivo",
+    "categories": [
+      "Show Ao Vivo"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "Sony FE 50mm f1.8, Sony Pancake 24mm f2.8",
+    "camera": "Sony a6500",
+    "cor": "Colorido",
+    "image": "assets/shots/jc_2022_alpargata/15_jc_2022_alpargata.jpg",
+    "video": "assets/videos/jc_2022_alpargata/15_jc_2022_alpargata.mp4",
+    "aspect": "1920 / 1080",
+    "popularity": 90,
+    "addedOrder": 2033,
+    "youtubeUrl": "",
+    "notes": "Take selecionado de Junior Castro - Alpargatas.",
+    "tags": [
+      "show ao vivo",
+      "junior castro - alpargatas",
+      "junior castro",
+      "vitor braga",
+      "evandro andrade",
+      "binho araújo",
+      "vitor gonc",
+      "júlio cesan"
+    ]
+  },
+  {
+    "id": "jc-2022-alpargata-16",
+    "projectId": "jc-2022-alpargata",
+    "title": "Junior Castro - Alpargatas",
+    "timecode": "00:01:35:00",
+    "category": "Show Ao Vivo",
+    "categories": [
+      "Show Ao Vivo"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "Sony FE 50mm f1.8, Sony Pancake 24mm f2.8",
+    "camera": "Sony a6500",
+    "cor": "Colorido",
+    "image": "assets/shots/jc_2022_alpargata/16_jc_2022_alpargata.jpg",
+    "video": "assets/videos/jc_2022_alpargata/16_jc_2022_alpargata.mp4",
+    "aspect": "1920 / 1080",
+    "popularity": 90,
+    "addedOrder": 2034,
+    "youtubeUrl": "",
+    "notes": "Take selecionado de Junior Castro - Alpargatas.",
+    "tags": [
+      "show ao vivo",
+      "junior castro - alpargatas",
+      "junior castro",
+      "vitor braga",
+      "evandro andrade",
+      "binho araújo",
+      "vitor gonc",
+      "júlio cesan"
+    ]
+  },
+  {
+    "id": "jc-2022-alpargata-17",
+    "projectId": "jc-2022-alpargata",
+    "title": "Junior Castro - Alpargatas",
+    "timecode": "00:01:51:00",
+    "category": "Show Ao Vivo",
+    "categories": [
+      "Show Ao Vivo"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "Sony FE 50mm f1.8, Sony Pancake 24mm f2.8",
+    "camera": "Sony a6500",
+    "cor": "Colorido",
+    "image": "assets/shots/jc_2022_alpargata/17_jc_2022_alpargata.jpg",
+    "video": "assets/videos/jc_2022_alpargata/17_jc_2022_alpargata.mp4",
+    "aspect": "1920 / 1080",
+    "popularity": 90,
+    "addedOrder": 2035,
+    "youtubeUrl": "",
+    "notes": "Take selecionado de Junior Castro - Alpargatas.",
+    "tags": [
+      "show ao vivo",
+      "junior castro - alpargatas",
+      "junior castro",
+      "vitor braga",
+      "evandro andrade",
+      "binho araújo",
+      "vitor gonc",
+      "júlio cesan"
+    ]
+  },
+  {
+    "id": "jc-2022-alpargata-18",
+    "projectId": "jc-2022-alpargata",
+    "title": "Junior Castro - Alpargatas",
+    "timecode": "00:00:00:00",
+    "category": "Show Ao Vivo",
+    "categories": [
+      "Show Ao Vivo"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "Sony FE 50mm f1.8, Sony Pancake 24mm f2.8",
+    "camera": "Sony a6500",
+    "cor": "Colorido",
+    "image": "assets/shots/jc_2022_alpargata/18_jc_2022_alpargata.jpg",
+    "video": "assets/videos/jc_2022_alpargata/18_jc_2022_alpargata.mp4",
+    "aspect": "1920 / 1080",
+    "popularity": 90,
+    "addedOrder": 2036,
+    "youtubeUrl": "",
+    "notes": "Take selecionado de Junior Castro - Alpargatas.",
+    "tags": [
+      "show ao vivo",
+      "junior castro - alpargatas",
+      "junior castro",
+      "vitor braga",
+      "evandro andrade",
+      "binho araújo",
+      "vitor gonc",
+      "júlio cesan"
     ]
   }
 ];
