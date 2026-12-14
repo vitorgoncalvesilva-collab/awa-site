@@ -204,6 +204,55 @@ window.AWA_NEWS = [
 
 window.AWA_PROJECTS = [
   {
+    "id": "jc-2022-bananas",
+    "title": "Junior Castro - Reveillon 2021 no Bananas",
+    "category": "Show Ao Vivo",
+    "categories": [
+      "Show Ao Vivo"
+    ],
+    "year": "2022",
+    "client": "Junior Castro",
+    "aspectRatio": "16:9 (1920×1080)",
+    "camera": "Sony a6500",
+    "lenses": "Sony FE 50mm f1.8, Rokinon 7mm f3.5",
+    "format": "Full HD / 4K · Cor",
+    "status": "Publicado",
+    "hidden": false,
+    "youtubeUrl": "",
+    "logline": "Festa de Reveillon com Junior Castro no antigo Bananas, 2021.",
+    "synopsis": "",
+    "directorNote": "",
+    "coverImage": "assets/shots/jc_2022_bananas/01_jc_2022_bananas.jpg",
+    "coverVideo": "assets/videos/jc_2022_bananas/01_jc_2022_bananas.mp4",
+    "credits": [
+      {
+        "role": "Voz",
+        "name": "Junior Castro"
+      },
+      {
+        "role": "Bateria",
+        "name": "Rafael Vendramini"
+      },
+      {
+        "role": "Contrabaixo",
+        "name": "Evandro Andrade"
+      },
+      {
+        "role": "Roadie",
+        "name": "Binho Araújo"
+      },
+      {
+        "role": "Filmmaker",
+        "name": "Vitor Gonc"
+      },
+      {
+        "role": "Trompete",
+        "name": "Jonathan Frasão"
+      }
+    ],
+    "duration": "8 Takes & Sequências"
+  },
+  {
     "id": "jc-2022-aracariguama-60s",
     "title": "Junior Castro - Araçariguama",
     "category": "Show Ao Vivo",
@@ -50794,6 +50843,270 @@ window.AWA_SHOTS = [
       "evandro andrade",
       "binho araújo",
       "vitor gonc"
+    ]
+  },
+  {
+    "id": "jc-2022-bananas-01",
+    "projectId": "jc-2022-bananas",
+    "title": "Junior Castro - Reveillon 2021 no Bananas",
+    "timecode": "00:00:00:00",
+    "category": "Show Ao Vivo",
+    "categories": [
+      "Show Ao Vivo"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "Sony FE 50mm f1.8, Rokinon 7mm f3.5",
+    "camera": "Sony a6500",
+    "cor": "Colorido",
+    "image": "assets/shots/jc_2022_bananas/01_jc_2022_bananas.jpg",
+    "video": "assets/videos/jc_2022_bananas/01_jc_2022_bananas.mp4",
+    "aspect": "1920 / 1080",
+    "popularity": 90,
+    "addedOrder": 2076,
+    "youtubeUrl": "",
+    "notes": "Festa de Reveillon com Junior Castro no antigo Bananas, 2021.",
+    "tags": [
+      "show ao vivo",
+      "junior castro - reveillon 2021 no bananas",
+      "junior castro",
+      "rafael vendramini",
+      "evandro andrade",
+      "binho araújo",
+      "vitor gonc",
+      "jonathan frasão"
+    ]
+  },
+  {
+    "id": "jc-2022-bananas-02",
+    "projectId": "jc-2022-bananas",
+    "title": "Junior Castro - Reveillon 2021 no Bananas",
+    "timecode": "00:00:12:00",
+    "category": "Show Ao Vivo",
+    "categories": [
+      "Show Ao Vivo"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "Sony FE 50mm f1.8, Rokinon 7mm f3.5",
+    "camera": "Sony a6500",
+    "cor": "Colorido",
+    "image": "assets/shots/jc_2022_bananas/02_jc_2022_bananas.jpg",
+    "video": "assets/videos/jc_2022_bananas/02_jc_2022_bananas.mp4",
+    "aspect": "1920 / 1080",
+    "popularity": 90,
+    "addedOrder": 2077,
+    "youtubeUrl": "",
+    "notes": "Festa de Reveillon com Junior Castro no antigo Bananas, 2021.",
+    "tags": [
+      "show ao vivo",
+      "junior castro - reveillon 2021 no bananas",
+      "junior castro",
+      "rafael vendramini",
+      "evandro andrade",
+      "binho araújo",
+      "vitor gonc",
+      "jonathan frasão"
+    ]
+  },
+  {
+    "id": "jc-2022-bananas-03",
+    "projectId": "jc-2022-bananas",
+    "title": "Junior Castro - Reveillon 2021 no Bananas",
+    "timecode": "00:00:14:00",
+    "category": "Show Ao Vivo",
+    "categories": [
+      "Show Ao Vivo"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "Sony FE 50mm f1.8, Rokinon 7mm f3.5",
+    "camera": "Sony a6500",
+    "cor": "Colorido",
+    "image": "assets/shots/jc_2022_bananas/03_jc_2022_bananas.jpg",
+    "video": "assets/videos/jc_2022_bananas/03_jc_2022_bananas.mp4",
+    "aspect": "1920 / 1080",
+    "popularity": 90,
+    "addedOrder": 2078,
+    "youtubeUrl": "",
+    "notes": "Festa de Reveillon com Junior Castro no antigo Bananas, 2021.",
+    "tags": [
+      "show ao vivo",
+      "junior castro - reveillon 2021 no bananas",
+      "junior castro",
+      "rafael vendramini",
+      "evandro andrade",
+      "binho araújo",
+      "vitor gonc",
+      "jonathan frasão"
+    ]
+  },
+  {
+    "id": "jc-2022-bananas-04",
+    "projectId": "jc-2022-bananas",
+    "title": "Junior Castro - Reveillon 2021 no Bananas",
+    "timecode": "00:00:19:00",
+    "category": "Show Ao Vivo",
+    "categories": [
+      "Show Ao Vivo"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "Sony FE 50mm f1.8, Rokinon 7mm f3.5",
+    "camera": "Sony a6500",
+    "cor": "Colorido",
+    "image": "assets/shots/jc_2022_bananas/04_jc_2022_bananas.jpg",
+    "video": "assets/videos/jc_2022_bananas/04_jc_2022_bananas.mp4",
+    "aspect": "1920 / 1080",
+    "popularity": 90,
+    "addedOrder": 2079,
+    "youtubeUrl": "",
+    "notes": "Festa de Reveillon com Junior Castro no antigo Bananas, 2021.",
+    "tags": [
+      "show ao vivo",
+      "junior castro - reveillon 2021 no bananas",
+      "junior castro",
+      "rafael vendramini",
+      "evandro andrade",
+      "binho araújo",
+      "vitor gonc",
+      "jonathan frasão"
+    ]
+  },
+  {
+    "id": "jc-2022-bananas-05",
+    "projectId": "jc-2022-bananas",
+    "title": "Junior Castro - Reveillon 2021 no Bananas",
+    "timecode": "00:00:30:00",
+    "category": "Show Ao Vivo",
+    "categories": [
+      "Show Ao Vivo"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "Sony FE 50mm f1.8, Rokinon 7mm f3.5",
+    "camera": "Sony a6500",
+    "cor": "Colorido",
+    "image": "assets/shots/jc_2022_bananas/05_jc_2022_bananas.jpg",
+    "video": "assets/videos/jc_2022_bananas/05_jc_2022_bananas.mp4",
+    "aspect": "1920 / 1080",
+    "popularity": 90,
+    "addedOrder": 2080,
+    "youtubeUrl": "",
+    "notes": "Festa de Reveillon com Junior Castro no antigo Bananas, 2021.",
+    "tags": [
+      "show ao vivo",
+      "junior castro - reveillon 2021 no bananas",
+      "junior castro",
+      "rafael vendramini",
+      "evandro andrade",
+      "binho araújo",
+      "vitor gonc",
+      "jonathan frasão"
+    ]
+  },
+  {
+    "id": "jc-2022-bananas-06",
+    "projectId": "jc-2022-bananas",
+    "title": "Junior Castro - Reveillon 2021 no Bananas",
+    "timecode": "00:00:36:00",
+    "category": "Show Ao Vivo",
+    "categories": [
+      "Show Ao Vivo"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "Sony FE 50mm f1.8, Rokinon 7mm f3.5",
+    "camera": "Sony a6500",
+    "cor": "Colorido",
+    "image": "assets/shots/jc_2022_bananas/06_jc_2022_bananas.jpg",
+    "video": "assets/videos/jc_2022_bananas/06_jc_2022_bananas.mp4",
+    "aspect": "1920 / 1080",
+    "popularity": 90,
+    "addedOrder": 2081,
+    "youtubeUrl": "",
+    "notes": "Festa de Reveillon com Junior Castro no antigo Bananas, 2021.",
+    "tags": [
+      "show ao vivo",
+      "junior castro - reveillon 2021 no bananas",
+      "junior castro",
+      "rafael vendramini",
+      "evandro andrade",
+      "binho araújo",
+      "vitor gonc",
+      "jonathan frasão"
+    ]
+  },
+  {
+    "id": "jc-2022-bananas-07",
+    "projectId": "jc-2022-bananas",
+    "title": "Junior Castro - Reveillon 2021 no Bananas",
+    "timecode": "00:01:04:00",
+    "category": "Show Ao Vivo",
+    "categories": [
+      "Show Ao Vivo"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "Sony FE 50mm f1.8, Rokinon 7mm f3.5",
+    "camera": "Sony a6500",
+    "cor": "Colorido",
+    "image": "assets/shots/jc_2022_bananas/07_jc_2022_bananas.jpg",
+    "video": "assets/videos/jc_2022_bananas/07_jc_2022_bananas.mp4",
+    "aspect": "1920 / 1080",
+    "popularity": 90,
+    "addedOrder": 2082,
+    "youtubeUrl": "",
+    "notes": "Festa de Reveillon com Junior Castro no antigo Bananas, 2021.",
+    "tags": [
+      "show ao vivo",
+      "junior castro - reveillon 2021 no bananas",
+      "junior castro",
+      "rafael vendramini",
+      "evandro andrade",
+      "binho araújo",
+      "vitor gonc",
+      "jonathan frasão"
+    ]
+  },
+  {
+    "id": "jc-2022-bananas-08",
+    "projectId": "jc-2022-bananas",
+    "title": "Junior Castro - Reveillon 2021 no Bananas",
+    "timecode": "00:01:11:00",
+    "category": "Show Ao Vivo",
+    "categories": [
+      "Show Ao Vivo"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "Sony FE 50mm f1.8, Rokinon 7mm f3.5",
+    "camera": "Sony a6500",
+    "cor": "Colorido",
+    "image": "assets/shots/jc_2022_bananas/08_jc_2022_bananas.jpg",
+    "video": "assets/videos/jc_2022_bananas/08_jc_2022_bananas.mp4",
+    "aspect": "1920 / 1080",
+    "popularity": 90,
+    "addedOrder": 2083,
+    "youtubeUrl": "",
+    "notes": "Festa de Reveillon com Junior Castro no antigo Bananas, 2021.",
+    "tags": [
+      "show ao vivo",
+      "junior castro - reveillon 2021 no bananas",
+      "junior castro",
+      "rafael vendramini",
+      "evandro andrade",
+      "binho araújo",
+      "vitor gonc",
+      "jonathan frasão"
     ]
   }
 ];
