@@ -1,0 +1,58 @@
+name: ÀWA Delete Item
+
+on:
+  workflow_dispatch:
+    inputs:
+      payload_json:
+        description: "JSON {kind: draft|project, id: ...} do Portal Admin"
+        required: true
+        type: string
+
+permissions:
+  contents: write
+  actions: write
+
+jobs:
+  delete:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - name: Delete draft or published project
+        env:
+          PAYLOAD_JSON: ${{ github.event.inputs.payload_json }}
+        run: python scripts/delete_item.py
+
+      - name: Commit and push deletion
+        run: |
+          git config user.name "awa-admin-bot"
+          git config user.email "bot@awa.cinema"
+          git add -A js/data.js *.html assets/ admin/drafts/
+          if [ -n "$(git status --porcelain)" ]; then
+            git commit -m "chore(admin): remove draft or published project from site"
+            git pull --rebase --autostash origin main
+            git push origin HEAD:main
+          else
+            echo "Nothing to commit."
+          fi
+
+      - name: Trigger GitHub Pages deployment
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          curl -sS -X POST \
+            -H "Authorization: Bearer $GH_TOKEN" \
+            -H "Accept: application/vnd.github+json" \
+            "https://api.github.com/repos/${{ github.repository }}/actions/workflows/deploy-pages.yml/dispatches" \
+            -d '{"ref":"main"}'
