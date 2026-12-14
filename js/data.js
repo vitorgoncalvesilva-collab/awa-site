@@ -204,6 +204,59 @@ window.AWA_NEWS = [
 
 window.AWA_PROJECTS = [
   {
+    "id": "jc-2022-vila-show-90s",
+    "title": "Junior Castro - Vila Show",
+    "category": "Show Ao Vivo",
+    "categories": [
+      "Show Ao Vivo"
+    ],
+    "year": "2022",
+    "client": "Junior Castro",
+    "aspectRatio": "16:9 (1920×1080)",
+    "camera": "Sony a6500",
+    "lenses": "Sony FE 50mm f1.8, Newyi 25mm f1.8, Rokinon 7mm f3.5",
+    "format": "Full HD / 4K · Cor",
+    "status": "Publicado",
+    "hidden": false,
+    "youtubeUrl": "",
+    "logline": "",
+    "synopsis": "",
+    "directorNote": "",
+    "coverImage": "assets/shots/jc_2022_vila_show_90s/01_jc_2022_vila_show_90s.jpg",
+    "coverVideo": "assets/videos/jc_2022_vila_show_90s/01_jc_2022_vila_show_90s.mp4",
+    "credits": [
+      {
+        "role": "Voz",
+        "name": "Junior Castro"
+      },
+      {
+        "role": "Bateria",
+        "name": "Vitor Braga"
+      },
+      {
+        "role": "Contrabaixo",
+        "name": "Evandro Andrade"
+      },
+      {
+        "role": "Roadie",
+        "name": "Binho Araújo"
+      },
+      {
+        "role": "Filmmaker",
+        "name": "Vitor Gonc"
+      },
+      {
+        "role": "Trompete",
+        "name": "Jonathan Frasão"
+      },
+      {
+        "role": "Assistente de Câmera",
+        "name": "Xand Klein"
+      }
+    ],
+    "duration": "7 Takes & Sequências"
+  },
+  {
     "id": "jc-2023-junior-castro-ilhabela-1",
     "title": "Junior Castro - Casamento em Ilhabela",
     "category": "Show Ao Vivo",
@@ -53904,6 +53957,244 @@ window.AWA_SHOTS = [
       "vitor gonc",
       "diego siqueira",
       "jonathan frasão"
+    ]
+  },
+  {
+    "id": "jc-2022-vila-show-90s-01",
+    "projectId": "jc-2022-vila-show-90s",
+    "title": "Junior Castro - Vila Show",
+    "timecode": "00:00:00:00",
+    "category": "Show Ao Vivo",
+    "categories": [
+      "Show Ao Vivo"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "Sony FE 50mm f1.8, Newyi 25mm f1.8, Rokinon 7mm f3.5",
+    "camera": "Sony a6500",
+    "cor": "Colorido",
+    "image": "assets/shots/jc_2022_vila_show_90s/01_jc_2022_vila_show_90s.jpg",
+    "video": "assets/videos/jc_2022_vila_show_90s/01_jc_2022_vila_show_90s.mp4",
+    "aspect": "1920 / 1080",
+    "popularity": 90,
+    "addedOrder": 2156,
+    "youtubeUrl": "",
+    "notes": "Take selecionado de Junior Castro - Vila Show.",
+    "tags": [
+      "show ao vivo",
+      "junior castro - vila show",
+      "junior castro",
+      "vitor braga",
+      "evandro andrade",
+      "binho araújo",
+      "vitor gonc",
+      "jonathan frasão",
+      "xand klein"
+    ]
+  },
+  {
+    "id": "jc-2022-vila-show-90s-02",
+    "projectId": "jc-2022-vila-show-90s",
+    "title": "Junior Castro - Vila Show",
+    "timecode": "00:00:09:00",
+    "category": "Show Ao Vivo",
+    "categories": [
+      "Show Ao Vivo"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "Sony FE 50mm f1.8, Newyi 25mm f1.8, Rokinon 7mm f3.5",
+    "camera": "Sony a6500",
+    "cor": "Colorido",
+    "image": "assets/shots/jc_2022_vila_show_90s/02_jc_2022_vila_show_90s.jpg",
+    "video": "assets/videos/jc_2022_vila_show_90s/02_jc_2022_vila_show_90s.mp4",
+    "aspect": "1920 / 1080",
+    "popularity": 90,
+    "addedOrder": 2157,
+    "youtubeUrl": "",
+    "notes": "Take selecionado de Junior Castro - Vila Show.",
+    "tags": [
+      "show ao vivo",
+      "junior castro - vila show",
+      "junior castro",
+      "vitor braga",
+      "evandro andrade",
+      "binho araújo",
+      "vitor gonc",
+      "jonathan frasão",
+      "xand klein"
+    ]
+  },
+  {
+    "id": "jc-2022-vila-show-90s-03",
+    "projectId": "jc-2022-vila-show-90s",
+    "title": "Junior Castro - Vila Show",
+    "timecode": "00:00:26:00",
+    "category": "Show Ao Vivo",
+    "categories": [
+      "Show Ao Vivo"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "Sony FE 50mm f1.8, Newyi 25mm f1.8, Rokinon 7mm f3.5",
+    "camera": "Sony a6500",
+    "cor": "Colorido",
+    "image": "assets/shots/jc_2022_vila_show_90s/03_jc_2022_vila_show_90s.jpg",
+    "video": "assets/videos/jc_2022_vila_show_90s/03_jc_2022_vila_show_90s.mp4",
+    "aspect": "1920 / 1080",
+    "popularity": 90,
+    "addedOrder": 2158,
+    "youtubeUrl": "",
+    "notes": "Take selecionado de Junior Castro - Vila Show.",
+    "tags": [
+      "show ao vivo",
+      "junior castro - vila show",
+      "junior castro",
+      "vitor braga",
+      "evandro andrade",
+      "binho araújo",
+      "vitor gonc",
+      "jonathan frasão",
+      "xand klein"
+    ]
+  },
+  {
+    "id": "jc-2022-vila-show-90s-04",
+    "projectId": "jc-2022-vila-show-90s",
+    "title": "Junior Castro - Vila Show",
+    "timecode": "00:00:39:00",
+    "category": "Show Ao Vivo",
+    "categories": [
+      "Show Ao Vivo"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "Sony FE 50mm f1.8, Newyi 25mm f1.8, Rokinon 7mm f3.5",
+    "camera": "Sony a6500",
+    "cor": "Colorido",
+    "image": "assets/shots/jc_2022_vila_show_90s/04_jc_2022_vila_show_90s.jpg",
+    "video": "assets/videos/jc_2022_vila_show_90s/04_jc_2022_vila_show_90s.mp4",
+    "aspect": "1920 / 1080",
+    "popularity": 90,
+    "addedOrder": 2159,
+    "youtubeUrl": "",
+    "notes": "Take selecionado de Junior Castro - Vila Show.",
+    "tags": [
+      "show ao vivo",
+      "junior castro - vila show",
+      "junior castro",
+      "vitor braga",
+      "evandro andrade",
+      "binho araújo",
+      "vitor gonc",
+      "jonathan frasão",
+      "xand klein"
+    ]
+  },
+  {
+    "id": "jc-2022-vila-show-90s-05",
+    "projectId": "jc-2022-vila-show-90s",
+    "title": "Junior Castro - Vila Show",
+    "timecode": "00:00:41:00",
+    "category": "Show Ao Vivo",
+    "categories": [
+      "Show Ao Vivo"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "Sony FE 50mm f1.8, Newyi 25mm f1.8, Rokinon 7mm f3.5",
+    "camera": "Sony a6500",
+    "cor": "Colorido",
+    "image": "assets/shots/jc_2022_vila_show_90s/05_jc_2022_vila_show_90s.jpg",
+    "video": "assets/videos/jc_2022_vila_show_90s/05_jc_2022_vila_show_90s.mp4",
+    "aspect": "1920 / 1080",
+    "popularity": 90,
+    "addedOrder": 2160,
+    "youtubeUrl": "",
+    "notes": "Take selecionado de Junior Castro - Vila Show.",
+    "tags": [
+      "show ao vivo",
+      "junior castro - vila show",
+      "junior castro",
+      "vitor braga",
+      "evandro andrade",
+      "binho araújo",
+      "vitor gonc",
+      "jonathan frasão",
+      "xand klein"
+    ]
+  },
+  {
+    "id": "jc-2022-vila-show-90s-06",
+    "projectId": "jc-2022-vila-show-90s",
+    "title": "Junior Castro - Vila Show",
+    "timecode": "00:01:08:00",
+    "category": "Show Ao Vivo",
+    "categories": [
+      "Show Ao Vivo"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "Sony FE 50mm f1.8, Newyi 25mm f1.8, Rokinon 7mm f3.5",
+    "camera": "Sony a6500",
+    "cor": "Colorido",
+    "image": "assets/shots/jc_2022_vila_show_90s/06_jc_2022_vila_show_90s.jpg",
+    "video": "assets/videos/jc_2022_vila_show_90s/06_jc_2022_vila_show_90s.mp4",
+    "aspect": "1920 / 1080",
+    "popularity": 90,
+    "addedOrder": 2161,
+    "youtubeUrl": "",
+    "notes": "Take selecionado de Junior Castro - Vila Show.",
+    "tags": [
+      "show ao vivo",
+      "junior castro - vila show",
+      "junior castro",
+      "vitor braga",
+      "evandro andrade",
+      "binho araújo",
+      "vitor gonc",
+      "jonathan frasão",
+      "xand klein"
+    ]
+  },
+  {
+    "id": "jc-2022-vila-show-90s-07",
+    "projectId": "jc-2022-vila-show-90s",
+    "title": "Junior Castro - Vila Show",
+    "timecode": "00:01:18:00",
+    "category": "Show Ao Vivo",
+    "categories": [
+      "Show Ao Vivo"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "Sony FE 50mm f1.8, Newyi 25mm f1.8, Rokinon 7mm f3.5",
+    "camera": "Sony a6500",
+    "cor": "Colorido",
+    "image": "assets/shots/jc_2022_vila_show_90s/07_jc_2022_vila_show_90s.jpg",
+    "video": "assets/videos/jc_2022_vila_show_90s/07_jc_2022_vila_show_90s.mp4",
+    "aspect": "1920 / 1080",
+    "popularity": 90,
+    "addedOrder": 2162,
+    "youtubeUrl": "",
+    "notes": "Take selecionado de Junior Castro - Vila Show.",
+    "tags": [
+      "show ao vivo",
+      "junior castro - vila show",
+      "junior castro",
+      "vitor braga",
+      "evandro andrade",
+      "binho araújo",
+      "vitor gonc",
+      "jonathan frasão",
+      "xand klein"
     ]
   }
 ];
