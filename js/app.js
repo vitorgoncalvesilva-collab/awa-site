@@ -2490,8 +2490,23 @@
     startChat();
   }
 
+  function rewriteHostedVideoCdnUrls() {
+    const host = window.location.hostname || "";
+    if (!host || host === "localhost" || host === "127.0.0.1") return;
+    const cdnBase = "https://cdn.jsdelivr.net/gh/vitorgoncalvesilva-collab/awa-site@main/";
+    const toCdn = (u) =>
+      typeof u === "string" && u.startsWith("assets/videos/") ? cdnBase + u : u;
+    (window.AWA_PROJECTS || []).forEach((p) => {
+      if (p && p.coverVideo) p.coverVideo = toCdn(p.coverVideo);
+    });
+    (window.AWA_SHOTS || []).forEach((s) => {
+      if (s && s.video) s.video = toCdn(s.video);
+    });
+  }
+
   // Boot
   document.addEventListener("DOMContentLoaded", () => {
+    rewriteHostedVideoCdnUrls();
     enrichShotsWithCreditTags();
     renderLayoutChrome();
     const page = document.body.dataset.page;
