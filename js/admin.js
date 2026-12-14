@@ -47,6 +47,17 @@ let loadedDrafts = [];
 let activeDraftState = null;
 let takeAutoplayObserver = null;
 let takeAutoplayCleanup = null;
+let draftsCdnRef = "main";
+
+function resolveAdminMediaUrl(relPath, cacheBust = "") {
+  if (!relPath) return "";
+  if (/^https?:\/\//i.test(relPath)) return relPath;
+  const clean = String(relPath).replace(/^\.?\//, "");
+  if (clean.startsWith("admin/drafts/") || clean.startsWith("assets/videos/")) {
+    return `https://cdn.jsdelivr.net/gh/${GH_REPO}@${draftsCdnRef}/${clean}`;
+  }
+  return `${relPath}${cacheBust}`;
+}
 
 function showToast(msg) {
   if (!toastEl) return;
@@ -195,12 +206,45 @@ async function loadDraftsQueue() {
   const queueEl = document.getElementById("drafts-queue-grid");
   if (!queueEl) return;
 
+  let loadedOk = false;
+
+  // Fetch live HEAD SHA + raw index.json directly from GitHub so new Guides appear in 0s without waiting for Pages deploy
   try {
-    const res = await fetch(`admin/drafts/index.json?ts=${Date.now()}`);
-    if (!res.ok) throw new Error(`HTTP ${res.status}`);
-    const payload = await res.json();
-    loadedDrafts = Array.isArray(payload.drafts) ? payload.drafts : [];
-  } catch (_) {
+    const headers = { Accept: "application/vnd.github+json" };
+    const storedToken = localStorage.getItem(GH_TOKEN_STORAGE_KEY);
+    if (storedToken) headers.Authorization = `Bearer ${storedToken}`;
+    const headRes = await fetch(`https://api.github.com/repos/${GH_REPO}/commits/main`, {
+      headers,
+      cache: "no-store"
+    });
+    if (headRes.ok) {
+      const headData = await headRes.json();
+      if (headData && headData.sha) {
+        draftsCdnRef = String(headData.sha).slice(0, 12);
+      }
+    }
+  } catch (_) {}
+
+  const candidateUrls = [
+    `https://raw.githubusercontent.com/${GH_REPO}/${draftsCdnRef}/admin/drafts/index.json`,
+    `https://raw.githubusercontent.com/${GH_REPO}/main/admin/drafts/index.json?ts=${Date.now()}`,
+    `admin/drafts/index.json?ts=${Date.now()}`
+  ];
+
+  for (const url of candidateUrls) {
+    try {
+      const res = await fetch(url, { cache: "no-store" });
+      if (!res.ok) continue;
+      const payload = await res.json();
+      if (payload && Array.isArray(payload.drafts)) {
+        loadedDrafts = payload.drafts;
+        loadedOk = true;
+        break;
+      }
+    } catch (_) {}
+  }
+
+  if (!loadedOk) {
     loadedDrafts = [];
   }
 
@@ -1066,8 +1110,8 @@ function renderGuideTakes() {
         const firstTake = seqTakes[0];
         const ratioParts = String(firstTake.aspect || "16 / 9").match(/(\d+(?:\.\d+)?)\s*\/\s*(\d+(?:\.\d+)?)/);
         const isVert = ratioParts && Number(ratioParts[1]) < Number(ratioParts[2]);
-        const imgUrl = firstTake.image ? `${firstTake.image}${cacheBust}` : "";
-        const videoUrls = seqTakes.map((t) => (t.video ? `${t.video}${cacheBust}` : "")).filter(Boolean);
+        const imgUrl = resolveAdminMediaUrl(firstTake.image, cacheBust);
+        const videoUrls = seqTakes.map((t) => resolveAdminMediaUrl(t.video, cacheBust)).filter(Boolean);
         const grpIdsCsv = seqTakes.map((t) => t.id).join(",");
         const isPending = seqTakes.every((t) => d.pendingGroupIds.has(t.id));
         const segmentsHtml = seqTakes
@@ -1092,8 +1136,8 @@ function renderGuideTakes() {
       const isPending = d.pendingGroupIds.has(take.id);
       const ratioParts = String(take.aspect || "16 / 9").match(/(\d+(?:\.\d+)?)\s*\/\s*(\d+(?:\.\d+)?)/);
       const isVert = ratioParts && Number(ratioParts[1]) < Number(ratioParts[2]);
-      const imgUrl = take.image ? `${take.image}${cacheBust}` : "";
-      const vidUrl = take.video ? `${take.video}${cacheBust}` : "";
+      const imgUrl = resolveAdminMediaUrl(take.image, cacheBust);
+      const vidUrl = resolveAdminMediaUrl(take.video, cacheBust);
 
       return `
         <article class="guide-take-card ${isVert ? "is-vertical" : ""} ${isSelected ? "is-selected" : ""} ${isPending ? "is-group-pending" : ""}" data-take-id="${escapeHtml(take.id)}" data-video-src="${escapeHtml(vidUrl)}">
@@ -1883,6 +1927,7 @@ async function pollPublishRun(projectId, dispatchedAt, token, statusEl, publishB
       if (run.status === "completed") {
         if (run.conclusion === "success") {
           localStorage.removeItem(STORAGE_KEY_PREFIX + projectId);
+          loadDraftsQueue();
           if (statusEl) {
             statusEl.innerHTML =
               `Publicado com sucesso! O GitHub Pages entra no ar em ~1 minuto: ` +
