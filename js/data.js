@@ -204,6 +204,59 @@ window.AWA_NEWS = [
 
 window.AWA_PROJECTS = [
   {
+    "id": "jc-2023-junior-castro-ilhabela-1",
+    "title": "Junior Castro - Casamento em Ilhabela",
+    "category": "Show Ao Vivo",
+    "categories": [
+      "Show Ao Vivo"
+    ],
+    "year": "2023",
+    "client": "Junior Castro",
+    "aspectRatio": "9:16 (1080×1920)",
+    "camera": "Sony a6500, Gopro Hero 5",
+    "lenses": "Sony FE 50mm f1.8, Newyi 25mm f1.8, Rokinon 7mm f3.5",
+    "format": "Full HD / 4K · Cor",
+    "status": "Publicado",
+    "hidden": false,
+    "youtubeUrl": "",
+    "logline": "",
+    "synopsis": "",
+    "directorNote": "",
+    "coverImage": "assets/shots/jc_2023_junior_castro_ilhabela_1/01_jc_2023_junior_castro_ilhabela_1.jpg",
+    "coverVideo": "assets/videos/jc_2023_junior_castro_ilhabela_1/01_jc_2023_junior_castro_ilhabela_1.mp4",
+    "credits": [
+      {
+        "role": "Voz",
+        "name": "Junior Castro"
+      },
+      {
+        "role": "Bateria",
+        "name": "Vitor Braga"
+      },
+      {
+        "role": "Contrabaixo",
+        "name": "Evandro Andrade"
+      },
+      {
+        "role": "Roadie",
+        "name": "Binho Araújo"
+      },
+      {
+        "role": "Filmmaker",
+        "name": "Vitor Gonc"
+      },
+      {
+        "role": "Trombone",
+        "name": "Diego Siqueira"
+      },
+      {
+        "role": "Trompete",
+        "name": "Jonathan Frasão"
+      }
+    ],
+    "duration": "11 Takes & Sequências"
+  },
+  {
     "id": "jc-2023-d405c3f5-7a06-4cc7-93f5-a3af309ff8ea",
     "title": "Junior Castro - Reveillon 2022-2023",
     "category": "Show Ao Vivo",
@@ -53477,6 +53530,380 @@ window.AWA_SHOTS = [
       "evandro andrade",
       "binho araújo",
       "vitor gonc"
+    ]
+  },
+  {
+    "id": "jc-2023-junior-castro-ilhabela-1-01",
+    "projectId": "jc-2023-junior-castro-ilhabela-1",
+    "title": "Junior Castro - Casamento em Ilhabela",
+    "timecode": "00:00:00:00",
+    "category": "Show Ao Vivo",
+    "categories": [
+      "Show Ao Vivo"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "Sony FE 50mm f1.8, Newyi 25mm f1.8, Rokinon 7mm f3.5",
+    "camera": "Sony a6500, Gopro Hero 5",
+    "cor": "Colorido",
+    "image": "assets/shots/jc_2023_junior_castro_ilhabela_1/01_jc_2023_junior_castro_ilhabela_1.jpg",
+    "video": "assets/videos/jc_2023_junior_castro_ilhabela_1/01_jc_2023_junior_castro_ilhabela_1.mp4",
+    "aspect": "1080 / 1920",
+    "popularity": 90,
+    "addedOrder": 2145,
+    "youtubeUrl": "",
+    "notes": "Take selecionado de Junior Castro - Casamento em Ilhabela.",
+    "tags": [
+      "show ao vivo",
+      "junior castro - casamento em ilhabela",
+      "junior castro",
+      "vitor braga",
+      "evandro andrade",
+      "binho araújo",
+      "vitor gonc",
+      "diego siqueira",
+      "jonathan frasão"
+    ]
+  },
+  {
+    "id": "jc-2023-junior-castro-ilhabela-1-02",
+    "projectId": "jc-2023-junior-castro-ilhabela-1",
+    "title": "Junior Castro - Casamento em Ilhabela",
+    "timecode": "00:00:05:00",
+    "category": "Show Ao Vivo",
+    "categories": [
+      "Show Ao Vivo"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "Sony FE 50mm f1.8, Newyi 25mm f1.8, Rokinon 7mm f3.5",
+    "camera": "Sony a6500, Gopro Hero 5",
+    "cor": "Colorido",
+    "image": "assets/shots/jc_2023_junior_castro_ilhabela_1/02_jc_2023_junior_castro_ilhabela_1.jpg",
+    "video": "assets/videos/jc_2023_junior_castro_ilhabela_1/02_jc_2023_junior_castro_ilhabela_1.mp4",
+    "aspect": "1080 / 1920",
+    "popularity": 90,
+    "addedOrder": 2146,
+    "youtubeUrl": "",
+    "notes": "Take selecionado de Junior Castro - Casamento em Ilhabela.",
+    "tags": [
+      "show ao vivo",
+      "junior castro - casamento em ilhabela",
+      "junior castro",
+      "vitor braga",
+      "evandro andrade",
+      "binho araújo",
+      "vitor gonc",
+      "diego siqueira",
+      "jonathan frasão"
+    ]
+  },
+  {
+    "id": "jc-2023-junior-castro-ilhabela-1-03",
+    "projectId": "jc-2023-junior-castro-ilhabela-1",
+    "title": "Junior Castro - Casamento em Ilhabela",
+    "timecode": "00:00:29:00",
+    "category": "Show Ao Vivo",
+    "categories": [
+      "Show Ao Vivo"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "Sony FE 50mm f1.8, Newyi 25mm f1.8, Rokinon 7mm f3.5",
+    "camera": "Sony a6500, Gopro Hero 5",
+    "cor": "Colorido",
+    "image": "assets/shots/jc_2023_junior_castro_ilhabela_1/03_jc_2023_junior_castro_ilhabela_1.jpg",
+    "video": "assets/videos/jc_2023_junior_castro_ilhabela_1/03_jc_2023_junior_castro_ilhabela_1.mp4",
+    "aspect": "1080 / 1920",
+    "popularity": 90,
+    "addedOrder": 2147,
+    "youtubeUrl": "",
+    "notes": "Take selecionado de Junior Castro - Casamento em Ilhabela.",
+    "tags": [
+      "show ao vivo",
+      "junior castro - casamento em ilhabela",
+      "junior castro",
+      "vitor braga",
+      "evandro andrade",
+      "binho araújo",
+      "vitor gonc",
+      "diego siqueira",
+      "jonathan frasão"
+    ]
+  },
+  {
+    "id": "jc-2023-junior-castro-ilhabela-1-04",
+    "projectId": "jc-2023-junior-castro-ilhabela-1",
+    "title": "Junior Castro - Casamento em Ilhabela",
+    "timecode": "00:00:30:00",
+    "category": "Show Ao Vivo",
+    "categories": [
+      "Show Ao Vivo"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "Sony FE 50mm f1.8, Newyi 25mm f1.8, Rokinon 7mm f3.5",
+    "camera": "Sony a6500, Gopro Hero 5",
+    "cor": "Colorido",
+    "image": "assets/shots/jc_2023_junior_castro_ilhabela_1/04_jc_2023_junior_castro_ilhabela_1.jpg",
+    "video": "assets/videos/jc_2023_junior_castro_ilhabela_1/04_jc_2023_junior_castro_ilhabela_1.mp4",
+    "aspect": "1080 / 1920",
+    "popularity": 90,
+    "addedOrder": 2148,
+    "youtubeUrl": "",
+    "notes": "Take selecionado de Junior Castro - Casamento em Ilhabela.",
+    "tags": [
+      "show ao vivo",
+      "junior castro - casamento em ilhabela",
+      "junior castro",
+      "vitor braga",
+      "evandro andrade",
+      "binho araújo",
+      "vitor gonc",
+      "diego siqueira",
+      "jonathan frasão"
+    ]
+  },
+  {
+    "id": "jc-2023-junior-castro-ilhabela-1-05",
+    "projectId": "jc-2023-junior-castro-ilhabela-1",
+    "title": "Junior Castro - Casamento em Ilhabela",
+    "timecode": "00:00:38:00",
+    "category": "Show Ao Vivo",
+    "categories": [
+      "Show Ao Vivo"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "Sony FE 50mm f1.8, Newyi 25mm f1.8, Rokinon 7mm f3.5",
+    "camera": "Sony a6500, Gopro Hero 5",
+    "cor": "Colorido",
+    "image": "assets/shots/jc_2023_junior_castro_ilhabela_1/05_jc_2023_junior_castro_ilhabela_1.jpg",
+    "video": "assets/videos/jc_2023_junior_castro_ilhabela_1/05_jc_2023_junior_castro_ilhabela_1.mp4",
+    "aspect": "1080 / 1920",
+    "popularity": 90,
+    "addedOrder": 2149,
+    "youtubeUrl": "",
+    "notes": "Take selecionado de Junior Castro - Casamento em Ilhabela.",
+    "tags": [
+      "show ao vivo",
+      "junior castro - casamento em ilhabela",
+      "junior castro",
+      "vitor braga",
+      "evandro andrade",
+      "binho araújo",
+      "vitor gonc",
+      "diego siqueira",
+      "jonathan frasão"
+    ]
+  },
+  {
+    "id": "jc-2023-junior-castro-ilhabela-1-06",
+    "projectId": "jc-2023-junior-castro-ilhabela-1",
+    "title": "Junior Castro - Casamento em Ilhabela",
+    "timecode": "00:00:47:00",
+    "category": "Show Ao Vivo",
+    "categories": [
+      "Show Ao Vivo"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "Sony FE 50mm f1.8, Newyi 25mm f1.8, Rokinon 7mm f3.5",
+    "camera": "Sony a6500, Gopro Hero 5",
+    "cor": "Colorido",
+    "image": "assets/shots/jc_2023_junior_castro_ilhabela_1/06_jc_2023_junior_castro_ilhabela_1.jpg",
+    "video": "assets/videos/jc_2023_junior_castro_ilhabela_1/06_jc_2023_junior_castro_ilhabela_1.mp4",
+    "aspect": "1080 / 1920",
+    "popularity": 90,
+    "addedOrder": 2150,
+    "youtubeUrl": "",
+    "notes": "Take selecionado de Junior Castro - Casamento em Ilhabela.",
+    "tags": [
+      "show ao vivo",
+      "junior castro - casamento em ilhabela",
+      "junior castro",
+      "vitor braga",
+      "evandro andrade",
+      "binho araújo",
+      "vitor gonc",
+      "diego siqueira",
+      "jonathan frasão"
+    ]
+  },
+  {
+    "id": "jc-2023-junior-castro-ilhabela-1-07",
+    "projectId": "jc-2023-junior-castro-ilhabela-1",
+    "title": "Junior Castro - Casamento em Ilhabela",
+    "timecode": "00:00:54:00",
+    "category": "Show Ao Vivo",
+    "categories": [
+      "Show Ao Vivo"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "Sony FE 50mm f1.8, Newyi 25mm f1.8, Rokinon 7mm f3.5",
+    "camera": "Sony a6500, Gopro Hero 5",
+    "cor": "Colorido",
+    "image": "assets/shots/jc_2023_junior_castro_ilhabela_1/07_jc_2023_junior_castro_ilhabela_1.jpg",
+    "video": "assets/videos/jc_2023_junior_castro_ilhabela_1/07_jc_2023_junior_castro_ilhabela_1.mp4",
+    "aspect": "1080 / 1920",
+    "popularity": 90,
+    "addedOrder": 2151,
+    "youtubeUrl": "",
+    "notes": "Take selecionado de Junior Castro - Casamento em Ilhabela.",
+    "tags": [
+      "show ao vivo",
+      "junior castro - casamento em ilhabela",
+      "junior castro",
+      "vitor braga",
+      "evandro andrade",
+      "binho araújo",
+      "vitor gonc",
+      "diego siqueira",
+      "jonathan frasão"
+    ]
+  },
+  {
+    "id": "jc-2023-junior-castro-ilhabela-1-08",
+    "projectId": "jc-2023-junior-castro-ilhabela-1",
+    "title": "Junior Castro - Casamento em Ilhabela",
+    "timecode": "00:01:17:00",
+    "category": "Show Ao Vivo",
+    "categories": [
+      "Show Ao Vivo"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "Sony FE 50mm f1.8, Newyi 25mm f1.8, Rokinon 7mm f3.5",
+    "camera": "Sony a6500, Gopro Hero 5",
+    "cor": "Colorido",
+    "image": "assets/shots/jc_2023_junior_castro_ilhabela_1/08_jc_2023_junior_castro_ilhabela_1.jpg",
+    "video": "assets/videos/jc_2023_junior_castro_ilhabela_1/08_jc_2023_junior_castro_ilhabela_1.mp4",
+    "aspect": "1080 / 1920",
+    "popularity": 90,
+    "addedOrder": 2152,
+    "youtubeUrl": "",
+    "notes": "Take selecionado de Junior Castro - Casamento em Ilhabela.",
+    "tags": [
+      "show ao vivo",
+      "junior castro - casamento em ilhabela",
+      "junior castro",
+      "vitor braga",
+      "evandro andrade",
+      "binho araújo",
+      "vitor gonc",
+      "diego siqueira",
+      "jonathan frasão"
+    ]
+  },
+  {
+    "id": "jc-2023-junior-castro-ilhabela-1-09",
+    "projectId": "jc-2023-junior-castro-ilhabela-1",
+    "title": "Junior Castro - Casamento em Ilhabela",
+    "timecode": "00:01:19:00",
+    "category": "Show Ao Vivo",
+    "categories": [
+      "Show Ao Vivo"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "Sony FE 50mm f1.8, Newyi 25mm f1.8, Rokinon 7mm f3.5",
+    "camera": "Sony a6500, Gopro Hero 5",
+    "cor": "Colorido",
+    "image": "assets/shots/jc_2023_junior_castro_ilhabela_1/09_jc_2023_junior_castro_ilhabela_1.jpg",
+    "video": "assets/videos/jc_2023_junior_castro_ilhabela_1/09_jc_2023_junior_castro_ilhabela_1.mp4",
+    "aspect": "1080 / 1920",
+    "popularity": 90,
+    "addedOrder": 2153,
+    "youtubeUrl": "",
+    "notes": "Take selecionado de Junior Castro - Casamento em Ilhabela.",
+    "tags": [
+      "show ao vivo",
+      "junior castro - casamento em ilhabela",
+      "junior castro",
+      "vitor braga",
+      "evandro andrade",
+      "binho araújo",
+      "vitor gonc",
+      "diego siqueira",
+      "jonathan frasão"
+    ]
+  },
+  {
+    "id": "jc-2023-junior-castro-ilhabela-1-10",
+    "projectId": "jc-2023-junior-castro-ilhabela-1",
+    "title": "Junior Castro - Casamento em Ilhabela",
+    "timecode": "00:01:23:00",
+    "category": "Show Ao Vivo",
+    "categories": [
+      "Show Ao Vivo"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "Sony FE 50mm f1.8, Newyi 25mm f1.8, Rokinon 7mm f3.5",
+    "camera": "Sony a6500, Gopro Hero 5",
+    "cor": "Colorido",
+    "image": "assets/shots/jc_2023_junior_castro_ilhabela_1/10_jc_2023_junior_castro_ilhabela_1.jpg",
+    "video": "assets/videos/jc_2023_junior_castro_ilhabela_1/10_jc_2023_junior_castro_ilhabela_1.mp4",
+    "aspect": "1080 / 1920",
+    "popularity": 90,
+    "addedOrder": 2154,
+    "youtubeUrl": "",
+    "notes": "Take selecionado de Junior Castro - Casamento em Ilhabela.",
+    "tags": [
+      "show ao vivo",
+      "junior castro - casamento em ilhabela",
+      "junior castro",
+      "vitor braga",
+      "evandro andrade",
+      "binho araújo",
+      "vitor gonc",
+      "diego siqueira",
+      "jonathan frasão"
+    ]
+  },
+  {
+    "id": "jc-2023-junior-castro-ilhabela-1-11",
+    "projectId": "jc-2023-junior-castro-ilhabela-1",
+    "title": "Junior Castro - Casamento em Ilhabela",
+    "timecode": "00:00:25:00",
+    "category": "Show Ao Vivo",
+    "categories": [
+      "Show Ao Vivo"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "Sony FE 50mm f1.8, Newyi 25mm f1.8, Rokinon 7mm f3.5",
+    "camera": "Sony a6500, Gopro Hero 5",
+    "cor": "Colorido",
+    "image": "assets/shots/jc_2023_junior_castro_ilhabela_1/11_jc_2023_junior_castro_ilhabela_1.jpg",
+    "video": "assets/videos/jc_2023_junior_castro_ilhabela_1/11_jc_2023_junior_castro_ilhabela_1.mp4",
+    "aspect": "1080 / 1920",
+    "popularity": 90,
+    "addedOrder": 2155,
+    "youtubeUrl": "",
+    "notes": "Take selecionado de Junior Castro - Casamento em Ilhabela.",
+    "tags": [
+      "show ao vivo",
+      "junior castro - casamento em ilhabela",
+      "junior castro",
+      "vitor braga",
+      "evandro andrade",
+      "binho araújo",
+      "vitor gonc",
+      "diego siqueira",
+      "jonathan frasão"
     ]
   }
 ];
