@@ -204,6 +204,39 @@ window.AWA_NEWS = [
 
 window.AWA_PROJECTS = [
   {
+    "id": "a-musica-salvou",
+    "title": "A Música Salvou Minha Vida",
+    "category": "Documentário",
+    "categories": [
+      "Documentário"
+    ],
+    "year": "2024",
+    "client": "G10 Favelas",
+    "aspectRatio": "16:9 (3840×2160)",
+    "camera": "Blackmagic Pocket 4k, Blackmagic Ursa Mini 4k, Blackmagic Ursa 6.7k",
+    "lenses": "Canon 24-70mm f2.8, Canon 70-200mm f2.8, Canon 50mm f1.8, Canon 16-35mm f2.8",
+    "format": "Full HD / 4K · Cor",
+    "status": "Publicado",
+    "hidden": false,
+    "youtubeUrl": "",
+    "logline": "Documentario feito pelo G10 Favelas, mostrando a realidade de 3 musicistas conectadas pela música do Paraisópolis.",
+    "synopsis": "Documentario feito pelo G10 Favelas, mostrando a realidade de 3 musicistas conectadas pela música do Paraisópolis.",
+    "directorNote": "",
+    "coverImage": "assets/shots/a_musica_salvou/01_a_musica_salvou.jpg",
+    "coverVideo": "assets/videos/a_musica_salvou/01_a_musica_salvou.mp4",
+    "credits": [
+      {
+        "role": "CInegrafista",
+        "name": "Vitor Gonc"
+      },
+      {
+        "role": "Assistente de Câmera",
+        "name": "Nando Rodrigues"
+      }
+    ],
+    "duration": "45 Takes & Sequências"
+  },
+  {
     "id": "jc-2022-vila-show-90s",
     "title": "Junior Castro - Vila Show",
     "category": "Show Ao Vivo",
@@ -54213,6 +54246,1356 @@ window.AWA_SHOTS = [
       "vitor gonc",
       "jonathan frasão",
       "xand klein"
+    ]
+  },
+  {
+    "id": "a-musica-salvou-01",
+    "projectId": "a-musica-salvou",
+    "title": "A Música Salvou Minha Vida",
+    "timecode": "00:00:05:00",
+    "category": "Documentário",
+    "categories": [
+      "Documentário"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "Canon 24-70mm f2.8, Canon 70-200mm f2.8, Canon 50mm f1.8, Canon 16-35mm f2.8",
+    "camera": "Blackmagic Pocket 4k, Blackmagic Ursa Mini 4k, Blackmagic Ursa 6.7k",
+    "cor": "Colorido",
+    "image": "assets/shots/a_musica_salvou/01_a_musica_salvou.jpg",
+    "video": "assets/videos/a_musica_salvou/01_a_musica_salvou.mp4",
+    "aspect": "3840 / 2160",
+    "popularity": 90,
+    "addedOrder": 2163,
+    "youtubeUrl": "",
+    "notes": "Documentario feito pelo G10 Favelas, mostrando a realidade de 3 musicistas conectadas pela música do Paraisópolis.",
+    "tags": [
+      "documentário",
+      "a música salvou minha vida",
+      "g10 favelas",
+      "vitor gonc",
+      "nando rodrigues"
+    ]
+  },
+  {
+    "id": "a-musica-salvou-02",
+    "projectId": "a-musica-salvou",
+    "title": "A Música Salvou Minha Vida",
+    "timecode": "00:00:25:00",
+    "category": "Documentário",
+    "categories": [
+      "Documentário"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "Canon 24-70mm f2.8, Canon 70-200mm f2.8, Canon 50mm f1.8, Canon 16-35mm f2.8",
+    "camera": "Blackmagic Pocket 4k, Blackmagic Ursa Mini 4k, Blackmagic Ursa 6.7k",
+    "cor": "Colorido",
+    "image": "assets/shots/a_musica_salvou/02_a_musica_salvou.jpg",
+    "video": "assets/videos/a_musica_salvou/02_a_musica_salvou.mp4",
+    "aspect": "3840 / 2160",
+    "popularity": 90,
+    "addedOrder": 2164,
+    "youtubeUrl": "",
+    "notes": "Documentario feito pelo G10 Favelas, mostrando a realidade de 3 musicistas conectadas pela música do Paraisópolis.",
+    "tags": [
+      "documentário",
+      "a música salvou minha vida",
+      "g10 favelas",
+      "vitor gonc",
+      "nando rodrigues"
+    ]
+  },
+  {
+    "id": "a-musica-salvou-03",
+    "projectId": "a-musica-salvou",
+    "title": "A Música Salvou Minha Vida",
+    "timecode": "00:00:28:00",
+    "category": "Documentário",
+    "categories": [
+      "Documentário"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "Canon 24-70mm f2.8, Canon 70-200mm f2.8, Canon 50mm f1.8, Canon 16-35mm f2.8",
+    "camera": "Blackmagic Pocket 4k, Blackmagic Ursa Mini 4k, Blackmagic Ursa 6.7k",
+    "cor": "Colorido",
+    "image": "assets/shots/a_musica_salvou/03_a_musica_salvou.jpg",
+    "video": "assets/videos/a_musica_salvou/03_a_musica_salvou.mp4",
+    "aspect": "3840 / 2160",
+    "popularity": 90,
+    "addedOrder": 2165,
+    "youtubeUrl": "",
+    "notes": "Documentario feito pelo G10 Favelas, mostrando a realidade de 3 musicistas conectadas pela música do Paraisópolis.",
+    "tags": [
+      "documentário",
+      "a música salvou minha vida",
+      "g10 favelas",
+      "vitor gonc",
+      "nando rodrigues"
+    ]
+  },
+  {
+    "id": "a-musica-salvou-04",
+    "projectId": "a-musica-salvou",
+    "title": "A Música Salvou Minha Vida",
+    "timecode": "00:00:44:00",
+    "category": "Documentário",
+    "categories": [
+      "Documentário"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "Canon 24-70mm f2.8, Canon 70-200mm f2.8, Canon 50mm f1.8, Canon 16-35mm f2.8",
+    "camera": "Blackmagic Pocket 4k, Blackmagic Ursa Mini 4k, Blackmagic Ursa 6.7k",
+    "cor": "Colorido",
+    "image": "assets/shots/a_musica_salvou/04_a_musica_salvou.jpg",
+    "video": "assets/videos/a_musica_salvou/04_a_musica_salvou.mp4",
+    "aspect": "3840 / 2160",
+    "popularity": 90,
+    "addedOrder": 2166,
+    "youtubeUrl": "",
+    "notes": "Documentario feito pelo G10 Favelas, mostrando a realidade de 3 musicistas conectadas pela música do Paraisópolis.",
+    "tags": [
+      "documentário",
+      "a música salvou minha vida",
+      "g10 favelas",
+      "vitor gonc",
+      "nando rodrigues"
+    ]
+  },
+  {
+    "id": "a-musica-salvou-05",
+    "projectId": "a-musica-salvou",
+    "title": "A Música Salvou Minha Vida",
+    "timecode": "00:00:49:00",
+    "category": "Documentário",
+    "categories": [
+      "Documentário"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "Canon 24-70mm f2.8, Canon 70-200mm f2.8, Canon 50mm f1.8, Canon 16-35mm f2.8",
+    "camera": "Blackmagic Pocket 4k, Blackmagic Ursa Mini 4k, Blackmagic Ursa 6.7k",
+    "cor": "Colorido",
+    "image": "assets/shots/a_musica_salvou/05_a_musica_salvou.jpg",
+    "video": "assets/videos/a_musica_salvou/05_a_musica_salvou.mp4",
+    "aspect": "3840 / 2160",
+    "popularity": 90,
+    "addedOrder": 2167,
+    "youtubeUrl": "",
+    "notes": "Documentario feito pelo G10 Favelas, mostrando a realidade de 3 musicistas conectadas pela música do Paraisópolis.",
+    "tags": [
+      "documentário",
+      "a música salvou minha vida",
+      "g10 favelas",
+      "vitor gonc",
+      "nando rodrigues"
+    ]
+  },
+  {
+    "id": "a-musica-salvou-06",
+    "projectId": "a-musica-salvou",
+    "title": "A Música Salvou Minha Vida",
+    "timecode": "00:00:52:00",
+    "category": "Documentário",
+    "categories": [
+      "Documentário"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "Canon 24-70mm f2.8, Canon 70-200mm f2.8, Canon 50mm f1.8, Canon 16-35mm f2.8",
+    "camera": "Blackmagic Pocket 4k, Blackmagic Ursa Mini 4k, Blackmagic Ursa 6.7k",
+    "cor": "Colorido",
+    "image": "assets/shots/a_musica_salvou/06_a_musica_salvou.jpg",
+    "video": "assets/videos/a_musica_salvou/06_a_musica_salvou.mp4",
+    "aspect": "3840 / 2160",
+    "popularity": 90,
+    "addedOrder": 2168,
+    "youtubeUrl": "",
+    "notes": "Documentario feito pelo G10 Favelas, mostrando a realidade de 3 musicistas conectadas pela música do Paraisópolis.",
+    "tags": [
+      "documentário",
+      "a música salvou minha vida",
+      "g10 favelas",
+      "vitor gonc",
+      "nando rodrigues"
+    ]
+  },
+  {
+    "id": "a-musica-salvou-07",
+    "projectId": "a-musica-salvou",
+    "title": "A Música Salvou Minha Vida",
+    "timecode": "00:01:00:00",
+    "category": "Documentário",
+    "categories": [
+      "Documentário"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "Canon 24-70mm f2.8, Canon 70-200mm f2.8, Canon 50mm f1.8, Canon 16-35mm f2.8",
+    "camera": "Blackmagic Pocket 4k, Blackmagic Ursa Mini 4k, Blackmagic Ursa 6.7k",
+    "cor": "Colorido",
+    "image": "assets/shots/a_musica_salvou/07_a_musica_salvou.jpg",
+    "video": "assets/videos/a_musica_salvou/07_a_musica_salvou.mp4",
+    "aspect": "3840 / 2160",
+    "popularity": 90,
+    "addedOrder": 2169,
+    "youtubeUrl": "",
+    "notes": "Documentario feito pelo G10 Favelas, mostrando a realidade de 3 musicistas conectadas pela música do Paraisópolis.",
+    "tags": [
+      "documentário",
+      "a música salvou minha vida",
+      "g10 favelas",
+      "vitor gonc",
+      "nando rodrigues"
+    ]
+  },
+  {
+    "id": "a-musica-salvou-08",
+    "projectId": "a-musica-salvou",
+    "title": "A Música Salvou Minha Vida",
+    "timecode": "00:01:04:00",
+    "category": "Documentário",
+    "categories": [
+      "Documentário"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "Canon 24-70mm f2.8, Canon 70-200mm f2.8, Canon 50mm f1.8, Canon 16-35mm f2.8",
+    "camera": "Blackmagic Pocket 4k, Blackmagic Ursa Mini 4k, Blackmagic Ursa 6.7k",
+    "cor": "Colorido",
+    "image": "assets/shots/a_musica_salvou/08_a_musica_salvou.jpg",
+    "video": "assets/videos/a_musica_salvou/08_a_musica_salvou.mp4",
+    "aspect": "3840 / 2160",
+    "popularity": 90,
+    "addedOrder": 2170,
+    "youtubeUrl": "",
+    "notes": "Documentario feito pelo G10 Favelas, mostrando a realidade de 3 musicistas conectadas pela música do Paraisópolis.",
+    "tags": [
+      "documentário",
+      "a música salvou minha vida",
+      "g10 favelas",
+      "vitor gonc",
+      "nando rodrigues"
+    ]
+  },
+  {
+    "id": "a-musica-salvou-09",
+    "projectId": "a-musica-salvou",
+    "title": "A Música Salvou Minha Vida",
+    "timecode": "00:01:21:00",
+    "category": "Documentário",
+    "categories": [
+      "Documentário"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "Canon 24-70mm f2.8, Canon 70-200mm f2.8, Canon 50mm f1.8, Canon 16-35mm f2.8",
+    "camera": "Blackmagic Pocket 4k, Blackmagic Ursa Mini 4k, Blackmagic Ursa 6.7k",
+    "cor": "Colorido",
+    "image": "assets/shots/a_musica_salvou/09_a_musica_salvou.jpg",
+    "video": "assets/videos/a_musica_salvou/09_a_musica_salvou.mp4",
+    "aspect": "3840 / 2160",
+    "popularity": 90,
+    "addedOrder": 2171,
+    "youtubeUrl": "",
+    "notes": "Documentario feito pelo G10 Favelas, mostrando a realidade de 3 musicistas conectadas pela música do Paraisópolis.",
+    "tags": [
+      "documentário",
+      "a música salvou minha vida",
+      "g10 favelas",
+      "vitor gonc",
+      "nando rodrigues"
+    ]
+  },
+  {
+    "id": "a-musica-salvou-10",
+    "projectId": "a-musica-salvou",
+    "title": "A Música Salvou Minha Vida",
+    "timecode": "00:02:28:00",
+    "category": "Documentário",
+    "categories": [
+      "Documentário"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "Canon 24-70mm f2.8, Canon 70-200mm f2.8, Canon 50mm f1.8, Canon 16-35mm f2.8",
+    "camera": "Blackmagic Pocket 4k, Blackmagic Ursa Mini 4k, Blackmagic Ursa 6.7k",
+    "cor": "Colorido",
+    "image": "assets/shots/a_musica_salvou/10_a_musica_salvou.jpg",
+    "video": "assets/videos/a_musica_salvou/10_a_musica_salvou.mp4",
+    "aspect": "3840 / 2160",
+    "popularity": 90,
+    "addedOrder": 2172,
+    "youtubeUrl": "",
+    "notes": "Documentario feito pelo G10 Favelas, mostrando a realidade de 3 musicistas conectadas pela música do Paraisópolis.",
+    "tags": [
+      "documentário",
+      "a música salvou minha vida",
+      "g10 favelas",
+      "vitor gonc",
+      "nando rodrigues"
+    ]
+  },
+  {
+    "id": "a-musica-salvou-11",
+    "projectId": "a-musica-salvou",
+    "title": "A Música Salvou Minha Vida",
+    "timecode": "00:06:03:00",
+    "category": "Documentário",
+    "categories": [
+      "Documentário"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "Canon 24-70mm f2.8, Canon 70-200mm f2.8, Canon 50mm f1.8, Canon 16-35mm f2.8",
+    "camera": "Blackmagic Pocket 4k, Blackmagic Ursa Mini 4k, Blackmagic Ursa 6.7k",
+    "cor": "Colorido",
+    "image": "assets/shots/a_musica_salvou/11_a_musica_salvou.jpg",
+    "video": "assets/videos/a_musica_salvou/11_a_musica_salvou.mp4",
+    "aspect": "3840 / 2160",
+    "popularity": 90,
+    "addedOrder": 2173,
+    "youtubeUrl": "",
+    "notes": "Documentario feito pelo G10 Favelas, mostrando a realidade de 3 musicistas conectadas pela música do Paraisópolis.",
+    "tags": [
+      "documentário",
+      "a música salvou minha vida",
+      "g10 favelas",
+      "vitor gonc",
+      "nando rodrigues"
+    ]
+  },
+  {
+    "id": "a-musica-salvou-12",
+    "projectId": "a-musica-salvou",
+    "title": "A Música Salvou Minha Vida",
+    "timecode": "00:09:25:00",
+    "category": "Documentário",
+    "categories": [
+      "Documentário"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "Canon 24-70mm f2.8, Canon 70-200mm f2.8, Canon 50mm f1.8, Canon 16-35mm f2.8",
+    "camera": "Blackmagic Pocket 4k, Blackmagic Ursa Mini 4k, Blackmagic Ursa 6.7k",
+    "cor": "Colorido",
+    "image": "assets/shots/a_musica_salvou/12_a_musica_salvou.jpg",
+    "video": "assets/videos/a_musica_salvou/12_a_musica_salvou.mp4",
+    "aspect": "3840 / 2160",
+    "popularity": 90,
+    "addedOrder": 2174,
+    "youtubeUrl": "",
+    "notes": "Documentario feito pelo G10 Favelas, mostrando a realidade de 3 musicistas conectadas pela música do Paraisópolis.",
+    "tags": [
+      "documentário",
+      "a música salvou minha vida",
+      "g10 favelas",
+      "vitor gonc",
+      "nando rodrigues"
+    ]
+  },
+  {
+    "id": "a-musica-salvou-13",
+    "projectId": "a-musica-salvou",
+    "title": "A Música Salvou Minha Vida",
+    "timecode": "00:12:52:00",
+    "category": "Documentário",
+    "categories": [
+      "Documentário"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "Canon 24-70mm f2.8, Canon 70-200mm f2.8, Canon 50mm f1.8, Canon 16-35mm f2.8",
+    "camera": "Blackmagic Pocket 4k, Blackmagic Ursa Mini 4k, Blackmagic Ursa 6.7k",
+    "cor": "Colorido",
+    "image": "assets/shots/a_musica_salvou/13_a_musica_salvou.jpg",
+    "video": "assets/videos/a_musica_salvou/13_a_musica_salvou.mp4",
+    "aspect": "3840 / 2160",
+    "popularity": 90,
+    "addedOrder": 2175,
+    "youtubeUrl": "",
+    "notes": "Documentario feito pelo G10 Favelas, mostrando a realidade de 3 musicistas conectadas pela música do Paraisópolis.",
+    "tags": [
+      "documentário",
+      "a música salvou minha vida",
+      "g10 favelas",
+      "vitor gonc",
+      "nando rodrigues"
+    ]
+  },
+  {
+    "id": "a-musica-salvou-14",
+    "projectId": "a-musica-salvou",
+    "title": "A Música Salvou Minha Vida",
+    "timecode": "00:14:16:00",
+    "category": "Documentário",
+    "categories": [
+      "Documentário"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "Canon 24-70mm f2.8, Canon 70-200mm f2.8, Canon 50mm f1.8, Canon 16-35mm f2.8",
+    "camera": "Blackmagic Pocket 4k, Blackmagic Ursa Mini 4k, Blackmagic Ursa 6.7k",
+    "cor": "Colorido",
+    "image": "assets/shots/a_musica_salvou/14_a_musica_salvou.jpg",
+    "video": "assets/videos/a_musica_salvou/14_a_musica_salvou.mp4",
+    "aspect": "3840 / 2160",
+    "popularity": 90,
+    "addedOrder": 2176,
+    "youtubeUrl": "",
+    "notes": "Documentario feito pelo G10 Favelas, mostrando a realidade de 3 musicistas conectadas pela música do Paraisópolis.",
+    "tags": [
+      "documentário",
+      "a música salvou minha vida",
+      "g10 favelas",
+      "vitor gonc",
+      "nando rodrigues"
+    ]
+  },
+  {
+    "id": "a-musica-salvou-15",
+    "projectId": "a-musica-salvou",
+    "title": "A Música Salvou Minha Vida",
+    "timecode": "00:14:57:00",
+    "category": "Documentário",
+    "categories": [
+      "Documentário"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "Canon 24-70mm f2.8, Canon 70-200mm f2.8, Canon 50mm f1.8, Canon 16-35mm f2.8",
+    "camera": "Blackmagic Pocket 4k, Blackmagic Ursa Mini 4k, Blackmagic Ursa 6.7k",
+    "cor": "Colorido",
+    "image": "assets/shots/a_musica_salvou/15_a_musica_salvou.jpg",
+    "video": "assets/videos/a_musica_salvou/15_a_musica_salvou.mp4",
+    "aspect": "3840 / 2160",
+    "popularity": 90,
+    "addedOrder": 2177,
+    "youtubeUrl": "",
+    "notes": "Documentario feito pelo G10 Favelas, mostrando a realidade de 3 musicistas conectadas pela música do Paraisópolis.",
+    "tags": [
+      "documentário",
+      "a música salvou minha vida",
+      "g10 favelas",
+      "vitor gonc",
+      "nando rodrigues"
+    ]
+  },
+  {
+    "id": "a-musica-salvou-16",
+    "projectId": "a-musica-salvou",
+    "title": "A Música Salvou Minha Vida",
+    "timecode": "00:17:30:00",
+    "category": "Documentário",
+    "categories": [
+      "Documentário"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "Canon 24-70mm f2.8, Canon 70-200mm f2.8, Canon 50mm f1.8, Canon 16-35mm f2.8",
+    "camera": "Blackmagic Pocket 4k, Blackmagic Ursa Mini 4k, Blackmagic Ursa 6.7k",
+    "cor": "Colorido",
+    "image": "assets/shots/a_musica_salvou/16_a_musica_salvou.jpg",
+    "video": "assets/videos/a_musica_salvou/16_a_musica_salvou.mp4",
+    "aspect": "3840 / 2160",
+    "popularity": 90,
+    "addedOrder": 2178,
+    "youtubeUrl": "",
+    "notes": "Documentario feito pelo G10 Favelas, mostrando a realidade de 3 musicistas conectadas pela música do Paraisópolis.",
+    "tags": [
+      "documentário",
+      "a música salvou minha vida",
+      "g10 favelas",
+      "vitor gonc",
+      "nando rodrigues"
+    ]
+  },
+  {
+    "id": "a-musica-salvou-17",
+    "projectId": "a-musica-salvou",
+    "title": "A Música Salvou Minha Vida",
+    "timecode": "00:18:30:00",
+    "category": "Documentário",
+    "categories": [
+      "Documentário"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "Canon 24-70mm f2.8, Canon 70-200mm f2.8, Canon 50mm f1.8, Canon 16-35mm f2.8",
+    "camera": "Blackmagic Pocket 4k, Blackmagic Ursa Mini 4k, Blackmagic Ursa 6.7k",
+    "cor": "Colorido",
+    "image": "assets/shots/a_musica_salvou/17_a_musica_salvou.jpg",
+    "video": "assets/videos/a_musica_salvou/17_a_musica_salvou.mp4",
+    "aspect": "3840 / 2160",
+    "popularity": 90,
+    "addedOrder": 2179,
+    "youtubeUrl": "",
+    "notes": "Documentario feito pelo G10 Favelas, mostrando a realidade de 3 musicistas conectadas pela música do Paraisópolis.",
+    "tags": [
+      "documentário",
+      "a música salvou minha vida",
+      "g10 favelas",
+      "vitor gonc",
+      "nando rodrigues"
+    ]
+  },
+  {
+    "id": "a-musica-salvou-18",
+    "projectId": "a-musica-salvou",
+    "title": "A Música Salvou Minha Vida",
+    "timecode": "00:21:13:00",
+    "category": "Documentário",
+    "categories": [
+      "Documentário"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "Canon 24-70mm f2.8, Canon 70-200mm f2.8, Canon 50mm f1.8, Canon 16-35mm f2.8",
+    "camera": "Blackmagic Pocket 4k, Blackmagic Ursa Mini 4k, Blackmagic Ursa 6.7k",
+    "cor": "Colorido",
+    "image": "assets/shots/a_musica_salvou/18_a_musica_salvou.jpg",
+    "video": "assets/videos/a_musica_salvou/18_a_musica_salvou.mp4",
+    "aspect": "3840 / 2160",
+    "popularity": 90,
+    "addedOrder": 2180,
+    "youtubeUrl": "",
+    "notes": "Documentario feito pelo G10 Favelas, mostrando a realidade de 3 musicistas conectadas pela música do Paraisópolis.",
+    "tags": [
+      "documentário",
+      "a música salvou minha vida",
+      "g10 favelas",
+      "vitor gonc",
+      "nando rodrigues"
+    ]
+  },
+  {
+    "id": "a-musica-salvou-19",
+    "projectId": "a-musica-salvou",
+    "title": "A Música Salvou Minha Vida",
+    "timecode": "00:22:21:00",
+    "category": "Documentário",
+    "categories": [
+      "Documentário"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "Canon 24-70mm f2.8, Canon 70-200mm f2.8, Canon 50mm f1.8, Canon 16-35mm f2.8",
+    "camera": "Blackmagic Pocket 4k, Blackmagic Ursa Mini 4k, Blackmagic Ursa 6.7k",
+    "cor": "Colorido",
+    "image": "assets/shots/a_musica_salvou/19_a_musica_salvou.jpg",
+    "video": "assets/videos/a_musica_salvou/19_a_musica_salvou.mp4",
+    "aspect": "3840 / 2160",
+    "popularity": 90,
+    "addedOrder": 2181,
+    "youtubeUrl": "",
+    "notes": "Documentario feito pelo G10 Favelas, mostrando a realidade de 3 musicistas conectadas pela música do Paraisópolis.",
+    "tags": [
+      "documentário",
+      "a música salvou minha vida",
+      "g10 favelas",
+      "vitor gonc",
+      "nando rodrigues"
+    ]
+  },
+  {
+    "id": "a-musica-salvou-20",
+    "projectId": "a-musica-salvou",
+    "title": "A Música Salvou Minha Vida",
+    "timecode": "00:23:10:00",
+    "category": "Documentário",
+    "categories": [
+      "Documentário"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "Canon 24-70mm f2.8, Canon 70-200mm f2.8, Canon 50mm f1.8, Canon 16-35mm f2.8",
+    "camera": "Blackmagic Pocket 4k, Blackmagic Ursa Mini 4k, Blackmagic Ursa 6.7k",
+    "cor": "Colorido",
+    "image": "assets/shots/a_musica_salvou/20_a_musica_salvou.jpg",
+    "video": "assets/videos/a_musica_salvou/20_a_musica_salvou.mp4",
+    "aspect": "3840 / 2160",
+    "popularity": 90,
+    "addedOrder": 2182,
+    "youtubeUrl": "",
+    "notes": "Documentario feito pelo G10 Favelas, mostrando a realidade de 3 musicistas conectadas pela música do Paraisópolis.",
+    "tags": [
+      "documentário",
+      "a música salvou minha vida",
+      "g10 favelas",
+      "vitor gonc",
+      "nando rodrigues"
+    ]
+  },
+  {
+    "id": "a-musica-salvou-21",
+    "projectId": "a-musica-salvou",
+    "title": "A Música Salvou Minha Vida",
+    "timecode": "00:23:56:00",
+    "category": "Documentário",
+    "categories": [
+      "Documentário"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "Canon 24-70mm f2.8, Canon 70-200mm f2.8, Canon 50mm f1.8, Canon 16-35mm f2.8",
+    "camera": "Blackmagic Pocket 4k, Blackmagic Ursa Mini 4k, Blackmagic Ursa 6.7k",
+    "cor": "Colorido",
+    "image": "assets/shots/a_musica_salvou/21_a_musica_salvou.jpg",
+    "video": "assets/videos/a_musica_salvou/21_a_musica_salvou.mp4",
+    "aspect": "3840 / 2160",
+    "popularity": 90,
+    "addedOrder": 2183,
+    "youtubeUrl": "",
+    "notes": "Documentario feito pelo G10 Favelas, mostrando a realidade de 3 musicistas conectadas pela música do Paraisópolis.",
+    "tags": [
+      "documentário",
+      "a música salvou minha vida",
+      "g10 favelas",
+      "vitor gonc",
+      "nando rodrigues"
+    ]
+  },
+  {
+    "id": "a-musica-salvou-22",
+    "projectId": "a-musica-salvou",
+    "title": "A Música Salvou Minha Vida",
+    "timecode": "00:24:57:00",
+    "category": "Documentário",
+    "categories": [
+      "Documentário"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "Canon 24-70mm f2.8, Canon 70-200mm f2.8, Canon 50mm f1.8, Canon 16-35mm f2.8",
+    "camera": "Blackmagic Pocket 4k, Blackmagic Ursa Mini 4k, Blackmagic Ursa 6.7k",
+    "cor": "Colorido",
+    "image": "assets/shots/a_musica_salvou/22_a_musica_salvou.jpg",
+    "video": "assets/videos/a_musica_salvou/22_a_musica_salvou.mp4",
+    "aspect": "3840 / 2160",
+    "popularity": 90,
+    "addedOrder": 2184,
+    "youtubeUrl": "",
+    "notes": "Documentario feito pelo G10 Favelas, mostrando a realidade de 3 musicistas conectadas pela música do Paraisópolis.",
+    "tags": [
+      "documentário",
+      "a música salvou minha vida",
+      "g10 favelas",
+      "vitor gonc",
+      "nando rodrigues"
+    ]
+  },
+  {
+    "id": "a-musica-salvou-23",
+    "projectId": "a-musica-salvou",
+    "title": "A Música Salvou Minha Vida",
+    "timecode": "00:25:00:00",
+    "category": "Documentário",
+    "categories": [
+      "Documentário"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "Canon 24-70mm f2.8, Canon 70-200mm f2.8, Canon 50mm f1.8, Canon 16-35mm f2.8",
+    "camera": "Blackmagic Pocket 4k, Blackmagic Ursa Mini 4k, Blackmagic Ursa 6.7k",
+    "cor": "Colorido",
+    "image": "assets/shots/a_musica_salvou/23_a_musica_salvou.jpg",
+    "video": "assets/videos/a_musica_salvou/23_a_musica_salvou.mp4",
+    "aspect": "3840 / 2160",
+    "popularity": 90,
+    "addedOrder": 2185,
+    "youtubeUrl": "",
+    "notes": "Documentario feito pelo G10 Favelas, mostrando a realidade de 3 musicistas conectadas pela música do Paraisópolis.",
+    "tags": [
+      "documentário",
+      "a música salvou minha vida",
+      "g10 favelas",
+      "vitor gonc",
+      "nando rodrigues"
+    ]
+  },
+  {
+    "id": "a-musica-salvou-24",
+    "projectId": "a-musica-salvou",
+    "title": "A Música Salvou Minha Vida",
+    "timecode": "00:25:10:00",
+    "category": "Documentário",
+    "categories": [
+      "Documentário"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "Canon 24-70mm f2.8, Canon 70-200mm f2.8, Canon 50mm f1.8, Canon 16-35mm f2.8",
+    "camera": "Blackmagic Pocket 4k, Blackmagic Ursa Mini 4k, Blackmagic Ursa 6.7k",
+    "cor": "Colorido",
+    "image": "assets/shots/a_musica_salvou/24_a_musica_salvou.jpg",
+    "video": "assets/videos/a_musica_salvou/24_a_musica_salvou.mp4",
+    "aspect": "3840 / 2160",
+    "popularity": 90,
+    "addedOrder": 2186,
+    "youtubeUrl": "",
+    "notes": "Documentario feito pelo G10 Favelas, mostrando a realidade de 3 musicistas conectadas pela música do Paraisópolis.",
+    "tags": [
+      "documentário",
+      "a música salvou minha vida",
+      "g10 favelas",
+      "vitor gonc",
+      "nando rodrigues"
+    ]
+  },
+  {
+    "id": "a-musica-salvou-25",
+    "projectId": "a-musica-salvou",
+    "title": "A Música Salvou Minha Vida",
+    "timecode": "00:26:31:00",
+    "category": "Documentário",
+    "categories": [
+      "Documentário"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "Canon 24-70mm f2.8, Canon 70-200mm f2.8, Canon 50mm f1.8, Canon 16-35mm f2.8",
+    "camera": "Blackmagic Pocket 4k, Blackmagic Ursa Mini 4k, Blackmagic Ursa 6.7k",
+    "cor": "Colorido",
+    "image": "assets/shots/a_musica_salvou/25_a_musica_salvou.jpg",
+    "video": "assets/videos/a_musica_salvou/25_a_musica_salvou.mp4",
+    "aspect": "3840 / 2160",
+    "popularity": 90,
+    "addedOrder": 2187,
+    "youtubeUrl": "",
+    "notes": "Documentario feito pelo G10 Favelas, mostrando a realidade de 3 musicistas conectadas pela música do Paraisópolis.",
+    "tags": [
+      "documentário",
+      "a música salvou minha vida",
+      "g10 favelas",
+      "vitor gonc",
+      "nando rodrigues"
+    ]
+  },
+  {
+    "id": "a-musica-salvou-26",
+    "projectId": "a-musica-salvou",
+    "title": "A Música Salvou Minha Vida",
+    "timecode": "00:26:41:00",
+    "category": "Documentário",
+    "categories": [
+      "Documentário"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "Canon 24-70mm f2.8, Canon 70-200mm f2.8, Canon 50mm f1.8, Canon 16-35mm f2.8",
+    "camera": "Blackmagic Pocket 4k, Blackmagic Ursa Mini 4k, Blackmagic Ursa 6.7k",
+    "cor": "Colorido",
+    "image": "assets/shots/a_musica_salvou/26_a_musica_salvou.jpg",
+    "video": "assets/videos/a_musica_salvou/26_a_musica_salvou.mp4",
+    "aspect": "3840 / 2160",
+    "popularity": 90,
+    "addedOrder": 2188,
+    "youtubeUrl": "",
+    "notes": "Documentario feito pelo G10 Favelas, mostrando a realidade de 3 musicistas conectadas pela música do Paraisópolis.",
+    "tags": [
+      "documentário",
+      "a música salvou minha vida",
+      "g10 favelas",
+      "vitor gonc",
+      "nando rodrigues"
+    ]
+  },
+  {
+    "id": "a-musica-salvou-27",
+    "projectId": "a-musica-salvou",
+    "title": "A Música Salvou Minha Vida",
+    "timecode": "00:27:24:00",
+    "category": "Documentário",
+    "categories": [
+      "Documentário"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "Canon 24-70mm f2.8, Canon 70-200mm f2.8, Canon 50mm f1.8, Canon 16-35mm f2.8",
+    "camera": "Blackmagic Pocket 4k, Blackmagic Ursa Mini 4k, Blackmagic Ursa 6.7k",
+    "cor": "Colorido",
+    "image": "assets/shots/a_musica_salvou/27_a_musica_salvou.jpg",
+    "video": "assets/videos/a_musica_salvou/27_a_musica_salvou.mp4",
+    "aspect": "3840 / 2160",
+    "popularity": 90,
+    "addedOrder": 2189,
+    "youtubeUrl": "",
+    "notes": "Documentario feito pelo G10 Favelas, mostrando a realidade de 3 musicistas conectadas pela música do Paraisópolis.",
+    "tags": [
+      "documentário",
+      "a música salvou minha vida",
+      "g10 favelas",
+      "vitor gonc",
+      "nando rodrigues"
+    ]
+  },
+  {
+    "id": "a-musica-salvou-28",
+    "projectId": "a-musica-salvou",
+    "title": "A Música Salvou Minha Vida",
+    "timecode": "00:27:36:00",
+    "category": "Documentário",
+    "categories": [
+      "Documentário"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "Canon 24-70mm f2.8, Canon 70-200mm f2.8, Canon 50mm f1.8, Canon 16-35mm f2.8",
+    "camera": "Blackmagic Pocket 4k, Blackmagic Ursa Mini 4k, Blackmagic Ursa 6.7k",
+    "cor": "Colorido",
+    "image": "assets/shots/a_musica_salvou/28_a_musica_salvou.jpg",
+    "video": "assets/videos/a_musica_salvou/28_a_musica_salvou.mp4",
+    "aspect": "3840 / 2160",
+    "popularity": 90,
+    "addedOrder": 2190,
+    "youtubeUrl": "",
+    "notes": "Documentario feito pelo G10 Favelas, mostrando a realidade de 3 musicistas conectadas pela música do Paraisópolis.",
+    "tags": [
+      "documentário",
+      "a música salvou minha vida",
+      "g10 favelas",
+      "vitor gonc",
+      "nando rodrigues"
+    ]
+  },
+  {
+    "id": "a-musica-salvou-29",
+    "projectId": "a-musica-salvou",
+    "title": "A Música Salvou Minha Vida",
+    "timecode": "00:28:52:00",
+    "category": "Documentário",
+    "categories": [
+      "Documentário"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "Canon 24-70mm f2.8, Canon 70-200mm f2.8, Canon 50mm f1.8, Canon 16-35mm f2.8",
+    "camera": "Blackmagic Pocket 4k, Blackmagic Ursa Mini 4k, Blackmagic Ursa 6.7k",
+    "cor": "Colorido",
+    "image": "assets/shots/a_musica_salvou/29_a_musica_salvou.jpg",
+    "video": "assets/videos/a_musica_salvou/29_a_musica_salvou.mp4",
+    "aspect": "3840 / 2160",
+    "popularity": 90,
+    "addedOrder": 2191,
+    "youtubeUrl": "",
+    "notes": "Documentario feito pelo G10 Favelas, mostrando a realidade de 3 musicistas conectadas pela música do Paraisópolis.",
+    "tags": [
+      "documentário",
+      "a música salvou minha vida",
+      "g10 favelas",
+      "vitor gonc",
+      "nando rodrigues"
+    ]
+  },
+  {
+    "id": "a-musica-salvou-30",
+    "projectId": "a-musica-salvou",
+    "title": "A Música Salvou Minha Vida",
+    "timecode": "00:29:55:00",
+    "category": "Documentário",
+    "categories": [
+      "Documentário"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "Canon 24-70mm f2.8, Canon 70-200mm f2.8, Canon 50mm f1.8, Canon 16-35mm f2.8",
+    "camera": "Blackmagic Pocket 4k, Blackmagic Ursa Mini 4k, Blackmagic Ursa 6.7k",
+    "cor": "Colorido",
+    "image": "assets/shots/a_musica_salvou/30_a_musica_salvou.jpg",
+    "video": "assets/videos/a_musica_salvou/30_a_musica_salvou.mp4",
+    "aspect": "3840 / 2160",
+    "popularity": 90,
+    "addedOrder": 2192,
+    "youtubeUrl": "",
+    "notes": "Documentario feito pelo G10 Favelas, mostrando a realidade de 3 musicistas conectadas pela música do Paraisópolis.",
+    "tags": [
+      "documentário",
+      "a música salvou minha vida",
+      "g10 favelas",
+      "vitor gonc",
+      "nando rodrigues"
+    ]
+  },
+  {
+    "id": "a-musica-salvou-31",
+    "projectId": "a-musica-salvou",
+    "title": "A Música Salvou Minha Vida",
+    "timecode": "00:30:11:00",
+    "category": "Documentário",
+    "categories": [
+      "Documentário"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "Canon 24-70mm f2.8, Canon 70-200mm f2.8, Canon 50mm f1.8, Canon 16-35mm f2.8",
+    "camera": "Blackmagic Pocket 4k, Blackmagic Ursa Mini 4k, Blackmagic Ursa 6.7k",
+    "cor": "Colorido",
+    "image": "assets/shots/a_musica_salvou/31_a_musica_salvou.jpg",
+    "video": "assets/videos/a_musica_salvou/31_a_musica_salvou.mp4",
+    "aspect": "3840 / 2160",
+    "popularity": 90,
+    "addedOrder": 2193,
+    "youtubeUrl": "",
+    "notes": "Documentario feito pelo G10 Favelas, mostrando a realidade de 3 musicistas conectadas pela música do Paraisópolis.",
+    "tags": [
+      "documentário",
+      "a música salvou minha vida",
+      "g10 favelas",
+      "vitor gonc",
+      "nando rodrigues"
+    ]
+  },
+  {
+    "id": "a-musica-salvou-32",
+    "projectId": "a-musica-salvou",
+    "title": "A Música Salvou Minha Vida",
+    "timecode": "00:30:26:00",
+    "category": "Documentário",
+    "categories": [
+      "Documentário"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "Canon 24-70mm f2.8, Canon 70-200mm f2.8, Canon 50mm f1.8, Canon 16-35mm f2.8",
+    "camera": "Blackmagic Pocket 4k, Blackmagic Ursa Mini 4k, Blackmagic Ursa 6.7k",
+    "cor": "Colorido",
+    "image": "assets/shots/a_musica_salvou/32_a_musica_salvou.jpg",
+    "video": "assets/videos/a_musica_salvou/32_a_musica_salvou.mp4",
+    "aspect": "3840 / 2160",
+    "popularity": 90,
+    "addedOrder": 2194,
+    "youtubeUrl": "",
+    "notes": "Documentario feito pelo G10 Favelas, mostrando a realidade de 3 musicistas conectadas pela música do Paraisópolis.",
+    "tags": [
+      "documentário",
+      "a música salvou minha vida",
+      "g10 favelas",
+      "vitor gonc",
+      "nando rodrigues"
+    ]
+  },
+  {
+    "id": "a-musica-salvou-33",
+    "projectId": "a-musica-salvou",
+    "title": "A Música Salvou Minha Vida",
+    "timecode": "00:31:18:00",
+    "category": "Documentário",
+    "categories": [
+      "Documentário"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "Canon 24-70mm f2.8, Canon 70-200mm f2.8, Canon 50mm f1.8, Canon 16-35mm f2.8",
+    "camera": "Blackmagic Pocket 4k, Blackmagic Ursa Mini 4k, Blackmagic Ursa 6.7k",
+    "cor": "Colorido",
+    "image": "assets/shots/a_musica_salvou/33_a_musica_salvou.jpg",
+    "video": "assets/videos/a_musica_salvou/33_a_musica_salvou.mp4",
+    "aspect": "3840 / 2160",
+    "popularity": 90,
+    "addedOrder": 2195,
+    "youtubeUrl": "",
+    "notes": "Documentario feito pelo G10 Favelas, mostrando a realidade de 3 musicistas conectadas pela música do Paraisópolis.",
+    "tags": [
+      "documentário",
+      "a música salvou minha vida",
+      "g10 favelas",
+      "vitor gonc",
+      "nando rodrigues"
+    ]
+  },
+  {
+    "id": "a-musica-salvou-34",
+    "projectId": "a-musica-salvou",
+    "title": "A Música Salvou Minha Vida",
+    "timecode": "00:00:08:00",
+    "category": "Documentário",
+    "categories": [
+      "Documentário"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "Canon 24-70mm f2.8, Canon 70-200mm f2.8, Canon 50mm f1.8, Canon 16-35mm f2.8",
+    "camera": "Blackmagic Pocket 4k, Blackmagic Ursa Mini 4k, Blackmagic Ursa 6.7k",
+    "cor": "Colorido",
+    "image": "assets/shots/a_musica_salvou/34_a_musica_salvou.jpg",
+    "video": "assets/videos/a_musica_salvou/34_a_musica_salvou.mp4",
+    "aspect": "3840 / 2160",
+    "popularity": 90,
+    "addedOrder": 2196,
+    "youtubeUrl": "",
+    "notes": "Documentario feito pelo G10 Favelas, mostrando a realidade de 3 musicistas conectadas pela música do Paraisópolis.",
+    "tags": [
+      "documentário",
+      "a música salvou minha vida",
+      "g10 favelas",
+      "vitor gonc",
+      "nando rodrigues"
+    ]
+  },
+  {
+    "id": "a-musica-salvou-35",
+    "projectId": "a-musica-salvou",
+    "title": "A Música Salvou Minha Vida",
+    "timecode": "00:01:26:00",
+    "category": "Documentário",
+    "categories": [
+      "Documentário"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "Canon 24-70mm f2.8, Canon 70-200mm f2.8, Canon 50mm f1.8, Canon 16-35mm f2.8",
+    "camera": "Blackmagic Pocket 4k, Blackmagic Ursa Mini 4k, Blackmagic Ursa 6.7k",
+    "cor": "Colorido",
+    "image": "assets/shots/a_musica_salvou/35_a_musica_salvou.jpg",
+    "video": "assets/videos/a_musica_salvou/35_a_musica_salvou.mp4",
+    "aspect": "3840 / 2160",
+    "popularity": 90,
+    "addedOrder": 2197,
+    "youtubeUrl": "",
+    "notes": "Documentario feito pelo G10 Favelas, mostrando a realidade de 3 musicistas conectadas pela música do Paraisópolis.",
+    "tags": [
+      "documentário",
+      "a música salvou minha vida",
+      "g10 favelas",
+      "vitor gonc",
+      "nando rodrigues"
+    ]
+  },
+  {
+    "id": "a-musica-salvou-36",
+    "projectId": "a-musica-salvou",
+    "title": "A Música Salvou Minha Vida",
+    "timecode": "00:01:58:00",
+    "category": "Documentário",
+    "categories": [
+      "Documentário"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "Canon 24-70mm f2.8, Canon 70-200mm f2.8, Canon 50mm f1.8, Canon 16-35mm f2.8",
+    "camera": "Blackmagic Pocket 4k, Blackmagic Ursa Mini 4k, Blackmagic Ursa 6.7k",
+    "cor": "Colorido",
+    "image": "assets/shots/a_musica_salvou/36_a_musica_salvou.jpg",
+    "video": "assets/videos/a_musica_salvou/36_a_musica_salvou.mp4",
+    "aspect": "3840 / 2160",
+    "popularity": 90,
+    "addedOrder": 2198,
+    "youtubeUrl": "",
+    "notes": "Documentario feito pelo G10 Favelas, mostrando a realidade de 3 musicistas conectadas pela música do Paraisópolis.",
+    "tags": [
+      "documentário",
+      "a música salvou minha vida",
+      "g10 favelas",
+      "vitor gonc",
+      "nando rodrigues"
+    ]
+  },
+  {
+    "id": "a-musica-salvou-37",
+    "projectId": "a-musica-salvou",
+    "title": "A Música Salvou Minha Vida",
+    "timecode": "00:02:49:00",
+    "category": "Documentário",
+    "categories": [
+      "Documentário"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "Canon 24-70mm f2.8, Canon 70-200mm f2.8, Canon 50mm f1.8, Canon 16-35mm f2.8",
+    "camera": "Blackmagic Pocket 4k, Blackmagic Ursa Mini 4k, Blackmagic Ursa 6.7k",
+    "cor": "Colorido",
+    "image": "assets/shots/a_musica_salvou/37_a_musica_salvou.jpg",
+    "video": "assets/videos/a_musica_salvou/37_a_musica_salvou.mp4",
+    "aspect": "3840 / 2160",
+    "popularity": 90,
+    "addedOrder": 2199,
+    "youtubeUrl": "",
+    "notes": "Documentario feito pelo G10 Favelas, mostrando a realidade de 3 musicistas conectadas pela música do Paraisópolis.",
+    "tags": [
+      "documentário",
+      "a música salvou minha vida",
+      "g10 favelas",
+      "vitor gonc",
+      "nando rodrigues"
+    ]
+  },
+  {
+    "id": "a-musica-salvou-38",
+    "projectId": "a-musica-salvou",
+    "title": "A Música Salvou Minha Vida",
+    "timecode": "00:03:47:00",
+    "category": "Documentário",
+    "categories": [
+      "Documentário"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "Canon 24-70mm f2.8, Canon 70-200mm f2.8, Canon 50mm f1.8, Canon 16-35mm f2.8",
+    "camera": "Blackmagic Pocket 4k, Blackmagic Ursa Mini 4k, Blackmagic Ursa 6.7k",
+    "cor": "Colorido",
+    "image": "assets/shots/a_musica_salvou/38_a_musica_salvou.jpg",
+    "video": "assets/videos/a_musica_salvou/38_a_musica_salvou.mp4",
+    "aspect": "3840 / 2160",
+    "popularity": 90,
+    "addedOrder": 2200,
+    "youtubeUrl": "",
+    "notes": "Documentario feito pelo G10 Favelas, mostrando a realidade de 3 musicistas conectadas pela música do Paraisópolis.",
+    "tags": [
+      "documentário",
+      "a música salvou minha vida",
+      "g10 favelas",
+      "vitor gonc",
+      "nando rodrigues"
+    ]
+  },
+  {
+    "id": "a-musica-salvou-39",
+    "projectId": "a-musica-salvou",
+    "title": "A Música Salvou Minha Vida",
+    "timecode": "00:04:36:00",
+    "category": "Documentário",
+    "categories": [
+      "Documentário"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "Canon 24-70mm f2.8, Canon 70-200mm f2.8, Canon 50mm f1.8, Canon 16-35mm f2.8",
+    "camera": "Blackmagic Pocket 4k, Blackmagic Ursa Mini 4k, Blackmagic Ursa 6.7k",
+    "cor": "Colorido",
+    "image": "assets/shots/a_musica_salvou/39_a_musica_salvou.jpg",
+    "video": "assets/videos/a_musica_salvou/39_a_musica_salvou.mp4",
+    "aspect": "3840 / 2160",
+    "popularity": 90,
+    "addedOrder": 2201,
+    "youtubeUrl": "",
+    "notes": "Documentario feito pelo G10 Favelas, mostrando a realidade de 3 musicistas conectadas pela música do Paraisópolis.",
+    "tags": [
+      "documentário",
+      "a música salvou minha vida",
+      "g10 favelas",
+      "vitor gonc",
+      "nando rodrigues"
+    ]
+  },
+  {
+    "id": "a-musica-salvou-40",
+    "projectId": "a-musica-salvou",
+    "title": "A Música Salvou Minha Vida",
+    "timecode": "00:05:34:00",
+    "category": "Documentário",
+    "categories": [
+      "Documentário"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "Canon 24-70mm f2.8, Canon 70-200mm f2.8, Canon 50mm f1.8, Canon 16-35mm f2.8",
+    "camera": "Blackmagic Pocket 4k, Blackmagic Ursa Mini 4k, Blackmagic Ursa 6.7k",
+    "cor": "Colorido",
+    "image": "assets/shots/a_musica_salvou/40_a_musica_salvou.jpg",
+    "video": "assets/videos/a_musica_salvou/40_a_musica_salvou.mp4",
+    "aspect": "3840 / 2160",
+    "popularity": 90,
+    "addedOrder": 2202,
+    "youtubeUrl": "",
+    "notes": "Documentario feito pelo G10 Favelas, mostrando a realidade de 3 musicistas conectadas pela música do Paraisópolis.",
+    "tags": [
+      "documentário",
+      "a música salvou minha vida",
+      "g10 favelas",
+      "vitor gonc",
+      "nando rodrigues"
+    ]
+  },
+  {
+    "id": "a-musica-salvou-41",
+    "projectId": "a-musica-salvou",
+    "title": "A Música Salvou Minha Vida",
+    "timecode": "00:05:36:00",
+    "category": "Documentário",
+    "categories": [
+      "Documentário"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "Canon 24-70mm f2.8, Canon 70-200mm f2.8, Canon 50mm f1.8, Canon 16-35mm f2.8",
+    "camera": "Blackmagic Pocket 4k, Blackmagic Ursa Mini 4k, Blackmagic Ursa 6.7k",
+    "cor": "Colorido",
+    "image": "assets/shots/a_musica_salvou/41_a_musica_salvou.jpg",
+    "video": "assets/videos/a_musica_salvou/41_a_musica_salvou.mp4",
+    "aspect": "3840 / 2160",
+    "popularity": 90,
+    "addedOrder": 2203,
+    "youtubeUrl": "",
+    "notes": "Documentario feito pelo G10 Favelas, mostrando a realidade de 3 musicistas conectadas pela música do Paraisópolis.",
+    "tags": [
+      "documentário",
+      "a música salvou minha vida",
+      "g10 favelas",
+      "vitor gonc",
+      "nando rodrigues"
+    ]
+  },
+  {
+    "id": "a-musica-salvou-42",
+    "projectId": "a-musica-salvou",
+    "title": "A Música Salvou Minha Vida",
+    "timecode": "00:07:31:00",
+    "category": "Documentário",
+    "categories": [
+      "Documentário"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "Canon 24-70mm f2.8, Canon 70-200mm f2.8, Canon 50mm f1.8, Canon 16-35mm f2.8",
+    "camera": "Blackmagic Pocket 4k, Blackmagic Ursa Mini 4k, Blackmagic Ursa 6.7k",
+    "cor": "Colorido",
+    "image": "assets/shots/a_musica_salvou/42_a_musica_salvou.jpg",
+    "video": "assets/videos/a_musica_salvou/42_a_musica_salvou.mp4",
+    "aspect": "3840 / 2160",
+    "popularity": 90,
+    "addedOrder": 2204,
+    "youtubeUrl": "",
+    "notes": "Documentario feito pelo G10 Favelas, mostrando a realidade de 3 musicistas conectadas pela música do Paraisópolis.",
+    "tags": [
+      "documentário",
+      "a música salvou minha vida",
+      "g10 favelas",
+      "vitor gonc",
+      "nando rodrigues"
+    ]
+  },
+  {
+    "id": "a-musica-salvou-43",
+    "projectId": "a-musica-salvou",
+    "title": "A Música Salvou Minha Vida",
+    "timecode": "00:11:15:00",
+    "category": "Documentário",
+    "categories": [
+      "Documentário"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "Canon 24-70mm f2.8, Canon 70-200mm f2.8, Canon 50mm f1.8, Canon 16-35mm f2.8",
+    "camera": "Blackmagic Pocket 4k, Blackmagic Ursa Mini 4k, Blackmagic Ursa 6.7k",
+    "cor": "Colorido",
+    "image": "assets/shots/a_musica_salvou/43_a_musica_salvou.jpg",
+    "video": "assets/videos/a_musica_salvou/43_a_musica_salvou.mp4",
+    "aspect": "3840 / 2160",
+    "popularity": 90,
+    "addedOrder": 2205,
+    "youtubeUrl": "",
+    "notes": "Documentario feito pelo G10 Favelas, mostrando a realidade de 3 musicistas conectadas pela música do Paraisópolis.",
+    "tags": [
+      "documentário",
+      "a música salvou minha vida",
+      "g10 favelas",
+      "vitor gonc",
+      "nando rodrigues"
+    ]
+  },
+  {
+    "id": "a-musica-salvou-44",
+    "projectId": "a-musica-salvou",
+    "title": "A Música Salvou Minha Vida",
+    "timecode": "00:13:18:00",
+    "category": "Documentário",
+    "categories": [
+      "Documentário"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "Canon 24-70mm f2.8, Canon 70-200mm f2.8, Canon 50mm f1.8, Canon 16-35mm f2.8",
+    "camera": "Blackmagic Pocket 4k, Blackmagic Ursa Mini 4k, Blackmagic Ursa 6.7k",
+    "cor": "Colorido",
+    "image": "assets/shots/a_musica_salvou/44_a_musica_salvou.jpg",
+    "video": "assets/videos/a_musica_salvou/44_a_musica_salvou.mp4",
+    "aspect": "3840 / 2160",
+    "popularity": 90,
+    "addedOrder": 2206,
+    "youtubeUrl": "",
+    "notes": "Documentario feito pelo G10 Favelas, mostrando a realidade de 3 musicistas conectadas pela música do Paraisópolis.",
+    "tags": [
+      "documentário",
+      "a música salvou minha vida",
+      "g10 favelas",
+      "vitor gonc",
+      "nando rodrigues"
+    ]
+  },
+  {
+    "id": "a-musica-salvou-45",
+    "projectId": "a-musica-salvou",
+    "title": "A Música Salvou Minha Vida",
+    "timecode": "00:14:08:00",
+    "category": "Documentário",
+    "categories": [
+      "Documentário"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "Canon 24-70mm f2.8, Canon 70-200mm f2.8, Canon 50mm f1.8, Canon 16-35mm f2.8",
+    "camera": "Blackmagic Pocket 4k, Blackmagic Ursa Mini 4k, Blackmagic Ursa 6.7k",
+    "cor": "Colorido",
+    "image": "assets/shots/a_musica_salvou/45_a_musica_salvou.jpg",
+    "video": "assets/videos/a_musica_salvou/45_a_musica_salvou.mp4",
+    "aspect": "3840 / 2160",
+    "popularity": 90,
+    "addedOrder": 2207,
+    "youtubeUrl": "",
+    "notes": "Documentario feito pelo G10 Favelas, mostrando a realidade de 3 musicistas conectadas pela música do Paraisópolis.",
+    "tags": [
+      "documentário",
+      "a música salvou minha vida",
+      "g10 favelas",
+      "vitor gonc",
+      "nando rodrigues"
     ]
   }
 ];
