@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T02:19:03.116869+00:00",
+  "updatedAt": "2026-12-18T02:20:25.034575+00:00",
   "drafts": [
     {
       "id": "jc-2022-cocuera",
@@ -19827,63 +19827,6 @@
           "image": "admin/drafts/jc-2022-vizzela/takes/take_063.jpg",
           "video": "admin/drafts/jc-2022-vizzela/takes/take_063.mp4",
           "aspect": "1920 / 1080"
-        }
-      ]
-    },
-    {
-      "id": "jc-2023-boa-noite-djavan-cover",
-      "status": "AGUARDANDO CURADORIA",
-      "driveFolder": "00_inbox_processar/junior castro 2023/boa noite - djavan (cover).mp4",
-      "driveFolderId": "1JEsPvhaBumk3hUfWd8tIrEPus9xL7QFX",
-      "createdAt": "2026-12-14T00:28:24.057002+00:00",
-      "title": "Junior Castro - Boa Noite - Djavan (cover)",
-      "category": "Show Ao Vivo",
-      "categories": [
-        "Show Ao Vivo"
-      ],
-      "year": "2023",
-      "client": "Junior Castro",
-      "aspectRatio": "16:9 (3840×2160)",
-      "camera": "",
-      "lenses": "",
-      "logline": "",
-      "synopsis": "",
-      "directorNote": "",
-      "youtubeUrl": "",
-      "makingOf": [],
-      "credits": [
-        {
-          "role": "Voz",
-          "name": "Junior Castro"
-        },
-        {
-          "role": "Bateria",
-          "name": "Vitor Braga"
-        },
-        {
-          "role": "Contrabaixo",
-          "name": "Evandro Andrade"
-        },
-        {
-          "role": "Roadie",
-          "name": "Binho Araújo"
-        },
-        {
-          "role": "Filmmaker",
-          "name": "Vitor Gonc"
-        }
-      ],
-      "takes": [
-        {
-          "id": "jc-2023-boa-noite-djavan-cover-001",
-          "index": 1,
-          "title": "Take 001",
-          "timecode": "00:00:00:00",
-          "startSeconds": 0.0,
-          "endSeconds": 207.624,
-          "image": "admin/drafts/jc-2023-boa-noite-djavan-cover/takes/take_001.jpg",
-          "video": "admin/drafts/jc-2023-boa-noite-djavan-cover/takes/take_001.mp4",
-          "aspect": "3840 / 2160"
         }
       ]
     },

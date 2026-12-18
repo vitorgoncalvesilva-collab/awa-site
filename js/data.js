@@ -204,6 +204,43 @@ window.AWA_NEWS = [
 
 window.AWA_PROJECTS = [
   {
+    "id": "jc-2023-boa-noite-djavan-cover",
+    "title": "Junior Castro - Boa Noite - Djavan (cover)",
+    "category": "Show Ao Vivo",
+    "categories": [
+      "Show Ao Vivo"
+    ],
+    "year": "2023",
+    "client": "Junior Castro",
+    "aspectRatio": "16:9 (3840×2160)",
+    "camera": "Sony a6500",
+    "lenses": "Newyi 25mm f1.8",
+    "format": "Full HD / 4K · Cor",
+    "status": "Publicado",
+    "hidden": false,
+    "youtubeUrl": "",
+    "logline": "",
+    "synopsis": "",
+    "directorNote": "",
+    "coverImage": "assets/shots/jc_2023_boa_noite_djavan_cover/01_jc_2023_boa_noite_djavan_cover.jpg",
+    "coverVideo": "assets/videos/jc_2023_boa_noite_djavan_cover/01_jc_2023_boa_noite_djavan_cover.mp4",
+    "credits": [
+      {
+        "role": "Voz",
+        "name": "Junior Castro"
+      },
+      {
+        "role": "Violão",
+        "name": "Evandro Andrade"
+      },
+      {
+        "role": "Filmmaker",
+        "name": "Vitor Gonc"
+      }
+    ],
+    "duration": "1 Takes & Sequências"
+  },
+  {
     "id": "a-musica-salvou",
     "title": "A Música Salvou Minha Vida",
     "category": "Documentário",
@@ -55596,6 +55633,36 @@ window.AWA_SHOTS = [
       "g10 favelas",
       "vitor gonc",
       "nando rodrigues"
+    ]
+  },
+  {
+    "id": "jc-2023-boa-noite-djavan-cover-01",
+    "projectId": "jc-2023-boa-noite-djavan-cover",
+    "title": "Junior Castro - Boa Noite - Djavan (cover)",
+    "timecode": "00:00:00:00",
+    "category": "Show Ao Vivo",
+    "categories": [
+      "Show Ao Vivo"
+    ],
+    "enquadramento": "Plano Médio",
+    "movimento": "Estático / Movimento",
+    "iluminacao": "Natural / Estúdio",
+    "lente": "Newyi 25mm f1.8",
+    "camera": "Sony a6500",
+    "cor": "Colorido",
+    "image": "assets/shots/jc_2023_boa_noite_djavan_cover/01_jc_2023_boa_noite_djavan_cover.jpg",
+    "video": "assets/videos/jc_2023_boa_noite_djavan_cover/01_jc_2023_boa_noite_djavan_cover.mp4",
+    "aspect": "3840 / 2160",
+    "popularity": 90,
+    "addedOrder": 2208,
+    "youtubeUrl": "",
+    "notes": "Take selecionado de Junior Castro - Boa Noite - Djavan (cover).",
+    "tags": [
+      "show ao vivo",
+      "junior castro - boa noite - djavan (cover)",
+      "junior castro",
+      "evandro andrade",
+      "vitor gonc"
     ]
   }
 ];
